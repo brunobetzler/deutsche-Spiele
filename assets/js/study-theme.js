@@ -87,7 +87,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const count = document.createElement('span');
     count.className = 'topic-count';
     count.setAttribute('aria-hidden', 'true');
-    count.textContent = String(Math.max(panels[key].length, topicLinks[key].length));
+    const countableTopics = new Set([
+      ...panels[key].map((details) => {
+        const summary = details.querySelector(':scope > summary')?.cloneNode(true);
+        summary?.querySelectorAll('.topic-title-en').forEach((span) => span.remove());
+        return summary?.textContent.toLocaleLowerCase('de').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+      }),
+      ...topicLinks[key].map(({ title }) => title.toLocaleLowerCase('de').replace(/[^\p{L}\p{N}]+/gu, ' ').trim())
+    ].filter(Boolean));
+    count.textContent = String(countableTopics.size);
     tab.append(count);
     nav.append(tab);
     const panel = document.createElement('section');
