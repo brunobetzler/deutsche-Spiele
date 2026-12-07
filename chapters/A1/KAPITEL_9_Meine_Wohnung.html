@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deutsches Sätze-Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/study-theme.css">
+    <script src="../../assets/js/study-theme.js" defer></script>
+<link rel="stylesheet" href="../../assets/css/topic-tests.css">
+<script src="../../assets/js/quiz-topic-groups.js"></script>
+<script src="../../assets/js/topic-tests.js"></script>
+</head>
+<body class="study-page study-quiz">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
+
+<div class="container">
+    <div class="header">
+        <h1>🇩🇪 Deutsches Sätze-Quiz</h1>
+        <span class="chapter-badge">Kapitel 9: Meine Wohnung</span>
+        <p class="chapter-topics">Wohnformen · Eine Wohnung beschreiben · Möbel und Geräte · Umzug · Ortsangaben · Zimmer und rund ums Haus · Stehen oder stellen? Sitzen oder setzen? Liegen oder legen?</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">Fortschritt: <strong id="progressText">0 / 0</strong></div>
+        <div class="stat-item">Punkte: <strong id="scoreText">0</strong></div>
+        <div class="stat-item">Genauigkeit: <strong id="accuracyText">100%</strong></div>
+    </div>
+
+    <!-- Question Prompt -->
+    <div class="prompt-card" id="promptContainer">
+        <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Input Area -->
+    <div id="quizForm">
+        <textarea id="userAnswer" placeholder="Tippen Sie hier Ihre deutsche Satzübersetzung ein..." autocomplete="off" spellcheck="false" oninput="hideWarning()"></textarea>
+        <div id="warningMsg" class="warning-text">⚠️ Bitte geben Sie eine Antwort ein! Sie können keine leere Antwort absenden.</div>
+        <button id="submitBtn" class="btn-primary" onclick="handleButtonClick()">Antwort absenden</button>
+        <div class="keyboard-hint">Drücken Sie <kbd>Enter</kbd> zum Absenden oder Weiter</div>
+    </div>
+
+    <!-- Feedback Message -->
+    <div id="feedback" class="feedback-card"></div>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🏘️ Wohnformen <span class="topic-title-en" lang="en">— Types of housing</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>die Wohnung → die Wohnungen</td><td>flat / apartment</td></tr>
+<tr><td>das Apartment → die Apartments</td><td>apartment, often small</td></tr>
+<tr><td>die Wohngemeinschaft → die Wohngemeinschaften<br>die WG → die WGs</td><td>shared flat / house; each person usually has a room</td></tr>
+<tr><td>das Einfamilienhaus → die Einfamilienhäuser</td><td>single-family house</td></tr>
+<tr><td>das Mehrfamilienhaus → die Mehrfamilienhäuser</td><td>house containing several flats</td></tr>
+<tr><td>das Reihenhaus → die Reihenhäuser</td><td>terraced house / row house</td></tr>
+<tr><td>das Hochhaus → die Hochhäuser</td><td>high-rise building</td></tr>
+<tr><td>das Fachwerkhaus → die Fachwerkhäuser</td><td>half-timbered house</td></tr>
+<tr><td>das Loft → die Lofts</td><td>large open-plan living space, often in a converted industrial building</td></tr>
+<tr><td>das Studentenwohnheim → die Studentenwohnheime</td><td>student hall of residence</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Wohnsituation</td><td>Ich wohne allein / mit meiner Familie / in einer WG.</td><td>I live alone / with my family / in a shared flat.</td></tr>
+<tr><td>Miete oder Eigentum</td><td>Wir wohnen zur Miete. / Das Haus gehört uns.</td><td>We rent our home. / We own the house.</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🏠 Eine Wohnung beschreiben <span class="topic-title-en" lang="en">— Describing a flat</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Größe & Zimmer</td><td>Die Wohnung ist achtzig Quadratmeter groß und hat drei Zimmer.</td><td>The flat is eighty square metres and has three rooms.</td></tr>
+<tr><td>Stockwerk</td><td>Sie liegt im Erdgeschoss / im dritten Stock / im Dachgeschoss.</td><td>It is on the ground floor / third floor / attic floor.</td></tr>
+<tr><td>Lage</td><td>zentral / am Stadtrand / ruhig gelegen / gut angebunden</td><td>central / on the outskirts / in a quiet location / well connected by transport</td></tr>
+<tr><td>Räume beschreiben</td><td>hell ↔ dunkel / geräumig ↔ eng / gemütlich / modern</td><td>bright ↔ dark / spacious ↔ cramped / cosy / modern</td></tr>
+<tr><td>Ausstattung</td><td>möbliert / unmöbliert / mit Balkon / mit Einbauküche</td><td>furnished / unfurnished / with a balcony / with a fitted kitchen</td></tr>
+<tr><td>Zustand</td><td>renoviert / renovierungsbedürftig / gut erhalten</td><td>renovated / in need of renovation / in good condition</td></tr>
+<tr><td>Kosten erfragen</td><td>Wie hoch ist die Miete? Sind die Nebenkosten enthalten?</td><td>How much is the rent? Are the additional housing costs included?</td></tr>
+<tr><td>Bewerten</td><td>Mir gefällt der Schnitt. / Das Bad ist mir zu klein.</td><td>I like the layout. / The bathroom is too small for me.</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🛋️ Möbel und Geräte <span class="topic-title-en" lang="en">— Furniture and appliances</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><th colspan="2" scope="colgroup">Wohnen &amp; Schlafen · Living and sleeping</th></tr>
+<tr><td>das Sofa → die Sofas / der Sessel → die Sessel</td><td>sofa / armchair</td></tr>
+<tr><td>der Tisch → die Tische / der Stuhl → die Stühle</td><td>table / chair</td></tr>
+<tr><td>das Bett → die Betten / die Matratze → die Matratzen</td><td>bed / mattress</td></tr>
+<tr><td>der Schrank → die Schränke / das Regal → die Regale</td><td>cupboard or wardrobe / shelving unit</td></tr>
+<tr><td>der Schreibtisch → die Schreibtische</td><td>desk</td></tr>
+<tr><td>die Lampe → die Lampen / der Teppich → die Teppiche</td><td>lamp / rug or carpet</td></tr>
+<tr><th colspan="2" scope="colgroup">Küche &amp; Haushalt · Kitchen and household</th></tr>
+<tr><td>der Herd → die Herde / der Backofen → die Backöfen</td><td>cooker / oven</td></tr>
+<tr><td>der Kühlschrank → die Kühlschränke</td><td>fridge</td></tr>
+<tr><td>die Spülmaschine → die Spülmaschinen</td><td>dishwasher</td></tr>
+<tr><td>die Kaffeemaschine → die Kaffeemaschinen</td><td>coffee machine</td></tr>
+<tr><td>die Waschmaschine → die Waschmaschinen</td><td>washing machine</td></tr>
+<tr><td>der Staubsauger → die Staubsauger</td><td>vacuum cleaner</td></tr>
+<tr><td>der Fernseher → die Fernseher</td><td>television</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Einrichten</td><td>Wir bauen das Regal auf. / Ich stelle den Schreibtisch ans Fenster.</td><td>We assemble the shelving unit. / I put the desk by the window.</td></tr>
+<tr><td>Bedienen & Probleme</td><td>Wie schalte ich das Gerät ein? / Die Waschmaschine ist undicht.</td><td>How do I switch the appliance on? / The washing machine leaks.</td></tr>
+</tbody></table><p><strong>die Möbel</strong> = furniture (plural); one piece is <strong>das Möbelstück → die Möbelstücke</strong>.</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>📦 Umzug <span class="topic-title-en" lang="en">— Moving home</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>der Umzug → die Umzüge</td><td>move / relocation</td></tr>
+<tr><td>der Umzugskarton → die Umzugskartons</td><td>moving box</td></tr>
+<tr><td>der Transporter → die Transporter</td><td>van</td></tr>
+<tr><td>der Mietvertrag → die Mietverträge</td><td>tenancy agreement</td></tr>
+<tr><td>die Kaution → die Kautionen</td><td>security deposit</td></tr>
+<tr><td>die Wohnungsübergabe → die Wohnungsübergaben</td><td>handover of the flat</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Vorbereiten</td><td>Ich kündige die alte Wohnung und unterschreibe den neuen Mietvertrag.</td><td>I give notice on the old flat and sign the new tenancy agreement.</td></tr>
+<tr><td>Organisieren</td><td>Wir mieten einen Transporter. Kannst du beim Tragen helfen?</td><td>We rent a van. Can you help carry things?</td></tr>
+<tr><td>Packen & Möbel</td><td>Kartons packen / Möbel abbauen und aufbauen / Sachen aussortieren</td><td>pack boxes / disassemble and assemble furniture / sort out unwanted things</td></tr>
+<tr><td>Ausziehen / Einziehen</td><td>Wir ziehen aus der alten Wohnung aus und in die neue ein.</td><td>We move out of the old flat and into the new one.</td></tr>
+<tr><td>Ummelden</td><td>Nach dem Umzug melde ich meinen Wohnsitz um.</td><td>After the move, I update my registered address.</td></tr>
+<tr><td>Übergabe</td><td>Wir halten die Schäden im Übergabeprotokoll fest. / Wann bekomme ich die Kaution zurück?</td><td>We record the damage in the handover report. / When will I get my deposit back?</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>📍 Ortsangaben <span class="topic-title-en" lang="en">— Describing locations</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Präposition · Meaning</th><th scope="col">Wo? · Location (Dativ)</th><th scope="col">Wohin? · Destination (Akkusativ)</th></tr></thead><tbody>
+<tr><td>hinter · behind</td><td>Der Stuhl steht hinter dem Tisch.</td><td>Ich stelle den Stuhl hinter den Tisch.</td></tr>
+<tr><td>neben · next to</td><td>Das Regal steht neben dem Schrank.</td><td>Ich stelle das Regal neben den Schrank.</td></tr>
+<tr><td>unter · under</td><td>Die Kiste steht unter dem Tisch.</td><td>Ich stelle die Kiste unter den Tisch.</td></tr>
+<tr><td>über · above</td><td>Die Lampe hängt über dem Tisch.</td><td>Ich hänge die Lampe über den Tisch.</td></tr>
+<tr><td>zwischen · between</td><td>Der Stuhl steht zwischen dem Sofa und dem Tisch.</td><td>Ich stelle den Stuhl zwischen das Sofa und den Tisch.</td></tr>
+<tr><td>vor · in front of</td><td>Der Teppich liegt vor dem Sessel.</td><td>Ich lege den Teppich vor den Sessel.</td></tr>
+<tr><td>in · in / into</td><td>Die Kleidung liegt im Schrank.</td><td>Ich lege die Kleidung in den Schrank.</td></tr>
+<tr><td>an · at / on (by contact)</td><td>Das Bild hängt an der Wand.</td><td>Ich hänge das Bild an die Wand.</td></tr>
+<tr><td>auf · on / onto</td><td>Das Buch liegt auf dem Tisch.</td><td>Ich lege das Buch auf den Tisch.</td></tr>
+</tbody></table><p><strong>Wo?</strong> says where something is; <strong>Wohin?</strong> says where it is placed or moves to. Movement alone does not decide the case: <em>Ich laufe im Zimmer</em> = I walk around inside the room; <em>Ich laufe ins Zimmer</em> = I run into the room.</p><p><strong>im</strong> = in dem; <strong>ins</strong> = in das; <strong>am</strong> = an dem; <strong>ans</strong> = an das. <em>stehen ↔ stellen; liegen ↔ legen</em>: standing/lying somewhere ↔ putting something there.</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🚪 Zimmer und rund ums Haus <span class="topic-title-en" lang="en">— Rooms and parts of the home</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><th colspan="2" scope="colgroup">Zimmer &amp; Räume · Rooms and spaces</th></tr>
+<tr><td>das Zimmer → die Zimmer / der Raum → die Räume</td><td>room / room or space</td></tr>
+<tr><td>das Bad → die Bäder / die Dusche → die Duschen</td><td>bathroom / shower</td></tr>
+<tr><td>der Flur → die Flure</td><td>hallway</td></tr>
+<tr><td>die Küche → die Küchen</td><td>kitchen</td></tr>
+<tr><td>das Schlafzimmer → die Schlafzimmer</td><td>bedroom</td></tr>
+<tr><td>das Wohnzimmer → die Wohnzimmer</td><td>living room</td></tr>
+<tr><td>das Kinderzimmer → die Kinderzimmer</td><td>children’s room</td></tr>
+<tr><td>das Arbeitszimmer → die Arbeitszimmer</td><td>study / home office</td></tr>
+<tr><td>das Gästezimmer → die Gästezimmer</td><td>guest room</td></tr>
+<tr><th colspan="2" scope="colgroup">Draußen &amp; Zugänge · Outdoors and access</th></tr>
+<tr><td>der Balkon → die Balkone</td><td>balcony</td></tr>
+<tr><td>die Terrasse → die Terrassen</td><td>terrace / patio</td></tr>
+<tr><td>der Garten → die Gärten</td><td>garden</td></tr>
+<tr><td>die Treppe → die Treppen</td><td>stairs / staircase</td></tr>
+<tr><td>der Aufzug → die Aufzüge</td><td>lift / elevator</td></tr>
+<tr><td>der Keller → die Keller</td><td>cellar / basement</td></tr>
+<tr><td>das Dach → die Dächer</td><td>roof</td></tr>
+<tr><th colspan="2" scope="colgroup">Bauteile &amp; Ausstattung · Building parts and fittings</th></tr>
+<tr><td>die Tür → die Türen / das Fenster → die Fenster</td><td>door / window</td></tr>
+<tr><td>die Decke → die Decken</td><td>ceiling; also blanket in another context</td></tr>
+<tr><td>die Wand → die Wände / der Boden → die Böden</td><td>wall / floor</td></tr>
+<tr><td>die Heizung → die Heizungen</td><td>heating system / heater</td></tr>
+<tr><td>die Steckdose → die Steckdosen</td><td>electrical socket</td></tr>
+<tr><td>der Lichtschalter → die Lichtschalter</td><td>light switch</td></tr>
+<tr><td>der Schlüssel → die Schlüssel</td><td>key</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Zimmer nutzen</td><td>Wir nutzen den Raum als Gästezimmer. / Das Bad liegt neben der Küche.</td><td>We use the room as a guest room. / The bathroom is next to the kitchen.</td></tr>
+<tr><td>Problem melden</td><td>Die Heizung funktioniert nicht. / Ich habe meinen Schlüssel verloren.</td><td>The heating isn’t working. / I’ve lost my key.</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>↔️ Stehen oder stellen? Sitzen oder setzen? Liegen oder legen? <span class="topic-title-en" lang="en">— Standing or placing upright? Sitting or seating? Lying or laying?</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<p><strong>Already in a position?</strong> Use <em>stehen, sitzen, liegen</em>. <strong>Putting someone/something into that position?</strong> Use <em>stellen, setzen, legen</em>. Choose the pair by the resulting position: upright, seated or lying flat.</p>
+<table><thead><tr><th scope="col">Paar · Pair</th><th scope="col">Position: Wo? · Where?</th><th scope="col">Platzieren: Wohin? · Where to?</th></tr></thead><tbody>
+<tr><td><strong>stehen ↔ stellen</strong><br>upright / standing</td><td><em>Die Flasche <strong>steht</strong> auf dem Tisch.</em><br><span class="example-translation" lang="en">The bottle is standing on the table.</span></td><td><em>Ich <strong>stelle</strong> die Flasche auf den Tisch.</em><br><span class="example-translation" lang="en">I put the bottle upright on the table.</span></td></tr>
+<tr><td><strong>sitzen ↔ setzen</strong><br>sitting / seating</td><td><em>Das Kind <strong>sitzt</strong> auf dem Stuhl.</em><br><span class="example-translation" lang="en">The child is sitting on the chair.</span></td><td><em>Ich <strong>setze</strong> das Kind auf den Stuhl.</em><br><span class="example-translation" lang="en">I seat the child on the chair.</span><br><em>Ich <strong>setze mich</strong> auf den Stuhl.</em><br><span class="example-translation" lang="en">I sit down on the chair.</span></td></tr>
+<tr><td><strong>liegen ↔ legen</strong><br>lying / laying flat</td><td><em>Das Buch <strong>liegt</strong> auf dem Tisch.</em><br><span class="example-translation" lang="en">The book is lying on the table.</span></td><td><em>Ich <strong>lege</strong> das Buch auf den Tisch.</em><br><span class="example-translation" lang="en">I lay the book on the table.</span><br><em>Ich <strong>lege mich</strong> aufs Bett.</em><br><span class="example-translation" lang="en">I lie down on the bed.</span></td></tr>
+</tbody></table>
+<p><strong>Myself:</strong> <em>Ich setze <strong>mich</strong> … / Ich lege <strong>mich</strong> …</em> = I sit down / lie down. Once there: <em>Ich sitze … / Ich liege …</em>. For standing up, use <em>Ich stehe auf.</em></p>
+<p><strong>Case:</strong> With the two-way prepositions here, <em>Wo?</em> takes dative (<em>auf <strong>dem</strong> Tisch</em>); <em>Wohin?</em> takes accusative (<em>auf <strong>den</strong> Tisch</em>). The person or thing you place is also accusative: <em>Ich stelle <strong>den Stuhl</strong> neben <strong>das Bett</strong>.</em></p>
+</div>
+</details>
+
+</div>
+
+<script>
+window.quizData = [
+        {"de":"Meine Wohnung verfügt über einen Balkon.","vi":"Căn hộ của tôi có ban công.","en":"My flat has a balcony.","term":"die Wohnung"},
+        {"de":"Im Hochhaus fällt der Aufzug häufig aus.","vi":"Thang máy trong tòa nhà cao tầng thường bị hỏng.","en":"The lift in the high-rise often breaks down.","term":"das Hochhaus"},
+        {"de":"In unserer WG teilen wir uns die Nebenkosten.","vi":"Trong căn hộ ở ghép, chúng tôi chia nhau chi phí sinh hoạt phụ.","en":"In our shared flat, we split the additional housing costs.","term":"die WG"},
+        {"de":"Unsere Wohngemeinschaft sucht einen neuen Mitbewohner.","vi":"Nhóm ở ghép của chúng tôi đang tìm người ở cùng mới.","en":"Our shared flat is looking for a new flatmate.","term":"die Wohngemeinschaft"},
+        {"de":"Das Apartment ist vollständig möbliert.","vi":"Căn hộ có đầy đủ nội thất.","en":"The apartment is fully furnished.","term":"das Apartment"},
+        {"de":"Das Reihenhaus grenzt direkt an das Nachbarhaus.","vi":"Căn nhà liền kề sát ngay nhà bên cạnh.","en":"The terraced house adjoins the neighbouring house directly.","term":"das Reihenhaus"},
+        {"de":"Wir nutzen den Raum als Arbeitszimmer.","vi":"Chúng tôi dùng căn phòng làm phòng làm việc.","en":"We use the room as a study.","achtung":"Don't use this specific German word here (use 'Raum' instead).","term":"der Raum"},
+        {"de":"Im Bad ist eine Fliese gesprungen.","vi":"Một viên gạch trong phòng tắm bị nứt.","en":"A tile in the bathroom has cracked.","term":"das Bad"},
+        {"de":"Der Abfluss in der Dusche ist verstopft.","vi":"Cống thoát nước vòi sen bị tắc.","en":"The shower drain is blocked.","term":"die Dusche"},
+        {"de":"Bitte stell keine Schuhe in den Flur.","vi":"Đừng để giày ở hành lang nhé.","en":"Please don’t put shoes in the hallway.","term":"der Flur"},
+        {"de":"Die Küche ist im Mietpreis enthalten.","vi":"Khu bếp được tính trong giá thuê.","en":"The fitted kitchen is included in the rent.","term":"die Küche"},
+        {"de":"Mein Schlafzimmer geht zum Innenhof.","vi":"Phòng ngủ của tôi hướng ra sân trong.","en":"My bedroom faces the courtyard.","term":"das Schlafzimmer"},
+        {"de":"Das Wohnzimmer dient auch als Gästezimmer.","vi":"Phòng khách còn được dùng làm phòng cho khách ngủ.","en":"The living room also serves as a guest room.","term":"das Wohnzimmer"},
+        {"de":"Wir richten das Kinderzimmer neu ein.","vi":"Chúng tôi sắp xếp lại nội thất phòng trẻ em.","en":"We refurnish the children’s room.","term":"das Kinderzimmer"},
+        {"de":"Bei der Wohnung fehlen noch die Vorhänge.","vi":"Căn hộ vẫn còn thiếu rèm cửa.","en":"The flat still needs curtains.","achtung":"Don't use this specific English word here (use 'Wohnung' instead).","term":"die Wohnung"},
+        {"de":"Auf der Terrasse steht ein Sonnenschirm.","vi":"Trên sân hiên có một chiếc dù che nắng.","en":"There is a parasol on the terrace.","term":"die Terrasse"},
+        {"de":"Im Garten bauen wir Gemüse an.","vi":"Chúng tôi trồng rau trong vườn.","en":"We grow vegetables in the garden.","term":"der Garten"},
+        {"de":"Die Treppe führt ins Dachgeschoss.","vi":"Cầu thang dẫn lên tầng áp mái.","en":"The stairs lead to the attic floor.","term":"die Treppe"},
+        {"de":"Die Tür lässt sich nicht abschließen.","vi":"Không khóa được cửa.","en":"The door cannot be locked.","term":"die Tür"},
+        {"de":"Von der Decke tropft Wasser.","vi":"Nước nhỏ từ trần nhà xuống.","en":"Water drips from the ceiling.","term":"die Decke"},
+        {"de":"Im Erdgeschoss befindet sich ein Fahrradraum.","vi":"Tầng trệt có phòng để xe đạp.","en":"There is a bicycle room on the ground floor.","term":"das Erdgeschoss"},
+        {"de":"In welchem Stock liegt die Wohnung?","vi":"Căn hộ nằm ở tầng nào?","en":"On which floor is the flat?","achtung":"Don't use this specific German word here (use 'Stock' instead).","term":"der Stock"},
+        {"de":"Die ruhige Lage ist mir den Aufpreis wert.","vi":"Với tôi, vị trí yên tĩnh đáng để trả thêm tiền.","en":"The quiet location is worth the extra cost to me.","term":"die Lage"},
+        {"de":"Die Wohnung ist zentral und trotzdem ruhig gelegen.","vi":"Căn hộ nằm ở trung tâm nhưng vẫn yên tĩnh.","en":"The flat is centrally located yet quiet.","term":"zentral"},
+        {"de":"In unmittelbarer Nähe gibt es Einkaufsmöglichkeiten.","vi":"Ngay gần đó có các nơi mua sắm.","en":"There are shopping facilities in the immediate vicinity.","term":"die Nähe"},
+        {"de":"Vom Zentrum aus ist alles zu Fuß erreichbar.","vi":"Từ trung tâm có thể đi bộ đến mọi nơi.","en":"Everything is within walking distance of the centre.","term":"das Zentrum"},
+        {"de":"Der Bus hält direkt vor unserer Haustür.","vi":"Xe buýt dừng ngay trước cửa nhà chúng tôi.","en":"The bus stops right outside our front door.","term":"direkt"},
+        {"de":"Wie weit ist es von hier zur Haltestelle?","vi":"Từ đây đến trạm xe bao xa?","en":"How far is it from here to the stop?","term":"weit"},
+        {"de":"Die Wohnung ist billig, aber renovierungsbedürftig.","vi":"Căn hộ rẻ nhưng cần sửa sang.","en":"The flat is cheap but needs renovation.","term":"billig"},
+        {"de":"Die günstigere Miete gleicht die Fahrtkosten aus.","vi":"Tiền thuê rẻ hơn bù lại chi phí đi lại.","en":"The cheaper rent offsets the travel costs.","term":"günstig"},
+        {"de":"Zum Schlafen mache ich das Zimmer ganz dunkel.","vi":"Tôi làm phòng tối hẳn để ngủ.","en":"I make the room completely dark for sleeping.","term":"dunkel"},
+        {"de":"Durch die großen Fenster bleibt es lange hell.","vi":"Nhờ cửa sổ lớn, căn phòng sáng được lâu.","en":"The large windows keep it light for a long time.","term":"hell"},
+        {"de":"Mit Teppichen wirkt die Wohnung gemütlicher.","vi":"Thảm khiến căn hộ có cảm giác ấm cúng hơn.","en":"Rugs make the flat feel cosier.","term":"gemütlich"},
+        {"de":"Die schlichten Möbel wirken elegant.","vi":"Đồ nội thất đơn giản trông thanh lịch.","en":"The simple furniture looks elegant.","term":"elegant"},
+        {"de":"Vom Balkon habe ich einen freien Blick ins Grüne.","vi":"Từ ban công, tôi có tầm nhìn thoáng ra cây xanh.","en":"From the balcony, I have an unobstructed view of greenery.","term":"der Blick"},
+        {"de":"Die Wohnung sieht größer aus, als sie ist.","vi":"Căn hộ trông rộng hơn diện tích thực.","en":"The flat looks bigger than it is.","term":"aussehen"},
+        {"de":"Wir bauen die Möbel selbst auf.","vi":"Chúng tôi tự lắp ráp nội thất.","en":"We assemble the furniture ourselves.","term":"die Möbel"},
+        {"de":"Das Gerät verbraucht wenig Strom.","vi":"Thiết bị tiêu thụ ít điện.","en":"The appliance uses little electricity.","term":"das Gerät"},
+        {"de":"Die Lampe lässt sich dimmen.","vi":"Có thể điều chỉnh độ sáng của đèn.","en":"The lamp can be dimmed.","term":"die Lampe"},
+        {"de":"Mach bitte das Licht im Flur aus.","vi":"Hãy tắt đèn ở hành lang.","en":"Please switch off the light in the hallway.","term":"das Licht"},
+        {"de":"Die Pflanze braucht einen schattigen Standort.","vi":"Cây cần một vị trí có bóng râm.","en":"The plant needs a shady position.","term":"die Pflanze"},
+        {"de":"Das Regal muss an der Wand befestigt werden.","vi":"Kệ phải được cố định vào tường.","en":"The shelving unit must be fixed to the wall.","term":"das Regal"},
+        {"de":"Ich räume meine Kleidung in den Schrank ein.","vi":"Tôi xếp quần áo vào tủ.","en":"I put my clothes away in the wardrobe.","term":"der Schrank"},
+        {"de":"Der Schreibtisch ist höhenverstellbar.","vi":"Bàn làm việc có thể điều chỉnh độ cao.","en":"The desk is height-adjustable.","term":"der Schreibtisch"},
+        {"de":"Der Sessel lässt sich zurücklehnen.","vi":"Ghế bành có thể ngả ra sau.","en":"The armchair reclines.","term":"der Sessel"},
+        {"de":"Das Sofa lässt sich zum Bett ausziehen.","vi":"Ghế sofa có thể kéo ra thành giường.","en":"The sofa pulls out into a bed.","term":"das Sofa"},
+        {"de":"Der Stuhl wackelt auf dem unebenen Boden.","vi":"Ghế bị cập kênh trên sàn không bằng phẳng.","en":"The chair wobbles on the uneven floor.","term":"der Stuhl"},
+        {"de":"Der Tisch bietet Platz für sechs Personen.","vi":"Bàn đủ chỗ cho sáu người.","en":"The table seats six people.","term":"der Tisch"},
+        {"de":"Der Teppich rutscht auf den Fliesen.","vi":"Thảm bị trượt trên nền gạch.","en":"The rug slips on the tiles.","term":"der Teppich"},
+        {"de":"Unter dem Bett ist zusätzlicher Stauraum.","vi":"Dưới giường có thêm chỗ chứa đồ.","en":"There is extra storage space under the bed.","term":"das Bett"},
+        {"de":"Der Fernseher hängt an einer Wandhalterung.","vi":"Tivi được treo trên giá gắn tường.","en":"The television is mounted on a wall bracket.","term":"der Fernseher"},
+        {"de":"Vergiss nicht, den Herd auszuschalten.","vi":"Đừng quên tắt bếp.","en":"Don’t forget to turn off the cooker.","term":"der Herd"},
+        {"de":"Ich entkalke die Kaffeemaschine regelmäßig.","vi":"Tôi thường xuyên tẩy cặn máy pha cà phê.","en":"I descale the coffee machine regularly.","term":"die Kaffeemaschine"},
+        {"de":"Die Kühlschranktür schließt nicht richtig.","vi":"Cửa tủ lạnh không đóng kín.","en":"The fridge door doesn’t close properly.","term":"der Kühlschrank"},
+        {"de":"Ich räume die Spülmaschine aus.","vi":"Tôi lấy đồ ra khỏi máy rửa bát.","en":"I unload the dishwasher.","term":"die Spülmaschine"},
+        {"de":"Die Waschmaschine schleudert sehr laut.","vi":"Máy giặt vắt rất ồn.","en":"The washing machine spins very loudly.","term":"die Waschmaschine"},
+        {"de":"In der Anzeige steht die Warmmiete.","vi":"Tin đăng ghi giá thuê gồm sưởi và phí dịch vụ.","en":"The advert lists the rent including heating and service charges.","term":"die Anzeige"},
+        {"de":"Wann können wir die Wohnung besichtigen?","vi":"Khi nào chúng tôi có thể xem căn hộ?","en":"When can we view the flat?","term":"besichtigen","achtung":"Don't use this specific English word here (use 'Wohnung' instead)."},
+        {"de":"Vor dem Unterschreiben prüfe ich die Kündigungsfrist.","vi":"Trước khi ký, tôi kiểm tra thời hạn báo trước khi chấm dứt hợp đồng.","en":"Before signing, I check the notice period.","term":"unterschreiben"},
+        {"de":"Im Vertrag sind die Nebenkosten aufgeführt.","vi":"Các chi phí phụ được liệt kê trong hợp đồng.","en":"The additional costs are listed in the contract.","term":"der Vertrag"},
+        {"de":"Herr Müller vermietet die Wohnung unbefristet.","vi":"Ông Müller cho thuê căn hộ không giới hạn thời hạn.","en":"Mr Müller lets the flat for an indefinite period.","term":"vermieten"},
+        {"de":"Wir mieten die Wohnung zunächst für ein Jahr.","vi":"Trước mắt chúng tôi thuê căn hộ một năm.","en":"We rent the flat initially for one year.","term":"mieten"},
+        {"de":"Die Miete ist bis zum Monatsanfang fällig.","vi":"Tiền thuê nhà đến hạn vào đầu tháng.","en":"The rent is due by the beginning of the month.","term":"die Miete"},
+        {"de":"Ich melde dem Vermieter den Wasserschaden.","vi":"Tôi báo cho chủ nhà về hư hại do nước.","en":"I report the water damage to the landlord.","term":"der Vermieter"},
+        {"de":"Ich packe zerbrechliche Sachen besonders sorgfältig.","vi":"Tôi đóng gói đồ dễ vỡ thật cẩn thận.","en":"I pack fragile things especially carefully.","term":"packen"},
+        {"de":"Nach dem Umziehen müssen wir uns ummelden.","vi":"Sau khi chuyển nhà, chúng tôi phải đăng ký đổi địa chỉ.","en":"After moving, we need to update our registered address.","term":"umziehen"},
+        {"de":"Für den Umzug mieten wir einen Transporter.","vi":"Chúng tôi thuê xe tải nhỏ để chuyển nhà.","en":"We rent a van for the move.","term":"der Umzug"},
+        {"de":"Stell den Schrank bitte nicht direkt an die Wand.","vi":"Đừng đặt tủ sát hẳn vào tường nhé.","en":"Please don’t put the wardrobe right against the wall.","term":"stellen"},
+        {"de":"Zur Einweihung veranstalten wir eine kleine Feier.","vi":"Chúng tôi tổ chức tiệc nhỏ mừng tân gia.","en":"We hold a small celebration for the housewarming.","term":"die Feier"},
+        {"de":"Hinter dem Haus führt ein Weg zum Garten.","vi":"Sau nhà có lối đi dẫn ra vườn.","en":"Behind the house, a path leads to the garden.","term":"hinter"},
+        {"de":"Neben der Miete fallen weitere Kosten an.","vi":"Ngoài tiền thuê còn phát sinh chi phí khác.","en":"There are other costs in addition to the rent.","term":"neben"},
+        {"de":"Über dem Herd hängt eine Dunstabzugshaube.","vi":"Phía trên bếp có máy hút mùi.","en":"There is an extractor hood above the cooker.","term":"über"},
+        {"de":"Unter der Spüle tropft ein Rohr.","vi":"Một ống nước dưới bồn rửa đang rò rỉ.","en":"A pipe is dripping under the sink.","term":"unter"},
+        {"de":"Zwischen den Häusern bleibt kaum Platz.","vi":"Giữa các ngôi nhà hầu như không còn khoảng trống.","en":"There is hardly any space between the houses.","term":"zwischen"},
+        {"de":"Wir streichen die Wand hellblau.","vi":"Chúng tôi sơn tường màu xanh da trời nhạt.","en":"We paint the wall light blue.","term":"blau"},
+        {"de":"Braune Möbel passen gut zu einem hellen Boden.","vi":"Nội thất màu nâu hợp với sàn màu sáng.","en":"Brown furniture goes well with a light floor.","term":"braun"},
+        {"de":"Das gelbe Licht wirkt warm und gemütlich.","vi":"Ánh đèn vàng tạo cảm giác ấm cúng.","en":"The yellow light feels warm and cosy.","term":"gelb"},
+        {"de":"Der graue Teppich ist unempfindlich gegen Flecken.","vi":"Tấm thảm xám khó lộ vết bẩn.","en":"The grey rug doesn’t show stains easily.","term":"grau"},
+        {"de":"Wir entscheiden uns für grüne Vorhänge.","vi":"Chúng tôi quyết định chọn rèm màu xanh lá.","en":"We choose green curtains.","term":"grün"},
+        {"de":"Die lila Kissen setzen einen Farbakzent.","vi":"Những chiếc gối tím tạo điểm nhấn màu sắc.","en":"The purple cushions add a splash of colour.","term":"lila"},
+        {"de":"Orange passt nicht zu dieser Wandfarbe.","vi":"Màu cam không hợp với màu tường này.","en":"Orange doesn’t go with this wall colour.","term":"orange"},
+        {"de":"Der rote Bezug lässt sich abnehmen.","vi":"Lớp bọc màu đỏ có thể tháo ra.","en":"The red cover is removable.","term":"rot"},
+        {"de":"Auf schwarzen Möbeln sieht man den Staub.","vi":"Trên nội thất đen dễ thấy bụi.","en":"Dust shows on black furniture.","term":"schwarz"},
+        {"de":"Weiße Wände lassen den Raum größer wirken.","vi":"Tường trắng khiến căn phòng trông rộng hơn.","en":"White walls make the room look bigger.","term":"weiß"},
+        {"de":"Bitte schließen Sie die Tür hinter sich.","vi":"Vui lòng đóng cửa sau khi đi qua.","en":"Please close the door behind you.","term":"schließen"},
+        {"de":"Bis bald!","vi":"Hẹn sớm gặp lại nhé!","en":"See you soon!","term":"bald"},
+        {"de":"Ich hätte nie mit so hohen Kosten gerechnet.","vi":"Tôi chưa từng nghĩ chi phí lại cao đến vậy.","en":"I would never have expected such high costs.","term":"nie"},
+        {"de":"Ein paar Schrauben fehlen noch.","vi":"Vẫn còn thiếu vài con vít.","en":"A few screws are still missing.","term":"ein paar"},
+        {"de":"Ja, genau.","vi":"Vâng, chính xác.","en":"Yes, exactly.","term":"genau"},
+        {"de":"Den alten Bezug finde ich ziemlich hässlich.","vi":"Tôi thấy lớp bọc cũ khá xấu.","en":"I find the old cover rather ugly.","term":"hässlich"},
+        {"de":"Als ich jung war, wohnte ich auf dem Land.","vi":"Khi còn trẻ, tôi sống ở nông thôn.","en":"When I was young, I lived in the countryside.","term":"jung"},
+        {"de":"Mit der neuen Raumaufteilung bin ich zufrieden.","vi":"Tôi hài lòng với cách bố trí phòng mới.","en":"I’m happy with the new room layout.","term":"zufrieden"},
+        {"de":"Besonders wichtig ist mir eine ruhige Nachbarschaft.","vi":"Khu dân cư yên tĩnh đặc biệt quan trọng với tôi.","en":"A quiet neighbourhood is particularly important to me.","term":"besonders"},
+        {"de":"Die Renovierung wirkt sich positiv auf den Wert aus.","vi":"Việc sửa sang tác động tích cực đến giá trị.","en":"The renovation has a positive effect on the value.","term":"positiv"},
+        {"de":"Der Lärm beeinflusst meinen Schlaf negativ.","vi":"Tiếng ồn ảnh hưởng xấu đến giấc ngủ của tôi.","en":"The noise has a negative effect on my sleep.","term":"negativ"},
+        {"de":"Von oben hört man jeden Schritt.","vi":"Có thể nghe từng bước chân từ tầng trên.","en":"You can hear every footstep from upstairs.","term":"oben"},
+        {"de":"Die Blume lässt die Blätter hängen.","vi":"Lá của cây hoa đang rũ xuống.","en":"The flower’s leaves are drooping.","term":"die Blume"},
+        {"de":"Der Baum wirft Schatten auf die Terrasse.","vi":"Cây che bóng xuống sân hiên.","en":"The tree casts shade on the terrace.","term":"der Baum"},
+        {"de":"Das Holz muss vor Feuchtigkeit geschützt werden.","vi":"Gỗ phải được bảo vệ khỏi độ ẩm.","en":"The wood must be protected from moisture.","term":"das Holz"},
+        {"de":"Ich notiere die Maße in meinem Heft.","vi":"Tôi ghi số đo vào vở.","en":"I note the measurements in my exercise book.","term":"das Heft"},
+        {"de":"Ich möchte mir den Wunsch nach einem Eigenheim erfüllen.","vi":"Tôi muốn thực hiện mong muốn sở hữu nhà riêng.","en":"I want to fulfil my wish of owning a home.","term":"der Wunsch"},
+        {"de":"Herzlichen Glückwunsch zum Geburtstag!","vi":"Chúc mừng sinh nhật bạn!","en":"Happy birthday!","term":"der Glückwunsch"},
+        {"de":"Die alte Heizung funktioniert nicht mehr.","vi":"Hệ thống sưởi cũ không còn hoạt động.","en":"The old heating no longer works.","term":"nicht mehr"},
+        {"de":"Zurzeit wird das Dach repariert.","vi":"Hiện mái nhà đang được sửa chữa.","en":"The roof is currently being repaired.","term":"zurzeit"}
+    ];
+</script>
+<script src="../../assets/js/quiz-language-badges.js"></script>
+<script src="../../assets/js/quiz-engine.js"></script>
+
+</body>
+</html>

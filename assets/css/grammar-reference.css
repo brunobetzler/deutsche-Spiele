@@ -1,0 +1,641 @@
+
+    /* =====================================================================
+       Design Tokens & Base Reset
+       ===================================================================== */
+    :root {
+      --bg-page: #f1f5f9;
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-header-dark: #0f172a;
+      --border-card: #cbd5e1;
+      --border-row: #e2e8f0;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+
+      /* Theme 1: Regular & Stem Rules — Regelmäßige Verben & Stammregeln (Indigo) */
+      --cat-regular-bg: #1e3a8a;
+      --cat-regular-text: #ffffff;
+      --cat-regular-badge-bg: #e0e7ff;
+      --cat-regular-badge-text: #1e3a8a;
+      --cat-regular-badge-border: #a5b4fc;
+      --cat-regular-sub-bg: #eef2ff;
+
+      /* Theme 2: Vowel Shifts — Stammvokalwechsel (Emerald) */
+      --cat-vowel-bg: #065f46;
+      --cat-vowel-text: #ffffff;
+      --cat-vowel-badge-bg: #dcfce7;
+      --cat-vowel-badge-text: #14532d;
+      --cat-vowel-badge-border: #86efac;
+      --cat-vowel-sub-bg: #ecfdf5;
+
+      /* Theme 3: Irregular — Unregelmäßige Verben (Rose/Crimson) */
+      --cat-irregular-bg: #9f1239;
+      --cat-irregular-text: #ffffff;
+      --cat-irregular-badge-bg: #ffe4e6;
+      --cat-irregular-badge-text: #881337;
+      --cat-irregular-badge-border: #fda4af;
+      --cat-irregular-sub-bg: #fff1f2;
+
+      /* Theme 4: Modal Verbs — Modalverben (Amber) */
+      --cat-modal-bg: #92400e;
+      --cat-modal-text: #ffffff;
+      --cat-modal-badge-bg: #fef3c7;
+      --cat-modal-badge-text: #78350f;
+      --cat-modal-badge-border: #fcd34d;
+      --cat-modal-sub-bg: #fffbeb;
+
+      /* Theme 5: Separable — Trennbare Verben (Purple) */
+      --cat-separable-bg: #581c87;
+      --cat-separable-text: #ffffff;
+      --cat-separable-badge-bg: #f3e8ff;
+      --cat-separable-badge-text: #581c87;
+      --cat-separable-badge-border: #d8b4fe;
+      --cat-separable-sub-bg: #faf5ff;
+
+      /* Theme 6: Inseparable — Untrennbare Verben (Sky/Blue) */
+      --cat-inseparable-bg: #075985;
+      --cat-inseparable-text: #ffffff;
+      --cat-inseparable-badge-bg: #e0f2fe;
+      --cat-inseparable-badge-text: #0c4a6e;
+      --cat-inseparable-badge-border: #7dd3fc;
+      --cat-inseparable-sub-bg: #f0f9ff;
+
+      /* Theme 7: Special Verbs — Besondere Verben (Teal/Cyan) */
+      --cat-special-bg: #115e59;
+      --cat-special-text: #ffffff;
+      --cat-special-badge-bg: #ccfbf1;
+      --cat-special-badge-text: #134e4a;
+      --cat-special-badge-border: #5eead4;
+      --cat-special-sub-bg: #f0fdfa;
+
+      /* Search Match Highlight */
+      --mark-bg: #fef08a;
+      --mark-text: #0f172a;
+
+      --radius-card: 14px;
+      --radius-pill: 999px;
+      --radius-badge: 6px;
+      --shadow-card: 0 6px 22px rgba(15, 23, 42, 0.06);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      background-color: var(--bg-page);
+    }
+
+    body {
+      padding: 24px 16px 52px;
+    }
+
+    /* =====================================================================
+       Page Shell & Cards
+       ===================================================================== */
+    .page-container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+    }
+
+    /* =====================================================================
+       Header Card
+       ===================================================================== */
+    .header-card {
+      padding: 24px 28px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      background: var(--cat-regular-badge-bg);
+      color: var(--cat-regular-badge-text);
+      border: 1px solid var(--cat-regular-badge-border);
+    }
+
+    .meta-note {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .page-title {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+
+    .page-lead {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================================
+       Toolbar: Category Filters & Search Input
+       ===================================================================== */
+    .table-card {
+      overflow: hidden;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 18px 24px;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-card);
+    }
+
+    .toolbar-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .toolbar-heading {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .toolbar-sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 240px;
+      flex: 0 1 340px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-card);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 150ms ease, background-color 150ms ease;
+    }
+
+    .search-input:focus {
+      background: #ffffff;
+      border-color: var(--cat-regular-bg);
+    }
+
+    .clear-btn {
+      appearance: none;
+      border: 1px solid var(--border-card);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 11px;
+      border-radius: 10px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .clear-btn:hover {
+      background: #e2e8f0;
+      color: var(--text-primary);
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      border: 1px solid var(--border-card);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+
+    .filter-btn:hover {
+      background: #e2e8f0;
+      color: var(--text-primary);
+    }
+
+    .filter-btn.active {
+      background: var(--bg-header-dark);
+      color: #ffffff;
+      border-color: var(--bg-header-dark);
+    }
+
+    /* =====================================================================
+       Unified Table & Category Banner Rows
+       ===================================================================== */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table.conjugation-table {
+      width: 100%;
+      min-width: 900px;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    table.conjugation-table thead th {
+      background: var(--bg-header-dark);
+      color: #f8fafc;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 13px 16px;
+      border-bottom: 1px solid #1e293b;
+      white-space: nowrap;
+    }
+
+    table.conjugation-table thead th:first-child {
+      padding-left: 24px;
+    }
+
+    table.conjugation-table thead th:last-child {
+      padding-right: 24px;
+    }
+
+    /* Bold Category Banner Rows */
+    tr.category-banner-row td {
+      padding: 14px 24px;
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      border-top: 2px solid var(--border-card);
+      border-bottom: 1px solid var(--border-card);
+    }
+
+    tr.category-banner-row[data-cat="regular"] td {
+      background: var(--cat-regular-bg);
+      color: var(--cat-regular-text);
+      border-top-color: var(--cat-regular-bg);
+    }
+
+    tr.category-banner-row[data-cat="vowel"] td {
+      background: var(--cat-vowel-bg);
+      color: var(--cat-vowel-text);
+      border-top-color: var(--cat-vowel-bg);
+    }
+
+    tr.category-banner-row[data-cat="irregular"] td {
+      background: var(--cat-irregular-bg);
+      color: var(--cat-irregular-text);
+      border-top-color: var(--cat-irregular-bg);
+    }
+
+    tr.category-banner-row[data-cat="modal"] td {
+      background: var(--cat-modal-bg);
+      color: var(--cat-modal-text);
+      border-top-color: var(--cat-modal-bg);
+    }
+
+    tr.category-banner-row[data-cat="separable"] td {
+      background: var(--cat-separable-bg);
+      color: var(--cat-separable-text);
+      border-top-color: var(--cat-separable-bg);
+    }
+
+    tr.category-banner-row[data-cat="inseparable"] td {
+      background: var(--cat-inseparable-bg);
+      color: var(--cat-inseparable-text);
+      border-top-color: var(--cat-inseparable-bg);
+    }
+
+    tr.category-banner-row[data-cat="special"] td {
+      background: var(--cat-special-bg);
+      color: var(--cat-special-text);
+      border-top-color: var(--cat-special-bg);
+    }
+
+    .banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .banner-sub {
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0.92;
+    }
+
+    /* Sub-rule Header Rows Inside Categories */
+    tr.sub-rule-row td {
+      padding: 9px 24px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border-row);
+    }
+
+    tr.sub-rule-row[data-cat="regular"] td { background: var(--cat-regular-sub-bg); }
+    tr.sub-rule-row[data-cat="vowel"] td { background: var(--cat-vowel-sub-bg); }
+    tr.sub-rule-row[data-cat="irregular"] td { background: var(--cat-irregular-sub-bg); }
+    tr.sub-rule-row[data-cat="modal"] td { background: var(--cat-modal-sub-bg); }
+    tr.sub-rule-row[data-cat="separable"] td { background: var(--cat-separable-sub-bg); }
+    tr.sub-rule-row[data-cat="inseparable"] td { background: var(--cat-inseparable-sub-bg); }
+    tr.sub-rule-row[data-cat="special"] td { background: var(--cat-special-sub-bg); }
+
+    /* Conjugation Data Rows */
+    tr.data-row td {
+      padding: 11px 16px;
+      border-bottom: 1px solid var(--border-row);
+      vertical-align: middle;
+    }
+
+    tr.data-row td:first-child {
+      padding-left: 24px;
+    }
+
+    tr.data-row td:last-child {
+      padding-right: 24px;
+    }
+
+    tr.data-row:last-child td {
+      border-bottom: none;
+    }
+
+    tr.data-row:hover td {
+      background: #f8fafc;
+    }
+
+    tr.is-hidden,
+    div.is-hidden {
+      display: none;
+    }
+
+    /* Search Highlight */
+    mark.hl {
+      background: var(--mark-bg);
+      color: var(--mark-text);
+      padding: 1px 3px;
+      border-radius: 3px;
+      font-weight: 700;
+    }
+
+    /* Cells & Badges */
+    .col-pronoun {
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .col-english {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .col-stem {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: #1e293b;
+      white-space: nowrap;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: var(--radius-badge);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .badge-regular {
+      background: var(--cat-regular-badge-bg);
+      color: var(--cat-regular-badge-text);
+      border-color: var(--cat-regular-badge-border);
+    }
+
+    .badge-vowel {
+      background: var(--cat-vowel-badge-bg);
+      color: var(--cat-vowel-badge-text);
+      border-color: var(--cat-vowel-badge-border);
+    }
+
+    .badge-irregular {
+      background: var(--cat-irregular-badge-bg);
+      color: var(--cat-irregular-badge-text);
+      border-color: var(--cat-irregular-badge-border);
+    }
+
+    .badge-modal {
+      background: var(--cat-modal-badge-bg);
+      color: var(--cat-modal-badge-text);
+      border-color: var(--cat-modal-badge-border);
+    }
+
+    .badge-separable {
+      background: var(--cat-separable-badge-bg);
+      color: var(--cat-separable-badge-text);
+      border-color: var(--cat-separable-badge-border);
+    }
+
+    .badge-inseparable {
+      background: var(--cat-inseparable-badge-bg);
+      color: var(--cat-inseparable-badge-text);
+      border-color: var(--cat-inseparable-badge-border);
+    }
+
+    .badge-special {
+      background: var(--cat-special-badge-bg);
+      color: var(--cat-special-badge-text);
+      border-color: var(--cat-special-badge-border);
+    }
+
+    /* High-contrast Prefix Pills & Inline Prefix Highlights */
+    .prefix-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .prefix-chip {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .prefix-chip-sep {
+      background: #581c87;
+      color: #ffffff;
+      border-color: #7e22ce;
+    }
+
+    .prefix-chip-insep {
+      background: #075985;
+      color: #ffffff;
+      border-color: #0284c7;
+    }
+
+    .pfx-sep {
+      display: inline-block;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: #f3e8ff;
+      color: #581c87;
+      border: 1px solid #c084fc;
+      font-weight: 800;
+    }
+
+    .pfx-insep {
+      display: inline-block;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: #e0f2fe;
+      color: #075985;
+      border: 1px solid #38bdf8;
+      font-weight: 800;
+    }
+
+    .col-form {
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+
+    .form-regular { color: var(--cat-regular-badge-text); }
+    .form-vowel { color: var(--cat-vowel-badge-text); }
+    .form-irregular { color: var(--cat-irregular-badge-text); }
+    .form-modal { color: var(--cat-modal-badge-text); }
+    .form-separable { color: var(--cat-separable-badge-text); }
+    .form-inseparable { color: var(--cat-inseparable-badge-text); }
+    .form-special { color: var(--cat-special-badge-text); }
+
+    .example-line {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .note-line {
+      display: block;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .empty-state {
+      padding: 28px 24px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 14px 10px 36px;
+      }
+
+      .header-card,
+      .toolbar {
+        padding: 16px;
+      }
+
+      .page-title {
+        font-size: 22px;
+      }
+
+      .search-box {
+        flex: 1 1 100%;
+        min-width: 0;
+      }
+    }
+  .tense-tabs { display:flex; gap:10px; margin:24px 0; }.tense-tabs button { padding:12px 26px; border:1px solid var(--line); border-radius:12px; background:#fff; color:var(--teal-dark); cursor:pointer; font:inherit; font-weight:700; }.tense-tabs button[aria-selected="true"] { background:#143f35; color:#d0ed8b; border-color:#143f35; }.tense-panel[hidden] { display:none!important; }.perfekt-rules h2 { font-size:18px; }.perfekt-rules table { min-width:540px; }
+/* Rule headings: separate the rule, formula, infinitive and resulting form. */
+.study-page .sub-rule-row .rule-label { color: #713e74; }
+.study-page .sub-rule-row .rule-formula { color: #563c91; background: #ece7f8; border-radius: 4px; padding: 2px 5px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.study-page .sub-rule-row .rule-source { color: #235b9b; background: #e6effa; border-radius: 4px; padding: 2px 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.study-page .sub-rule-row .rule-result { color: #235b9b; background: #e6effa; border-radius: 4px; padding: 2px 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.study-page .sub-rule-row .rule-example { font-style: normal; font-weight: 700; }
+.study-page .sub-rule-row .rule-divider { color: #68756b; }
+.study-page .sub-rule-row .rule-arrow { color: #235b9b; }
+.study-page .sub-rule-row .rule-meaning { color: #59685f; font-weight: 400; }
+.study-page .sub-rule-row .rule-heading-parts { line-height: 1.9; }
+
+/* Three-column grammar references use the same table system. */
+.study-page table.unified-reference-table {min-width:760px!important;}
+.study-page .unified-reference-table th,.study-page .unified-reference-table td {font-size:14px!important;line-height:1.65;}
+.study-page .unified-reference-table td:first-child {width:24%;}
+.study-page .unified-reference-table td:nth-child(2) {width:33%;}
+.study-page .unified-reference-table td[colspan] {width:auto;}
+.study-page .unified-reference-table .is-hidden {display:none!important;}

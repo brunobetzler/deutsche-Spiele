@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Sentence Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/study-theme.css">
+    <script src="../../assets/js/study-theme.js" defer></script>
+<link rel="stylesheet" href="../../assets/css/topic-tests.css">
+<script src="../../assets/js/quiz-topic-groups.js"></script>
+<script src="../../assets/js/topic-tests.js"></script>
+</head>
+<body class="study-page study-quiz">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
+
+<div class="container">
+    <div class="header">
+        <h1>🇩🇪 German Sentence Quiz</h1>
+        <span class="chapter-badge">Kapitel 7: Arbeitsalltag</span>
+        <p class="chapter-topics">Medien · Bei der Bank · Briefe schreiben · Im Club · Small Talk machen</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">Progress: <strong id="progressText">0 / 0</strong></div>
+        <div class="stat-item">Score: <strong id="scoreText">0</strong></div>
+        <div class="stat-item">Accuracy: <strong id="accuracyText">100%</strong></div>
+    </div>
+
+    <!-- Question Prompt -->
+    <div class="prompt-card" id="promptContainer">
+        <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Input Area -->
+    <div id="quizForm">
+        <textarea id="userAnswer" placeholder="Type your German sentence translation here..." autocomplete="off" spellcheck="false" oninput="hideWarning()"></textarea>
+        <div id="warningMsg" class="warning-text">⚠️ Please type an answer first! You cannot submit an empty answer.</div>
+        <button id="submitBtn" class="btn-primary" onclick="checkAnswer()">Submit Answer</button>
+        <div class="keyboard-hint">Press <kbd>Enter</kbd> to submit or advance</div>
+    </div>
+
+    <!-- Feedback Message -->
+    <div id="feedback" class="feedback-card"></div>
+
+
+    <!-- Detailed Cheat Sheet: Coworkers, Employees, Sellers & Cashiers -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 Kollegen, Mitarbeiter und Verkaufspersonal <span class="topic-title-en" lang="en">— Colleagues, employees and sales staff</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                Depending on the context and who is speaking, German uses specific terms for coworkers, employees, merchants, and cashiers:
+            </p>
+
+            <p style="margin-top: 8px; font-weight: 600; color: var(--text-dark);">1. der Kollege / die Kollegin (Colleague / Co-worker)</p>
+            <ul style="margin-left: 16px; margin-bottom: 8px; font-size: 12px;">
+                <li><strong>Most common term:</strong> Standard word used between workers in almost all work environments.</li>
+                <li><strong>How to use it:</strong><br>
+                    • <em>Talking to a third person (like a customer or another coworker):</em><br>
+                    &nbsp;&nbsp;– „Das ist meine Kollegin, Frau Müller.“ (This is my colleague, Ms. Müller.)<br>
+                    &nbsp;&nbsp;– „Ich frage kurz meinen Kollegen.“ (I'll quickly ask my colleague.)<br>
+                    • <em>Addressing them directly:</em> First name (or *Herr/Frau [Last Name]*), or casually *„Hey Kollege!“* in friendly settings.
+                </li>
+            </ul>
+
+            <p style="margin-top: 8px; font-weight: 600; color: var(--text-dark);">2. der Mitarbeiter / die Mitarbeiterin (Employee / Staff member)</p>
+            <ul style="margin-left: 16px; margin-bottom: 8px; font-size: 12px;">
+                <li><strong>When to use:</strong> Used by companies, bosses, or customers referring to staff members in a formal, structural, or organizational sense (e.g., across departments).</li>
+                <li><strong>How to use it:</strong><br>
+                    • „Ein Mitarbeiter aus der IT-Abteilung hat mir geholfen.“ (An employee from the IT department helped me.)
+                </li>
+            </ul>
+
+            <p style="margin-top: 8px; font-weight: 600; color: var(--text-dark);">3. der Teamkollege / die Teamkollegin (Teammate / Team member)</p>
+            <ul style="margin-left: 16px; margin-bottom: 8px; font-size: 12px;">
+                <li><strong>When to use:</strong> Specifically for someone who works in the exact same team or immediate group as you.</li>
+                <li><strong>How to use it:</strong><br>
+                    • „Meine Teamkollegen und ich arbeiten an dem Projekt.“ (My teammates and I are working on the project.)
+                </li>
+            </ul>
+
+            <p style="margin-top: 8px; font-weight: 600; color: var(--text-dark);">4. der Verkäufer / die Verkäuferin (Store clerk / Salesperson)[cite: 12]</p>
+            <ul style="margin-left: 16px; margin-bottom: 8px; font-size: 12px;">
+                <li><strong>When to use:</strong> Used by customers or managers for someone working in retail, assisting customers, or selling products in a shop[cite: 12].</li>
+                <li><strong>How to use it:</strong><br>
+                    • „Der Verkäufer im Laden hat mich gut beraten.“ (The store clerk advised me well.)
+                </li>
+            </ul>
+
+            <p style="margin-top: 8px; font-weight: 600; color: var(--text-dark);">5. der Händler / die Händlerin (Merchant / Dealer / Wholesaler)[cite: 12]</p>
+            <ul style="margin-left: 16px; margin-bottom: 8px; font-size: 12px;">
+                <li><strong>When to use:</strong> Refers to business owners, merchants, car dealers, or commercial sellers (B2B or online trade)[cite: 12]. Customers do <em>not</em> call regular store employees "Händler".</li>
+                <li><strong>How to use it:</strong><br>
+                    • „Er kauft das Auto direkt beim Händler.“ (He buys the car directly from the dealer.)<br>
+                    • „Ein Online-Händler verkauft Waren weltweit.“ (An online merchant sells goods worldwide.)
+                </li>
+            </ul>
+
+            <p style="margin-top: 8px; font-weight: 600; color: var(--text-dark);">6. der Kassierer / die Kassiererin (Cashier / Checkout Staff)[cite: 12]</p>
+            <ul style="margin-left: 16px; margin-bottom: 8px; font-size: 12px;">
+                <li><strong>When to use:</strong> Specifically for employees working at the cash register/checkout area (*die Kasse*)[cite: 12].</li>
+                <li><strong>Related terms:</strong><br>
+                    • <strong>die Kasse:</strong> The cash register or checkout counter[cite: 12].<br>
+                    • <strong>die Kassenkraft:</strong> A gender-neutral term for checkout staff[cite: 12].<br>
+                    • <strong>das Kassenpersonal:</strong> The collective staff working at checkouts[cite: 12].
+                </li>
+            </ul>
+
+            <table class="cheat-table" style="margin-top: 12px;">
+                <thead>
+                    <tr>
+                        <th>Situation</th>
+                        <th>German Term</th>
+                        <th>Meaning</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Everyday co-worker</strong></td>
+                        <td>der Kollege (m) / die Kollegin (f)</td>
+                        <td>Colleague / Co-worker</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Same team member</strong></td>
+                        <td>der Teamkollege (m) / die Teamkollegin (f)</td>
+                        <td>Teammate</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Generic company worker</strong></td>
+                        <td>der Mitarbeiter (m) / die Mitarbeiterin (f)</td>
+                        <td>Employee / Staff member</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Store clerk / salesperson</strong></td>
+                        <td>der Verkäufer (m) / die Verkäuferin (f)[cite: 12]</td>
+                        <td>Store clerk / Salesperson[cite: 12]</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Merchant / Dealer / Wholesaler</strong></td>
+                        <td>der Händler (m) / die Händlerin (f)[cite: 12]</td>
+                        <td>Merchant / Dealer[cite: 12]</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cashier at checkout counter</strong></td>
+                        <td>der Kassierer (m) / die Kassiererin (f)[cite: 12]</td>
+                        <td>Cashier[cite: 12]</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <i>Summary:</i> Coworkers call each other <strong>Kollegen</strong>. Companies call workers <strong>Mitarbeiter</strong>. Retail customers talk to a <strong>Verkäufer</strong> or <strong>Kassierer</strong>[cite: 12], whereas business entities deal with a <strong>Händler</strong>[cite: 12].
+            </p>
+        </div>
+    </details>
+
+    <!-- New Grammar Cheat Sheet: Endlich ist Wochenende! (Zero Article for Time / Seasons / Milestones) -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 Warum kein Artikel bei „Endlich ist Wochenende!“? <span class="topic-title-en" lang="en">— Why there is no article in Finally, it is the weekend!</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                Im Deutschen sagt man <em>„Endlich ist Wochenende!“</em> (**ohne** einen Artikel wie *das*), weil <strong>Wochenende</strong> hier als abstrakter Zeitraum oder allgemeiner Zustand behandelt wird – ähnlich wie bei Jahreszeiten oder Tageszeiten[cite: 11].
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Kategorie</th>
+                        <th>Regel & Erklärung</th>
+                        <th>Beispiele</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. Nullartikel (Zeiten, Jahreszeiten, Meilensteine)</strong></td>
+                        <td>Ähnlich wie bei Medien oder Berufen lässt das Deutsche den bestimmten Artikel (*der/die/das*) weg, wenn man über allgemeine Kalender- oder Tagesmeilensteine in festen Ausdrücken spricht[cite: 11].</td>
+                        <td>
+                            • <strong>Wochenende:</strong> <em>„Endlich ist Wochenende!“</em> (Finally, it's weekend!)[cite: 11]<br>
+                            • <strong>Jahreszeiten:</strong> <em>„Der Sommer kommt.“</em> (Manche Jahreszeiten nutzen Artikel, aber Meilensteine/Tageszeiten oft nicht)[cite: 11].<br>
+                            • <strong>Tageszeiten:</strong> <em>„Es ist Abend.“</em> (It is evening)[cite: 11].
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. Wann nutzt man „das Wochenende“?</strong></td>
+                        <td>Man verwendet den Artikel <em>das</em>, wenn man sich auf ein <strong>spezifisches, definiertes Wochenende</strong> bezieht und nicht auf das abstrakte Konzept an sich[cite: 11].</td>
+                        <td>
+                            • <em>„Wie war das Wochenende?“</em> (How was <i>the</i> weekend [the one that just passed]?)[cite: 11]<br>
+                            • <em>„Ich habe das Wochenende genossen.“</em> (I enjoyed <i>the</i> weekend.)[cite: 11]
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <i>Merke:</i> Wenn du rufst <em>„Endlich ist Wochenende!“</em>, feierst du das allgemeine Gefühl bzw. den Zustand, dass die Wochenendzeit da ist – deshalb wird kein Artikel benötigt[cite: 11]!
+            </p>
+        </div>
+    </details>
+
+    <!-- New Grammar Cheat Sheet: deshalb and its synonyms (Achtung) -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 „deshalb“ und seine Synonyme <span class="topic-title-en" lang="en">— Therefore and related expressions</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                <strong>Achtung:</strong> Wörter wie <em>deshalb</em>, <em>darum</em>, <em>deswegen</em> und <em>daher</em> bedeuten alle dasselbe (<strong>„deshalb / darum / daher“</strong>) und drücken einen kausalen Zusammenhang aus!
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Synonym</th>
+                        <th>Bedeutung / Verwendung</th>
+                        <th>Beispiel</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>deshalb</strong></td>
+                        <td>Deshalb / Aus diesem Grund (sehr häufig genutzt).</td>
+                        <td><em>„Ich bin müde. Deshalb gehe ich nach Hause.“</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>darum</strong></td>
+                        <td>Darum / Deswegen (synonym, oft in gesprochener Sprache).</td>
+                        <td><em>„Ich bin müde. Darum gehe ich nach Hause.“</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>deswegen</strong></td>
+                        <td>Deswegen / Aus diesem Grund (ebenso vollkommen gleichwertig).</td>
+                        <td><em>„Ich bin müde. Deswegen gehe ich nach Hause.“</em></td>
+                    </tr>
+                    <tr>
+                        <td><strong>daher</strong></td>
+                        <td>Daher / Aus diesem Grunde (etwas gehobener oder regional).</td>
+                        <td><em>„Ich bin müde. Daher gehe ich nach Hause.“</em></td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <i>Merke:</i> Wenn eine Lern-App <em>„darum“</em> oder <em>„deswegen“</em> als falsch anzeigt, obwohl du es statt <em>„deshalb“</em> genutzt hast, liegt das auch hier nur an der festen Musterlösung der App – im echten Deutsch sind diese Synonyme völlig austauschbar und korrekt!
+            </p>
+        </div>
+    </details>
+
+    <!-- Grammar Cheat Sheet: bekommen vs annehmen (Red Title) -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary class="red-guiding-title">📖 „annehmen“ vs. „bekommen“ <span class="topic-title-en" lang="en">— Accepting vs. receiving</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                In this specific context, <strong>only annehmen</strong> (or <em>entgegennehmen</em>) is correct! Here is why <em>bekommen</em> does not work when your neighbor is taking in a delivery for you:
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Verb</th>
+                        <th>Bedeutung & Erklärung</th>
+                        <th>Beispiele & Kontext</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. annehmen</strong><br>(to accept / to receive on behalf of someone)</td>
+                        <td>Actively accepting or taking in something to hold or keep for someone else.</td>
+                        <td>
+                            • <em>„Mein Nachbar nimmt das Paket an.“</em><br>
+                            → <em>Perfect!</em> This means the delivery driver arrives, your neighbor answers the door, and accepts the package <strong>on your behalf</strong>.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. bekommen</strong><br>(to get / to receive for oneself)</td>
+                        <td>To receive or get something that is intended for you (as the final recipient or owner).</td>
+                        <td>
+                            • If you say: <em>„Mein Nachbar bekommt das Paket“</em>, it means the package belongs to the <strong>neighbor</strong> and was addressed to them.<br>
+                            • If the package is actually <strong>yours</strong> and the neighbor is just taking it in for you, using <em>bekommen</em> is incorrect.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <i>Merke:</i> Nimmt der Nachbar ein Paket *für dich* entgegen, heißt es immer <strong>annehmen</strong>.
+            </p>
+        </div>
+    </details>
+
+    <!-- Vocabulary Cheat Sheet: zahlen vs. bezahlen (Updated with Noticable Note) -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 „zahlen“ vs. „bezahlen“ <span class="topic-title-en" lang="en">— Ways to say pay</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">Der Unterschied zwischen diesen beiden Verben liegt in der Verwendung und im Objekt:</p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Verb</th>
+                        <th>Nutzung & Charakteristik</th>
+                        <th>Beispiele</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>zahlen</strong><br>(To pay / To make a payment)</td>
+                        <td>Wird meist allgemein genutzt, wenn man Geld für eine Dienstleistung, Rechnung oder einen Einkauf übergibt. Verlangt oft kein direktes Objekt. Ideal in Kombination mit Zahlungsarten.</td>
+                        <td>
+                            • <em>„Ich zahle bar.“</em> (I am paying in cash.)<br>
+                            • <em>„Ich zahle mit Karte.“</em> (I am paying by card.)<br>
+                            • <em>„Ich möchte zahlen, bitte.“</em> (Restaurant-Klassiker)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>bezahlen</strong><br>(To pay for something / someone)</td>
+                        <td>Wird verwendet, wenn man die Kosten für ein <strong>spezifisches Objekt, eine Rechnung, einen Service</strong> begleicht oder eine <strong>Person</strong> (z. B. Arbeiter) bezahlt. Benötigt zwingend ein direktes Akkusativobjekt!</td>
+                        <td>
+                            • <em>„Ich bezahle das Essen.“</em> (I am paying for the meal.)<br>
+                            • <em>„Hast du die Rechnung schon bezahlt?“</em><br>
+                            • <em>„Ich muss den Handwerker bezahlen.“</em> (Man kann hierfür nicht „zahlen“ nutzen!)
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Noticable highlight box added here -->
+            <div class="notice-box">
+                <strong>⚠️ Wichtiger Hinweis zu „Ich zahle bar“: Eigentlich kannst du hier „zahlen“ verwenden!</strong><br><br>
+                • Der Satz <em>„Ich zahle bar“</em> ist zu 100 % grammatikalisch korrekt und im gesprochenen Alltagsdeutsch sehr geläufig.<br>
+                • Wenn deine Eingabe in einer Sprach-App fälschlicherweise als falsch markiert wurde, liegt das oft nur daran, dass die App eine einzige vorprogrammierte Modellantwort hinterlegt hat (meist <em>bezahlen</em>), obwohl **beide Verben im echten Leben völlig korrekt sind**!<br><br>
+                <strong>Beide Varianten sind im Alltag absolut natürlich:</strong>
+                <ul style="margin-left: 18px; margin-top: 4px;">
+                    <li><em>„Ich zahle bar.“</em> (Total korrekt und natürlich)</li>
+                    <li><em>„Ich bezahle bar.“</em> (Ebenfalls korrekt und natürlich)</li>
+                </ul>
+            </div>
+
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <em>Merke:</em> Nutze <strong>zahlen</strong> für die allgemeine Bezahlung/Zahlungsart und <strong>bezahlen</strong>, wenn du genau angibst, *was* oder *wen* du bezahlst.
+            </p>
+        </div>
+    </details>
+
+    <!-- New Grammar Cheat Sheet: Turn On / Turn Off / Boot Up / Shut Down -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 Geräte steuern <span class="topic-title-en" lang="en">— Operating devices</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                Je nach Gerät und Situation verwendet man im Deutschen unterschiedliche Verben, um Dinge ein- oder auszuschalten bzw. zu starten:
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Kategorie</th>
+                        <th>Ausdruck & Verwendung</th>
+                        <th>Beispiele</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. Turn on (Einschalten / Anmachen)</strong></td>
+                        <td>
+                            • <strong>etwas anmachen:</strong> Sehr gebräuchliche Alltagssprache für Licht, Fernseher, Computer, Musik.<br>
+                            • <strong>etwas einschalten:</strong> Standard, etwas formaler.<br>
+                            • <strong>etwas aufdrehen:</strong> Speziell für Ventile, Wasserhähne, Heizung oder Lautstärke.
+                        </td>
+                        <td>
+                            • <em>„Mach bitte das Licht an.“</em><br>
+                            • <em>„Ich schalte den Fernseher ein.“</em><br>
+                            • <em>„Dreh bitte die Heizung auf.“</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. Turn off (Ausschalten / Ausmachen)</strong></td>
+                        <td>
+                            • <strong>etwas ausmachen:</strong> Sehr gebräuchliche Alltagssprache.<br>
+                            • <strong>etwas ausschalten:</strong> Standard, formal.<br>
+                            • <strong>etwas abdrehen / zudrehen:</strong> Speziell für Ventile, Wasserhähne oder Gas.
+                        </td>
+                        <td>
+                            • <em>„Mach bitte den Computer aus.“</em><br>
+                            • <em>„Er schaltet das Licht aus.“</em><br>
+                            • <em>„Dreh das Wasser ab.“</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. Boot up (Hochfahren / Starten)</strong></td>
+                        <td>
+                            • <strong>hochfahren:</strong> Der Standardbegriff für Computer und Betriebssysteme.<br>
+                            • <strong>starten:</strong> Allgemeiner Begriff zum Starten von Geräten oder Programmen.
+                        </td>
+                        <td>
+                            • <em>„Der Computer fährt hoch.“</em> / <em>„Ich fahre den PC hoch.“</em><br>
+                            • <em>„Ich starte das Notebook neu.“</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>4. Shut down (Herunterfahren / Ausschalten)</strong></td>
+                        <td>
+                            • <strong>herunterfahren:</strong> Der Standardbegriff für das ordnungsgemäße Herunterfahren von Systemen.<br>
+                            • <strong>ausschalten:</strong> Allgemeiner Begriff, um ein Gerät komplett auszuschalten.
+                        </td>
+                        <td>
+                            • <em>„Vergiss nicht, den PC herunterzufahren.“</em><br>
+                            • <em>„Du kannst den Computer jetzt ausschalten.“</em>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <i>Merke:</i> Im Alltag nutzt man für Elektronik meistens <em>anmachen/ausmachen</em>, während im Büro oder bei Computern spezifische Verben wie <em>hochfahren/herunterfahren</em> oder <em>einschalten/ausschalten</em> üblich sind.
+            </p>
+        </div>
+    </details>
+
+    <!-- New Grammar Cheat Sheet: reden vs. sprechen -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 „reden“ vs. „sprechen“ <span class="topic-title-en" lang="en">— Talking vs. speaking</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                Beide Verben bedeuten <em>„to talk / to speak“</em> und verwenden die Präposition <strong>über + Akkusativ</strong>, wenn man über etwas spricht.
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Verb</th>
+                        <th>Bedeutung & Nuance</th>
+                        <th>Beispiele</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>reden über</strong></td>
+                        <td>To talk / chat about (etwas informeller, entspannter).</td>
+                        <td>
+                            • <i>„Wir reden über Musik.“</i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>sprechen über</strong></td>
+                        <td>To speak / talk about (etwas neutraler / formeller).</td>
+                        <td>
+                            • <i>„Wir sprechen über Musik.“</i>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <i>Merke:</i> Du kannst in Sätzen wie <i>„Wir reden über Musik“</i> problemlos <strong>reden</strong> verwenden – es ist völlig korrekt, nur eben etwas umgangssprachlicher und lockerer als *sprechen*.
+            </p>
+        </div>
+    </details>
+
+    <!-- New Grammar Cheat Sheet: General Plural Nouns (Nullartikel) vs Definite Article -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 Allgemeiner Plural ohne Artikel (Nullartikel) vs. „die Medien“ <span class="topic-title-en" lang="en">— General plurals without articles vs. the media</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                Im Deutschen sagt man <em>„Medien sind heute wichtig“</em> (**ohne** *die*), weil man über Medien in einem allgemeinen, abstrakten Sinne spricht.
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Kontext</th>
+                        <th>Regel & Erklärung</th>
+                        <th>Beispiele</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. Nullartikel (General Plural Nouns)</strong></td>
+                        <td>Wenn sich ein Pluralnomen auf eine ganze Kategorie oder ein Konzept im Allgemeinen bezieht (anstatt auf eine spezielle Gruppe), nutzt das Deutsche keinen Artikel.</td>
+                        <td>
+                            • <em>„Medien sind heute wichtig.“</em> (Media in general / as a whole concept)<br>
+                            • <em>„Bücher sind teuer.“</em> (Books in general)<br>
+                            • <em>„Kinder spielen gerne.“</em> (Children in general)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. Bestimmter Artikel („die Medien“)</strong></td>
+                        <td>Man verwendet den bestimmten Artikel <em>die</em>, wenn man sich auf <strong>spezifische Medienoutlets</strong> oder einen bestimmten, eingegrenzten Kontext bezieht, den Sprecher und Hörer kennen.</td>
+                        <td>
+                            • <em>„Die Medien berichten über das Thema.“</em> (The specific news outlets / press right now)<br>
+                            • <em>„Die Medien in Deutschland sind vielfältig.“</em> (A specific, defined group of media)
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <i>Merke:</i> Allgemeiner Begriff/Kategorie = <strong>kein Artikel</strong> (*Medien sind...*). Spezifische Gruppe/Einrichtung = <strong>mit Artikel</strong> (*Die Medien in...*).
+            </p>
+        </div>
+    </details>
+
+    <!-- Grammar Cheat Sheet: "bei" vs "in" -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 Warum nutzt man „bei“ statt „in“? <span class="topic-title-en" lang="en">— When to use bei rather than in</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                Wenn man im Deutschen über Finanzinstitute, Unternehmen oder Arbeitgeber spricht, verwendet man immer die Präposition <strong>„bei“</strong> (at / with):
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Präposition</th>
+                        <th>Verwendung & Bedeutung</th>
+                        <th>Beispiele</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>bei</strong></td>
+                        <td>Für Institutionen, Firmen oder Arbeitgeber (Zugehörigkeit oder Beschäftigung).</td>
+                        <td>
+                            • <em>„ein Konto bei einer Bank“</em> (an account at/with a bank)<br>
+                            • <em>„arbeiten bei einer Firma“</em> (z. B. <em>Ich arbeite bei Siemens.</em>)<br>
+                            • <em>„beim Arzt sein“</em> (to be at the doctor's office)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>in</strong></td>
+                        <td>Wird nur verwendet, wenn man sich auf das <strong>physische Gebäude</strong> selbst bezieht!</td>
+                        <td>
+                            • <em>„Ich stehe gerade in der Bank.“</em> (Ich stehe physisch im Gebäude.)<br>
+                            • <em>„Ich habe ein Konto bei der Bank.“</em> (Ich habe ein Konto bei diesem Finanzinstitut.)
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <i>Merke:</i> Geht es um den Arbeitgeber, die Bank als Institution oder eine Praxis, nutzt man <strong>bei</strong>. Stehst du wortwörtlich im Gebäude, nimmst du <strong>in</strong>.
+            </p>
+        </div>
+    </details>
+
+    <!-- Grammar Cheat Sheet: No Article with Professions / Roles / Status -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 Warum kein Artikel? <span class="topic-title-en" lang="en">— No article after sein for jobs, roles and status</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                In Deutsch sagt man z. B. <em>„Ich bin Mitglied im Sportclub“</em> oder <em>„Ich bin Arzt“</em> **ohne** unbestimmten Artikel (*ein/eine*), wenn das Nomen eine <strong>Rolle, einen Beruf, einen Titel oder einen Status</strong> beschreibt:
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Kategorie</th>
+                        <th>Regel</th>
+                        <th>Beispiele</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Berufe (Professions)</strong></td>
+                        <td>Nach Verben wie <em>sein</em> lässt man den Artikel bei Berufsbezeichnungen weg.</td>
+                        <td>
+                            • <em>„Ich bin Arzt.“</em> (I am a doctor — <u>not</u> „ein Arzt“)<br>
+                            • <em>„Sie ist Lehrerin.“</em> (She is a teacher)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Nationalität / Status / Mitgliedschaft (Nationalities / Status)</strong></td>
+                        <td>Auch Rollen oder Zugehörigkeiten (wie Mitglied sein oder Student sein) verhalten sich grammatikalisch wie Prädikatsnomen ohne Artikel.</td>
+                        <td>
+                            • <em>„Er ist Student.“</em> (He is a student)<br>
+                            • <em>„Ich bin Mitglied im Sportclub.“</em> (I am a member of the sports club)<br>
+                            • <em>„Sie ist Mitglied im Verein.“</em> (She is a member of the club)
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <em>Merke:</em> Sobald du sagst, *was* oder *wer* jemand von Beruf, Status oder Rolle her ist (mit dem Verb *sein*), steht das Hauptwort nackt (ohne *ein*, *eine*, *der*, *die*, *das*).
+            </p>
+        </div>
+    </details>
+
+    <!-- Grammar Cheat Sheet: Fixed Verbal Expressions (Collocations without Article) -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 Feste Ausdrücke ohne Artikel <span class="topic-title-en" lang="en">— Fixed expressions without articles</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                Im Deutschen sagt man zum Beispiel <em>„Um zwölf Uhr machen wir Pause“</em> **ohne** einen Artikel wie *eine*, weil <strong>Pause machen</strong> ein fester verbaler Ausdruck (eine Kollokation) ist.
+            </p>
+            <p style="margin-bottom: 8px;">
+                Wenn ein Nomen und ein Verb eng verschmelzen, um eine <strong>einzelne Aktivität oder einen Zustand</strong> zu beschreiben (anstatt eines physischen, zählbaren Gegenstands), lässt das Deutsche den Artikel komplett weg.
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Fester Ausdruck</th>
+                        <th>Bedeutung (Englisch / Vietnamesisch)</th>
+                        <th>Hinweis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Pause machen</strong></td>
+                        <td>To take a break / Nghỉ giải lao</td>
+                        <td>Kein Artikel (nicht „eine Pause machen“ im Sinne des reinen Funktionsgefüges).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Angst haben</strong></td>
+                        <td>To be afraid / To have fear</td>
+                        <td>Fester Zustand (<u>nicht</u> „eine Angst“).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Auto fahren</strong></td>
+                        <td>To drive a car / Lái ô tô</td>
+                        <td>Beschreibt die Aktivität des Autofahrens.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fußball spielen</strong></td>
+                        <td>To play football / Chơi bóng đá</td>
+                        <td>Aktivität/Sportart ohne Artikel.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 8px; font-size: 12px;">
+                💡 <em>Merke:</em> In diesen Ausdrücken wird das Nomen (wie <em>Pause</em>) mehr als Teil einer <strong>Aktivität</strong> behandelt als ein spezifisches, zählbares Objekt – deshalb wird kein Artikel benötigt!
+            </p>
+        </div>
+    </details>
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>📱 Medien <span class="topic-title-en" lang="en">— Media</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>das Medium → die Medien</td><td>medium / media</td></tr>
+<tr><td>die Zeitung → die Zeitungen</td><td>newspaper</td></tr>
+<tr><td>die Zeitschrift → die Zeitschriften</td><td>magazine</td></tr>
+<tr><td>die Nachricht → die Nachrichten</td><td>message; news (plural)</td></tr>
+<tr><td>der Beitrag → die Beiträge</td><td>post / article / broadcast segment</td></tr>
+<tr><td>die Sendung → die Sendungen</td><td>programme / broadcast</td></tr>
+<tr><td>die Datei → die Dateien</td><td>file</td></tr>
+<tr><td>das Passwort → die Passwörter</td><td>password</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Medien nutzen</td><td>Ich lese die Nachrichten online. / Ich höre einen Podcast.</td><td>I read the news online. / I listen to a podcast.</td></tr>
+<tr><td>Nach Informationen suchen</td><td>Ich recherchiere im Internet. / Ist diese Quelle zuverlässig?</td><td>I research online. / Is this source reliable?</td></tr>
+<tr><td>Dateien & Nachrichten</td><td>Ich lade die Datei herunter. / Ich leite dir die Nachricht weiter.</td><td>I download the file. / I forward the message to you.</td></tr>
+<tr><td>Geräte bedienen</td><td>Ich fahre den Computer hoch. / Ich speichere das Dokument.</td><td>I boot up the computer. / I save the document.</td></tr>
+<tr><td>Probleme melden</td><td>Das WLAN funktioniert nicht. / Ich habe keinen Empfang.</td><td>The Wi-Fi isn’t working. / I have no reception.</td></tr>
+<tr><td>Sicherheit</td><td>Ich gebe mein Passwort nicht weiter.</td><td>I don’t share my password.</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🏦 Bei der Bank <span class="topic-title-en" lang="en">— At the bank</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>das Konto → die Konten</td><td>account</td></tr>
+<tr><td>das Girokonto → die Girokonten</td><td>current / checking account</td></tr>
+<tr><td>die Überweisung → die Überweisungen</td><td>bank transfer</td></tr>
+<tr><td>der Geldautomat → die Geldautomaten</td><td>cash machine / ATM</td></tr>
+<tr><td>der Kontoauszug → die Kontoauszüge</td><td>account statement</td></tr>
+<tr><td>die Gebühr → die Gebühren</td><td>fee</td></tr>
+<tr><td>die Bankkarte → die Bankkarten</td><td>bank card</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Konto eröffnen</td><td>Ich möchte ein Girokonto eröffnen. Welche Unterlagen brauche ich?</td><td>I’d like to open a current account. Which documents do I need?</td></tr>
+<tr><td>Geld abheben / einzahlen</td><td>Ich möchte hundert Euro abheben. / Ich möchte Bargeld einzahlen.</td><td>I’d like to withdraw one hundred euros. / I’d like to deposit cash.</td></tr>
+<tr><td>Überweisen</td><td>Ich möchte den Betrag auf dieses Konto überweisen.</td><td>I’d like to transfer the amount to this account.</td></tr>
+<tr><td>Kosten erfragen</td><td>Welche Gebühren fallen an? / Ist die Kontoführung kostenlos?</td><td>What fees apply? / Is account maintenance free?</td></tr>
+<tr><td>Kontostand prüfen</td><td>Wie hoch ist mein Kontostand? / Ich brauche einen Kontoauszug.</td><td>What is my account balance? / I need an account statement.</td></tr>
+<tr><td>Kartenproblem</td><td>Meine Karte wurde eingezogen. / Ich möchte meine Karte sperren lassen.</td><td>The machine retained my card. / I’d like to have my card blocked.</td></tr>
+<tr><td>Personal fragt</td><td>Haben Sie Ihren Ausweis dabei? / Bitte unterschreiben Sie hier.</td><td>Do you have your ID with you? / Please sign here.</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>✉️ Briefe schreiben <span class="topic-title-en" lang="en">— Writing letters</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>der Brief → die Briefe</td><td>letter</td></tr>
+<tr><td>der Umschlag → die Umschläge</td><td>envelope</td></tr>
+<tr><td>die Briefmarke → die Briefmarken</td><td>postage stamp</td></tr>
+<tr><td>der Absender → die Absender</td><td>sender</td></tr>
+<tr><td>der Empfänger → die Empfänger</td><td>recipient</td></tr>
+<tr><td>die Unterschrift → die Unterschriften</td><td>signature</td></tr>
+<tr><td>die Anlage → die Anlagen</td><td>enclosure</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Aufbau</td><td>Absender → Empfänger → Ort und Datum → Betreff → Anrede → Text → Gruß → Unterschrift</td><td>Sender → recipient → place and date → subject → greeting → text → closing → signature</td></tr>
+<tr><td>Anrede: formell</td><td>Sehr geehrte Frau Müller, / Sehr geehrter Herr Becker, / Sehr geehrte Damen und Herren,</td><td>Dear Ms Müller, / Dear Mr Becker, / Dear Sir or Madam,</td></tr>
+<tr><td>Anrede: persönlich</td><td>Liebe Anna, / Lieber Max,</td><td>Dear Anna, / Dear Max,</td></tr>
+<tr><td>Anliegen nennen</td><td>Ich schreibe Ihnen wegen meiner Bestellung. / Hiermit kündige ich meinen Vertrag.</td><td>I’m writing about my order. / I hereby terminate my contract.</td></tr>
+<tr><td>Bitten / Anlagen</td><td>Bitte senden Sie mir eine Bestätigung. / Anbei erhalten Sie die Unterlagen.</td><td>Please send me confirmation. / Please find the documents enclosed.</td></tr>
+<tr><td>Gruß</td><td>Mit freundlichen Grüßen / Liebe Grüße</td><td>Yours sincerely / Kind regards (formal); best wishes (personal)</td></tr>
+<tr><td>Verschicken</td><td>Ich unterschreibe den Brief und frankiere den Umschlag.</td><td>I sign the letter and put postage on the envelope.</td></tr>
+</tbody></table><p>After the comma in the greeting, start the text with a lowercase letter unless the word normally takes a capital. Put no comma after <em>Mit freundlichen Grüßen</em>; write your name below it. For a physical letter, add your signature.</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🤝 Im Club <span class="topic-title-en" lang="en">— In a club or association</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>der Club → die Clubs / der Verein → die Vereine</td><td>club / association</td></tr>
+<tr><td>das Mitglied → die Mitglieder</td><td>member</td></tr>
+<tr><td>der Mitgliedsbeitrag → die Mitgliedsbeiträge</td><td>membership fee</td></tr>
+<tr><td>die Anmeldung → die Anmeldungen</td><td>registration</td></tr>
+<tr><td>das Probetraining → die Probetrainings</td><td>trial training session</td></tr>
+<tr><td>die Veranstaltung → die Veranstaltungen</td><td>event</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Beitreten</td><td>Ich möchte Mitglied werden. / Wie kann ich mich anmelden?</td><td>I’d like to become a member. / How can I register?</td></tr>
+<tr><td>Kennenlernen</td><td>Ich bin neu hier. Darf ich mich kurz vorstellen?</td><td>I’m new here. May I introduce myself briefly?</td></tr>
+<tr><td>Teilnehmen</td><td>Kann ich erst einmal beim Probetraining mitmachen?</td><td>Can I join a trial training session first?</td></tr>
+<tr><td>Kosten & Zeiten</td><td>Wie hoch ist der Mitgliedsbeitrag? / Wann findet das Training statt?</td><td>How much is the membership fee? / When does training take place?</td></tr>
+<tr><td>Organisieren</td><td>Wer übernimmt die Anmeldung? / Ich helfe gern beim Aufbau.</td><td>Who will handle registration? / I’m happy to help set up.</td></tr>
+<tr><td>Kontakt halten</td><td>Lass uns in Kontakt bleiben. / Tauschen wir unsere Nummern aus?</td><td>Let’s stay in touch. / Shall we exchange numbers?</td></tr>
+<tr><td>Abmelden</td><td>Ich möchte meine Mitgliedschaft kündigen. Welche Frist gilt?</td><td>I’d like to cancel my membership. What notice period applies?</td></tr>
+</tbody></table><p><strong>Hier:</strong> <em>Club / Verein</em> means a group sharing an interest, such as sport or music. A nightclub is <em>der Nachtclub</em> or <em>die Diskothek</em>.</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>💬 Small Talk machen <span class="topic-title-en" lang="en">— Making small talk</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Gespräch beginnen</td><td>Ist hier noch frei? / Sind Sie auch zum ersten Mal hier?</td><td>Is this seat free? / Is this your first time here too?</td></tr>
+<tr><td>Gemeinsamkeiten finden</td><td>Woher kennen Sie die Gastgeberin? / Wie gefällt Ihnen die Veranstaltung?</td><td>How do you know the hostess? / How are you enjoying the event?</td></tr>
+<tr><td>Freizeit</td><td>Was machst du gern in deiner Freizeit? — Ich gehe gern wandern.</td><td>What do you enjoy doing in your free time? — I enjoy hiking.</td></tr>
+<tr><td>Arbeit allgemein</td><td>Was machen Sie beruflich? / Wie war dein Tag?</td><td>What do you do for work? / How was your day?</td></tr>
+<tr><td>Wetter & Umgebung</td><td>Ganz schön warm heute, oder? / Kennen Sie ein gutes Café in der Nähe?</td><td>Quite warm today, isn’t it? / Do you know a good café nearby?</td></tr>
+<tr><td>Interesse zeigen</td><td>Ach wirklich? / Das klingt spannend! / Und wie war das?</td><td>Oh, really? / That sounds interesting! / And what was that like?</td></tr>
+<tr><td>Nachfragen</td><td>Was meinst du damit? / Kannst du mir mehr darüber erzählen?</td><td>What do you mean by that? / Can you tell me more about it?</td></tr>
+<tr><td>Thema wechseln</td><td>Übrigens, hast du schon das neue Café ausprobiert?</td><td>By the way, have you tried the new café yet?</td></tr>
+<tr><td>Grenzen setzen</td><td>Darüber möchte ich lieber nicht sprechen.</td><td>I’d rather not talk about that.</td></tr>
+<tr><td>Gespräch beenden</td><td>Es war schön, mit Ihnen zu sprechen. / Ich hole mir kurz etwas zu trinken.</td><td>It was nice talking to you. / I’m just going to get something to drink.</td></tr>
+</tbody></table><p>With people you do not know well, start with shared surroundings, interests or general work topics. Avoid pressing for private details. Use <em>Sie</em> initially in formal settings; use <em>du</em> when that is already established.</p>
+</div>
+</details>
+</div>
+
+<script>
+window.quizData = [
+        {"de":"Mein Arbeitsalltag besteht aus vielen Besprechungen.","vi":"Ngày làm việc của tôi gồm nhiều cuộc họp.","en":"My working day consists of many meetings.","term":"der Arbeitsalltag"},
+        {"de":"Der Bäcker knetet den Teig von Hand.","vi":"Thợ làm bánh nhào bột bằng tay.","en":"The baker kneads the dough by hand.","term":"der Bäcker"},
+        {"de":"Der Zahnarzt behandelt einen entzündeten Zahn.","vi":"Nha sĩ điều trị một chiếc răng bị viêm.","en":"The dentist treats an inflamed tooth.","term":"der Zahnarzt"},
+        {"de":"Der Hausmeister kümmert sich um Reparaturen.","vi":"Người quản lý tòa nhà phụ trách việc sửa chữa.","en":"The caretaker takes care of repairs.","term":"der Hausmeister"},
+        {"de":"Der Mitarbeiter vertritt heute seine Kollegin.","vi":"Hôm nay nhân viên đó làm thay đồng nghiệp nữ.","en":"The employee covers for his colleague today.","term":"der Mitarbeiter"},
+        {"de":"Die Mitarbeiterin bearbeitet die Kundenanfragen.","vi":"Nhân viên nữ xử lý các yêu cầu của khách hàng.","en":"The employee processes customer enquiries.","term":"die Mitarbeiterin"},
+        {"de":"Nach dem Praktikum bewerbe ich mich dort.","vi":"Sau kỳ thực tập, tôi nộp đơn xin việc ở đó.","en":"After the internship, I apply there.","term":"das Praktikum"},
+        {"de":"Im Bericht fasse ich die Ergebnisse zusammen.","vi":"Trong báo cáo, tôi tóm tắt các kết quả.","en":"In the report, I summarise the results.","term":"der Bericht"},
+        {"de":"Ich bereite die Präsentation für morgen vor.","vi":"Tôi chuẩn bị bài thuyết trình cho ngày mai.","en":"I prepare the presentation for tomorrow.","term":"die Präsentation"},
+        {"de":"Können Sie mir den Ablauf erklären?","vi":"Ông/bà có thể giải thích quy trình cho tôi không?","en":"Can you explain the procedure to me?","term":"erklären"},
+        {"de":"Mir ist ein Fehler unterlaufen.","vi":"Tôi đã mắc một lỗi.","en":"I made a mistake.","term":"der Fehler"},
+        {"de":"Ich korrigiere die Angaben im Formular.","vi":"Tôi sửa thông tin trong mẫu đơn.","en":"I correct the details on the form.","term":"korrigieren"},
+        {"de":"Interessierst du dich für diese Stelle?","vi":"Bạn có quan tâm đến vị trí này không?","en":"Are you interested in this position?","term":"interessieren"},
+        {"de":"Wir diskutieren über die Aufgabenverteilung.","vi":"Chúng tôi thảo luận về việc phân chia nhiệm vụ.","en":"We discuss how to divide up the tasks.","term":"diskutieren"},
+        {"de":"Ich gönne mir eine kurze Pause.","vi":"Tôi cho mình nghỉ một lát.","en":"I allow myself a short break.","term":"die Pause"},
+        {"de":"Mein Urlaub muss noch genehmigt werden.","vi":"Đơn nghỉ phép của tôi vẫn cần được duyệt.","en":"My leave still needs to be approved.","term":"der Urlaub"},
+        {"de":"Soziale Medien lenken mich bei der Arbeit ab.","vi":"Mạng xã hội làm tôi mất tập trung khi làm việc.","en":"Social media distracts me at work.","term":"die Medien"},
+        {"de":"Nach dem Update fährt der Computer langsam hoch.","vi":"Sau khi cập nhật, máy tính khởi động chậm.","en":"After the update, the computer boots slowly.","term":"hochfahren"},
+        {"de":"Mach bitte das Mikrofon an.","vi":"Hãy bật micrô lên nhé.","en":"Please turn on the microphone.","term":"anmachen"},
+        {"de":"Mach den Bildschirm vor dem Reinigen aus.","vi":"Hãy tắt màn hình trước khi lau.","en":"Turn off the screen before cleaning it.","term":"ausmachen"},
+        {"de":"Ich hänge die Datei an die Mail an.","vi":"Tôi đính kèm tệp vào email.","en":"I attach the file to the email.","term":"die Datei"},
+        {"de":"Die Datei lässt sich nicht öffnen.","vi":"Không mở được tệp này.","en":"The file won’t open.","term":"öffnen"},
+        {"de":"Ich speichere eine Sicherungskopie auf dem USB-Stick.","vi":"Tôi lưu một bản sao dự phòng vào USB.","en":"I save a backup copy on the USB drive.","term":"speichern"},
+        {"de":"Ich drucke den Bericht beidseitig.","vi":"Tôi in báo cáo hai mặt.","en":"I print the report double-sided.","term":"drucken"},
+        {"de":"Im Drucker steckt Papier fest.","vi":"Giấy bị kẹt trong máy in.","en":"Paper is stuck in the printer.","term":"der Drucker"},
+        {"de":"Ich habe mein Passwort zurückgesetzt.","vi":"Tôi đã đặt lại mật khẩu.","en":"I reset my password.","term":"das Passwort"},
+        {"de":"Geben Sie bitte Ihren Benutzernamen ein.","vi":"Vui lòng nhập tên người dùng.","en":"Please enter your username.","term":"eingeben"},
+        {"de":"Im Blog berichte ich über mein Praktikum.","vi":"Trong blog, tôi kể về kỳ thực tập.","en":"In the blog, I write about my internship.","term":"der Blog"},
+        {"de":"Mein Akku ist fast leer, ich muss ihn aufladen.","vi":"Pin gần hết, tôi phải sạc lại.","en":"My battery is almost empty; I need to charge it.","term":"leer"},
+        {"de":"Ich verbinde meinen Laptop mit dem WLAN.","vi":"Tôi kết nối máy tính xách tay với Wi-Fi.","en":"I connect my laptop to the Wi-Fi.","term":"das WLAN"},
+        {"de":"Hier habe ich keinen Empfang im Mobilfunknetz.","vi":"Ở đây tôi không có sóng di động.","en":"I have no mobile network reception here.","term":"das Netz"},
+        {"de":"Kann ich das Dokument auch offline bearbeiten?","vi":"Tôi có thể chỉnh sửa tài liệu khi không có mạng không?","en":"Can I also edit the document offline?","term":"offline"},
+        {"de":"Bei der Bank eröffne ich ein Girokonto.","vi":"Tôi mở tài khoản thanh toán tại ngân hàng.","en":"I open a current account at the bank.","term":"die Bank"},
+        {"de":"Der Automat hat meine Karte eingezogen.","vi":"Máy đã nuốt thẻ của tôi.","en":"The machine has retained my card.","term":"der Automat"},
+        {"de":"Ich hole mir am Automaten einen Kontoauszug.","vi":"Tôi lấy sao kê tài khoản từ máy tự động.","en":"I get an account statement from the machine.","term":"holen"},
+        {"de":"Von meinem Konto wird die Miete abgebucht.","vi":"Tiền thuê nhà được trừ từ tài khoản của tôi.","en":"The rent is debited from my account.","term":"das Konto"},
+        {"de":"Ich überweise den Betrag bis Freitag.","vi":"Tôi chuyển khoản số tiền trước hoặc trong thứ Sáu.","en":"I transfer the amount by Friday.","term":"überweisen"},
+        {"de":"Bitte überprüfen Sie die Kontonummer des Empfängers.","vi":"Vui lòng kiểm tra số tài khoản người nhận.","en":"Please check the recipient’s account number.","term":"die Kontonummer"},
+        {"de":"Meine Kreditkarte wird nicht akzeptiert.","vi":"Thẻ tín dụng của tôi không được chấp nhận.","en":"My credit card is not accepted.","term":"die Kreditkarte"},
+        {"de":"Bei der Post gebe ich ein Einschreiben auf.","vi":"Tôi gửi thư bảo đảm tại bưu điện.","en":"I send a registered letter at the post office.","term":"die Post"},
+        {"de":"Auf dem Umschlag fehlt der Absender.","vi":"Phong bì thiếu thông tin người gửi.","en":"The sender’s details are missing from the envelope.","term":"der Absender"},
+        {"de":"Der Empfänger muss den Erhalt bestätigen.","vi":"Người nhận phải xác nhận đã nhận được.","en":"The recipient must confirm receipt.","term":"der Empfänger"},
+        {"de":"Ich wende mich mit einer Frage an Sie.","vi":"Tôi liên hệ với ông/bà để hỏi một vấn đề.","en":"I am contacting you with a question.","term":"an"},
+        {"de":"Sehr geehrte Damen und Herren, anbei erhalten Sie meine Bewerbung.","vi":"Kính gửi quý ông bà, tôi gửi kèm hồ sơ ứng tuyển.","en":"Dear Sir or Madam, please find my application attached.","term":"Sehr geehrte Damen und Herren"},
+        {"de":"Vielen Dank für Ihre Rückmeldung. Mit freundlichen Grüßen","vi":"Xin cảm ơn phản hồi của quý vị. Trân trọng","en":"Thank you for your reply. Kind regards","term":"Mit freundlichen Grüßen"},
+        {"de":"Ohne Ihre Unterschrift ist der Vertrag ungültig.","vi":"Không có chữ ký của ông/bà thì hợp đồng không có hiệu lực.","en":"Without your signature, the contract is invalid.","term":"die Unterschrift"},
+        {"de":"Als Mitglied zahle ich einen monatlichen Beitrag.","vi":"Là hội viên, tôi đóng phí hằng tháng.","en":"As a member, I pay a monthly fee.","term":"das Mitglied"},
+        {"de":"Bei der Schulung lerne ich das Team kennen.","vi":"Tôi làm quen với nhóm trong buổi đào tạo.","en":"I get to know the team during the training.","term":"kennenlernen"},
+        {"de":"Wir bleiben auch nach dem Praktikum in Kontakt.","vi":"Chúng tôi vẫn giữ liên lạc sau kỳ thực tập.","en":"We stay in touch after the internship too.","term":"der Kontakt"},
+        {"de":"Das Lied geht mir nicht aus dem Kopf.","vi":"Bài hát cứ vang mãi trong đầu tôi.","en":"I can’t get the song out of my head.","term":"das Lied"},
+        {"de":"Die Musikgruppe tritt am Stadtfest auf.","vi":"Nhóm nhạc biểu diễn ở lễ hội thành phố.","en":"The band performs at the town festival.","term":"die Musikgruppe"},
+        {"de":"Welche Spezialität können Sie mir empfehlen?","vi":"Ông/bà có thể giới thiệu món đặc sản nào?","en":"Which speciality can you recommend to me?","term":"die Spezialität"},
+        {"de":"Beim Small Talk meide ich persönliche Fragen.","vi":"Khi nói chuyện xã giao, tôi tránh hỏi chuyện riêng tư.","en":"I avoid personal questions during small talk.","term":"der Small Talk"},
+        {"de":"Wir reden aneinander vorbei.","vi":"Chúng tôi nói chuyện mà không hiểu ý nhau.","en":"We are talking at cross purposes.","term":"reden"},
+        {"de":"Ich gewöhne mich an das Leben in Berlin.","vi":"Tôi dần quen với cuộc sống ở Berlin.","en":"I get used to life in Berlin.","term":"das Leben"},
+        {"de":"Ist diese Preisliste noch aktuell?","vi":"Bảng giá này còn được áp dụng không?","en":"Is this price list still up to date?","term":"aktuell"},
+        {"de":"Bei diesem Streit bleibe ich neutral.","vi":"Tôi giữ thái độ trung lập trong cuộc tranh cãi này.","en":"I remain neutral in this dispute.","term":"neutral"},
+        {"de":"Der Aufzug ist außer Betrieb.","vi":"Thang máy đang ngừng hoạt động.","en":"The lift is out of service.","term":"der Aufzug"},
+        {"de":"Über Politik gehen die Meinungen auseinander.","vi":"Mọi người có ý kiến khác nhau về chính trị.","en":"Opinions on politics differ.","term":"die Politik"},
+        {"de":"Ich habe eine Folge der Serie verpasst.","vi":"Tôi đã bỏ lỡ một tập phim của bộ phim dài tập.","en":"I missed an episode of the series.","term":"die Serie"},
+        {"de":"Religion gehört für mich zur Privatsache.","vi":"Với tôi, tôn giáo là chuyện riêng tư.","en":"For me, religion is a private matter.","term":"die Religion"},
+        {"de":"Die meisten nehmen an der Besprechung teil.","vi":"Phần lớn mọi người tham gia cuộc họp.","en":"Most people attend the meeting.","term":"die meisten"},
+        {"de":"Mir wird bei dieser Aufgabe langweilig.","vi":"Tôi thấy chán khi làm nhiệm vụ này.","en":"I get bored doing this task.","term":"langweilig"},
+        {"de":"Vorsicht, der Drucker wird heiß!","vi":"Cẩn thận, máy in nóng lên đấy!","en":"Careful, the printer gets hot!","term":"heiß"},
+        {"de":"Die Verbindung ist heute schrecklich langsam.","vi":"Hôm nay kết nối chậm kinh khủng.","en":"The connection is terribly slow today.","term":"schrecklich"},
+        {"de":"Soll ich Sie anrufen oder eine Mail schreiben?","vi":"Tôi nên gọi điện hay viết email cho ông/bà?","en":"Should I call you or write an email?","term":"oder"},
+        {"de":"Alles klar. Bis morgen!","vi":"Được rồi. Hẹn gặp lại vào ngày mai!","en":"All clear. See you tomorrow!","term":"Alles klar"},
+        {"de":"Du bist auch hier? So ein Zufall!","vi":"Bạn cũng ở đây à? Thật là trùng hợp!","en":"You're here too? What a coincidence!","term":"So ein Zufall"},
+        {"de":"Bis dann! Tschüs!","vi":"Hẹn gặp lại sau nhé! Tạm biệt!","en":"See you then! Bye!","term":"Bis dann"},
+        {"de":"Doch!","vi":"Có chứ!","en":"Yes, indeed! (replying to negative)","term":"doch"},
+        {"de":"Die Erwachsenen übernehmen die Verantwortung.","vi":"Người lớn chịu trách nhiệm.","en":"The adults take responsibility.","term":"der/die Erwachsene"},
+        {"de":"Auf dem Weg nach Hause kaufe ich ein.","vi":"Tôi mua sắm trên đường về nhà.","en":"I go shopping on the way home.","term":"nach Hause"},
+        {"de":"Mein Nachbar beschwert sich über den Lärm.","vi":"Hàng xóm nam của tôi phàn nàn về tiếng ồn.","en":"My neighbour complains about the noise.","term":"der Nachbar"},
+        {"de":"Ich bitte meine Nachbarin um einen Gefallen.","vi":"Tôi nhờ hàng xóm nữ giúp một việc.","en":"I ask my neighbour for a favour.","term":"die Nachbarin"},
+        {"de":"Ich verfolge mein Paket mit der Sendungsnummer.","vi":"Tôi theo dõi bưu kiện bằng mã vận đơn.","en":"I track my parcel using the tracking number.","term":"das Paket"},
+        {"de":"Mein Nachbar hat das Paket für mich angenommen.","vi":"Hàng xóm đã nhận hộ bưu kiện cho tôi.","en":"My neighbour has accepted the parcel for me.","term":"annehmen"},
+        {"de":"Das Sprachinstitut bietet Abendkurse an.","vi":"Trung tâm ngoại ngữ có các khóa học buổi tối.","en":"The language institute offers evening courses.","term":"das Sprachinstitut"},
+        {"de":"Was bedeutet diese Abkürzung?","vi":"Chữ viết tắt này có nghĩa là gì?","en":"What does this abbreviation mean?","term":"bedeuten"},
+        {"de":"Der Zug fällt aus, darum nehme ich den Bus.","vi":"Tàu bị hủy, vì vậy tôi đi xe buýt.","en":"The train is cancelled, so I take the bus.","term":"darum"},
+        {"de":"Bitte bleiben Sie kurz in der Leitung.","vi":"Xin ông/bà giữ máy một lát.","en":"Please stay on the line for a moment.","term":"bleiben"},
+        {"de":"Denk bitte daran, die Unterlagen mitzunehmen.","vi":"Hãy nhớ mang theo các giấy tờ.","en":"Please remember to take the documents with you.","term":"denken"},
+        {"de":"Nimm bitte deinen Ausweis zur Anmeldung mit.","vi":"Hãy mang giấy tờ tùy thân khi đăng ký.","en":"Please take your ID with you to register.","term":"mitnehmen"},
+        {"de":"Darf ich diese Angaben für den Bericht verwenden?","vi":"Tôi có thể dùng những thông tin này cho báo cáo không?","en":"May I use these details for the report?","term":"verwenden"},
+        {"de":"Ich habe mir den Arbeitsalltag anders vorgestellt.","vi":"Tôi đã hình dung công việc hằng ngày khác đi.","en":"I imagined everyday working life differently.","term":"anders"},
+        {"de":"Flexible Arbeitszeiten sind bei uns sehr beliebt.","vi":"Giờ làm linh hoạt rất được ưa chuộng ở chỗ chúng tôi.","en":"Flexible working hours are very popular here.","term":"beliebt"},
+        {"de":"Das lässt sich leicht vermeiden.","vi":"Có thể dễ dàng tránh được điều đó.","en":"That can easily be avoided.","term":"leicht"},
+        {"de":"Mir fällt es schwer, Nein zu sagen.","vi":"Tôi cảm thấy khó nói lời từ chối.","en":"I find it hard to say no.","term":"schwer"},
+        {"de":"Das kommt gar nicht infrage.","vi":"Điều đó hoàn toàn không thể chấp nhận được.","en":"That is completely out of the question.","term":"gar"},
+        {"de":"Worum geht es hier eigentlich?","vi":"Rốt cuộc chuyện này nói về điều gì?","en":"What is this actually about?","term":"eigentlich"},
+        {"de":"Endlich ist die Aufgabe erledigt!","vi":"Cuối cùng cũng hoàn thành nhiệm vụ!","en":"At last, the task is done!","term":"endlich"},
+        {"de":"Seit gestern funktioniert mein Drucker nicht.","vi":"Máy in của tôi không hoạt động từ hôm qua.","en":"My printer hasn’t worked since yesterday.","term":"gestern"},
+        {"de":"Können wir die Besprechung auf später verschieben?","vi":"Chúng ta có thể dời cuộc họp sang lúc khác muộn hơn không?","en":"Can we move the meeting to later?","term":"später"},
+        {"de":"Wohin soll ich den Antrag schicken?","vi":"Tôi nên gửi đơn đến đâu?","en":"Where should I send the application form?","term":"wohin"},
+        {"de":"Meine Chefin nimmt mich zu einem Kunden mit.","vi":"Sếp của tôi đưa tôi đi cùng đến gặp một khách hàng.","en":"My boss takes me along to a client.","term":"zu"}
+    ];
+</script>
+<script src="../../assets/js/quiz-language-badges.js"></script>
+<script src="../../assets/js/quiz-engine.js"></script>
+
+</body>
+</html>

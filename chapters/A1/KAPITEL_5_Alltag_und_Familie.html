@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Sentence Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/study-theme.css">
+    <script src="../../assets/js/study-theme.js" defer></script>
+<link rel="stylesheet" href="../../assets/css/topic-tests.css">
+<script src="../../assets/js/quiz-topic-groups.js"></script>
+<script src="../../assets/js/topic-tests.js"></script>
+</head>
+<body class="study-page study-quiz">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
+
+<div class="container">
+    <div class="header">
+        <h1>🇩🇪 German Sentence Quiz</h1>
+        <span class="chapter-badge">Kapitel 5: Alltag und Familie</span>
+        <p class="chapter-topics">Uhrzeit · Familie · Musikinstrumente · Termine und Verabredungen</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">Progress: <strong id="progressText">0 / 0</strong></div>
+        <div class="stat-item">Score: <strong id="scoreText">0</strong></div>
+        <div class="stat-item">Accuracy: <strong id="accuracyText">100%</strong></div>
+    </div>
+
+    <!-- Question Prompt -->
+    <div class="prompt-card" id="promptContainer">
+        <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Input Area -->
+    <div id="quizForm">
+        <textarea id="userAnswer" placeholder="Type your German sentence translation here..." autocomplete="off" spellcheck="false" oninput="hideWarning()"></textarea>
+        <div id="warningMsg" class="warning-text">⚠️ Please type an answer first! You cannot submit an empty answer.</div>
+        <button id="submitBtn" class="btn-primary" onclick="checkAnswer()">Submit Answer</button>
+        <div class="keyboard-hint">Press <kbd>Enter</kbd> to submit or advance</div>
+    </div>
+
+    <!-- Feedback Message -->
+    <div id="feedback" class="feedback-card"></div>
+
+
+<details class="grammar-tip" style="margin-top: 10px;">
+<summary>📖 Übernehmen vs. aufpassen <span class="topic-title-en" lang="en">— Taking responsibility vs. paying attention or looking after</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Verb &amp; Bedeutung · Meaning</th><th scope="col">Beispiel · Example</th></tr></thead><tbody>
+<tr><td><strong>übernehmen + Akkusativ</strong><br>take on a task / responsibility; do it yourself.<br>Inseparable: <em>ich übernehme</em>, not <em>ich nehme … über</em>.</td><td><em>Mein Mann <strong>übernimmt</strong> heute <strong>den Einkauf</strong>.</em><br><span class="example-translation" lang="en">My husband takes care of the shopping today—he does the shopping.</span></td></tr>
+<tr><td><strong>aufpassen</strong><br>pay attention / be careful.<br>Separable: <em>ich passe … auf</em>.</td><td><em><strong>Pass</strong> beim Überqueren der Straße <strong>auf</strong>!</em><br><span class="example-translation" lang="en">Be careful when crossing the road!</span></td></tr>
+<tr><td><strong>auf jemanden/etwas aufpassen</strong><br><strong>auf + Akkusativ</strong>: look after / keep an eye on.</td><td><em>Mein Mann <strong>passt auf die Kinder auf</strong>.</em><br><span class="example-translation" lang="en">My husband looks after the children.</span></td></tr>
+</tbody></table>
+<p><strong>Why not aufpassen?</strong> <em>Den Einkauf übernehmen</em> = do the shopping. <em>Auf die Einkäufe aufpassen</em> = keep an eye on the groceries/bags, not buy them.</p>
+</div>
+</details>
+
+<details class="grammar-tip" style="margin-top: 10px;">
+<summary>📖 Sich bewerben, sich einschreiben, sich anmelden oder anschreiben? <span class="topic-title-en" lang="en">— Applying, enrolling, registering or writing to someone?</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Verb &amp; meaning</th><th scope="col">Typical use</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><td><strong>sich bewerben um + Akkusativ</strong><br>apply for</td><td>Apply for a job, training place or study place; acceptance is not yet confirmed.</td><td><em>Mein Bruder <strong>bewirbt sich um einen Ausbildungsplatz</strong>.</em><br><span class="example-translation" lang="en">My brother applies for a vocational training position.</span></td></tr>
+
+<tr><td><strong>sich einschreiben</strong><br>enrol / matriculate</td><td>Official enrolment, especially at university:<br><em>an + Dativ</em> (institution); <em>für + Akkusativ</em> (degree programme).</td><td><em>Ich <strong>schreibe mich</strong> an der Uni <strong>ein</strong>.</em><br><span class="example-translation" lang="en">I enrol at university.</span></td></tr>
+<tr><td><strong>sich anmelden</strong><br>register / sign up</td><td>Courses, exams, gyms, websites or registering an address.</td><td><em>Ich <strong>melde mich</strong> für den Deutschkurs <strong>an</strong>.</em><br><span class="example-translation" lang="en">I sign up for the German course.</span></td></tr>
+<tr><td><strong>jemanden anschreiben</strong><br>write to / contact in writing</td><td>Send a person or institution a message.<br>Direct object: <em>Akkusativ</em>; no <em>sich</em> in this meaning.</td><td><em>Ich <strong>schreibe die Uni an</strong>.</em><br><span class="example-translation" lang="en">I contact the university in writing.</span></td></tr>
+</tbody></table>
+<p><strong>These are typical uses, not exclusive categories:</strong> <em>sich einschreiben</em> is also used for some courses. <em>Die Uni anschreiben</em> only means contacting it, not enrolling.</p>
+</div>
+</details>
+
+<details class="grammar-tip" style="margin-top: 10px;">
+<summary>🕘 Tageszeiten: von wann bis wann? <span class="topic-title-en" lang="en">— Times of day: from when until when?</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Tageszeit</th><th scope="col">Ungefähr · Approximately</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>der Morgen · morgens</td><td>ca. 6–9 Uhr</td><td>morning / in the early morning</td></tr>
+<tr><td>der Vormittag · vormittags</td><td>ca. 9–12 Uhr</td><td>late morning / before noon</td></tr>
+<tr><td>der Mittag · mittags</td><td>ca. 12–14 Uhr</td><td>midday / around lunchtime</td></tr>
+<tr><td>der Nachmittag · nachmittags</td><td>ca. 14–18 Uhr</td><td>afternoon</td></tr>
+<tr><td>der Abend · abends</td><td>ca. 18–22 Uhr</td><td>evening</td></tr>
+<tr><td>die Nacht · nachts</td><td>ca. 22–6 Uhr</td><td>night / at night</td></tr>
+</tbody></table>
+<p>These boundaries are approximate, not fixed. <strong>morgen</strong> = tomorrow; <strong>morgen Vormittag</strong> = tomorrow morning (before noon); <strong>morgens</strong> = in the morning / mornings.</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+    <summary style="color: #1d4ed8;">🕒 Uhrzeit <span class="topic-title-en" lang="en">— Telling the time</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<h3>1. Uhrzeiten lesen — Reading the clock</h3>
+<p><strong>Im Alltag:</strong> use a 12-hour clock; add <em>morgens / nachmittags / abends</em> when needed. <strong>Für Fahrpläne und Termine:</strong> the 24-hour form is clear and precise.</p>
+<table><thead><tr><th scope="col">Anzeige</th><th scope="col">Im Alltag · Everyday speech</th><th scope="col">Genau · Exact reading</th></tr></thead><tbody><tr><td>04:00</td><td>vier Uhr</td><td>vier Uhr</td></tr>
+<tr><td>04:05</td><td>fünf nach vier</td><td>vier Uhr fünf</td></tr>
+<tr><td>04:10</td><td>zehn nach vier</td><td>vier Uhr zehn</td></tr>
+<tr><td>04:15</td><td>Viertel nach vier</td><td>vier Uhr fünfzehn</td></tr>
+<tr><td>04:20</td><td>zwanzig nach vier</td><td>vier Uhr zwanzig</td></tr>
+<tr><td>04:25</td><td>fünf vor halb fünf</td><td>vier Uhr fünfundzwanzig</td></tr>
+<tr><td>04:30</td><td>halb fünf</td><td>vier Uhr dreißig</td></tr>
+<tr><td>04:35</td><td>fünf nach halb fünf</td><td>vier Uhr fünfunddreißig</td></tr>
+<tr><td>04:40</td><td>zwanzig vor fünf</td><td>vier Uhr vierzig</td></tr>
+<tr><td>04:45</td><td>Viertel vor fünf</td><td>vier Uhr fünfundvierzig</td></tr>
+<tr><td>04:50</td><td>zehn vor fünf</td><td>vier Uhr fünfzig</td></tr>
+<tr><td>04:55</td><td>fünf vor fünf</td><td>vier Uhr fünfundfünfzig</td></tr>
+<tr><td>16:30</td><td>halb fünf nachmittags</td><td>sechzehn Uhr dreißig</td></tr></tbody></table>
+<p><strong>halb fünf = 4:30:</strong> halfway to <em>five</em>. <strong>nach</strong> = past; <strong>vor</strong> = to. Say <em>Es ist ein Uhr</em>, but <em>Es ist eins</em> without <em>Uhr</em>. With minutes: <em>ein Uhr zehn</em>.</p>
+<h3>2. Fragen &amp; Zeitangaben — Questions and time expressions</h3>
+<table><thead><tr><th scope="col">Wofür? · Purpose</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody><tr><td>Current time</td><td>Wie viel Uhr ist es? / Wie spät ist es? — Es ist vier Uhr.</td><td>What time is it? — It is four o’clock.</td></tr>
+<tr><td>Time of an event</td><td>Um wie viel Uhr beginnt der Kurs? — Um acht Uhr.</td><td>At what time does the course start? — At eight.</td></tr>
+<tr><td>Approximate time</td><td>Wir treffen uns gegen acht.</td><td>We are meeting around eight.</td></tr>
+<tr><td>Just before / after</td><td>Es ist kurz vor / kurz nach vier.</td><td>It is just before / just after four.</td></tr>
+<tr><td>A time range</td><td>Ich arbeite von acht bis zwölf Uhr.</td><td>I work from eight to twelve.</td></tr>
+<tr><td>Starting / ending time</td><td>Ab neun Uhr bin ich da. / Ich bleibe bis zehn Uhr.</td><td>I will be there from nine. / I am staying until ten.</td></tr>
+<tr><td>How long?</td><td>Wie lange dauert der Kurs? — Eine Stunde.</td><td>How long does the course last? — One hour.</td></tr>
+<tr><td>How much later?</td><td>Der Film beginnt in fünf Minuten.</td><td>The film starts in five minutes.</td></tr>
+<tr><td>Frequency</td><td>Ich lerne jeden Morgen um sieben Uhr.</td><td>I study every morning at seven.</td></tr>
+<tr><td>On time / early / late</td><td>Ich bin pünktlich / zu früh / zu spät.</td><td>I am on time / too early / late.</td></tr></tbody></table>
+<h3>3. Zeiteinheiten — Units of time</h3>
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">Bedeutung · Meaning</th></tr></thead><tbody><tr><td>die Sekunde → die Sekunden</td><td>second · 60 Sekunden = eine Minute</td></tr>
+<tr><td>die Minute → die Minuten</td><td>minute · 15 Minuten = eine Viertelstunde</td></tr>
+<tr><td>die Stunde → die Stunden</td><td>hour · 30 Minuten = eine halbe Stunde; 90 Minuten = eineinhalb Stunden</td></tr></tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+    <summary style="color: #1d4ed8;">👨‍👩‍👧‍👦 Familie <span class="topic-title-en" lang="en">— Family</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<h3>1. Familienmitglieder — Family members</h3>
+<p>Learn each noun with its article and plural. <em>Eltern, Geschwister</em> and <em>Großeltern</em> are plural forms.</p>
+<table><thead><tr><th scope="col">Singular</th><th scope="col">Plural</th><th scope="col">English</th></tr></thead><tbody><tr><th colspan="3" scope="colgroup">Die engste Familie · Immediate family</th></tr>
+<tr><td>die Familie</td><td>die Familien</td><td>family</td></tr>
+<tr><td>die Mutter</td><td>die Mütter</td><td>mother</td></tr>
+<tr><td>der Vater</td><td>die Väter</td><td>father</td></tr>
+<tr><td>der Elternteil</td><td>die Elternteile</td><td>parent · die Eltern = parents</td></tr>
+<tr><td>das Kind</td><td>die Kinder</td><td>child</td></tr>
+<tr><td>der Sohn</td><td>die Söhne</td><td>son</td></tr>
+<tr><td>die Tochter</td><td>die Töchter</td><td>daughter</td></tr>
+<tr><td>der Bruder</td><td>die Brüder</td><td>brother</td></tr>
+<tr><td>die Schwester</td><td>die Schwestern</td><td>sister</td></tr>
+<tr><td>—</td><td>die Geschwister</td><td>siblings · brothers and sisters together</td></tr>
+<tr><th colspan="3" scope="colgroup">Großeltern &amp; Enkel · Grandparents and grandchildren</th></tr>
+<tr><td>die Großmutter / die Oma</td><td>die Großmütter / die Omas</td><td>grandmother / grandma</td></tr>
+<tr><td>der Großvater / der Opa</td><td>die Großväter / die Opas</td><td>grandfather / grandpa</td></tr>
+<tr><td>—</td><td>die Großeltern</td><td>grandparents</td></tr>
+<tr><td>der Enkel</td><td>die Enkel</td><td>grandson</td></tr>
+<tr><td>die Enkelin</td><td>die Enkelinnen</td><td>granddaughter</td></tr>
+<tr><th colspan="3" scope="colgroup">Weitere Verwandte · Extended family</th></tr>
+<tr><td>der Verwandte / die Verwandte</td><td>die Verwandten</td><td>relative / relatives<br><em>Ich übernachte bei meinen Verwandten.</em><br><span class="example-translation" lang="en">I stay overnight with my relatives.</span></td></tr>
+<tr><td>die Tante</td><td>die Tanten</td><td>aunt · a parent’s sister</td></tr>
+<tr><td>der Onkel</td><td>die Onkel</td><td>uncle · a parent’s brother</td></tr>
+<tr><td>der Cousin</td><td>die Cousins</td><td>male cousin</td></tr>
+<tr><td>die Cousine</td><td>die Cousinen</td><td>female cousin</td></tr>
+<tr><td>der Neffe</td><td>die Neffen</td><td>nephew · a sibling’s son</td></tr>
+<tr><td>die Nichte</td><td>die Nichten</td><td>niece · a sibling’s daughter</td></tr>
+<tr><th colspan="3" scope="colgroup">Partnerschaft &amp; angeheiratete Familie · Partners and in-laws</th></tr>
+<tr><td>der Mann / der Ehemann</td><td>die Männer / die Ehemänner</td><td>husband · Mann also means man</td></tr>
+<tr><td>die Frau / die Ehefrau</td><td>die Frauen / die Ehefrauen</td><td>wife · Frau also means woman</td></tr>
+<tr><td>der Partner / die Partnerin</td><td>die Partner / die Partnerinnen</td><td>partner</td></tr>
+<tr><td>die Schwiegermutter</td><td>die Schwiegermütter</td><td>mother-in-law · a spouse’s mother</td></tr>
+<tr><td>der Schwiegervater</td><td>die Schwiegerväter</td><td>father-in-law · a spouse’s father</td></tr>
+<tr><td>—</td><td>die Schwiegereltern</td><td>parents-in-law</td></tr>
+<tr><td>der Schwager / die Schwägerin</td><td>die Schwäger / die Schwägerinnen</td><td>brother-in-law / sister-in-law</td></tr></tbody></table>
+<p><em>Onkel</em> and <em>Tante</em> can also refer to an aunt’s or uncle’s spouse. <strong>mein Mann / meine Frau</strong> usually means “my husband / my wife.” <strong>Mein Freund / meine Freundin</strong> can mean a partner or a friend; context decides.</p>
+<h3>2. Beziehungen &amp; Familienstand — Relationships and marital status</h3>
+<table><thead><tr><th scope="col">Deutsch</th><th scope="col">English / use</th></tr></thead><tbody><tr><td>Ich bin ledig.</td><td>I have never been married. This does not say whether I have a partner.</td></tr>
+<tr><td>Ich bin Single. / Ich bin in einer Beziehung.</td><td>I am single (no partner). / I am in a relationship.</td></tr>
+<tr><td>Ich bin verheiratet.</td><td>I am married.</td></tr>
+<tr><td>Ich lebe getrennt.</td><td>I am separated (living apart from my spouse).</td></tr>
+<tr><td>Ich bin geschieden.</td><td>I am divorced.</td></tr>
+<tr><td>Ich bin verwitwet.</td><td>I am widowed.</td></tr>
+<tr><td>Ich bin alleinerziehend.</td><td>I am a single parent (raising a child without a partner).</td></tr></tbody></table>
+<h3>3. Über die Familie sprechen — Talking about family</h3>
+<table><thead><tr><th scope="col">Frage · Question</th><th scope="col">Beispielantwort · Example answer</th><th scope="col">English</th></tr></thead><tbody><tr><td>Hast du Geschwister?</td><td>Ja, ich habe einen Bruder und zwei Schwestern. / Nein, ich bin Einzelkind.</td><td>Do you have siblings? — Yes, a brother and two sisters. / No, I am an only child.</td></tr>
+<tr><td>Wie viele Kinder haben Sie?</td><td>Wir haben eine Tochter und einen Sohn.</td><td>How many children do you have? — We have a daughter and a son.</td></tr>
+<tr><td>Wer ist das?</td><td>Das ist meine Tante. Sie ist die Schwester meiner Mutter.</td><td>Who is that? — My aunt. She is my mother’s sister.</td></tr>
+<tr><td>Wie alt ist dein Bruder?</td><td>Er ist zwölf Jahre alt.</td><td>How old is your brother? — He is twelve.</td></tr>
+<tr><td>Wo wohnen deine Eltern?</td><td>Sie wohnen bei Aachen.</td><td>Where do your parents live? — Near Aachen.</td></tr>
+<tr><td>Bist du mit Anna verwandt?</td><td>Ja, sie ist meine Cousine.</td><td>Are you related to Anna? — Yes, she is my cousin.</td></tr></tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🎵 Musikinstrumente <span class="topic-title-en" lang="en">— Musical instruments</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular</th><th scope="col">Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>das Klavier</td><td>die Klaviere</td><td>piano</td></tr>
+<tr><td>die Gitarre</td><td>die Gitarren</td><td>guitar</td></tr>
+<tr><td>die Geige / die Violine</td><td>die Geigen / die Violinen</td><td>violin</td></tr>
+<tr><td>die Flöte</td><td>die Flöten</td><td>flute</td></tr>
+<tr><td>die Trompete</td><td>die Trompeten</td><td>trumpet</td></tr>
+<tr><td>das Saxofon</td><td>die Saxofone</td><td>saxophone</td></tr>
+<tr><td>die Klarinette</td><td>die Klarinetten</td><td>clarinet</td></tr>
+<tr><td>das Schlagzeug</td><td>die Schlagzeuge</td><td>drum kit</td></tr>
+<tr><td>die Trommel</td><td>die Trommeln</td><td>drum</td></tr>
+<tr><td>das Keyboard</td><td>die Keyboards</td><td>electronic keyboard</td></tr>
+<tr><td>das Akkordeon</td><td>die Akkordeons</td><td>accordion</td></tr>
+<tr><td>das Cello</td><td>die Cellos</td><td>cello</td></tr>
+</tbody></table>
+<p><strong>Ein Instrument spielen:</strong> <em>Ich spiele Gitarre. / Sie spielt Klavier. / Er spielt Schlagzeug.</em><br><span class="example-translation" lang="en">I play the guitar. / She plays the piano. / He plays the drums.</span></p>
+<p><em>Spielst du ein Instrument? — Ja, ich spiele Geige. / Nein, ich spiele kein Instrument.</em><br><span class="example-translation" lang="en">Do you play an instrument? — Yes, I play the violin. / No, I don’t play an instrument.</span></p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>📅 Termine und Verabredungen <span class="topic-title-en" lang="en">— Appointments and meeting up</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<p><strong>Termin</strong> = an appointment (doctor, hairdresser); <strong>Verabredung</strong> = an arrangement to meet socially. Use <strong>Sie</strong> with staff and <strong>du</strong> with friends. Informal <em>du</em> is not rude; demanding words and tone make the examples marked <em>unhöflich</em> rude. These examples are for recognition, not for use.</p>
+<h3>1. Beim Arzt <span class="example-translation" lang="en">— At the doctor’s</span></h3>
+<table><thead><tr><th scope="col">Ton · Tone</th><th scope="col">Situation</th><th scope="col">Deutsch · English</th></tr></thead><tbody>
+<tr><td>Unhöflich</td><td>Beim Arzt</td><td><strong>Geben Sie mir sofort einen Termin!</strong><br><span class="example-translation" lang="en">Give me an appointment immediately!</span></td></tr>
+<tr><td>Höflich</td><td>Beim Arzt</td><td><strong>Guten Tag, ich möchte einen Termin vereinbaren. Haben Sie diese Woche noch einen Termin frei?</strong><br><span class="example-translation" lang="en">Hello, I’d like to make an appointment. Do you have any appointments available this week?</span></td></tr>
+<tr><td>Höflich</td><td>Beim Arzt: Grund nennen</td><td><strong>Ich möchte einen Termin zur Kontrolle. / Ich habe seit gestern Halsschmerzen. Haben Sie heute noch etwas frei?</strong><br><span class="example-translation" lang="en">I’d like a check-up appointment. / I’ve had a sore throat since yesterday. Do you have anything available today?</span></td></tr>
+<tr><td>Höflich</td><td>Beim Arzt: neuer Patient</td><td><strong>Ich bin zum ersten Mal bei Ihnen. Nehmen Sie noch neue Patienten auf?</strong><br><span class="example-translation" lang="en">This is my first visit to your practice. Are you accepting new patients?</span></td></tr>
+<tr><td>Sehr höflich</td><td>Beim Arzt</td><td><strong>Guten Tag, wäre es möglich, diese Woche einen Termin zu bekommen?</strong><br><span class="example-translation" lang="en">Hello, would it be possible to get an appointment this week?</span></td></tr>
+<tr><th colspan="3" scope="colgroup">Zusagen, ablehnen, absagen &amp; verschieben <span class="example-translation" lang="en">— Accepting, declining, cancelling and rescheduling</span></th></tr>
+<tr><td>Unhöflich</td><td>Termin ablehnen</td><td><strong>Nein, die Uhrzeit ist unmöglich. Geben Sie mir einen anderen Termin!</strong><br><span class="example-translation" lang="en">No, that time is impossible. Give me another appointment!</span></td></tr>
+<tr><td>Höflich</td><td>Zusagen</td><td><strong>Ja, Dienstag um zehn passt mir gut. Vielen Dank!</strong><br><span class="example-translation" lang="en">Yes, Tuesday at ten works well for me. Thank you!</span></td></tr>
+<tr><td>Höflich</td><td>Angebot ablehnen</td><td><strong>Um zehn kann ich leider nicht. Haben Sie nachmittags noch etwas frei?</strong><br><span class="example-translation" lang="en">Unfortunately, I can’t at ten. Do you have anything available in the afternoon?</span></td></tr>
+<tr><td>Höflich</td><td>Absagen</td><td><strong>Ich möchte meinen Arzttermin morgen um zehn absagen. Mein Name ist Nguyen.</strong><br><span class="example-translation" lang="en">I’d like to cancel my doctor’s appointment tomorrow at ten. My name is Nguyen.</span></td></tr>
+<tr><td>Höflich</td><td>Verschieben</td><td><strong>Können wir meinen Kontrolltermin auf nächste Woche verschieben?</strong><br><span class="example-translation" lang="en">Can we move my check-up appointment to next week?</span></td></tr>
+<tr><td>Sehr höflich</td><td>Zusagen</td><td><strong>Vielen Dank, ich nehme den Termin am Dienstag gern wahr.</strong><br><span class="example-translation" lang="en">Thank you, I’d be happy to attend the appointment on Tuesday.</span></td></tr>
+<tr><td>Sehr höflich</td><td>Ablehnen / Alternative</td><td><strong>Vielen Dank für das Angebot. Leider bin ich um zehn verhindert. Wäre ein späterer Termin möglich?</strong><br><span class="example-translation" lang="en">Thank you for the offer. Unfortunately, I’m unavailable at ten. Would a later appointment be possible?</span></td></tr>
+<tr><td>Sehr höflich</td><td>Kurzfristig absagen / neu buchen</td><td><strong>Bitte entschuldigen Sie die kurzfristige Absage meines Kontrolltermins. Könnten wir einen neuen Termin vereinbaren?</strong><br><span class="example-translation" lang="en">Please excuse the cancellation of my check-up at short notice. Could we arrange a new appointment?</span></td></tr>
+</tbody></table>
+<h3>2. Beim Friseur <span class="example-translation" lang="en">— At the hairdresser’s</span></h3>
+<table><thead><tr><th scope="col">Ton · Tone</th><th scope="col">Situation</th><th scope="col">Deutsch · English</th></tr></thead><tbody>
+<tr><td>Unhöflich</td><td>Beim Friseur</td><td><strong>Ich will morgen einen Termin. Machen Sie das!</strong><br><span class="example-translation" lang="en">I want an appointment tomorrow. Make it happen!</span></td></tr>
+<tr><td>Höflich</td><td>Beim Friseur</td><td><strong>Ich hätte gern einen Termin zum Haareschneiden. Haben Sie am Freitag etwas frei?</strong><br><span class="example-translation" lang="en">I’d like an appointment for a haircut. Do you have anything available on Friday?</span></td></tr>
+<tr><td>Höflich</td><td>Beim Friseur: Wunsch nennen</td><td><strong>Ich möchte meine Haare schneiden / färben lassen. Nur die Spitzen, bitte.</strong><br><span class="example-translation" lang="en">I’d like to have my hair cut / coloured. Just the ends, please.</span></td></tr>
+<tr><td>Sehr höflich</td><td>Beim Friseur</td><td><strong>Könnten Sie mir bitte sagen, ob Sie am Freitag noch einen Termin frei hätten?</strong><br><span class="example-translation" lang="en">Could you please tell me whether you might still have an appointment available on Friday?</span></td></tr>
+<tr><th colspan="3" scope="colgroup">Zusagen, ablehnen, absagen &amp; verschieben <span class="example-translation" lang="en">— Accepting, declining, cancelling and rescheduling</span></th></tr>
+<tr><td>Unhöflich</td><td>Verschieben</td><td><strong>Freitag geht nicht. Tragen Sie mich für Samstag ein!</strong><br><span class="example-translation" lang="en">Friday doesn’t work. Put me down for Saturday!</span></td></tr>
+<tr><td>Höflich</td><td>Zusagen</td><td><strong>Freitag um zwei ist gut. Dann bis Freitag!</strong><br><span class="example-translation" lang="en">Friday at two is good. See you Friday, then!</span></td></tr>
+<tr><td>Höflich</td><td>Angebot ablehnen</td><td><strong>Am Freitag kann ich leider nicht. Geht es auch am Samstag?</strong><br><span class="example-translation" lang="en">Unfortunately, I can’t on Friday. Would Saturday work too?</span></td></tr>
+<tr><td>Höflich</td><td>Absagen</td><td><strong>Ich muss meinen Termin zum Haareschneiden morgen leider absagen. Mir ist etwas dazwischengekommen.</strong><br><span class="example-translation" lang="en">Unfortunately, I have to cancel my haircut appointment tomorrow. Something has come up.</span></td></tr>
+<tr><td>Höflich</td><td>Verschieben</td><td><strong>Kann ich meinen Termin zum Färben von Freitag auf Montag verschieben?</strong><br><span class="example-translation" lang="en">Can I move my hair-colouring appointment from Friday to Monday?</span></td></tr>
+<tr><td>Sehr höflich</td><td>Zusagen</td><td><strong>Sehr gern, vielen Dank. Freitag um zwei passt mir ausgezeichnet.</strong><br><span class="example-translation" lang="en">With pleasure, thank you. Friday at two suits me perfectly.</span></td></tr>
+<tr><td>Sehr höflich</td><td>Ablehnen / Alternative</td><td><strong>Vielen Dank. Leider passt mir dieser Termin nicht. Hätten Sie vielleicht am Samstag noch etwas frei?</strong><br><span class="example-translation" lang="en">Thank you. Unfortunately, that appointment doesn’t suit me. Might you have anything available on Saturday?</span></td></tr>
+<tr><td>Sehr höflich</td><td>Kurzfristig absagen / verschieben</td><td><strong>Es tut mir leid, dass ich so kurzfristig absagen muss. Könnten wir meinen Friseurtermin auf nächste Woche verschieben?</strong><br><span class="example-translation" lang="en">I’m sorry that I have to cancel at such short notice. Could we move my hair appointment to next week?</span></td></tr>
+</tbody></table>
+<h3>3. Mit Freunden <span class="example-translation" lang="en">— With friends</span></h3>
+<table><thead><tr><th scope="col">Ton · Tone</th><th scope="col">Situation</th><th scope="col">Deutsch · English</th></tr></thead><tbody>
+<tr><td>Unhöflich</td><td>Mit Freunden</td><td><strong>Du kommst morgen um acht. Keine Diskussion!</strong><br><span class="example-translation" lang="en">You’re coming tomorrow at eight. No discussion!</span></td></tr>
+<tr><td>Höflich</td><td>Mit Freunden</td><td><strong>Hast du am Samstag Zeit? Wollen wir uns um drei im Café treffen?</strong><br><span class="example-translation" lang="en">Are you free on Saturday? Shall we meet at three at the café?</span></td></tr>
+<tr><td>Höflich</td><td>Ablehnen / Alternative</td><td><strong>Tut mir leid, da kann ich nicht. Passt dir Sonntag?</strong><br><span class="example-translation" lang="en">Sorry, I can’t then. Does Sunday work for you?</span></td></tr>
+<tr><td>Höflich</td><td>Mit Freunden: Vorschlag</td><td><strong>Wie wäre es mit einem Kaffee? / Gehen wir am Sonntag spazieren? / Hast du Lust auf Kino?</strong><br><span class="example-translation" lang="en">How about a coffee? / Shall we go for a walk on Sunday? / Do you feel like going to the cinema?</span></td></tr>
+<tr><td>Höflich</td><td>Zeit & Ort vorschlagen</td><td><strong>Passt dir Samstag um drei? Treffen wir uns vor dem Kino? / Bei dir oder bei mir?</strong><br><span class="example-translation" lang="en">Does Saturday at three work for you? Shall we meet outside the cinema? / At your place or mine?</span></td></tr>
+<tr><td>Höflich</td><td>Verfügbarkeit nennen</td><td><strong>Ich kann erst ab vier. / Vormittags geht es bei mir nicht. / Am Freitag habe ich den ganzen Tag Zeit.</strong><br><span class="example-translation" lang="en">I’m only free from four. / Mornings don’t work for me. / I’m free all day on Friday.</span></td></tr>
+<tr><td>Höflich</td><td>Zusagen: Varianten</td><td><strong>Das passt! / Abgemacht! / Einverstanden! / Ja, das klappt. / Ich freue mich!</strong><br><span class="example-translation" lang="en">That works! / It’s a deal! / Agreed! / Yes, that will work. / I’m looking forward to it!</span></td></tr>
+<tr><td>Höflich</td><td>Noch nicht sicher</td><td><strong>Ich weiß noch nicht, ob ich Zeit habe. Ich sage dir morgen Bescheid.</strong><br><span class="example-translation" lang="en">I don’t know yet whether I’m free. I’ll let you know tomorrow.</span></td></tr>
+<tr><td>Höflich</td><td>Freundlich ablehnen</td><td><strong>Danke, aber ich möchte heute lieber zu Hause bleiben. / Heute passt es leider nicht. Ein anderes Mal gern!</strong><br><span class="example-translation" lang="en">Thanks, but I’d rather stay home today. / Unfortunately, today doesn’t work. Another time, gladly!</span></td></tr>
+<tr><td>Höflich</td><td>Gegenvorschlag</td><td><strong>Samstag kann ich leider nicht. Wie wäre es mit Sonntag? / Lieber um fünf als um vier.</strong><br><span class="example-translation" lang="en">Unfortunately, I can’t on Saturday. How about Sunday? / Five would be better than four.</span></td></tr>
+<tr><td>Höflich</td><td>Verspätung melden</td><td><strong>Entschuldigung, ich komme zehn Minuten später. / Ich schaffe es leider nicht pünktlich.</strong><br><span class="example-translation" lang="en">Sorry, I’ll be ten minutes late. / Unfortunately, I won’t make it on time.</span></td></tr>
+<tr><td>Höflich</td><td>Darauf reagieren</td><td><strong>Kein Problem, ich warte auf dich. / Danke für die Nachricht. Dann bis später!</strong><br><span class="example-translation" lang="en">No problem, I’ll wait for you. / Thanks for letting me know. See you later, then!</span></td></tr>
+<tr><td>Sehr höflich</td><td>Mit Freunden</td><td><strong>Hättest du vielleicht Lust, am Samstag mit mir essen zu gehen? Wenn es dir nicht passt, finden wir einen anderen Tag.</strong><br><span class="example-translation" lang="en">Would you perhaps like to go out to eat with me on Saturday? If that doesn’t work for you, we can find another day.</span></td></tr>
+<tr><td>Sehr höflich</td><td>Rücksicht auf Freunde</td><td><strong>Wann würde es dir am besten passen? Ich richte mich gern nach dir.</strong><br><span class="example-translation" lang="en">When would suit you best? I’m happy to work around your schedule.</span></td></tr>
+<tr><td>Sehr höflich</td><td>Nach Absage reagieren</td><td><strong>Das ist natürlich kein Problem. Melde dich gern, wenn du wieder Zeit hast.</strong><br><span class="example-translation" lang="en">That’s no problem, of course. Feel free to get in touch when you’re available again.</span></td></tr>
+<tr><th colspan="3" scope="colgroup">Zusagen, ablehnen, absagen &amp; verschieben <span class="example-translation" lang="en">— Accepting, declining, cancelling and rescheduling</span></th></tr>
+<tr><td>Unhöflich</td><td>Widerwillig zusagen</td><td><strong>Na gut, wenn es sein muss.</strong><br><span class="example-translation" lang="en">Fine, if I have to. (Reluctant and dismissive.)</span></td></tr>
+<tr><td>Unhöflich</td><td>Ablehnen</td><td><strong>Nein, darauf habe ich keine Lust. Lass mich in Ruhe!</strong><br><span class="example-translation" lang="en">No, I don’t feel like it. Leave me alone!</span></td></tr>
+<tr><td>Höflich</td><td>Zusagen</td><td><strong>Ja, gern! Samstag um drei im Café passt mir gut. Bis dann!</strong><br><span class="example-translation" lang="en">Yes, gladly! Saturday at three at the café works well for me. See you then!</span></td></tr>
+<tr><td>Höflich</td><td>Absagen</td><td><strong>Tut mir leid, ich kann heute doch nicht mit ins Kino. Mir ist etwas dazwischengekommen.</strong><br><span class="example-translation" lang="en">Sorry, I can’t come to the cinema today after all. Something has come up.</span></td></tr>
+<tr><td>Höflich</td><td>Verschieben</td><td><strong>Können wir unser Treffen auf Sonntag verschieben? / Können wir uns eine Stunde später treffen?</strong><br><span class="example-translation" lang="en">Can we move our get-together to Sunday? / Can we meet an hour later?</span></td></tr>
+<tr><td>Sehr höflich</td><td>Zusagen</td><td><strong>Sehr gern, vielen Dank für die Einladung! Ich freue mich auf unser Treffen.</strong><br><span class="example-translation" lang="en">With pleasure, thank you for the invitation! I’m looking forward to seeing you.</span></td></tr>
+<tr><td>Sehr höflich</td><td>Ablehnen / Alternative</td><td><strong>Vielen Dank für die Einladung. Leider kann ich an diesem Tag nicht. Wäre ein anderer Tag möglich?</strong><br><span class="example-translation" lang="en">Thank you for the invitation. Unfortunately, I can’t make it that day. Would another day be possible?</span></td></tr>
+<tr><td>Sehr höflich</td><td>Kurzfristig absagen / verschieben</td><td><strong>Es tut mir wirklich leid, dass ich so kurzfristig absagen muss. Könnten wir unser Essen auf nächste Woche verschieben?</strong><br><span class="example-translation" lang="en">I’m really sorry that I have to cancel at such short notice. Could we move our meal to next week?</span></td></tr>
+</tbody></table>
+<h3>4. Termin vereinbaren & bestätigen <span class="example-translation" lang="en">— Booking and confirming appointments</span></h3>
+<table><thead><tr><th scope="col">Ton · Tone</th><th scope="col">Situation</th><th scope="col">Deutsch · English</th></tr></thead><tbody>
+<tr><td>Höflich</td><td>Ohne Termin</td><td><strong>Kann ich auch ohne Termin vorbeikommen? Wie lange muss ich warten?</strong><br><span class="example-translation" lang="en">Can I come by without an appointment? How long will I have to wait?</span></td></tr>
+<tr><td>Höflich</td><td>Personal: nach Wünschen fragen</td><td><strong>Wann hätten Sie Zeit? / Vormittags oder nachmittags? / Bei wem möchten Sie einen Termin?</strong><br><span class="example-translation" lang="en">When would you be available? / Morning or afternoon? / Who would you like an appointment with?</span></td></tr>
+<tr><td>Höflich</td><td>Personal: Termin anbieten</td><td><strong>Wir haben am Dienstag um zehn noch einen Termin frei. Passt Ihnen das?</strong><br><span class="example-translation" lang="en">We have an appointment available on Tuesday at ten. Does that suit you?</span></td></tr>
+<tr><td>Höflich</td><td>Personal: kein Termin frei</td><td><strong>Leider sind wir diese Woche ausgebucht. Am Montag wäre noch etwas frei.</strong><br><span class="example-translation" lang="en">Unfortunately, we are fully booked this week. There would be something available on Monday.</span></td></tr>
+<tr><td>Höflich</td><td>Anderen Termin erfragen</td><td><strong>Haben Sie einen früheren / späteren Termin? / Geht es auch am Donnerstag?</strong><br><span class="example-translation" lang="en">Do you have an earlier / later appointment? / Would Thursday work too?</span></td></tr>
+<tr><td>Höflich</td><td>Bestätigen & nachfragen</td><td><strong>Also, Freitag um zehn Uhr bei Ihnen? / Wo genau treffen wir uns? / Können Sie die Uhrzeit bitte wiederholen?</strong><br><span class="example-translation" lang="en">So, Friday at ten at your place? / Where exactly are we meeting? / Could you repeat the time, please?</span></td></tr>
+<tr><td>Höflich</td><td>Name & Kontaktdaten</td><td><strong>Auf welchen Namen? — Auf den Namen Nguyen. / Wie kann ich Sie erreichen? — Unter dieser Telefonnummer.</strong><br><span class="example-translation" lang="en">Under what name? — Nguyen. / How can I contact you? — At this phone number.</span></td></tr>
+<tr><td>Höflich</td><td>Verabschieden</td><td><strong>Dann bis Freitag! / Vielen Dank. Auf Wiederhören!</strong><br><span class="example-translation" lang="en">See you Friday, then! / Thank you. Goodbye! (on the phone)</span></td></tr>
+<tr><td>Sehr höflich</td><td>Wünsche vorsichtig äußern</td><td><strong>Wenn möglich, hätte ich gern einen Termin am Nachmittag.</strong><br><span class="example-translation" lang="en">If possible, I would like an afternoon appointment.</span></td></tr>
+<tr><td>Sehr höflich</td><td>Alternative erfragen</td><td><strong>Falls dieser Termin nicht möglich ist, könnten Sie mir bitte einen anderen anbieten?</strong><br><span class="example-translation" lang="en">If that appointment isn’t possible, could you please offer me another one?</span></td></tr>
+</tbody></table>
+<p><strong>Den Termin bestätigen:</strong> <em>Also, am Freitag um zehn Uhr? — Ja, genau. Auf welchen Namen? — Auf den Namen Nguyen.</em><br><span class="example-translation" lang="en">So, Friday at ten? — Yes, exactly. Under what name? — Under the name Nguyen.</span></p>
+</div>
+</details>
+
+
+
+</div>
+
+<script>
+window.quizData = [
+        {"de":"Ich schlafe am Wochenende aus.","vi":"Cuối tuần tôi ngủ nướng.","en":"I sleep in at the weekend.","term":"schlafen","acceptedDe":["Ich schlafe am Wochenende lange.","Am Wochenende bleibe ich lange im Bett."]},
+        {"de":"Ich dusche abwechselnd warm und kalt.","vi":"Tôi tắm luân phiên nước ấm và nước lạnh.","en":"I alternate between warm and cold water when I shower.","term":"duschen"},
+        {"de":"Ich besuche meine Oma im Pflegeheim.","vi":"Tôi đến thăm bà ở viện dưỡng lão.","en":"I visit my grandma in the care home.","term":"besuchen"},
+        {"de":"Ich treffe meine Freunde am vereinbarten Treffpunkt.","vi":"Tôi gặp bạn bè tại điểm hẹn đã thống nhất.","en":"I meet my friends at the agreed meeting point.","term":"treffen"},
+        {"de":"Ich leite dir die Nachricht weiter.","vi":"Tôi chuyển tiếp tin nhắn cho bạn.","en":"I forward the message to you.","term":"die Nachricht"},
+        {"de":"Meine Schwester schreibt sich an der Uni ein.","vi":"Chị gái tôi đăng ký nhập học tại trường đại học.","en":"My sister enrols at university.","term":"die Uni"},
+        {"de":"Ich fahre mit dem Schulbus in die Schule.","vi":"Tôi đi xe buýt trường học đến trường.","en":"I go to school on the school bus.","term":"in die Schule fahren"},
+        {"de":"In der Mensa geben wir unser Geschirr zurück.","vi":"Ở căng tin, chúng tôi trả lại bát đĩa đã dùng.","en":"In the cafeteria, we return our used dishes.","term":"die Mensa"},
+        {"de":"Ich verlängere die Leihfrist in der Bibliothek.","vi":"Tôi gia hạn thời gian mượn sách tại thư viện.","en":"I extend the loan period at the library.","term":"die Bibliothek"},
+        {"de":"Mein Bruder meldet sich in der Musikschule an.","vi":"Anh trai tôi đăng ký học tại trường âm nhạc.","en":"My brother signs up at the music school.","term":"die Musikschule"},
+        {"de":"Ich gebe meine Hausaufgaben rechtzeitig ab.","vi":"Tôi nộp bài tập về nhà đúng hạn.","en":"I hand in my homework on time.","term":"die Hausaufgabe"},
+        {"de":"Mein Vater blättert in der Zeitung.","vi":"Bố tôi lật xem tờ báo.","en":"My father browses through the newspaper.","term":"die Zeitung"},
+        {"de":"Ich arbeite am Computer im Homeoffice.","vi":"Tôi làm việc bằng máy tính tại nhà.","en":"I work on the computer from home.","term":"am Computer arbeiten"},
+        {"de":"Auf der Homepage stehen die Öffnungszeiten.","vi":"Giờ mở cửa được ghi trên trang chủ.","en":"The opening hours are listed on the homepage.","term":"die Homepage"},
+        {"de":"Unter Stress vergesse ich meine Termine.","vi":"Khi căng thẳng, tôi quên các cuộc hẹn.","en":"Under stress, I forget my appointments.","term":"der Stress"},
+        {"de":"Meine Uhr geht zehn Minuten nach.","vi":"Đồng hồ của tôi chạy chậm mười phút.","en":"My watch is ten minutes slow.","term":"die Uhr"},
+        {"de":"Wie viel Uhr ist es?","vi":"Bây giờ là mấy giờ?","en":"What time is it?","term":"Wie viel Uhr ist es?"},
+        {"de":"Um vier Uhr endet die Sprechstunde.","vi":"Giờ khám kết thúc lúc bốn giờ.","en":"Consultation hours end at four o’clock.","term":"vier Uhr"},
+        {"de":"Es ist Viertel vor vier.","vi":"Bây giờ là ba giờ bốn mươi lăm.","en":"It is a quarter to four.","term":"Es ist Viertel vor vier."},
+        {"de":"Es ist Viertel nach vier.","vi":"Bây giờ là bốn giờ mười lăm.","en":"It is a quarter past four.","term":"Es ist Viertel nach vier."},
+        {"de":"Es ist halb fünf.","vi":"Bây giờ là bốn giờ ba mươi.","en":"It is half past four.","term":"Es ist halb fünf."},
+        {"de":"Es ist kurz vor vier.","vi":"Sắp bốn giờ rồi.","en":"It is shortly before four.","term":"Es ist kurz vor vier."},
+        {"de":"Es ist zehn nach vier.","vi":"Bây giờ là bốn giờ mười.","en":"It is ten past four.","term":"Es ist zehn nach vier."},
+        {"de":"Eine Minute hat sechzig Sekunden.","vi":"Một phút có sáu mươi giây.","en":"One minute has sixty seconds.","term":"die Sekunde"},
+        {"de":"Der Film beginnt in fünf Minuten.","vi":"Bộ phim bắt đầu sau năm phút.","en":"The movie starts in five minutes.","term":"die Minute"},
+        {"de":"Ich lerne eine halbe Stunde.","vi":"Tôi học nửa tiếng.","en":"I study for half an hour.","term":"eine halbe Stunde"},
+        {"de":"Wegen der Verspätung verpasse ich den Anschluss.","vi":"Vì bị trễ, tôi lỡ chuyến nối tiếp.","en":"Because of the delay, I miss my connection.","term":"die Verspätung"},
+        {"de":"Der Bus fährt pünktlich ab.","vi":"Xe buýt khởi hành đúng giờ.","en":"The bus departs on time.","term":"pünktlich"},
+        {"de":"Komm nicht zu spät zum Vorstellungsgespräch!","vi":"Đừng đến muộn buổi phỏng vấn xin việc!","en":"Don’t be late for the job interview!","term":"zu spät kommen"},
+        {"de":"Meine Familie hält zusammen.","vi":"Gia đình tôi luôn đoàn kết.","en":"My family sticks together.","term":"die Familie"},
+        {"de":"Ich übernachte bei meinen Verwandten.","vi":"Tôi ngủ lại nhà họ hàng.","en":"I stay overnight with my relatives.","term":"der/die Verwandte"},
+        {"de":"Das Baby wacht nachts häufig auf.","vi":"Em bé thường thức giấc vào ban đêm.","en":"The baby often wakes up at night.","term":"das Baby"},
+        {"de":"Das Kind zieht sich selbst an.","vi":"Đứa trẻ tự mặc quần áo.","en":"The child gets dressed independently.","term":"das Kind"},
+        {"de":"Der Junge räumt sein Zimmer auf.","vi":"Cậu bé dọn phòng của mình.","en":"The boy tidies his room.","term":"der Junge"},
+        {"de":"Das Mädchen nimmt am Chor teil.","vi":"Cô bé tham gia dàn hợp xướng.","en":"The girl takes part in the choir.","term":"das Mädchen"},
+        {"de":"Ich hole meinen Sohn vom Kindergarten ab.","vi":"Tôi đón con trai ở trường mẫu giáo.","en":"I pick up my son from kindergarten.","term":"der Sohn"},
+        {"de":"Meine Tochter begleitet den Chor am Klavier.","vi":"Con gái tôi đệm đàn piano cho dàn hợp xướng.","en":"My daughter accompanies the choir on the piano.","term":"die Tochter"},
+        {"de":"Meine Mutter teilt die Hausarbeit auf.","vi":"Mẹ tôi phân chia công việc nhà.","en":"My mother divides up the housework.","term":"die Mutter"},
+        {"de":"Mein Vater arbeitet im Schichtdienst.","vi":"Bố tôi làm việc theo ca.","en":"My father works shifts.","term":"der Vater"},
+        {"de":"Meine Eltern ziehen nach Hanoi um.","vi":"Bố mẹ tôi chuyển đến Hà Nội.","en":"My parents are moving to Hanoi.","term":"die Eltern"},
+        {"de":"Mein Bruder bewirbt sich um einen Ausbildungsplatz.","vi":"Anh trai tôi nộp đơn xin một vị trí học nghề.","en":"My brother applies for a vocational training position.","term":"der Bruder"},
+        {"de":"Meine Schwester bereitet sich auf die Deutschprüfung vor.","vi":"Chị gái tôi chuẩn bị cho kỳ thi tiếng Đức.","en":"My sister prepares for the German exam.","term":"die Schwester"},
+        {"de":"Ich teile mir ein Zimmer mit meinen Geschwistern.","vi":"Tôi ở chung một phòng với các anh chị em của mình.","en":"I share a room with my siblings.","term":"die Geschwister"},
+        {"de":"Meine Großmutter liest ihren Enkeln vor.","vi":"Bà tôi đọc truyện cho các cháu nghe.","en":"My grandmother reads aloud to her grandchildren.","term":"die Großmutter"},
+        {"de":"Mein Großvater geht nächstes Jahr in Rente.","vi":"Ông tôi nghỉ hưu vào năm sau.","en":"My grandfather retires next year.","term":"der Großvater"},
+        {"de":"Mein Opa passt auf die Enkel auf.","vi":"Ông tôi trông các cháu.","term":"der Opa","en":"My grandpa looks after the grandchildren."},
+        {"de":"Meine Großeltern wohnen auf dem Land.","vi":"Ông bà tôi sống ở vùng quê.","en":"My grandparents live in the countryside.","term":"die Großeltern"},
+        {"de":"Mein Mann übernimmt heute den Einkauf.","vi":"Hôm nay chồng tôi đảm nhận việc mua sắm.","en":"My husband takes care of the shopping today.","term":"der Mann"},
+        {"de":"Meine Frau vereinbart einen Vorsorgetermin.","vi":"Vợ tôi đặt lịch khám phòng ngừa.","en":"My wife arranges a preventive check-up appointment.","term":"die Frau"},
+        {"de":"Beim Familienstand kreuze ich „ledig“ an.","vi":"Ở mục tình trạng hôn nhân, tôi đánh dấu vào ô “chưa kết hôn”.","en":"Under marital status, I tick “never married”.","term":"ledig"},
+        {"de":"Meine Eltern sind seit dreißig Jahren verheiratet.","vi":"Bố mẹ tôi đã kết hôn được ba mươi năm.","en":"My parents have been married for thirty years.","term":"verheiratet"},
+        {"de":"Ich nehme mir Zeit für meine Familie.","acceptedDe":["Ich verbringe Zeit mit meiner Familie."],"vi":"Tôi dành thời gian cho gia đình.","en":"I make time for my family.","term":"die Zeit"},
+        {"de":"Hast du morgen Zeit?","vi":"Ngày mai bạn có thời gian không?","en":"Do you have time tomorrow?","term":"Hast du morgen Zeit?"},
+        {"de":"Beim Telefonieren bricht die Verbindung ab.","vi":"Trong lúc gọi điện, kết nối bị ngắt.","en":"The connection drops during the phone call.","term":"telefonieren"},
+        {"de":"Auf Wiederhören!","vi":"Tạm biệt!","en":"Goodbye! (on the phone)","term":"Auf Wiederhören!"},
+        {"de":"Am Montag fällt der Deutschkurs aus.","vi":"Lớp tiếng Đức thứ Hai bị hủy.","en":"The German course is cancelled on Monday.","term":"am"},
+        {"de":"Von Montag bis Freitag bin ich durchgehend erreichbar.","vi":"Từ thứ Hai đến thứ Sáu, có thể liên lạc với tôi suốt thời gian đó.","en":"From Monday to Friday, I am available to contact throughout.","term":"von ... bis"},
+        {"de":"Ich kann den Termin nicht wahrnehmen.","vi":"Tôi không thể đến cuộc hẹn.","en":"I cannot attend the appointment.","term":"können"},
+        {"de":"Ich muss meinen Termin verschieben.","vi":"Tôi phải dời cuộc hẹn.","en":"I have to reschedule my appointment.","term":"müssen"},
+        {"de":"Ich will mir das Rauchen abgewöhnen.","vi":"Tôi muốn bỏ thuốc lá.","en":"I want to give up smoking.","term":"wollen","acceptedDe":["Ich will das Rauchen aufgeben."]},
+        {"de":"Für die Party sage ich allen Bescheid.","acceptedDe":["Ich sage allen wegen der Party Bescheid."],"vi":"Tôi báo cho mọi người biết về bữa tiệc.","en":"I let everyone know about the party.","term":"die Party"},
+        {"de":"Wir machen eine Party zum Einzug.","vi":"Chúng tôi tổ chức tiệc mừng tân gia.","en":"We throw a housewarming party.","term":"eine Party machen"},
+        {"de":"In der Bar gilt Selbstbedienung.","vi":"Quán bar áp dụng hình thức tự phục vụ.","en":"The bar is self-service.","term":"die Bar"},
+        {"de":"Ich sitze meinem Bruder gegenüber.","vi":"Tôi ngồi đối diện anh trai.","en":"I sit opposite my brother.","term":"sitzen"},
+        {"de":"Ich trage den Termin in meinen Kalender ein.","vi":"Tôi ghi cuộc hẹn vào lịch của mình.","en":"I enter the appointment in my calendar.","term":"der Kalender"},
+        {"de":"Die Besprechung wird auf morgen verschoben.","vi":"Cuộc họp được dời sang ngày mai.","en":"The meeting is postponed until tomorrow.","term":"die Besprechung"},
+        {"de":"Guten Tag. Was kann ich für Sie tun?","vi":"Xin chào. Tôi có thể giúp gì cho ông/bà?","en":"Good day. What can I do for you?","term":"Was kann ich für Sie tun?"},
+        {"de":"Ich hätte gern einen Termin.","vi":"Tôi muốn đặt một cuộc hẹn.","en":"I would like an appointment.","term":"Ich hätte gern einen Termin."},
+        {"de":"Haben Sie am Montag einen Termin frei?","vi":"Ông/Bà còn lịch hẹn vào thứ Hai không?","en":"Do you have a free appointment on Monday?","term":"Haben Sie am ... einen Termin frei?"},
+        {"de":"Geht es am Dienstag um zehn Uhr?","vi":"Thứ Ba lúc 10 giờ có được không?","en":"Does Tuesday at ten o'clock work?","term":"Geht es am ... um ...?"},
+        {"de":"Nein, das geht leider nicht.","vi":"Rất tiếc, điều đó không được.","en":"No, unfortunately that doesn't work.","term":"Nein, das geht leider nicht."},
+        {"de":"Ich melde mich heute krank.","vi":"Hôm nay tôi báo nghỉ ốm.","en":"I call in sick today.","term":"krank"},
+        {"de":"Beim Sport baue ich Stress ab.","vi":"Tôi giảm căng thẳng khi tập thể thao.","en":"I relieve stress through exercise.","term":"der Sport"},
+        {"de":"Der Ball rollt unter das Sofa.","vi":"Quả bóng lăn vào gầm ghế sofa.","en":"The ball rolls under the sofa.","term":"der Ball"},
+        {"de":"Mein Motorrad springt nicht an.","vi":"Xe máy của tôi không khởi động được.","en":"My motorcycle won’t start.","term":"das Motorrad"},
+        {"de":"Ich stimme die Saiten meiner Geige.","vi":"Tôi chỉnh dây đàn vĩ cầm.","en":"I tune the strings of my violin.","term":"die Geige"},
+        {"de":"Ich übe, auf der Geige zu spielen.","acceptedDe":["Ich übe, Geige zu spielen.","Ich übe Geige."],"vi":"Tôi tập chơi đàn vĩ cầm.","en":"I practise playing the violin.","term":"Geige spielen"},
+        {"de":"Für das Saxofon brauche ich ein Mundstück.","vi":"Tôi cần một chiếc miệng thổi cho đàn saxophone.","en":"I need a mouthpiece for the saxophone.","term":"das Saxofon"},
+        {"de":"Mein Bruder bläst in die Trompete.","vi":"Anh trai tôi thổi kèn trumpet.","en":"My brother blows into the trumpet.","term":"die Trompete"},
+        {"de":"Ich führe den Hund an der Leine.","vi":"Tôi dắt chó bằng dây.","en":"I walk the dog on a leash.","term":"der Hund"},
+        {"de":"Der Nachtisch ist mir zu süß.","vi":"Món tráng miệng quá ngọt đối với tôi.","en":"The dessert is too sweet for me.","term":"süß"},
+        {"de":"Deine Idee lässt sich leicht umsetzen.","vi":"Ý tưởng của bạn có thể dễ dàng thực hiện được.","en":"Your idea is easy to put into practice.","term":"die Idee"},
+        {"de":"Gute Idee!","vi":"Ý hay đấy!","en":"Good idea!","term":"Gute Idee!"},
+        {"de":"Liebe Grüße, Anna.","vi":"Thân ái, Anna.","en":"Warm regards, Anna.","term":"liebe Grüße"},
+        {"de":"Herzlich willkommen!","vi":"Chào mừng!","en":"Warmly welcome!","term":"willkommen"},
+        {"de":"Bleib cool, wir kriegen das hin!","vi":"Bình tĩnh nào, chúng ta sẽ làm được!","en":"Stay cool, we’ll manage it!","term":"cool"},
+        {"de":"Sie haben mich falsch verstanden.","vi":"Ông/bà đã hiểu nhầm tôi.","en":"You have misunderstood me.","term":"falsch"},
+        {"de":"Wir gehen dem Problem auf den Grund.","vi":"Chúng tôi tìm hiểu tận gốc vấn đề.","en":"We get to the bottom of the problem.","term":"das Problem"},
+        {"de":"Die Praxis nimmt keine neuen Patienten auf.","vi":"Phòng khám không nhận bệnh nhân mới.","en":"The practice is not accepting new patients.","term":"die Praxis"},
+        {"de":"Schade!","vi":"Tiếc quá!","en":"What a pity! / Too bad!","term":"schade"},
+        {"de":"Tut mir leid. Ich bin zu spät.","vi":"Xin lỗi. Tôi đến muộn.","en":"I'm sorry. I am too late.","term":"Tut mir leid."},
+        {"de":"Bitte entschuldigen Sie.","vi":"Xin ông/bà thứ lỗi.","en":"Please excuse me.","term":"Bitte entschuldigen Sie."},
+        {"de":"Macht nichts.","vi":"Không sao đâu.","en":"It doesn't matter. / No worries.","term":"Macht nichts."}
+    ];
+</script>
+<script src="../../assets/js/quiz-language-badges.js"></script>
+<script src="../../assets/js/quiz-engine.js"></script>
+
+</body>
+</html>

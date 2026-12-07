@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ausrufe &amp; Reaktionen · Deutsche Spiele</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Design tokens & visual theme consistent with blue Spickzettel cards */
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-blue-soft: #eff6ff;
+      --bg-blue-hover: #dbeafe;
+      --border-blue: #bfdbfe;
+      --border-slate: #cbd5e1;
+      --border-light: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --blue-primary: #1d4ed8;
+      --blue-dark: #1e40af;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 14px 48px;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .header-card {
+      background: linear-gradient(135deg, var(--bg-blue-soft) 0%, var(--bg-card) 100%);
+      border: 1px solid var(--border-blue);
+      border-left: 5px solid var(--blue-primary);
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    .header-card h1 {
+      margin: 0 0 6px;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--blue-primary);
+    }
+
+    .header-card p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .search-input {
+      flex: 1 1 230px;
+      min-width: 0;
+      padding: 9px 12px;
+      border: 1px solid var(--border-slate);
+      border-radius: 8px;
+      font-size: 0.94rem;
+      color: var(--text-main);
+      background-color: var(--bg-card);
+    }
+
+    .search-input:focus {
+      outline: 2px solid var(--border-blue);
+      border-color: var(--blue-primary);
+    }
+
+    .filter-btn {
+      padding: 8px 12px;
+      border: 1px solid var(--border-blue);
+      background-color: var(--bg-blue-soft);
+      color: var(--blue-primary);
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background-color: var(--blue-primary);
+      color: #ffffff;
+    }
+
+    details.noticeable-tip {
+      margin-top: 12px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-blue);
+      border-radius: 10px;
+      padding: 12px 16px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+
+    details.noticeable-tip > summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 1.03rem;
+      color: var(--blue-primary);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 2px 0;
+    }
+
+    details.noticeable-tip > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.noticeable-tip > summary::after {
+      content: "▾";
+      font-size: 0.9rem;
+      color: var(--blue-dark);
+      transition: transform 0.2s ease;
+    }
+
+    details.noticeable-tip:not([open]) > summary::after {
+      transform: rotate(-90deg);
+    }
+
+    .table-wrap {
+      margin-top: 12px;
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 8px;
+    }
+
+    table.spick-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 4px;
+      font-size: 0.93rem;
+      min-width: 620px;
+    }
+
+    table.spick-table th {
+      background-color: var(--bg-blue-soft);
+      color: var(--blue-primary);
+      border: 1px solid var(--border-slate);
+      padding: 10px;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    table.spick-table td {
+      border: 1px solid var(--border-slate);
+      padding: 10px;
+      vertical-align: top;
+    }
+
+    table.spick-table tbody tr:hover {
+      background-color: #f8fafc;
+    }
+
+    .en-sub {
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 3px;
+    }
+
+    .vi-sub {
+      display: block;
+      color: var(--blue-dark);
+      font-size: 0.84rem;
+      margin-top: 2px;
+    }
+
+    .example-box {
+      background-color: var(--bg-blue-soft);
+      border-left: 3px solid var(--blue-primary);
+      padding: 7px 10px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+
+    .example-box:last-child {
+      margin-bottom: 0;
+    }
+
+    .empty-state {
+      display: none;
+      margin-top: 16px;
+      background-color: var(--bg-blue-soft);
+      border: 1px solid var(--border-blue);
+      color: var(--blue-dark);
+      border-radius: 10px;
+      padding: 16px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 14px 10px 36px;
+      }
+
+      .header-card {
+        padding: 16px;
+      }
+
+      .header-card h1 {
+        font-size: 1.22rem;
+      }
+
+      details.noticeable-tip {
+        padding: 10px 12px;
+      }
+    }
+  </style>
+    <link rel="stylesheet" href="../assets/css/study-theme.css">
+    <script src="../assets/js/study-theme.js" defer></script>
+</head>
+<body class="study-page study-reference">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../index.html">All chapters</a></nav>
+  <!-- Main container holding header, interactive filter bar, and collapsible Spickzettel cards -->
+  <div class="container">
+    <header class="header-card">
+      <h1>Ausrufe &amp; Reaktionen</h1>
+      <p>Wann sagt man <em>ach nee</em>, <em>ach ja</em>, <em>echt?</em>, <em>na ja</em>, <em>ach so</em>, <em>genau</em> &amp; Co. im Alltag? (EN / VI notes included)</p>
+    </header>
+
+    <!-- Search and category filter toolbar -->
+    <section class="toolbar" aria-label="Filter and search controls">
+      <input
+        type="text"
+        id="filterInput"
+        class="search-input"
+        placeholder="Filter / Suche (z. B. ach nee, überrascht, zustimmen, zweifel)..."
+        aria-label="Filter expressions"
+      />
+      <button type="button" class="filter-btn active" data-category="all">Alle (All)</button>
+      <button type="button" class="filter-btn" data-category="realization">Erkenntnis &amp; Aha (Realization)</button>
+      <button type="button" class="filter-btn" data-category="disappointment">Enttäuschung &amp; Nee (Disappointment)</button>
+      <button type="button" class="filter-btn" data-category="agreement">Zustimmung &amp; Echt? (Agreement &amp; Really?)</button>
+      <button type="button" class="filter-btn" data-category="hesitation">Zögern &amp; Na ja (Hesitation &amp; Well...)</button>
+    </section>
+
+    <!-- Group 1: "Ach" combinations -->
+    <details class="noticeable-tip" open>
+      <summary>⚡ 1. „Ach“-Kombinationen (Ach ja, Ach nee, Ach so, Ach was, Ach wo)</summary>
+      <div class="table-wrap">
+        <table class="spick-table">
+          <thead>
+            <tr>
+              <th style="width: 22%;">Ausdruck</th>
+              <th style="width: 34%;">Wann &amp; Wie nutzen? (When &amp; Usage)</th>
+              <th style="width: 44%;">Typische Beispiele (Examples)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-category="realization agreement">
+              <td><strong>ach ja!</strong></td>
+              <td>
+                Plötzliche Erinnerung oder Bestätigung („Stimmt, das hatte ich vergessen“).
+                <span class="en-sub">(Oh right! / Oh yeah, I forgot — sudden recollection or confirmation)</span>
+                <span class="vi-sub">(À ừ nhỉ! / Chợt nhớ ra hoặc đồng tình)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Hast du den Schlüssel dabei?“ – „<strong>Ach ja</strong>, danke! Fast vergessen.“</em></div>
+                <div class="example-box"><em>„Morgen ist Feiertag.“ – „<strong>Ach ja</strong>, stimmt!“</em></div>
+              </td>
+            </tr>
+            <tr data-category="disappointment">
+              <td><strong>ach nee! / ach nein!</strong></td>
+              <td>
+                Umgangssprachlich für Enttäuschung, Genervtsein oder ungläubiges „Oh no, not again!“.
+                <span class="en-sub">(Oh no! / Seriously? — mild frustration, disappointment, or disbelief)</span>
+                <span class="vi-sub">(Ôi không! / Thật sao? — thất vọng, ngán ngẩm hoặc không tin nổi)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Der Zug fällt heute aus.“ – „<strong>Ach nee</strong>, schon wieder!“</em></div>
+                <div class="example-box"><em>„Wir müssen den ganzen Text neu schreiben.“ – „<strong>Ach nee</strong>...“</em></div>
+              </td>
+            </tr>
+            <tr data-category="realization">
+              <td><strong>ach so!</strong></td>
+              <td>
+                Plötzliches Verstehen („Jetzt macht es Sinn / Jetzt verstehe ich“).
+                <span class="en-sub">(Oh, I see! / Got it! — sudden comprehension)</span>
+                <span class="vi-sub">(À ra thế! / Ra vậy — chợt hiểu ra)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Der Laden ist montags zu.“ – „<strong>Ach so</strong>, deshalb war es dunkel.“</em></div>
+                <div class="example-box"><em>„Er wohnt jetzt in Berlin.“ – „<strong>Ach so</strong>, ich dachte in München.“</em></div>
+              </td>
+            </tr>
+            <tr data-category="realization disappointment">
+              <td><strong>ach was!</strong></td>
+              <td>
+                Ungläubiges Staunen oder entspanntes Abwinken („Ach komm schon / Quatsch“).
+                <span class="en-sub">(No way! / Come on! — surprise, disbelief, or brushing off)</span>
+                <span class="vi-sub">(Thật á? / Thôi đi! — ngạc nhiên, không tin hoặc gạt đi nhẹ nhàng)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Sie spricht fünf Sprachen.“ – „<strong>Ach was</strong>, im Ernst?“</em></div>
+                <div class="example-box"><em>„Das ist doch kein Problem.“ – „<strong>Ach was</strong>, wir schaffen das.“</em></div>
+              </td>
+            </tr>
+            <tr data-category="disappointment">
+              <td><strong>ach wo!</strong></td>
+              <td>
+                Deutlicher, meist freundlicher Widerspruch („Überhaupt nicht / Quatsch“).
+                <span class="en-sub">(Not at all! / No way! — friendly contradiction or dismissal)</span>
+                <span class="vi-sub">(Đâu có! / Làm gì có chuyện đó! — phủ nhận nhẹ nhàng)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Mein Deutsch ist schrecklich.“ – „<strong>Ach wo</strong>, das klingt super!“</em></div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+
+    <!-- Group 2: Hesitation, qualifying, and agreement -->
+    <details class="noticeable-tip" open>
+      <summary>🤔 2. Zögern, Einschränken &amp; Zustimmen (Na ja, Tja, Genau, Stimmt, Eben)</summary>
+      <div class="table-wrap">
+        <table class="spick-table">
+          <thead>
+            <tr>
+              <th style="width: 22%;">Ausdruck</th>
+              <th style="width: 34%;">Wann &amp; Wie nutzen? (When &amp; Usage)</th>
+              <th style="width: 44%;">Typische Beispiele (Examples)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-category="hesitation">
+              <td><strong>na ja</strong></td>
+              <td>
+                Zögern, Relativieren oder halbe Zustimmung („Es geht so / Kommt drauf an“).
+                <span class="en-sub">(Well... / So-so — hesitation, qualifying, or half-hearted agreement)</span>
+                <span class="vi-sub">(Thì... / Cũng tùy — ngập ngừng, dè dặt hoặc đồng ý nửa vời)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Wie war der Film?“ – „<strong>Na ja</strong>, ganz okay, aber etwas lang.“</em></div>
+                <div class="example-box"><em>„<strong>Na ja</strong>, billig ist es nicht gerade.“</em></div>
+              </td>
+            </tr>
+            <tr data-category="hesitation disappointment">
+              <td><strong>tja</strong></td>
+              <td>
+                Schulterzucken bei einer Tatsache, die man nicht ändern kann („Da kann man nichts machen“).
+                <span class="en-sub">(Well, what can you do / Oh well — accepting an unchangeable situation)</span>
+                <span class="vi-sub">(Biết sao giờ / Thì đành vậy — chấp nhận tình huống không đổi được)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Alle Tickets sind weg.“ – „<strong>Tja</strong>, dann nächstes Mal.“</em></div>
+                <div class="example-box"><em>„<strong>Tja</strong>, so ist das Leben.“</em></div>
+              </td>
+            </tr>
+            <tr data-category="agreement">
+              <td><strong>genau! / stimmt!</strong></td>
+              <td>
+                Klare Zustimmung („Exakt / Das ist richtig“). <em>Genau</em> klingt oft etwas moderner/lockerer.
+                <span class="en-sub">(Exactly! / Right! — clear agreement or confirmation)</span>
+                <span class="vi-sub">(Chuẩn luôn! / Đúng rồi! — đồng tình rõ ràng)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Wir treffen uns um acht am Bahnhof.“ – „<strong>Genau</strong>!“</em></div>
+                <div class="example-box"><em>„Heute ist es ziemlich kalt.“ – „<strong>Stimmt</strong>, zieh dich warm an.“</em></div>
+              </td>
+            </tr>
+            <tr data-category="agreement">
+              <td><strong>eben! / eben drum!</strong></td>
+              <td>
+                Betont: „Genau das meine ich ja / Das ist ja der Punkt“.
+                <span class="en-sub">(Precisely! / That’s my point! — emphasizing a shared conclusion)</span>
+                <span class="vi-sub">(Chính xác là vậy! / Ý mình là thế đấy!)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Ohne Übung wird es schwer.“ – „<strong>Eben</strong>!“</em></div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+
+    <!-- Group 3: Follow-up questions, surprise, and brushing off -->
+    <details class="noticeable-tip" open>
+      <summary>😮 3. Nachfragen, Staunen &amp; Abwinken (Echt?, Wirklich?, Quatsch, Schon gut)</summary>
+      <div class="table-wrap">
+        <table class="spick-table">
+          <thead>
+            <tr>
+              <th style="width: 22%;">Ausdruck</th>
+              <th style="width: 34%;">Wann &amp; Wie nutzen? (When &amp; Usage)</th>
+              <th style="width: 44%;">Typische Beispiele (Examples)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-category="agreement realization">
+              <td><strong>echt? / wirklich?</strong></td>
+              <td>
+                Rückfrage aus Interesse oder Überraschung („Ist das wahr?“).
+                <span class="en-sub">(Really? / For real? — asking for confirmation with surprise or interest)</span>
+                <span class="vi-sub">(Thật hả? / Thật không? — hỏi lại vì ngạc nhiên hoặc hứng thú)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Ich habe die Prüfung bestanden!“ – „<strong>Echt</strong>?! Herzlichen Glückwunsch!“</em></div>
+              </td>
+            </tr>
+            <tr data-category="disappointment">
+              <td><strong>quatsch! / blödsinn!</strong></td>
+              <td>
+                Lockeres „Unsinn / Quatsch nicht“ unter Freunden (je nach Tonfall spielerisch oder genervt).
+                <span class="en-sub">(Nonsense! / No way! — casual dismissal among friends)</span>
+                <span class="vi-sub">(Vớ vẩn! / Nói linh tinh gì thế! — gạt đi thân mật giữa bạn bè)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Du bist zu alt dafür.“ – „<strong>Quatsch</strong>, ich bin doch erst zwanzig!“</em></div>
+              </td>
+            </tr>
+            <tr data-category="agreement hesitation">
+              <td><strong>schon gut! / passt schon!</strong></td>
+              <td>
+                Beruhigen oder abwinken: „Kein Problem / Schon okay“.
+                <span class="en-sub">(It’s fine! / No worries! — reassuring or waving off an issue)</span>
+                <span class="vi-sub">(Không sao đâu! / Thôi được rồi! — trấn an hoặc bỏ qua)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„Sorry, ich bin fünf Minuten zu spät.“ – „<strong>Passt schon</strong>, wir fangen gleich an.“</em></div>
+              </td>
+            </tr>
+            <tr data-category="agreement hesitation">
+              <td><strong>mhm / hm</strong></td>
+              <td>
+                Kurzes Signal im Gespräch: kann „Ja / Ich höre zu“ oder „Ich überlege / Bin unsicher“ bedeuten (Intonation zählt!).
+                <span class="en-sub">(Uh-huh / Hmm — signaling active listening or thinking, depending on tone)</span>
+                <span class="vi-sub">(Ừm / Hửm — đang lắng nghe hoặc đang suy nghĩ tùy ngữ điệu)</span>
+              </td>
+              <td>
+                <div class="example-box"><em>„<strong>Mhm</strong>, ich verstehe, was du meinst.“</em> (Zustimmung / Zuhören)</div>
+                <div class="example-box"><em>„<strong>Hm</strong>, da bin ich mir nicht ganz sicher.“</em> (Nachdenken / Zweifel)</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+
+    <!-- Shown when search/filter matches zero rows -->
+    <div id="emptyState" class="empty-state">
+      Keine passenden Ausdrücke gefunden. (No matching expressions found.)
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        const input = document.getElementById("filterInput");
+        const buttons = document.querySelectorAll(".filter-btn");
+        const sections = document.querySelectorAll("details.noticeable-tip");
+        const emptyState = document.getElementById("emptyState");
+        let activeCategory = "all";
+
+        /**
+         * Filters individual table rows by their data-category and search query,
+         * and hides/shows parent <details> sections based on whether any rows match.
+         */
+        function applyFilter() {
+          const query = (input ? input.value : "").trim().toLowerCase();
+          let totalVisibleSections = 0;
+
+          sections.forEach((section) => {
+            const rows = section.querySelectorAll("tbody tr");
+            let visibleRows = 0;
+
+            rows.forEach((row) => {
+              const rowCategories = (row.getAttribute("data-category") || "")
+                .trim()
+                .split(/\s+/)
+                .filter(Boolean);
+              const matchesCategory =
+                activeCategory === "all" || rowCategories.includes(activeCategory);
+              const text = row.textContent.toLowerCase();
+              const matchesText = !query || text.includes(query);
+              const showRow = matchesCategory && matchesText;
+
+              row.style.display = showRow ? "" : "none";
+              if (showRow) {
+                visibleRows += 1;
+              }
+            });
+
+            // Keep the section visible whenever it has at least one matching row
+            const showSection = visibleRows > 0;
+            section.style.display = showSection ? "" : "none";
+            if (showSection) {
+              totalVisibleSections += 1;
+            }
+          });
+
+          if (emptyState) {
+            emptyState.style.display = totalVisibleSections === 0 ? "block" : "none";
+          }
+        }
+
+        if (input) {
+          input.addEventListener("input", applyFilter);
+        }
+
+        buttons.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            buttons.forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            activeCategory = btn.getAttribute("data-category") || "all";
+            applyFilter();
+          });
+        });
+
+        // Apply initial filter state on load
+        applyFilter();
+      } catch (err) {
+        console.error("Filter initialization error:", err);
+      }
+    })();
+  </script>
+</body>
+</html>

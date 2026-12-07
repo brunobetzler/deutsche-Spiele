@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Sentence Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/study-theme.css">
+    <script src="../../assets/js/study-theme.js" defer></script>
+<link rel="stylesheet" href="../../assets/css/topic-tests.css">
+<script src="../../assets/js/quiz-topic-groups.js"></script>
+<script src="../../assets/js/topic-tests.js"></script>
+</head>
+<body class="study-page study-quiz">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
+
+<div class="container">
+    <div class="header">
+        <h1>🇩🇪 German Sentence Quiz</h1>
+        <span class="chapter-badge">Kapitel 3: In Hamburg</span>
+        <p class="chapter-topics">Jahreszeiten &amp; Monate · Orte in der Stadt · Vokale — lang oder kurz? · Verkehrsmittel · Nach dem Weg fragen &amp; Wegbeschreibungen</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">Progress: <strong id="progressText">0 / 0</strong></div>
+        <div class="stat-item">Score: <strong id="scoreText">0</strong></div>
+        <div class="stat-item">Accuracy: <strong id="accuracyText">100%</strong></div>
+    </div>
+
+    <!-- Question Prompt -->
+    <div class="prompt-card" id="promptContainer">
+        <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Input Area -->
+    <div id="quizForm">
+        <textarea id="userAnswer" placeholder="Type your German sentence translation here..." autocomplete="off" spellcheck="false" oninput="hideWarning()"></textarea>
+        <div id="warningMsg" class="warning-text">⚠️ Please type an answer first! You cannot submit an empty answer.</div>
+        <button id="submitBtn" class="btn-primary" onclick="checkAnswer()">Submit Answer</button>
+        <div class="keyboard-hint">Press <kbd>Enter</kbd> to submit or advance</div>
+    </div>
+
+    <!-- Feedback Message -->
+    <div id="feedback" class="feedback-card"></div>
+
+
+    <details class="noticeable-tip">
+        <summary>📖 Der Nullartikel <span class="topic-title-en" lang="en">— When no article is used</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <table style="width: 100%; border-collapse: collapse; margin-top: 6px;">
+                <thead>
+                    <tr style="border-bottom: 2px solid #cbd5e1; text-align: left;">
+                        <th style="padding: 8px;">Usage</th>
+                        <th style="padding: 8px;">When to Use</th>
+                        <th style="padding: 8px;">Examples</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #e2e8f0;">
+                        <td style="padding: 8px; font-weight: 700; color: #1d4ed8; vertical-align: top;">Nullartikel<br><span style="font-weight: 400; font-size: 0.9em;">(No article)</span></td>
+                        <td style="padding: 8px; vertical-align: top;">Materials, substances &amp; liquids used in a general, unmeasured way.</td>
+                        <td style="padding: 8px; vertical-align: top;">
+                            • <em>mit weißer Kreide</em> (with white chalk)<br>
+                            • <em>mit roter Farbe</em> (with red paint)<br>
+                            • <em>mit kaltem Wasser</em> (with cold water)<br>
+                            • <em>Kaffee ohne Zucker</em> (coffee without sugar)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; font-weight: 700; color: #047857; vertical-align: top;">Counter Noun + Article</td>
+                        <td style="padding: 8px; vertical-align: top;">One specific piece or measured amount.</td>
+                        <td style="padding: 8px; vertical-align: top;">
+                            • <em>mit einem Stück weißer Kreide</em> (with a piece of white chalk)
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+
+    <details class="noticeable-tip">
+        <summary>📖 Du-Imperativ und die Endung -e <span class="topic-title-en" lang="en">— Informal singular commands and the ending -e</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <table style="width: 100%; border-collapse: collapse; margin-top: 6px;">
+                <thead>
+                    <tr style="border-bottom: 2px solid #cbd5e1; text-align: left;">
+                        <th style="padding: 8px;">Verb Type</th>
+                        <th style="padding: 8px;">Rule for <code>-e</code></th>
+                        <th style="padding: 8px;">Examples</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #e2e8f0;">
+                        <td style="padding: 8px; font-weight: 700; color: #1d4ed8; vertical-align: top;">Regular Verbs</td>
+                        <td style="padding: 8px; vertical-align: top;">Adding <strong>-e</strong> is optional and completely grammatical.</td>
+                        <td style="padding: 8px; vertical-align: top;">
+                            • <em>Mach! / Mache!</em><br>
+                            • <em>Geh! / Gehe!</em><br>
+                            • <em>Lern! / Lerne!</em><br>
+                            • <em>Schreib! / Schreibe!</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; font-weight: 700; color: #047857; vertical-align: top;">Vowel-Change Verbs<br><span style="font-weight: 400; font-size: 0.9em;">(e &rarr; i / ie)</span></td>
+                        <td style="padding: 8px; vertical-align: top;"><strong>NEVER</strong> take an <strong>-e</strong> in the imperative.</td>
+                        <td style="padding: 8px; vertical-align: top;">
+                            • <em>sprechen</em> (du sprichst) &rarr; <strong>Sprich!</strong> <s>Spriche</s><br>
+                            • <em>lesen</em> (du liest) &rarr; <strong>Lies!</strong> <s>Liese</s><br>
+                            • <em>geben</em> (du gibst) &rarr; <strong>Gib!</strong> <s>Gibe</s><br>
+                            • <em>nehmen</em> (du nimmst) &rarr; <strong>Nimm!</strong> <s>Nimme</s><br>
+                            • <em>essen</em> (du isst) &rarr; <strong>Iss!</strong> <s>Isse</s><br>
+                            • <em>helfen</em> (du hilfst) &rarr; <strong>Hilf!</strong> <s>Hilfe</s> (<em>Hilfe</em> = noun "Help!")<br>
+                            • <em>sehen</em> (du siehst) &rarr; <strong>Sieh!</strong> <s>Siehe</s> (except formal written "see page X")
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+
+    <details class="noticeable-tip">
+        <summary>📖 zu + Dativ vs. über + Akkusativ <span class="topic-title-en" lang="en">— Prepositions with dative and accusative</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <p style="margin-bottom: 8px;">
+                Both <em>„ein Plakat <strong>zu</strong> den Jahreszeiten“</em> and <em>„ein Plakat <strong>über</strong> die Jahreszeiten“</em> are grammatically correct and mean "a poster about the seasons", with a slight difference in nuance and textbook style:
+            </p>
+            <table style="width: 100%; border-collapse: collapse; margin-top: 6px;">
+                <thead>
+                    <tr style="border-bottom: 2px solid #cbd5e1; text-align: left;">
+                        <th style="padding: 8px;">Structure</th>
+                        <th style="padding: 8px;">Nuance &amp; Tone</th>
+                        <th style="padding: 8px;">Common Collocations</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #e2e8f0;">
+                        <td style="padding: 8px; font-weight: 700; color: #1d4ed8; vertical-align: top;">
+                            zu + Dative<br>
+                            <span style="font-weight: 400; font-size: 0.9em;">(<em>zu den Jahreszeiten</em>)</span>
+                        </td>
+                        <td style="padding: 8px; vertical-align: top;">
+                            • <strong>"On / relating to the topic of..."</strong><br>
+                            • Frames it as a theme, unit, or subject area.<br>
+                            • <strong style="color: #1d4ed8;">Concise</strong>, <strong style="color: #1d4ed8;">short</strong>, and <strong>task-oriented</strong> (very typical in textbooks &amp; classroom tasks).
+                        </td>
+                        <td style="padding: 8px; vertical-align: top;">
+                            • <em>ein Plakat <strong>zu</strong>...</em><br>
+                            • <em>eine Übung <strong>zu</strong>...</em><br>
+                            • <em>ein Text <strong>zu</strong>...</em><br>
+                            • <em>Ideen <strong>zu</strong>...</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; font-weight: 700; color: #047857; vertical-align: top;">
+                            über + Accusative<br>
+                            <span style="font-weight: 400; font-size: 0.9em;">(<em>über die Jahreszeiten</em>)</span>
+                        </td>
+                        <td style="padding: 8px; vertical-align: top;">
+                            • <strong>"About / describing..."</strong><br>
+                            • Focuses on explaining, describing, or <strong style="color: #047857;">giving detailed information</strong>.<br>
+                            • Completely natural in everyday speech (e.g., <em>„Wir machen ein Plakat über die Jahreszeiten.“</em>).
+                        </td>
+                        <td style="padding: 8px; vertical-align: top;">
+                            • <em>ein Buch <strong>über</strong>...</em><br>
+                            • <em>ein Film <strong>über</strong>...</em><br>
+                            • <em>sprechen / schreiben <strong>über</strong>...</em><br>
+                            • <em>berichten <strong>über</strong>...</em>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+
+    <!-- Noticeable Grammar Cheat Sheet: Orchester vs. Chor -->
+    <details class="noticeable-tip">
+        <summary>📖 Orchester vs. Chor <span class="topic-title-en" lang="en">— Orchestra vs. choir</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <table style="width: 100%; border-collapse: collapse; margin-top: 6px;">
+                <thead>
+                    <tr style="border-bottom: 2px solid #cbd5e1; text-align: left;">
+                        <th style="padding: 8px;">Group</th>
+                        <th style="padding: 8px;">Meaning &amp; Focus</th>
+                        <th style="padding: 8px;">Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #e2e8f0;">
+                        <td style="padding: 8px; font-weight: 700; color: #1d4ed8; vertical-align: top;">Das Orchester<br><span style="font-weight: 400; font-size: 0.9em;">(The Orchestra)</span></td>
+                        <td style="padding: 8px; vertical-align: top;">A large ensemble of musicians playing various musical instruments (strings, woodwinds, brass, percussion).</td>
+                        <td style="padding: 8px; vertical-align: top;"><em>Das Orchester spielt Musik.</em><br>(The orchestra plays music.)</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; font-weight: 700; color: #047857; vertical-align: top;">Der Chor<br><span style="font-weight: 400; font-size: 0.9em;">(The Choir / Chorus)</span></td>
+                        <td style="padding: 8px; vertical-align: top;">An organized group of singers performing vocal music together, typically in parts.</td>
+                        <td style="padding: 8px; vertical-align: top;"><em>Der Chor singt sehr schön.</em><br>(The choir sings very beautifully.)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+
+
+    <details class="noticeable-tip">
+        <summary>📖 nach vs. in + Akkusativ <span class="topic-title-en" lang="en">— Going to countries and cities</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <table style="width: 100%; border-collapse: collapse; margin-top: 6px;">
+                <thead>
+                    <tr style="border-bottom: 2px solid #cbd5e1; text-align: left;">
+                        <th style="padding: 8px;">Rule</th>
+                        <th style="padding: 8px;">When to Use</th>
+                        <th style="padding: 8px;">Examples</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #e2e8f0;">
+                        <td style="padding: 8px; font-weight: 700; color: #1d4ed8; vertical-align: top;">nach</td>
+                        <td style="padding: 8px; vertical-align: top;">Neuter countries &amp; cities <strong>without</strong> an article</td>
+                        <td style="padding: 8px; vertical-align: top;">
+                            • <em>Ich fahre <strong>nach</strong> Deutschland.</em><br>
+                            • <em>Die Schiffe fahren <strong>nach</strong> Vietnam.</em>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; font-weight: 700; color: #047857; vertical-align: top;">in + Akkusativ</td>
+                        <td style="padding: 8px; vertical-align: top;">Countries <strong>with</strong> an article (plural, feminine, masculine)</td>
+                        <td style="padding: 8px; vertical-align: top;">
+                            • <strong>Plural:</strong> <em><strong>in die</strong> USA / Niederlande</em>, <em><strong>in</strong> 175 Länder</em><br>
+                            • <strong>Feminine:</strong> <em><strong>in die</strong> Schweiz / Türkei</em><br>
+                            • <strong>Masculine:</strong> <em><strong>in den</strong> Iran / Libanon</em>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div style="margin-top: 12px; padding: 8px 12px; background-color: #f0fdf4; border-left: 4px solid #047857; border-radius: 4px;">
+                <strong>Key Example:</strong> <em><strong style="color: #047857;">Die Schiffe fahren in 175 Länder.</strong></em> (The ships sail to 175 countries.)
+            </div>
+        </div>
+    </details>
+
+    <!-- Noticeable Grammar Cheat Sheet: malen vs. zeichnen -->
+    <details class="noticeable-tip" style="margin-top: 10px;">
+        <summary>⚠️ malen vs. zeichnen <span class="topic-title-en" lang="en">— Painting vs. drawing</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <table style="width: 100%; border-collapse: collapse; margin-top: 6px;">
+                <thead>
+                    <tr style="border-bottom: 2px solid #cbd5e1; text-align: left;">
+                        <th style="padding: 8px;">Verb</th>
+                        <th style="padding: 8px;">Tools &amp; Focus</th>
+                        <th style="padding: 8px;">Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #e2e8f0;">
+                        <td style="padding: 8px; font-weight: 700; color: #1d4ed8; vertical-align: top;">malen<br><span style="font-weight: 400; font-size: 0.9em;">(to paint)</span></td>
+                        <td style="padding: 8px; vertical-align: top;"><strong>Color, liquid paint, watercolors, or brushes</strong> used to paint a picture.</td>
+                        <td style="padding: 8px; vertical-align: top;"><em>Er malte ein Ölgemälde.</em><br>(He painted an oil painting.)</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px; font-weight: 700; color: #b45309; vertical-align: top;">zeichnen<br><span style="font-weight: 400; font-size: 0.9em;">(to draw)</span></td>
+                        <td style="padding: 8px; vertical-align: top;"><strong>Dry tools with clear lines</strong> like pencils, pens, markers, or charcoal (sketches, plans, outlines).</td>
+                        <td style="padding: 8px; vertical-align: top;"><em>Das Kind zeichnet ein Haus.</em><br>(The child draws a house.)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details" style="margin-top: 10px;">
+        <summary style="color: #1d4ed8;">🗓️ Jahreszeiten &amp; Monate <span class="topic-title-en" lang="en">— Seasons and months</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6; overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; margin-bottom: 10px; font-size: 0.95em;">
+                <thead>
+                    <tr style="background-color: #eff6ff; color: #1d4ed8;">
+                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left;">Jahreszeit</th>
+                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left;">English</th>
+                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left;">Monate</th>
+                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left;">Hinweis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Winter</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">winter</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>Dezember, Januar, Februar</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>im Winter</em> (in winter)</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Frühling</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">spring</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>März, April, Mai</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>im Frühling</em> (in spring)</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Sommer</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">summer</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>Juni, Juli, August</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>im Sommer</em> (in summer)</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Herbst</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">autumn / fall</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>September, Oktober, November</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>im Herbst</em> (in autumn)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details" style="margin-top: 10px;">
+        <summary style="color: #1d4ed8;">🏙️ Orte in der Stadt <span class="topic-title-en" lang="en">— Places in town</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6; overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; margin-bottom: 10px; font-size: 0.95em;">
+                <thead>
+                    <tr style="background-color: #eff6ff; color: #1d4ed8;">
+                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left;">Deutsch</th>
+                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left;">English</th>
+                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left;">Plural / Hinweis</th>
+                    </tr>
+                </thead>
+                <tbody>
+<tr><th colspan="3" scope="colgroup">Verkehr &amp; Anreise <span class="example-translation" lang="en">— Transport and arrival</span></th></tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Bahnhof</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">train station</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Bahnhöfe</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>die Bushaltestelle</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">bus stop</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Bushaltestellen</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Flughafen</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">airport</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Flughäfen</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Hafen</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">harbor / port</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Häfen</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Parkplatz</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">parking lot</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Parkplätze</em></td>
+                    </tr>
+<tr><th colspan="3" scope="colgroup">Essen &amp; Trinken <span class="example-translation" lang="en">— Food and drink</span></th></tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Restaurant</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">restaurant</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Restaurants</em></td>
+                    </tr>
+<tr><td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Lokal</strong></td><td style="border: 1px solid #cbd5e1; padding: 8px;">restaurant / pub / bar (general term)</td><td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Lokale</em></td></tr>
+<tr><td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Kaffeehaus</strong></td><td style="border: 1px solid #cbd5e1; padding: 8px;">coffee house</td><td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Kaffeehäuser</em></td></tr>
+<tr><td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>die Kneipe</strong></td><td style="border: 1px solid #cbd5e1; padding: 8px;">pub</td><td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Kneipen</em></td></tr>
+<tr><td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Biergarten</strong></td><td style="border: 1px solid #cbd5e1; padding: 8px;">beer garden</td><td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Biergärten</em></td></tr>
+<tr><th colspan="3" scope="colgroup">Kultur &amp; Sehenswürdigkeiten <span class="example-translation" lang="en">— Culture and sights</span></th></tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Museum</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">museum</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Museen</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Theater</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">theater</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Theater</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Konzerthaus</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">concert hall</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Konzerthäuser</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Kino</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">cinema / movie theater</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Kinos</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>die Kirche</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">church</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Kirchen</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>die Bibliothek</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">library</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Bibliotheken</em></td>
+                    </tr>
+<tr><th colspan="3" scope="colgroup">Freizeit, Sport &amp; Natur <span class="example-translation" lang="en">— Leisure, sport and nature</span></th></tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Park</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">park</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Parks</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Zoo</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">zoo</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Zoos</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Schwimmbad</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">swimming pool</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Schwimmbäder</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Stadion</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">stadium</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Stadien</em></td>
+                    </tr>
+<tr><th colspan="3" scope="colgroup">Einkaufen &amp; Dienstleistungen <span class="example-translation" lang="en">— Shopping and services</span></th></tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>der Markt</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">market</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Märkte</em></td>
+                    </tr>
+<tr><td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>die Bank</strong></td><td style="border: 1px solid #cbd5e1; padding: 8px;">bank (financial institution)</td><td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Banken</em></td></tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>die Post</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">post office</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Posten</em> (selten / meist Sg.)</td>
+                    </tr>
+<tr><th colspan="3" scope="colgroup">Verwaltung &amp; Gesundheit <span class="example-translation" lang="en">— Administration and health</span></th></tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Rathaus</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">town hall / city hall</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Rathäuser</em></td>
+                    </tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Krankenhaus</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">hospital</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Krankenhäuser</em></td>
+                    </tr>
+<tr><td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Pflegeheim</strong></td><td style="border: 1px solid #cbd5e1; padding: 8px;">care home / nursing home</td><td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Pflegeheime</em></td></tr>
+<tr><th colspan="3" scope="colgroup">Übernachten <span class="example-translation" lang="en">— Accommodation</span></th></tr>
+<tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das Hotel</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">hotel</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>die Hotels</em></td>
+                    </tr>
+</tbody>
+            </table>
+        </div>
+    </details>
+        <details class="noticeable-tip reference-details" style="margin-top: 10px;">
+        <summary style="color: #1d4ed8;">🔤 Vokale — lang oder kurz? <span class="topic-title-en" lang="en">— Long or short vowels?</span></summary>
+        <p style="margin: 10px 0 0;">Die vollständige Übersicht steht jetzt im Bereich Grammar. <a href="../../references/vokale_lang_oder_kurz.html">Vokale — lang oder kurz? →</a></p>
+    </details>
+    <details class="noticeable-tip reference-details" style="margin-top: 10px;">
+        <summary style="color: #1d4ed8;">🚆 Verkehrsmittel <span class="topic-title-en" lang="en">— Means of transport</span></summary>
+        <div style="margin-top: 12px; line-height: 1.65; overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; margin-bottom: 10px; font-size: 0.94em;">
+                <thead>
+                    <tr style="background-color: #eff6ff; color: #1d4ed8;">
+                        <th style="border: 1px solid #cbd5e1; padding: 10px; text-align: left; width: 26%;">Deutsch</th>
+                        <th style="border: 1px solid #cbd5e1; padding: 10px; text-align: left; width: 28%;">English</th>
+                        <th style="border: 1px solid #cbd5e1; padding: 10px; text-align: left; width: 46%;">Plural &amp; Hinweis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>der Zug</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">train</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Züge</em> — <em>mit dem Zug fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>der Bus</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">bus</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Busse</em> — <em>mit dem Bus fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>das Auto</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">car</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Autos</em> — <em>mit dem Auto fahren</em> / <em>Auto fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>das Fahrrad</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">bicycle / bike</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Fahrräder</em> — <em>mit dem Fahrrad fahren</em> / <em>Rad fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>die Straßenbahn</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">tram / streetcar</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Straßenbahnen</em> — <em>mit der Straßenbahn fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>die U-Bahn</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">subway / underground</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die U-Bahnen</em> — <em>mit der U-Bahn fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>die S-Bahn</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">suburban / commuter train</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die S-Bahnen</em> — <em>mit der S-Bahn fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>das Flugzeug</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">airplane</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Flugzeuge</em> — <em>mit dem Flugzeug fliegen</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>das Schiff</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">ship</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Schiffe</em> — <em>mit dem Schiff fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>die Fähre</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">ferry</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Fähren</em> — <em>mit der Fähre fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>das Motorrad</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">motorcycle</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Motorräder</em> — <em>mit dem Motorrad fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>der Roller</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">scooter</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Roller</em> — <em>mit dem Roller fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>das Taxi</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">taxi / cab</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><em>die Taxis</em> — <em>mit dem Taxi fahren</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;"><strong>zu Fuß gehen</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">to go on foot / walk</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 10px;">Phrase (no <em>mit</em>) — <em>ich gehe zu Fuß</em></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details" style="margin-top: 10px;">
+        <summary style="color: #1d4ed8;">🧭 Nach dem Weg fragen &amp; Wegbeschreibungen <span class="topic-title-en" lang="en">— Asking for and giving directions</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6; overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; margin-bottom: 10px; font-size: 0.94em;">
+                <thead>
+                    <tr style="background-color: #eff6ff; color: #1d4ed8;">
+                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; width: 30%;">Deutsch (Typisch im Alltag)</th>
+                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; width: 34%;">English</th>
+                        <th style="border: 1px solid #cbd5e1; padding: 8px; text-align: left; width: 36%;">Situationsbeispiel</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: #f8fafc;">
+                        <td colspan="3" style="border: 1px solid #cbd5e1; padding: 8px; color: #1d4ed8;"><strong>🙋 Nach dem Weg fragen (Asking for Directions)</strong></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>Entschuldigung, wie komme ich zum / zur / ins ...?</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">Excuse me, how do I get to the ...? (most natural everyday phrasing)</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>Entschuldigung, <strong>wie komme ich zum Bahnhof</strong>?</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>Wo ist bitte der / die / das ...?</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">Where is the ..., please? (short &amp; direct)</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em><strong>Wo ist bitte die nächste U-Bahn-Station?</strong></em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>Ich suche den / die / das ...</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">I’m looking for the ... (polite conversation starter)</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>Entschuldigung, <strong>ich suche das Rathaus</strong>.</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>Können Sie mir sagen, wo ... ist?</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">Can you tell me where ... is? (polite formal)</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em><strong>Können Sie mir sagen, wo die Post ist?</strong></em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>Ist es weit bis dorthin? / Kann man das zu Fuß gehen?</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">Is it far? / Can I walk there? (natural follow-up)</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em><strong>Kann man das zu Fuß gehen</strong> oder brauche ich den Bus?</em></td>
+                    </tr>
+                    <tr style="background-color: #f8fafc;">
+                        <td colspan="3" style="border: 1px solid #cbd5e1; padding: 8px; color: #1d4ed8;"><strong>👉 Den Weg beschreiben (Giving Directions)</strong></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>immer geradeaus</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">straight ahead (all the way)</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>Geh einfach <strong>immer geradeaus</strong>.</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>die erste / zweite Straße links (rechts) nehmen</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">take the first / second street on the left (right)</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>Nimm <strong>die zweite Straße links</strong>.</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>an der Ampel / Kreuzung abbiegen</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">turn at the traffic light / intersection</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>An der Ampel <strong>rechts abbiegen</strong>.</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>über den Platz / die Brücke gehen</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">walk across the square / bridge</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>Du gehst <strong>über den Platz</strong> und dann links.</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>bis zum / zur / ins ... fahren oder gehen</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">go / ride up to the ...</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>Fahr <strong>bis zum Bahnhof</strong>.</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>gegenüber von ... / neben ...</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">opposite ... / next to ...</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>Das Café ist <strong>gegenüber vom Museum</strong>.</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>auf der linken / rechten Seite</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">on the left / right side</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>Die Apotheke liegt <strong>auf der rechten Seite</strong>.</em></td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><strong>das kann man nicht verfehlen</strong></td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;">you can’t miss it (natural native wrap-up)</td>
+                        <td style="border: 1px solid #cbd5e1; padding: 8px;"><em>Großes Gebäude — <strong>das kannst du nicht verfehlen</strong>.</em></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+    
+</div>
+
+<script>
+window.quizData = [
+        {
+            de: "Ich schneide das Papier mit der Schere.",
+            vi: "Tôi cắt tờ giấy bằng cái kéo.",
+            en: "I cut the paper with the scissors."
+        },
+        {
+            de: "Ich brauche ein Lineal, um eine gerade Linie zu zeichnen.",
+            vi: "Tôi cần một cái thước kẻ để vẽ một đường thẳng.",
+            en: "I need a ruler to draw a straight line."
+        },
+        {
+            de: "Der Lehrer schreibt mit weißer Kreide an die Tafel.",
+            vi: "Giáo viên viết phấn trắng lên bảng.",
+            en: "The teacher writes on the board with white chalk."
+        },
+        {
+            de: "Bitte mach den Schwamm nass und wisch die Tafel sauber.",
+            vi: "Làm ơn làm ướt miếng bọt biển và lau sạch bảng.",
+            en: "Please wet the sponge and wipe the board clean."
+        },
+        {
+            de: "Kannst du ein Pferd zeichnen?",
+            vi: "Bạn có thể vẽ một con ngựa không?",
+            en: "Can you draw a horse?"
+        },
+        { de: "Formulieren Sie passende Fragen zu den Antworten und vergleichen Sie sie mit Ihrem Partner.", vi: "Hãy đặt các câu hỏi phù hợp với các câu trả lời và so sánh chúng với bạn học của ngài.", en: "Formulate suitable questions for the answers and compare them with your partner." },
+        { de: "Ihr Beitrag zum Projekt war sehr hilfreich.", en: "Your contribution to the project was very helpful." },
+        { de: "Lesen Sie die Beiträge im Forum.", en: "Read the posts in the forum." },
+        { de: "Der Eintrittspreis ist 15 Euro, Popcorn inklusive.", en: "The admission price is 15 euros, popcorn included." },
+        { de: "Der Stargast spielt heute Abend Violine.", en: "The star guest is playing violin tonight." },
+        { de: "Der Dirigent leitet heute das Konzert.", en: "The conductor is leading the concert today." },
+        { de: "Das Miniatur Wunderland ist eine beliebte Touristenattraktion in Hamburg.", en: "Miniatur Wunderland is a popular tourist attraction in Hamburg." },
+        { de: "Am Wochenende gehen wir auf ein Open-Air-Festival.", en: "On the weekend we are going to an open-air festival." },
+        { de: "Schreibe die Aussprache zwischen Klammern.", en: "Write the pronunciation in brackets." },
+        { de: "Der Pfeil trifft das Ziel.", en: "The arrow hits the target." },
+        { de: "Der Pfeil verfehlte sein Ziel.", en: "The arrow missed its target." },
+        { de: "Sie ignorieren oft die Aufforderung, das Handy auszuschalten.", en: "They often ignore the request to turn off their phone." },
+        { de: "Nach dem Plan arbeiten wir jeden Tag acht Stunden.", en: "According to the schedule, we work eight hours every day." },
+        { de: "Hast du einen Plan von der Stadt?", en: "Do you have a map of the city?" },
+        { de: "Was ist auf den Bildern, was nicht?", en: "What is in the pictures, what isn't?" },
+        { de: "Markieren Sie die Verkehrsmittel. Die anderen Buchstaben bilden die Lösung.", en: "Mark the means of transport. The remaining letters form the solution." },
+        { de: "Ich habe die wichtigsten Wörter im Text farbig markiert.", en: "I highlighted the most important words in the text in color." },
+        { de: "Im Garten habe ich eine Schlange gesehen.", en: "I saw a snake in the garden." },
+        { de: "Die Schlange kriecht durch das Gras.", en: "The snake crawls through the grass." },
+        { de: "Die Überschrift ist zu lang.", en: "The heading is too long." },
+        { de: "Machen Sie ein Plakat zu den Jahreszeiten. Präsentieren Sie es im Kurs.", en: "Make a poster about the seasons. Present it in class." },
+        { de: "Sie trägt eine ähnliche Jacke wie du.", en: "She is wearing a similar jacket to yours." },
+        { de: "Die beiden Taschen sehen ähnlich aus.", en: "The two bags look similar." },
+        { de: "präsentieren (dem Publikum etwas präsentieren) — Der Regisseur präsentiert dem Publikum seinen neuen Film.", vi: "giới thiệu / trình chiếu (cho khán giả) — Đạo diễn giới thiệu bộ phim mới của mình cho khán giả.", en: "to present (something to the audience) — The director presents his new film to the audience." },
+        { de: "dirigieren — Wer dirigiert heute das Konzert?", vi: "chỉ huy (dàn nhạc) — Ai chỉ huy buổi hòa nhạc hôm nay?", en: "to conduct (an orchestra) — Who is conducting the concert today?" },
+        { de: "der Veranstaltungstipp, -s — Im Heft gibt es viele Veranstaltungstipps für das Wochenende.", vi: "gợi ý sự kiện / thông tin chương trình — Trong tạp chí có nhiều gợi ý sự kiện cho cuối tuần.", en: "event tip / event recommendation — There are many event tips for the weekend in the booklet." },
+        { de: "deutschsprachig — Das Festival zeigt deutschsprachige Theaterstücke.", vi: "nói tiếng Đức — Liên hoan chiếu các vở kịch nói tiếng Đức.", en: "German-speaking — The festival shows German-speaking theater plays." },
+        { de: "die Produktion, -en — Das Theater zeigt heute eine neue Produktion.", vi: "tác phẩm / vở diễn / sản phẩm nghệ thuật — Nhà hát hôm nay trình diễn một vở diễn mới.", en: "production — The theater is showing a new production today." },
+        { de: "das Schauspielhaus, -\"er — Wir treffen uns vor dem Schauspielhaus.", vi: "nhà hát kịch — Chúng tôi gặp nhau ở trước nhà hát kịch.", en: "playhouse / theater — We are meeting in front of the playhouse." },
+        { de: "zu Gast sein — Ein berühmtes Orchester ist heute zu Gast in Hamburg.", vi: "làm khách mời / biểu diễn khách mời — Một dàn nhạc nổi tiếng hôm nay làm khách mời tại Hamburg.", en: "to be a guest / to be visiting — A famous orchestra is a guest in Hamburg today." },
+        { de: "Spielen Sie zu zweit. Jede/r würfelt zweimal: das erste Mal für den Start, das zweite Mal für das Ziel.", vi: "Hãy chơi theo cặp. Mỗi người gieo xúc xắc hai lần: lần đầu tiên cho điểm xuất phát, lần thứ hai cho đích đến.", en: "Play in pairs. Each person rolls the dice twice: the first time for the start, the second time for the destination." },
+        { de: "Hören Sie noch einmal. Langer Vokal: Kreisen Sie die Arme. Kurzer Vokal: Klopfen Sie auf den Tisch.", vi: "Hãy nghe lại một lần nữa. Nguyên âm dài: Hãy xoay vòng cánh tay. Nguyên âm ngắn: Hãy gõ lên bàn.", en: "Listen once more. Long vowel: Circle your arms. Short vowel: Tap on the table." },
+        { de: "Im Wort Haus ist der Vokal a lang.", vi: "Trong từ Haus, nguyên âm a được phát âm dài.", en: "In the word Haus, the vowel a is long." },
+        { de: "Was ist das? Ergänzen Sie die bestimmten und unbestimmten Artikel.", vi: "Đây là cái gì? Hãy điền các mạo từ xác định và không xác định.", en: "What is that? Complete the definite and indefinite articles." },
+        { de: "Artikel. Sammeln Sie Nomen aus Kapitel 1-3. Bilden Sie drei Gruppen: Gruppe der, Gruppe das, Gruppe die. Eine Person nennt ein Nomen, die Gruppe mit dem passenden Artikel steht auf und sagt den Artikel.", vi: "Mạo từ. Hãy thu thập các danh từ từ Chương 1-3. Hãy chia thành ba nhóm: nhóm der, nhóm das, nhóm die. Một người đọc lên một danh từ, nhóm có mạo từ phù hợp sẽ đứng lên và nói mạo từ đó.", en: "Articles. Collect nouns from Chapters 1-3. Form three groups: group der, group das, group die. One person names a noun, the group with the matching article stands up and says the article." },
+        { de: "Lesen Sie das Gespräch. Zeichnen Sie den Weg in den Plan. Ist Ihre Lösung in 2a richtig?", vi: "Hãy đọc đoạn hội thoại. Hãy vẽ đường đi vào bản đồ. Đáp án của bạn ở phần 2a có đúng không?", en: "Read the conversation. Draw the route on the map. Is your solution in 2a correct?" },
+        { de: "Der Weg zum Hotel. Hören Sie. Welche Orte nennt der Taxifahrer?", vi: "Đường đến khách sạn. Hãy nghe. Tài xế taxi nhắc đến những địa điểm nào?", en: "The way to the hotel. Listen. Which places does the taxi driver mention?" },
+        { de: "Ordnen Sie die Stationen den Fotos zu.", vi: "Hãy nối các trạm (địa điểm) với các bức ảnh.", en: "Match the stations to the photos." },
+        { de: "Sammeln Sie Informationen und Zahlen über Ihre Stadt oder Ihren Ort. Machen Sie eine Ausstellung im Kurs.", vi: "Hãy thu thập thông tin và số liệu về thành phố hoặc nơi ở của bạn. Hãy làm một buổi triển lãm trong lớp học.", en: "Collect information and numbers about your city or town. Make an exhibition in class." },
+        { de: "Es ist über 120 Jahre alt und 111 Meter breit. Der Turm in der Mitte ist 112 Meter hoch.", vi: "Nó đã hơn 120 năm tuổi và rộng 111 mét. Tòa tháp ở chính giữa cao 112 mét.", en: "It is over 120 years old and 111 meters wide. The tower in the middle is 112 meters high." },
+        { de: "Der Michel ist das Symbol von Hamburg. Hier ist Platz für 2.500 Menschen. Der Turm ist 132 m hoch. Da sieht man den Hafen.", vi: "Nhà thờ Michel là biểu tượng của Hamburg. Ở đây có chỗ cho 2.500 người. Tòa tháp cao 132 m. Từ đó người ta có thể nhìn thấy bến cảng.", en: "The Michel is the symbol of Hamburg. There is room for 2,500 people here. The tower is 132 m high. From there you can see the harbor." },
+        { de: "Die Bauzeiten verlängern sich, die Kosten steigen.", vi: "Thời gian xây dựng kéo dài ra, chi phí tăng lên.", en: "The construction times are getting longer, the costs are rising." },
+        { de: "12.000 Schiffe pro Jahr! Bis zum Meer sind es von Hamburg circa 100 km. Die Schiffe fahren auf dem Fluss Elbe. Die Schiffe fahren in 175 Länder.", vi: "12.000 con tàu mỗi năm! Từ Hamburg ra đến biển khoảng 100 km. Những con tàu chạy trên sông Elbe. Những con tàu đi đến 175 quốc gia.", en: "12,000 ships per year! From Hamburg to the sea it is about 100 km. The ships sail on the Elbe River. The ships travel to 175 countries." },
+        { de: "Außerdem kann ich nach dem Weg fragen und einen Weg beschreiben.", vi: "Ngoài ra, tôi có thể hỏi đường và chỉ đường.", en: "Furthermore, I can ask for directions and describe a route." },
+        { de: "Außerdem kann ich eine Stadt beschreiben.", vi: "Ngoài ra, tôi có thể mô tả một thành phố.", en: "Furthermore, I can describe a city." },
+        { de: "Außerdem kann ich Verkehrsmittel benennen.", vi: "Ngoài ra, tôi có thể gọi tên các phương tiện giao thông.", en: "Furthermore, I can name means of transport." },
+        { de: "Außerdem kann ich nach Dingen fragen.", vi: "Ngoài ra, tôi có thể hỏi về đồ vật.", en: "Furthermore, I can ask about things." },
+        { de: "Außerdem kann ich einfache Wegbeschreibungen verstehen.", vi: "Ngoài ra, tôi có thể hiểu các chỉ dẫn đường đi đơn giản.", en: "Furthermore, I can understand simple directions." },
+        { de: "Außerdem kann ich Texte mit internationalen Wörtern verstehen.", vi: "Ngoài ra, tôi có thể hiểu các văn bản có từ ngữ quốc tế.", en: "Furthermore, I can understand texts with international words." },
+        { de: "Außerdem kann ich Monate und Jahreszeiten verstehen und benennen.", vi: "Ngoài ra, tôi có thể hiểu và gọi tên các tháng và các mùa.", en: "Furthermore, I can understand and name months and seasons." },
+        { de: "Außerdem kann ich über Hobbys sprechen und schreiben.", vi: "Ngoài ra, tôi có thể nói và viết về sở thích.", en: "Furthermore, I can talk and write about hobbies." },
+        { de: "Dieser Mensch braucht dringend Unterstützung.", vi: "Người này rất cần sự hỗ trợ khẩn cấp.", en: "This person urgently needs support." },
+        { de: "Das Rathaus ist im Zentrum.", vi: "Tòa thị chính ở trong trung tâm.", en: "The town hall is in the center." },
+        { de: "Im Konzerthaus gilt freie Platzwahl.", vi: "Tại nhà hòa nhạc, khán giả được tự chọn chỗ ngồi.", en: "There is free seating at the concert hall." },
+        { de: "Die Kirche ist über zweihundert Jahre alt und steht direkt neben dem Rathaus.", vi: "Nhà thờ đã hơn hai trăm năm tuổi và nằm ngay cạnh tòa thị chính.", en: "The church is over two hundred years old and stands right next to the town hall." },
+        { de: "Das Hotel hat 100 Zimmer.", vi: "Khách sạn có 100 phòng.", en: "The hotel has 100 rooms." },
+        { de: "Wir gehen in den Park.", vi: "Chúng tôi đi vào công viên.", en: "We are going into the park." },
+        { de: "Der Markt ist heute geöffnet.", vi: "Hôm nay chợ đang mở cửa.", en: "The market is open today." },
+        { de: "Der Bahnhof ist nicht weit.", vi: "Nhà ga không ở xa.", en: "The train station is not far." },
+        { de: "Der Hafen ist so groß, dass wir nicht alles zu Fuß besichtigen können.", vi: "Bến cảng lớn đến mức chúng tôi không thể đi bộ tham quan hết mọi thứ.", en: "The port is so large that we cannot visit everything on foot." },
+        { de: "Der See ist zum Baden freigegeben.", vi: "Hồ đã được cho phép sử dụng để bơi tắm.", en: "The lake is open for swimming." },
+        { de: "Der Fluss fließt durch mehrere Städte, bevor er ins Meer mündet.", vi: "Dòng sông chảy qua nhiều thành phố trước khi đổ ra biển.", en: "The river flows through several cities before it empties into the sea." },
+        { de: "Im Sommer fahren wir ans Meer.", vi: "Vào mùa hè chúng tôi đi biển.", en: "In summer we drive to the sea." },
+        { de: "Von der Brücke aus sehe ich den Bahnhof, aber den Eingang kann ich nicht erkennen.", vi: "Từ trên cầu, tôi nhìn thấy nhà ga, nhưng tôi không nhận ra được lối vào.", en: "From the bridge I can see the station, but I cannot make out the entrance." },
+        { de: "Im Museum ist Fotografieren untersagt.", vi: "Trong bảo tàng, việc chụp ảnh bị cấm.", en: "Photography is prohibited in the museum." },
+        { de: "Die neue Station liegt näher an meiner Wohnung, deshalb komme ich jetzt schneller zur Arbeit.", vi: "Nhà ga mới nằm gần căn hộ của tôi hơn, vì vậy bây giờ tôi đến chỗ làm nhanh hơn.", en: "The new station is closer to my apartment, so I now get to work faster." },
+        { de: "Der Ort ist für seine Altstadt bekannt.", vi: "Địa phương này nổi tiếng với khu phố cổ.", en: "The town is known for its old town." },
+        { de: "Das Zimmer ist zehn Meter lang.", vi: "Căn phòng dài mười mét.", en: "The room is ten meters long." },
+        { de: "Die Schule ist drei Kilometer entfernt.", vi: "Trường học cách đây ba ki-lô-mét.", en: "The school is three kilometers away." },
+        { de: "Die Brücke ist breit genug für Autos und Fahrräder, aber Fußgänger müssen einen anderen Weg nehmen.", vi: "Cây cầu đủ rộng cho ô tô và xe đạp, nhưng người đi bộ phải đi đường khác.", en: "The bridge is wide enough for cars and bicycles, but pedestrians have to take another route." },
+        { de: "Wenn man auf den hohen Turm steigt, kann man die ganze Stadt und den Hafen sehen.", vi: "Khi leo lên ngọn tháp cao, người ta có thể nhìn thấy toàn bộ thành phố và bến cảng.", en: "If you climb the tall tower, you can see the whole city and the port." },
+        { de: "Das Haus ist über 100 Jahre alt.", vi: "Ngôi nhà đã hơn 100 năm tuổi.", en: "The house is over 100 years old." },
+        { de: "Die Kosten sind hoch.", vi: "Chi phí rất cao.", en: "The costs are high." },
+        { de: "Das Buch kostet zehn Euro.", vi: "Cuốn sách có giá mười euro.", en: "The book costs ten euros." },
+        { de: "Ich gehe zu Fuß zur Schule.", vi: "Tôi đi bộ đến trường.", en: "I go on foot to school." },
+        { de: "Ich fahre mit dem Fahrrad.", vi: "Tôi đi bằng xe đạp.", en: "I ride by bicycle." },
+        { de: "Der Bus kommt um acht Uhr.", vi: "Xe buýt đến lúc tám giờ.", en: "The bus comes at eight o'clock." },
+        { de: "Ich fahre mit der Straßenbahn.", vi: "Tôi đi bằng xe điện.", en: "I travel by tram." },
+        { de: "Der Zug fährt nach Berlin.", vi: "Tàu hỏa chạy đi Berlin.", en: "The train goes to Berlin." },
+        { de: "Die U-Bahn fällt heute aus.", vi: "Hôm nay tuyến tàu điện ngầm ngừng chạy.", en: "The underground service is cancelled today." },
+        { de: "Ich fahre mit der S-Bahn zur Arbeit.", vi: "Tôi đi làm bằng tàu điện ngoại ô.", en: "I go to work by suburban train." },
+        { de: "Das Schiff fährt auf dem Meer.", vi: "Tàu thủy chạy trên biển.", en: "The ship sails on the sea." },
+        { de: "Das Flugzeug fliegt nach Wien.", vi: "Máy bay bay đến Viên.", en: "The airplane flies to Vienna." },
+        { de: "Ich kaufe eine Fahrkarte.", vi: "Tôi mua một chiếc vé tàu/xe.", en: "I buy a ticket." },
+        { de: "Der Zug hat zwanzig Minuten Verspätung.", vi: "Tàu bị trễ hai mươi phút.", en: "The train is twenty minutes late." },
+        { de: "In München müssen wir umsteigen.", vi: "Chúng tôi phải đổi tàu ở München.", en: "We have to change trains in Munich." },
+        { de: "Der Weg ist nicht weit.", vi: "Quãng đường không xa.", en: "The way is not far." },
+        { de: "Wo ist bitte der Bahnhof?", vi: "Xin hỏi nhà ga ở đâu?", en: "Where is the train station, please?" },
+        { de: "Die Bank ist rechts.", vi: "Ngân hàng ở bên phải.", en: "The bank is on the right." },
+        { de: "Die Apotheke ist links.", vi: "Nhà thuốc ở bên trái.", en: "The pharmacy is on the left." },
+        { de: "Gehen Sie zuerst rechts und dann geradeaus.", vi: "Đầu tiên ngài hãy đi sang phải rồi đi thẳng.", en: "Go right first and then straight ahead." },
+        { de: "Ihre Wegbeschreibung ist richtig, aber Sie haben den Namen der Straße vergessen.", vi: "Lời chỉ đường của ngài là đúng, nhưng ngài đã quên tên đường.", en: "Your directions are correct, but you have forgotten the name of the street." },
+        { de: "Das Café ist in der Mitte.", vi: "Quán cà phê ở chính giữa.", en: "The café is in the middle." },
+        { de: "Wir brechen jetzt auf.", vi: "Bây giờ chúng tôi lên đường.", en: "We are setting off now." },
+        { de: "Er zeigt mir die Stadt.", vi: "Anh ấy chỉ cho tôi xem thành phố.", en: "He shows me the city." },
+        { de: "Ich habe einen Plan von Berlin.", vi: "Tôi có một bản đồ thành phố Berlin.", en: "I have a map of Berlin." },
+        { de: "Das Kind zeichnet ein Haus.", vi: "Đứa trẻ vẽ một ngôi nhà.", en: "The child draws a house." },
+        { de: "Der Start ist am Bahnhof.", vi: "Điểm xuất phát là ở nhà ga.", en: "The start is at the train station." },
+        { de: "Das Ziel ist das Rathaus.", vi: "Đích đến là tòa thị chính.", en: "The destination is the town hall." },
+        { de: "Da ist schon das Hotel.", vi: "Khách sạn ở ngay kia rồi.", en: "There is already the hotel." },
+        { de: "Das Event beginnt um 18 Uhr.", vi: "Sự kiện bắt đầu lúc 18 giờ.", en: "The event starts at 6 PM." },
+        { de: "Das Festival ist im Sommer.", vi: "Lễ hội diễn ra vào mùa hè.", en: "The festival is in summer." },
+        { de: "Ich kaufe ein Ticket.", vi: "Tôi mua một tấm vé.", en: "I buy a ticket." },
+        { de: "Nachdem das Orchester das letzte Stück gespielt hat, klatscht das Publikum begeistert.", vi: "Sau khi dàn nhạc chơi xong bản nhạc cuối cùng, khán giả vỗ tay đầy phấn khích.", en: "After the orchestra has played the last piece, the audience applauds enthusiastically." },
+        { de: "Der Besucher kommt aus Berlin.", vi: "Khách tham quan đến từ Berlin.", en: "The visitor comes from Berlin." },
+        { de: "Die Besucherin kauft ein Ticket.", vi: "Nữ khách tham quan mua một tấm vé.", en: "The female visitor buys a ticket." },
+        { de: "Der Gast bittet um die Rechnung.", vi: "Vị khách yêu cầu tính tiền.", en: "The guest asks for the bill." },
+        { de: "Das Konzert beginnt um acht Uhr.", vi: "Buổi hòa nhạc bắt đầu lúc tám giờ.", en: "The concert starts at eight o'clock." },
+        { de: "Das Orchester spielt Musik.", vi: "Dàn nhạc đang chơi nhạc.", en: "The orchestra is playing music." },
+        { de: "Der Chor singt sehr schön.", vi: "Dàn hợp xướng hát rất hay.", en: "The choir sings very beautifully." },
+        { de: "Ich habe eine Konzertkarte.", vi: "Tôi có một tấm vé hòa nhạc.", en: "I have a concert ticket." },
+        { de: "Der Film läuft mit deutschen Untertiteln.", vi: "Phim được chiếu với phụ đề tiếng Đức.", en: "The film is shown with German subtitles." },
+        { de: "Der Schauspieler ist sehr bekannt.", vi: "Nam diễn viên rất nổi tiếng.", en: "The actor is very famous." },
+        { de: "Die Schauspielerin spielt gut.", vi: "Nữ diễn viên diễn xuất rất hay.", en: "The actress plays well." },
+        { de: "Der Star kommt aus den USA.", vi: "Ngôi sao đến từ nước Mỹ.", en: "The star comes from the USA." },
+        { de: "Der Regisseur macht einen neuen Film.", vi: "Đạo diễn đang làm một bộ phim mới.", en: "The director is making a new movie." },
+        { de: "Die Regisseurin arbeitet in Berlin.", vi: "Nữ đạo diễn làm việc ở Berlin.", en: "The female director works in Berlin." },
+        { de: "Die Ausstellung zeigt zeitgenössische Kunst.", vi: "Triển lãm trưng bày nghệ thuật đương đại.", en: "The exhibition features contemporary art." },
+        { de: "Ich finde den Film gut.", vi: "Tôi thấy bộ phim này hay.", en: "I find the movie good." },
+        { de: "Ja, ich finde das Konzert gut.", vi: "Vâng, tôi thấy buổi hòa nhạc rất hay.", en: "Yes, I find the concert good." },
+        { de: "Meine Lieblingsjahreszeit ist der Sommer.", vi: "Mùa yêu thích của tôi là mùa hè.", en: "My favorite season is summer." },
+        { de: "Im Frühling blühen viele Blumen.", vi: "Vào mùa xuân có nhiều hoa nở.", en: "In spring many flowers bloom." },
+        { de: "Im Sommer schwimme ich gern.", vi: "Vào mùa hè tôi thích bơi lội.", en: "In summer I like to swim." },
+        { de: "Im Winter ist es kalt.", vi: "Vào mùa đông trời lạnh.", en: "In winter it is cold." },
+        { de: "Ein Monat hat vier Wochen.", vi: "Một tháng có bốn tuần.", en: "A month has four weeks." },
+        { de: "Im Januar ist es oft kalt.", vi: "Vào tháng Một trời thường lạnh.", en: "In January it is often cold." },
+        { de: "Mein Kurs beginnt im Februar.", vi: "Khóa học của tôi bắt đầu vào tháng Hai.", en: "My course starts in February." },
+        { de: "Im März fahren wir nach Berlin.", vi: "Vào tháng Ba chúng tôi đi Berlin.", en: "In March we travel to Berlin." },
+        { de: "Im April ist das Wetter oft wechselhaft.", vi: "Vào tháng Tư thời tiết thường thay đổi thất thường.", en: "In April the weather is often changeable." },
+        { de: "Im Mai sind viele Blumen schön.", vi: "Vào tháng Năm có nhiều hoa đẹp.", en: "In May many flowers are beautiful." },
+        { de: "Im Juni habe ich Urlaub.", vi: "Vào tháng Sáu tôi có kỳ nghỉ.", en: "In June I have vacation." },
+        { de: "Im Juli ist es sehr warm.", vi: "Vào tháng Bảy trời rất ấm áp.", en: "In July it is very warm." },
+        { de: "Im August fahren viele Leute ans Meer.", vi: "Vào tháng Tám nhiều người đi biển.", en: "In August many people go to the sea." },
+        { de: "Die Schule beginnt im September.", vi: "Trường học bắt đầu vào tháng Chín.", en: "School starts in September." },
+        { de: "Im Oktober ist Oktoberfest in München.", vi: "Vào tháng Mười có lễ hội Oktoberfest ở München.", en: "In October is Oktoberfest in Munich." },
+        { de: "Im November regnet es oft.", vi: "Vào tháng Mười một trời thường mưa.", en: "In November it often rains." },
+        { de: "Im Dezember feiern wir Weihnachten.", vi: "Vào tháng Mười hai chúng tôi đón Giáng Sinh.", en: "In December we celebrate Christmas." },
+        { de: "Unsere Gruppe hat zehn Personen.", vi: "Nhóm của chúng tôi có mười người.", en: "Our group has ten people." },
+        { de: "Das Bild hängt schief.", vi: "Bức tranh bị treo lệch.", en: "The picture is hanging crooked." },
+        { de: "Das Plakat hängt an der Wand.", vi: "Tấm áp phích được treo trên tường.", en: "The poster hangs on the wall." },
+        { de: "Ich habe heute Glück.", vi: "Hôm nay tôi gặp may mắn.", en: "I am lucky today." },
+        { de: "So ein Glück!", vi: "Thật là may mắn!", en: "What luck!" },
+        { de: "Heute haben wir einen Test.", vi: "Hôm nay chúng tôi có một bài kiểm tra.", en: "Today we have a test." },
+        { de: "Heute habe ich Deutschunterricht.", vi: "Hôm nay tôi có tiết học tiếng Đức.", en: "Today I have German class." },
+        { de: "Okay, ich komme um acht Uhr.", vi: "Được rồi, tôi sẽ đến lúc tám giờ.", en: "Okay, I will come at eight o'clock." },
+        { de: "Ich möchte die Welt sehen.", vi: "Tôi muốn khám phá thế giới.", en: "I want to see the world." },
+        { de: "Die Lösung lässt sich leicht überprüfen.", vi: "Đáp án có thể được kiểm tra một cách dễ dàng.", en: "The solution can be checked easily." },
+        { de: "Ich gehe zweimal pro Woche schwimmen.", vi: "Tôi đi bơi hai lần mỗi tuần.", en: "I go swimming twice a week." },
+        { de: "Das ist mein erstes Mal in Deutschland.", vi: "Đây là lần đầu tiên tôi ở Đức.", en: "This is my first time in Germany." },
+    ];
+</script>
+<script src="../../assets/js/quiz-language-badges.js"></script>
+<script src="../../assets/js/quiz-engine.js"></script>
+
+</body>
+</html>

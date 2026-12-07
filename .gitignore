@@ -1,0 +1,8 @@
+.design-backup/
+.publish/
+node_modules/
+.env
+.env.*
+*.log
+*-preview.jpg
+.vscode/

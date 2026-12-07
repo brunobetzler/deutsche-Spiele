@@ -1,0 +1,1670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verbkonjugation · Deutsche Spiele</title>
+  <style>
+    /* =====================================================================
+       Design Tokens & Base Reset
+       ===================================================================== */
+    :root {
+      --bg-page: #f1f5f9;
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-header-dark: #0f172a;
+      --border-card: #cbd5e1;
+      --border-row: #e2e8f0;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+
+      /* Theme 1: Regular & Stem Rules — Regelmäßige Verben & Stammregeln (Indigo) */
+      --cat-regular-bg: #1e3a8a;
+      --cat-regular-text: #ffffff;
+      --cat-regular-badge-bg: #e0e7ff;
+      --cat-regular-badge-text: #1e3a8a;
+      --cat-regular-badge-border: #a5b4fc;
+      --cat-regular-sub-bg: #eef2ff;
+
+      /* Theme 2: Vowel Shifts — Stammvokalwechsel (Emerald) */
+      --cat-vowel-bg: #065f46;
+      --cat-vowel-text: #ffffff;
+      --cat-vowel-badge-bg: #dcfce7;
+      --cat-vowel-badge-text: #14532d;
+      --cat-vowel-badge-border: #86efac;
+      --cat-vowel-sub-bg: #ecfdf5;
+
+      /* Theme 3: Irregular — Unregelmäßige Verben (Rose/Crimson) */
+      --cat-irregular-bg: #9f1239;
+      --cat-irregular-text: #ffffff;
+      --cat-irregular-badge-bg: #ffe4e6;
+      --cat-irregular-badge-text: #881337;
+      --cat-irregular-badge-border: #fda4af;
+      --cat-irregular-sub-bg: #fff1f2;
+
+      /* Theme 4: Modal Verbs — Modalverben (Amber) */
+      --cat-modal-bg: #92400e;
+      --cat-modal-text: #ffffff;
+      --cat-modal-badge-bg: #fef3c7;
+      --cat-modal-badge-text: #78350f;
+      --cat-modal-badge-border: #fcd34d;
+      --cat-modal-sub-bg: #fffbeb;
+
+      /* Theme 5: Separable — Trennbare Verben (Purple) */
+      --cat-separable-bg: #581c87;
+      --cat-separable-text: #ffffff;
+      --cat-separable-badge-bg: #f3e8ff;
+      --cat-separable-badge-text: #581c87;
+      --cat-separable-badge-border: #d8b4fe;
+      --cat-separable-sub-bg: #faf5ff;
+
+      /* Theme 6: Inseparable — Untrennbare Verben (Sky/Blue) */
+      --cat-inseparable-bg: #075985;
+      --cat-inseparable-text: #ffffff;
+      --cat-inseparable-badge-bg: #e0f2fe;
+      --cat-inseparable-badge-text: #0c4a6e;
+      --cat-inseparable-badge-border: #7dd3fc;
+      --cat-inseparable-sub-bg: #f0f9ff;
+
+      /* Theme 7: Special Verbs — Besondere Verben (Teal/Cyan) */
+      --cat-special-bg: #115e59;
+      --cat-special-text: #ffffff;
+      --cat-special-badge-bg: #ccfbf1;
+      --cat-special-badge-text: #134e4a;
+      --cat-special-badge-border: #5eead4;
+      --cat-special-sub-bg: #f0fdfa;
+
+      /* Search Match Highlight */
+      --mark-bg: #fef08a;
+      --mark-text: #0f172a;
+
+      --radius-card: 14px;
+      --radius-pill: 999px;
+      --radius-badge: 6px;
+      --shadow-card: 0 6px 22px rgba(15, 23, 42, 0.06);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      background-color: var(--bg-page);
+    }
+
+    body {
+      padding: 24px 16px 52px;
+    }
+
+    /* =====================================================================
+       Page Shell & Cards
+       ===================================================================== */
+    .page-container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+    }
+
+    /* =====================================================================
+       Header Card
+       ===================================================================== */
+    .header-card {
+      padding: 24px 28px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      background: var(--cat-regular-badge-bg);
+      color: var(--cat-regular-badge-text);
+      border: 1px solid var(--cat-regular-badge-border);
+    }
+
+    .meta-note {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .page-title {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+
+    .page-lead {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================================
+       Toolbar: Category Filters & Search Input
+       ===================================================================== */
+    .table-card {
+      overflow: hidden;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 18px 24px;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-card);
+    }
+
+    .toolbar-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .toolbar-heading {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .toolbar-sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 240px;
+      flex: 0 1 340px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-card);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 150ms ease, background-color 150ms ease;
+    }
+
+    .search-input:focus {
+      background: #ffffff;
+      border-color: var(--cat-regular-bg);
+    }
+
+    .clear-btn {
+      appearance: none;
+      border: 1px solid var(--border-card);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 11px;
+      border-radius: 10px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .clear-btn:hover {
+      background: #e2e8f0;
+      color: var(--text-primary);
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      border: 1px solid var(--border-card);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+
+    .filter-btn:hover {
+      background: #e2e8f0;
+      color: var(--text-primary);
+    }
+
+    .filter-btn.active {
+      background: var(--bg-header-dark);
+      color: #ffffff;
+      border-color: var(--bg-header-dark);
+    }
+
+    /* =====================================================================
+       Unified Table & Category Banner Rows
+       ===================================================================== */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table.conjugation-table {
+      width: 100%;
+      min-width: 900px;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    table.conjugation-table thead th {
+      background: var(--bg-header-dark);
+      color: #f8fafc;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 13px 16px;
+      border-bottom: 1px solid #1e293b;
+      white-space: nowrap;
+    }
+
+    table.conjugation-table thead th:first-child {
+      padding-left: 24px;
+    }
+
+    table.conjugation-table thead th:last-child {
+      padding-right: 24px;
+    }
+
+    /* Bold Category Banner Rows */
+    tr.category-banner-row td {
+      padding: 14px 24px;
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      border-top: 2px solid var(--border-card);
+      border-bottom: 1px solid var(--border-card);
+    }
+
+    tr.category-banner-row[data-cat="regular"] td {
+      background: var(--cat-regular-bg);
+      color: var(--cat-regular-text);
+      border-top-color: var(--cat-regular-bg);
+    }
+
+    tr.category-banner-row[data-cat="vowel"] td {
+      background: var(--cat-vowel-bg);
+      color: var(--cat-vowel-text);
+      border-top-color: var(--cat-vowel-bg);
+    }
+
+    tr.category-banner-row[data-cat="irregular"] td {
+      background: var(--cat-irregular-bg);
+      color: var(--cat-irregular-text);
+      border-top-color: var(--cat-irregular-bg);
+    }
+
+    tr.category-banner-row[data-cat="modal"] td {
+      background: var(--cat-modal-bg);
+      color: var(--cat-modal-text);
+      border-top-color: var(--cat-modal-bg);
+    }
+
+    tr.category-banner-row[data-cat="separable"] td {
+      background: var(--cat-separable-bg);
+      color: var(--cat-separable-text);
+      border-top-color: var(--cat-separable-bg);
+    }
+
+    tr.category-banner-row[data-cat="inseparable"] td {
+      background: var(--cat-inseparable-bg);
+      color: var(--cat-inseparable-text);
+      border-top-color: var(--cat-inseparable-bg);
+    }
+
+    tr.category-banner-row[data-cat="special"] td {
+      background: var(--cat-special-bg);
+      color: var(--cat-special-text);
+      border-top-color: var(--cat-special-bg);
+    }
+
+    .banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .banner-sub {
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0.92;
+    }
+
+    /* Sub-rule Header Rows Inside Categories */
+    tr.sub-rule-row td {
+      padding: 9px 24px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      border-bottom: 1px solid var(--border-row);
+    }
+
+    tr.sub-rule-row[data-cat="regular"] td { background: var(--cat-regular-sub-bg); }
+    tr.sub-rule-row[data-cat="vowel"] td { background: var(--cat-vowel-sub-bg); }
+    tr.sub-rule-row[data-cat="irregular"] td { background: var(--cat-irregular-sub-bg); }
+    tr.sub-rule-row[data-cat="modal"] td { background: var(--cat-modal-sub-bg); }
+    tr.sub-rule-row[data-cat="separable"] td { background: var(--cat-separable-sub-bg); }
+    tr.sub-rule-row[data-cat="inseparable"] td { background: var(--cat-inseparable-sub-bg); }
+    tr.sub-rule-row[data-cat="special"] td { background: var(--cat-special-sub-bg); }
+
+    /* Conjugation Data Rows */
+    tr.data-row td {
+      padding: 11px 16px;
+      border-bottom: 1px solid var(--border-row);
+      vertical-align: middle;
+    }
+
+    tr.data-row td:first-child {
+      padding-left: 24px;
+    }
+
+    tr.data-row td:last-child {
+      padding-right: 24px;
+    }
+
+    tr.data-row:last-child td {
+      border-bottom: none;
+    }
+
+    tr.data-row:hover td {
+      background: #f8fafc;
+    }
+
+    tr.is-hidden,
+    div.is-hidden {
+      display: none;
+    }
+
+    /* Search Highlight */
+    mark.hl {
+      background: var(--mark-bg);
+      color: var(--mark-text);
+      padding: 1px 3px;
+      border-radius: 3px;
+      font-weight: 700;
+    }
+
+    /* Cells & Badges */
+    .col-pronoun {
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .col-english {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .col-stem {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: #1e293b;
+      white-space: nowrap;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: var(--radius-badge);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .badge-regular {
+      background: var(--cat-regular-badge-bg);
+      color: var(--cat-regular-badge-text);
+      border-color: var(--cat-regular-badge-border);
+    }
+
+    .badge-vowel {
+      background: var(--cat-vowel-badge-bg);
+      color: var(--cat-vowel-badge-text);
+      border-color: var(--cat-vowel-badge-border);
+    }
+
+    .badge-irregular {
+      background: var(--cat-irregular-badge-bg);
+      color: var(--cat-irregular-badge-text);
+      border-color: var(--cat-irregular-badge-border);
+    }
+
+    .badge-modal {
+      background: var(--cat-modal-badge-bg);
+      color: var(--cat-modal-badge-text);
+      border-color: var(--cat-modal-badge-border);
+    }
+
+    .badge-separable {
+      background: var(--cat-separable-badge-bg);
+      color: var(--cat-separable-badge-text);
+      border-color: var(--cat-separable-badge-border);
+    }
+
+    .badge-inseparable {
+      background: var(--cat-inseparable-badge-bg);
+      color: var(--cat-inseparable-badge-text);
+      border-color: var(--cat-inseparable-badge-border);
+    }
+
+    .badge-special {
+      background: var(--cat-special-badge-bg);
+      color: var(--cat-special-badge-text);
+      border-color: var(--cat-special-badge-border);
+    }
+
+    /* High-contrast Prefix Pills & Inline Prefix Highlights */
+    .prefix-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .prefix-chip {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .prefix-chip-sep {
+      background: #581c87;
+      color: #ffffff;
+      border-color: #7e22ce;
+    }
+
+    .prefix-chip-insep {
+      background: #075985;
+      color: #ffffff;
+      border-color: #0284c7;
+    }
+
+    .pfx-sep {
+      display: inline-block;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: #f3e8ff;
+      color: #581c87;
+      border: 1px solid #c084fc;
+      font-weight: 800;
+    }
+
+    .pfx-insep {
+      display: inline-block;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: #e0f2fe;
+      color: #075985;
+      border: 1px solid #38bdf8;
+      font-weight: 800;
+    }
+
+    .col-form {
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+
+    .form-regular { color: var(--cat-regular-badge-text); }
+    .form-vowel { color: var(--cat-vowel-badge-text); }
+    .form-irregular { color: var(--cat-irregular-badge-text); }
+    .form-modal { color: var(--cat-modal-badge-text); }
+    .form-separable { color: var(--cat-separable-badge-text); }
+    .form-inseparable { color: var(--cat-inseparable-badge-text); }
+    .form-special { color: var(--cat-special-badge-text); }
+
+    .example-line {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .note-line {
+      display: block;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .empty-state {
+      padding: 28px 24px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 14px 10px 36px;
+      }
+
+      .header-card,
+      .toolbar {
+        padding: 16px;
+      }
+
+      .page-title {
+        font-size: 22px;
+      }
+
+      .search-box {
+        flex: 1 1 100%;
+        min-width: 0;
+      }
+    }
+  .tense-tabs { display:flex; gap:10px; margin:24px 0; }.tense-tabs button { padding:12px 26px; border:1px solid var(--line); border-radius:12px; background:#fff; color:var(--teal-dark); cursor:pointer; font:inherit; font-weight:700; }.tense-tabs button[aria-selected="true"] { background:#143f35; color:#d0ed8b; border-color:#143f35; }.tense-panel[hidden] { display:none!important; }.perfekt-rules h2 { font-size:18px; }.perfekt-rules table { min-width:540px; }
+/* Rule headings: separate the rule, formula, infinitive and resulting form. */
+.study-page .sub-rule-row .rule-label { color: #713e74; }
+.study-page .sub-rule-row .rule-formula { color: #563c91; background: #ece7f8; border-radius: 4px; padding: 2px 5px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.study-page .sub-rule-row .rule-source { color: #235b9b; background: #e6effa; border-radius: 4px; padding: 2px 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.study-page .sub-rule-row .rule-result { color: #235b9b; background: #e6effa; border-radius: 4px; padding: 2px 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.study-page .sub-rule-row .rule-example { font-style: normal; font-weight: 700; }
+.study-page .sub-rule-row .rule-divider { color: #68756b; }
+.study-page .sub-rule-row .rule-arrow { color: #235b9b; }
+.study-page .sub-rule-row .rule-meaning { color: #59685f; font-weight: 400; }
+.study-page .sub-rule-row .rule-heading-parts { line-height: 1.9; }
+</style>
+    <link rel="stylesheet" href="../assets/css/study-theme.css">
+    <script src="../assets/js/study-theme.js" defer></script>
+</head>
+<body class="study-page study-reference">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../index.html">All chapters</a></nav>
+  <div class="page-container">
+    <!-- Top Reference Header -->
+    <header class="card header-card">
+      <div class="header-top">
+        <span class="tag-pill">German Grammar &middot; Präsens &amp; Perfekt</span>
+        <span class="meta-note">2 Zeitformen &middot; 7 Kategorien</span>
+      </div>
+      <h1 class="page-title">Verbkonjugation</h1>
+      <p class="page-lead">Wähle <strong>Präsens</strong> oder <strong>Perfekt</strong>. Beide Zeitformen haben dieselbe Tabellenansicht mit Suche und Kategorien. <span lang="en">— Choose a tense; search or filter its conjugation table.</span></p>
+    </header>
+
+<div class="tense-tabs" role="tablist" aria-label="Zeitform"><button type="button" role="tab" id="tab-praesens" aria-controls="tense-praesens" aria-selected="true">Präsens</button><button type="button" role="tab" id="tab-perfekt" aria-controls="tense-perfekt" aria-selected="false" tabindex="-1">Perfekt</button></div><section id="tense-praesens" class="tense-panel" role="tabpanel" aria-labelledby="tab-praesens">    <!-- Unified Conjugation Table Card -->
+    <section class="card table-card" aria-label="German Verb Conjugation Table">
+      <div class="toolbar">
+        <div class="toolbar-top">
+          <div>
+            <h2 class="toolbar-heading">Complete Present-Tense Conjugation Table</h2>
+            <p class="toolbar-sub">Filter by category or search any verb, pronoun, stem, ending, or example sentence.</p>
+          </div>
+          <div class="search-box">
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Search verb, form, or example (e.g. laufen, möchte, verstehen)..."
+              aria-label="Search conjugations"
+            />
+            <button type="button" id="clear-btn" class="clear-btn">Clear</button>
+          </div>
+        </div>
+
+        <div class="filter-group" role="group" aria-label="Filter by category">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="regular">Regular &amp; Stem Rules — Regelmäßige Verben &amp; Stammregeln</button>
+          <button type="button" class="filter-btn" data-filter="vowel">Vowel Shifts — Stammvokalwechsel</button>
+          <button type="button" class="filter-btn" data-filter="irregular">Irregular — Unregelmäßige Verben</button>
+          <button type="button" class="filter-btn" data-filter="modal">Modal Verbs — Modalverben</button>
+          <button type="button" class="filter-btn" data-filter="separable">Separable — Trennbare Verben</button>
+          <button type="button" class="filter-btn" data-filter="inseparable">Inseparable — Untrennbare Verben</button>
+          <button type="button" class="filter-btn" data-filter="special">Special Verbs — Besondere Verben</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="conjugation-table" id="conjugation-table">
+          <thead>
+            <tr>
+              <th scope="col">Pronoun</th>
+              <th scope="col">English</th>
+              <th scope="col">Stem / Base</th>
+              <th scope="col">Ending / Shift</th>
+              <th scope="col">Conjugated Form</th>
+              <th scope="col">Example &amp; Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- =============================================================
+                 1. Regular & Stem Rules — Regelmäßige Verben & Stammregeln
+                 ============================================================= -->
+            <tr class="category-banner-row" data-cat="regular">
+              <td colspan="6">
+                <div class="banner-inner">
+                  <span>Regular &amp; Stem Rules — Regelmäßige Verben &amp; Stammregeln</span>
+                  <span class="banner-sub">Weak endings (-e, -st, -t, -en, -t, -en) &amp; consonant/liquid stem adjustments</span>
+                </div>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="regular">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label">Regular Weak Verb</span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">machen</span></em><span class="rule-meaning"> (to make / to do)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="regular">
+              <td class="col-pronoun">ich</td>
+              <td class="col-english">I</td>
+              <td class="col-stem">mach-</td>
+              <td><span class="badge badge-regular">-e</span></td>
+              <td class="col-form form-regular">ich mache</td>
+              <td>
+                <span class="example-line">Ich mache Hausaufgaben.</span>
+                <span class="note-line">Base stem + -e in 1st person singular</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="regular">
+              <td class="col-pronoun">du</td>
+              <td class="col-english">you (informal sg.)</td>
+              <td class="col-stem">mach-</td>
+              <td><span class="badge badge-regular">-st</span></td>
+              <td class="col-form form-regular">du machst</td>
+              <td>
+                <span class="example-line">Was machst du heute?</span>
+                <span class="note-line">Base stem + -st in informal singular</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="regular">
+              <td class="col-pronoun">er / sie / es</td>
+              <td class="col-english">he / she / it</td>
+              <td class="col-stem">mach-</td>
+              <td><span class="badge badge-regular">-t</span></td>
+              <td class="col-form form-regular">er/sie/es macht</td>
+              <td>
+                <span class="example-line">Er macht Kaffee.</span>
+                <span class="note-line">Base stem + -t in 3rd person singular</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="regular">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">mach-</td>
+              <td><span class="badge badge-regular">-en / -t / -en</span></td>
+              <td class="col-form form-regular">wir machen, ihr macht, sie/Sie machen</td>
+              <td>
+                <span class="example-line">Wir machen Pause; ihr macht das gut; Sie machen Musik.</span>
+                <span class="note-line">wir/sie/Sie match infinitive (-en); ihr takes -t</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="regular">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label"><span class="rule-formula">Stem Ending in -t / -d / -chn / -ffn</span></span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">arbeiten</span></em><span class="rule-meaning"> (to work)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="regular">
+              <td class="col-pronoun">du / er·sie·es / ihr</td>
+              <td class="col-english">you sg. / he·she·it / you pl.</td>
+              <td class="col-stem">arbeit-</td>
+              <td><span class="badge badge-regular">-est / -et / -et</span></td>
+              <td class="col-form form-regular">du arbeitest, er arbeitet, ihr arbeitet</td>
+              <td>
+                <span class="example-line">Du arbeitest heute; er arbeitet lang; ihr arbeitet viel.</span>
+                <span class="note-line">Extra -e- inserted before -st and -t for pronunciation</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="regular">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label"><span class="rule-formula">Stem Ending in -s / -ß / -x / -z</span></span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">heißen</span></em><span class="rule-meaning"> (to be called)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="regular">
+              <td class="col-pronoun">du / er / sie / es</td>
+              <td class="col-english">you sg. / he / she / it</td>
+              <td class="col-stem">heiß-</td>
+              <td><span class="badge badge-regular">-t (no extra -s-)</span></td>
+              <td class="col-form form-regular">du heißt, er heißt</td>
+              <td>
+                <span class="example-line">Wie heißt du? Er heißt Lukas.</span>
+                <span class="note-line">Stem ends in -ß, so du adds -t instead of -st</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="regular">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label">Verbs Ending in -eln / -ern</span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">wandern</span></em><span class="rule-meaning"> (to hike)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="regular">
+              <td class="col-pronoun">ich / wir / sie</td>
+              <td class="col-english">I / we / they</td>
+              <td class="col-stem">wander-</td>
+              <td><span class="badge badge-regular">-e / -n / -n</span></td>
+              <td class="col-form form-regular">ich wandere, wir wandern, sie wandern</td>
+              <td>
+                <span class="example-line">Ich wandere gern; wir wandern am See; sie wandern oft.</span>
+                <span class="note-line">-ern verbs keep -e- in ich wandere and add -n in wir/sie</span>
+              </td>
+            </tr>
+
+            <!-- =============================================================
+                 2. Vowel Shifts — Stammvokalwechsel
+                 ============================================================= -->
+            <tr class="category-banner-row" data-cat="vowel">
+              <td colspan="6">
+                <div class="banner-inner">
+                  <span>Vowel Shifts — Stammvokalwechsel</span>
+                  <span class="banner-sub">Stem vowel changes in du and er/sie/es (ich, wir, ihr, sie/Sie keep base vowel)</span>
+                </div>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="vowel">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label">a &rarr; ä</span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">fahren</span></em><span class="rule-meaning"> (to drive / travel)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="vowel">
+              <td class="col-pronoun">du / er / sie / es</td>
+              <td class="col-english">you sg. / he / she / it</td>
+              <td class="col-stem">fahr- &rarr; fähr-</td>
+              <td><span class="badge badge-vowel">a &rarr; ä + -st / -t</span></td>
+              <td class="col-form form-vowel">du fährst, er fährt</td>
+              <td>
+                <span class="example-line">Wann fährst du los? Er fährt mit dem Auto.</span>
+                <span class="note-line">Umlaut shifts a to ä in du and er/sie/es</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="vowel">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label">e &rarr; i</span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">geben</span></em><span class="rule-meaning"> (to give)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="vowel">
+              <td class="col-pronoun">du / er / sie / es</td>
+              <td class="col-english">you sg. / he / she / it</td>
+              <td class="col-stem">geb- &rarr; gib-</td>
+              <td><span class="badge badge-vowel">e &rarr; i + -st / -t</span></td>
+              <td class="col-form form-vowel">du gibst, er gibt</td>
+              <td>
+                <span class="example-line">Gibst du mir das Buch? Er gibt ihr Hilfe.</span>
+                <span class="note-line">Short e shifts to short i in du and er/sie/es</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="vowel">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label">e &rarr; ie</span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">sehen</span></em><span class="rule-meaning"> (to see)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="vowel">
+              <td class="col-pronoun">du / er / sie / es</td>
+              <td class="col-english">you sg. / he / she / it</td>
+              <td class="col-stem">seh- &rarr; sieh-</td>
+              <td><span class="badge badge-vowel">e &rarr; ie + -st / -t</span></td>
+              <td class="col-form form-vowel">du siehst, er sieht</td>
+              <td>
+                <span class="example-line">Siehst du den Zug? Er sieht den Film.</span>
+                <span class="note-line">Long e shifts to ie in du and er/sie/es</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="vowel">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label">au &rarr; äu</span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">laufen</span></em><span class="rule-meaning"> (to run / walk)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="vowel">
+              <td class="col-pronoun">du / er / sie / es</td>
+              <td class="col-english">you sg. / he / she / it</td>
+              <td class="col-stem">lauf- &rarr; läuf-</td>
+              <td><span class="badge badge-vowel">au &rarr; äu + -st / -t</span></td>
+              <td class="col-form form-vowel">du läufst, er läuft</td>
+              <td>
+                <span class="example-line">Warum läufst du so schnell? Er läuft jeden Morgen.</span>
+                <span class="note-line">Diphthong au shifts to äu in du and er/sie/es</span>
+              </td>
+            </tr>
+
+            <!-- =============================================================
+                 3. Irregular — Unregelmäßige Verben
+                 ============================================================= -->
+            <tr class="category-banner-row" data-cat="irregular">
+              <td colspan="6">
+                <div class="banner-inner">
+                  <span>Irregular — Unregelmäßige Verben</span>
+                  <span class="banner-sub">High-frequency irregular verbs with unique stems or endings</span>
+                </div>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="irregular">
+              <td colspan="6"><em>sein</em> (to be)</td>
+            </tr>
+            <tr class="data-row" data-cat="irregular">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">sein (irregular)</td>
+              <td><span class="badge badge-irregular">bin / bist / ist</span></td>
+              <td class="col-form form-irregular">ich bin, du bist, er/sie/es ist</td>
+              <td>
+                <span class="example-line">Ich bin müde; du bist nett; es ist kalt.</span>
+                <span class="note-line">Unique singular forms; memorize directly</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="irregular">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">sein (irregular)</td>
+              <td><span class="badge badge-irregular">sind / seid / sind</span></td>
+              <td class="col-form form-irregular">wir sind, ihr seid, sie/Sie sind</td>
+              <td>
+                <span class="example-line">Wir sind da; ihr seid pünktlich; sie sind fertig.</span>
+                <span class="note-line">Plural forms: sind, seid, sind</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="irregular">
+              <td colspan="6"><em>haben</em> (to have)</td>
+            </tr>
+            <tr class="data-row" data-cat="irregular">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">hab- / ha-</td>
+              <td><span class="badge badge-irregular">-e / -st / -t (drop -b-)</span></td>
+              <td class="col-form form-irregular">ich habe, du hast, er/sie/es hat</td>
+              <td>
+                <span class="example-line">Ich habe Zeit; du hast Glück; sie hat Hunger.</span>
+                <span class="note-line">Stem drops -b- in du (hast) and er/sie/es (hat)</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="irregular">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">hab-</td>
+              <td><span class="badge badge-irregular">-en / -t / -en</span></td>
+              <td class="col-form form-irregular">wir haben, ihr habt, sie/Sie haben</td>
+              <td>
+                <span class="example-line">Wir haben Urlaub; ihr habt Recht; sie haben Fragen.</span>
+                <span class="note-line">Regular plural stem hab-</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="irregular">
+              <td colspan="6"><em>werden</em> (to become)</td>
+            </tr>
+            <tr class="data-row" data-cat="irregular">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">werd- &rarr; wir-</td>
+              <td><span class="badge badge-irregular">-e / -st / -t (e&rarr;i, drop -d-)</span></td>
+              <td class="col-form form-irregular">ich werde, du wirst, er/sie/es wird</td>
+              <td>
+                <span class="example-line">Ich werde Lehrer; du wirst müde; es wird spät.</span>
+                <span class="note-line">du and er/sie/es shift e &rarr; i and drop -d-</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="irregular">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">werd-</td>
+              <td><span class="badge badge-irregular">-en / -et / -en</span></td>
+              <td class="col-form form-irregular">wir werden, ihr werdet, sie/Sie werden</td>
+              <td>
+                <span class="example-line">Wir werden sehen; ihr werdet groß.</span>
+                <span class="note-line">Stem werd- remains intact in plural forms</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="irregular">
+              <td colspan="6"><em>wissen</em> (to know a fact)</td>
+            </tr>
+            <tr class="data-row" data-cat="irregular">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">weiß-</td>
+              <td><span class="badge badge-irregular">no ending / -t / no ending</span></td>
+              <td class="col-form form-irregular">ich weiß, du weißt, er/sie/es weiß</td>
+              <td>
+                <span class="example-line">Ich weiß es nicht; weißt du das? Er weiß alles.</span>
+                <span class="note-line">Präteritopräsens pattern: ich and er/sie/es have no ending</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="irregular">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">wiss-</td>
+              <td><span class="badge badge-irregular">-en / -t / -en</span></td>
+              <td class="col-form form-irregular">wir wissen, ihr wisst, sie/Sie wissen</td>
+              <td>
+                <span class="example-line">Wir wissen die Antwort; ihr wisst es schon.</span>
+                <span class="note-line">Plural uses short i stem wiss- with standard plural endings</span>
+              </td>
+            </tr>
+
+            <!-- =============================================================
+                 4. Modal Verbs — Modalverben
+                 ============================================================= -->
+            <tr class="category-banner-row" data-cat="modal">
+              <td colspan="6">
+                <div class="banner-inner">
+                  <span>Modal Verbs — Modalverben</span>
+                  <span class="banner-sub">All 6 core modals (können, müssen, dürfen, sollen, wollen, mögen) + dedicated möchten / möchte</span>
+                </div>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="modal">
+              <td colspan="6"><em>können</em> (can / to be able to)</td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">kann-</td>
+              <td><span class="badge badge-modal">kann / -st / kann</span></td>
+              <td class="col-form form-modal">ich kann, du kannst, er/sie/es kann</td>
+              <td>
+                <span class="example-line">Ich kann schwimmen; kannst du Deutsch? Er kann gut kochen.</span>
+                <span class="note-line">Umlaut ö drops to a in singular; ich and er/sie/es have no ending</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">könn-</td>
+              <td><span class="badge badge-modal">-en / -t / -en</span></td>
+              <td class="col-form form-modal">wir können, ihr könnt, sie/Sie können</td>
+              <td>
+                <span class="example-line">Wir können helfen; ihr könnt morgen kommen; sie können das.</span>
+                <span class="note-line">Umlaut ö returns in plural forms with standard plural endings</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="modal">
+              <td colspan="6"><em>müssen</em> (must / have to)</td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">muss-</td>
+              <td><span class="badge badge-modal">muss / -t / muss</span></td>
+              <td class="col-form form-modal">ich muss, du musst, er/sie/es muss</td>
+              <td>
+                <span class="example-line">Ich muss arbeiten; musst du früh los? Sie muss lernen.</span>
+                <span class="note-line">Umlaut ü drops to u in singular; du takes -t because stem ends in -ss</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">müss-</td>
+              <td><span class="badge badge-modal">-en / -t / -en</span></td>
+              <td class="col-form form-modal">wir müssen, ihr müsst, sie/Sie müssen</td>
+              <td>
+                <span class="example-line">Wir müssen gehen; ihr müsst warten; sie müssen bezahlen.</span>
+                <span class="note-line">Umlaut ü returns in plural forms</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="modal">
+              <td colspan="6"><em>dürfen</em> (may / to be allowed to)</td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">darf-</td>
+              <td><span class="badge badge-modal">darf / -st / darf</span></td>
+              <td class="col-form form-modal">ich darf, du darfst, er/sie/es darf</td>
+              <td>
+                <span class="example-line">Ich darf hier parken; darfst du das? Er darf gehen.</span>
+                <span class="note-line">Umlaut ü drops to a in singular; ich = er/sie/es</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">dürf-</td>
+              <td><span class="badge badge-modal">-en / -t / -en</span></td>
+              <td class="col-form form-modal">wir dürfen, ihr dürft, sie/Sie dürfen</td>
+              <td>
+                <span class="example-line">Wir dürfen bleiben; ihr dürft fragen; sie dürfen rein.</span>
+                <span class="note-line">Umlaut ü returns in plural forms</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="modal">
+              <td colspan="6"><em>sollen</em> (should / ought to / supposed to)</td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">soll-</td>
+              <td><span class="badge badge-modal">soll / -st / soll</span></td>
+              <td class="col-form form-modal">ich soll, du sollst, er/sie/es soll</td>
+              <td>
+                <span class="example-line">Ich soll anrufen; was sollst du tun? Sie soll pünktlich sein.</span>
+                <span class="note-line">No umlaut in infinitive; ich and er/sie/es have no ending</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">soll-</td>
+              <td><span class="badge badge-modal">-en / -t / -en</span></td>
+              <td class="col-form form-modal">wir sollen, ihr sollt, sie/Sie sollen</td>
+              <td>
+                <span class="example-line">Wir sollen warten; ihr sollt das lesen; sie sollen helfen.</span>
+                <span class="note-line">Stem stays soll- across all plural persons</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="modal">
+              <td colspan="6"><em>wollen</em> (to want to / intend to)</td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">will-</td>
+              <td><span class="badge badge-modal">will / -st / will</span></td>
+              <td class="col-form form-modal">ich will, du willst, er/sie/es will</td>
+              <td>
+                <span class="example-line">Ich will reisen; was willst du? Er will einen Kaffee.</span>
+                <span class="note-line">Stem shifts o &rarr; i in singular; ich and er/sie/es have no ending</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">woll-</td>
+              <td><span class="badge badge-modal">-en / -t / -en</span></td>
+              <td class="col-form form-modal">wir wollen, ihr wollt, sie/Sie wollen</td>
+              <td>
+                <span class="example-line">Wir wollen anfangen; ihr wollt bleiben; sie wollen mit.</span>
+                <span class="note-line">Base vowel o returns across all plural forms</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="modal">
+              <td colspan="6"><em>mögen</em> (to like / to be fond of)</td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">mag-</td>
+              <td><span class="badge badge-modal">mag / -st / mag</span></td>
+              <td class="col-form form-modal">ich mag, du magst, er/sie/es mag</td>
+              <td>
+                <span class="example-line">Ich mag Musik; magst du Tee? Sie mag Sommer.</span>
+                <span class="note-line">Umlaut ö shifts to a in singular; ich and er/sie/es have no ending</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you</td>
+              <td class="col-stem">mög-</td>
+              <td><span class="badge badge-modal">-en / -t / -en</span></td>
+              <td class="col-form form-modal">wir mögen, ihr mögt, sie/Sie mögen</td>
+              <td>
+                <span class="example-line">Wir mögen Sport; ihr mögt Pizza; sie mögen Hunde.</span>
+                <span class="note-line">Umlaut ö returns in plural forms</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="modal">
+              <td colspan="6"><em>möchten</em> / <em>möchte</em> (would like to — often taught as the 7th modal in everyday German)</td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">ich</td>
+              <td class="col-english">I (would like)</td>
+              <td class="col-stem">möcht-</td>
+              <td><span class="badge badge-modal">-e</span></td>
+              <td class="col-form form-modal">ich möchte</td>
+              <td>
+                <span class="example-line">Ich möchte einen Kaffee, bitte.</span>
+                <span class="note-line">1st person singular ends in -e (unlike core modals ich kann/muss)</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">du</td>
+              <td class="col-english">you (informal sg., would like)</td>
+              <td class="col-stem">möcht-</td>
+              <td><span class="badge badge-modal">-est</span></td>
+              <td class="col-form form-modal">du möchtest</td>
+              <td>
+                <span class="example-line">Möchtest du auch ein Stück Kuchen?</span>
+                <span class="note-line">Stem ends in -t, so du takes -est</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">er / sie / es</td>
+              <td class="col-english">he / she / it (would like)</td>
+              <td class="col-stem">möcht-</td>
+              <td><span class="badge badge-modal">-e</span></td>
+              <td class="col-form form-modal">er/sie/es möchte</td>
+              <td>
+                <span class="example-line">Sie möchte heute früher gehen.</span>
+                <span class="note-line">3rd person singular ends in -e (matches ich möchte)</span>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="modal">
+              <td class="col-pronoun">wir / ihr / sie·Sie</td>
+              <td class="col-english">we / you pl. / they·you (would like)</td>
+              <td class="col-stem">möcht-</td>
+              <td><span class="badge badge-modal">-en / -et / -en</span></td>
+              <td class="col-form form-modal">wir möchten, ihr möchtet, sie/Sie möchten</td>
+              <td>
+                <span class="example-line">Wir möchten reservieren; möchtet ihr Wasser? Sie möchten zahlen.</span>
+                <span class="note-line">Plural forms follow weak -en / -et / -en endings on möcht-</span>
+              </td>
+            </tr>
+
+            <!-- =============================================================
+                 5. Separable — Trennbare Verben
+                 ============================================================= -->
+            <tr class="category-banner-row" data-cat="separable">
+              <td colspan="6">
+                <div class="banner-inner">
+                  <span>Separable — Trennbare Verben</span>
+                  <span class="banner-sub">Conjugate the base verb in position 2; move the stressed prefix to the end of a main clause</span>
+                </div>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="separable">
+              <td colspan="6">
+                <div>Common Separable Prefixes — Trennbare Vorsilben (Stressed &amp; Detached in Main Clauses)</div>
+                <div class="prefix-list" aria-label="Common separable prefixes">
+                  <span class="prefix-chip prefix-chip-sep">ab-</span>
+                  <span class="prefix-chip prefix-chip-sep">an-</span>
+                  <span class="prefix-chip prefix-chip-sep">auf-</span>
+                  <span class="prefix-chip prefix-chip-sep">aus-</span>
+                  <span class="prefix-chip prefix-chip-sep">ein-</span>
+                  <span class="prefix-chip prefix-chip-sep">mit-</span>
+                  <span class="prefix-chip prefix-chip-sep">nach-</span>
+                  <span class="prefix-chip prefix-chip-sep">vor-</span>
+                  <span class="prefix-chip prefix-chip-sep">weg-</span>
+                  <span class="prefix-chip prefix-chip-sep">zu-</span>
+                  <span class="prefix-chip prefix-chip-sep">zurück-</span>
+                </div>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="separable">
+              <td class="col-pronoun">Prefix Rule</td>
+              <td class="col-english">main clause vs. attached</td>
+              <td class="col-stem"><span class="pfx-sep">ab-</span> <span class="pfx-sep">an-</span> <span class="pfx-sep">auf-</span> <span class="pfx-sep">aus-</span> <span class="pfx-sep">ein-</span> <span class="pfx-sep">mit-</span></td>
+              <td><span class="badge badge-separable">detach to clause end</span></td>
+              <td class="col-form form-separable"><span class="pfx-sep">ab-</span>fahren, <span class="pfx-sep">aus-</span>steigen, <span class="pfx-sep">mit-</span>kommen</td>
+              <td>
+                <span class="example-line">Der Zug fährt um 8 Uhr <span class="pfx-sep">ab</span>. Wir steigen hier <span class="pfx-sep">aus</span>. Kommst du <span class="pfx-sep">mit</span>?</span>
+                <span class="note-line">In main clauses the prefix moves to the end; in subordinate clauses or with modals it stays attached (weil der Zug <span class="pfx-sep">ab</span>fährt; ich muss <span class="pfx-sep">mit</span>kommen)</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="separable">
+              <td colspan="6"><span class="pfx-sep">auf-</span>stehen (to get up / stand up)</td>
+            </tr>
+            <tr class="data-row" data-cat="separable">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">steh- (+ <span class="pfx-sep">auf-</span>)</td>
+              <td><span class="badge badge-separable">-e / -st / -t + ... auf</span></td>
+              <td class="col-form form-separable">ich stehe ... <span class="pfx-sep">auf</span>, du stehst ... <span class="pfx-sep">auf</span>, er steht ... <span class="pfx-sep">auf</span></td>
+              <td>
+                <span class="example-line">Ich stehe um 6 Uhr <span class="pfx-sep">auf</span>. Wann stehst du <span class="pfx-sep">auf</span>? Er steht früh <span class="pfx-sep">auf</span>.</span>
+                <span class="note-line">Regular stem steh-; prefix <span class="pfx-sep">auf</span> goes to clause end</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="separable">
+              <td colspan="6"><span class="pfx-sep">an-</span>rufen (to call by phone)</td>
+            </tr>
+            <tr class="data-row" data-cat="separable">
+              <td class="col-pronoun">ich / du / wir</td>
+              <td class="col-english">I / you sg. / we</td>
+              <td class="col-stem">ruf- (+ <span class="pfx-sep">an-</span>)</td>
+              <td><span class="badge badge-separable">-e / -st / -en + ... an</span></td>
+              <td class="col-form form-separable">ich rufe ... <span class="pfx-sep">an</span>, du rufst ... <span class="pfx-sep">an</span>, wir rufen ... <span class="pfx-sep">an</span></td>
+              <td>
+                <span class="example-line">Ich rufe dich <span class="pfx-sep">an</span>. Rufst du mich <span class="pfx-sep">an</span>? Wir rufen später <span class="pfx-sep">an</span>.</span>
+                <span class="note-line">Conjugated ruf- stays in clause; prefix <span class="pfx-sep">an</span> separates to end</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="separable">
+              <td colspan="6"><span class="pfx-sep">an-</span>fangen (to begin / start)</td>
+            </tr>
+            <tr class="data-row" data-cat="separable">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">fang- / fäng- (+ <span class="pfx-sep">an-</span>)</td>
+              <td><span class="badge badge-separable">-e / a&rarr;ä + -st / a&rarr;ä + -t + ... an</span></td>
+              <td class="col-form form-separable">ich fange ... <span class="pfx-sep">an</span>, du fängst ... <span class="pfx-sep">an</span>, er fängt ... <span class="pfx-sep">an</span></td>
+              <td>
+                <span class="example-line">Ich fange gleich <span class="pfx-sep">an</span>. Wann fängst du <span class="pfx-sep">an</span>? Der Kurs fängt <span class="pfx-sep">an</span>.</span>
+                <span class="note-line">Combines a &rarr; ä vowel shift in du/er/sie/es with separable prefix <span class="pfx-sep">an</span> at the end</span>
+              </td>
+            </tr>
+
+            <!-- =============================================================
+                 6. Inseparable — Untrennbare Verben
+                 ============================================================= -->
+            <tr class="category-banner-row" data-cat="inseparable">
+              <td colspan="6">
+                <div class="banner-inner">
+                  <span>Inseparable — Untrennbare Verben</span>
+                  <span class="banner-sub">All 8 unstressed prefixes (be-, emp-, ent-, er-, ge-, miss-, ver-, zer-) stay attached &amp; take no ge- in Perfekt</span>
+                </div>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="inseparable">
+              <td colspan="6">
+                <div>All 8 Inseparable Prefixes — Untrennbare Vorsilben (Never Split, No <em>ge-</em> in Participle)</div>
+                <div class="prefix-list" aria-label="All eight inseparable prefixes">
+                  <span class="prefix-chip prefix-chip-insep">be-</span>
+                  <span class="prefix-chip prefix-chip-insep">emp-</span>
+                  <span class="prefix-chip prefix-chip-insep">ent-</span>
+                  <span class="prefix-chip prefix-chip-insep">er-</span>
+                  <span class="prefix-chip prefix-chip-insep">ge-</span>
+                  <span class="prefix-chip prefix-chip-insep">miss-</span>
+                  <span class="prefix-chip prefix-chip-insep">ver-</span>
+                  <span class="prefix-chip prefix-chip-insep">zer-</span>
+                </div>
+              </td>
+            </tr>
+            <tr class="data-row" data-cat="inseparable">
+              <td class="col-pronoun">All 8 Prefixes</td>
+              <td class="col-english">complete prefix set</td>
+              <td class="col-stem"><span class="pfx-insep">be-</span> <span class="pfx-insep">emp-</span> <span class="pfx-insep">ent-</span> <span class="pfx-insep">er-</span> <span class="pfx-insep">ge-</span> <span class="pfx-insep">miss-</span> <span class="pfx-insep">ver-</span> <span class="pfx-insep">zer-</span></td>
+              <td><span class="badge badge-inseparable">always attached</span></td>
+              <td class="col-form form-inseparable"><span class="pfx-insep">be-</span>suchen, <span class="pfx-insep">emp-</span>fehlen, <span class="pfx-insep">ent-</span>decken, <span class="pfx-insep">er-</span>klären, <span class="pfx-insep">ge-</span>fallen, <span class="pfx-insep">miss-</span>trauen, <span class="pfx-insep">ver-</span>stehen, <span class="pfx-insep">zer-</span>stören</td>
+              <td>
+                <span class="example-line">Wir <span class="pfx-insep">be</span>suchen Freunde; sie <span class="pfx-insep">emp</span>fiehlt das Buch; er <span class="pfx-insep">ent</span>deckt Neues; das <span class="pfx-insep">ge</span>fällt mir.</span>
+                <span class="note-line">Prefixes <span class="pfx-insep">be-</span>, <span class="pfx-insep">emp-</span>, <span class="pfx-insep">ent-</span>, <span class="pfx-insep">er-</span>, <span class="pfx-insep">ge-</span>, <span class="pfx-insep">miss-</span>, <span class="pfx-insep">ver-</span>, <span class="pfx-insep">zer-</span> never move to the end and never add ge- in Perfekt</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="inseparable">
+              <td colspan="6"><span class="pfx-insep">ver-</span>stehen (to understand — prefix <span class="pfx-insep">ver-</span> stays attached; Perfekt: <em>verstanden</em>)</td>
+            </tr>
+            <tr class="data-row" data-cat="inseparable">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem"><span class="pfx-insep">ver-</span>steh-</td>
+              <td><span class="badge badge-inseparable">-e / -st / -t (stays attached)</span></td>
+              <td class="col-form form-inseparable">ich <span class="pfx-insep">ver</span>stehe, du <span class="pfx-insep">ver</span>stehst, er/sie/es <span class="pfx-insep">ver</span>steht</td>
+              <td>
+                <span class="example-line">Ich <span class="pfx-insep">ver</span>stehe dich; <span class="pfx-insep">ver</span>stehst du die Frage? Er <span class="pfx-insep">ver</span>steht alles.</span>
+                <span class="note-line">Unlike <span class="pfx-sep">auf</span>stehen/<span class="pfx-sep">an</span>fangen, <span class="pfx-insep">ver-</span> never splits to the end and takes no ge- in Perfekt</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="inseparable">
+              <td colspan="6"><span class="pfx-insep">be-</span>kommen (to receive / get — prefix <span class="pfx-insep">be-</span> stays attached; Perfekt: <em>bekommen</em>)</td>
+            </tr>
+            <tr class="data-row" data-cat="inseparable">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem"><span class="pfx-insep">be-</span>komm-</td>
+              <td><span class="badge badge-inseparable">-e / -st / -t (stays attached)</span></td>
+              <td class="col-form form-inseparable">ich <span class="pfx-insep">be</span>komme, du <span class="pfx-insep">be</span>kommst, er/sie/es <span class="pfx-insep">be</span>kommt</td>
+              <td>
+                <span class="example-line">Ich <span class="pfx-insep">be</span>komme Post; <span class="pfx-insep">be</span>kommst du Hilfe? Sie <span class="pfx-insep">be</span>kommt ein Geschenk.</span>
+                <span class="note-line">Unstressed <span class="pfx-insep">be-</span> remains attached in all forms and omits ge- in the past participle</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="inseparable">
+              <td colspan="6"><span class="pfx-insep">er-</span>klären (to explain — prefix <span class="pfx-insep">er-</span> stays attached; Perfekt: <em>erklärt</em>)</td>
+            </tr>
+            <tr class="data-row" data-cat="inseparable">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem"><span class="pfx-insep">er-</span>klär-</td>
+              <td><span class="badge badge-inseparable">-e / -st / -t (stays attached)</span></td>
+              <td class="col-form form-inseparable">ich <span class="pfx-insep">er</span>kläre, du <span class="pfx-insep">er</span>klärst, er/sie/es <span class="pfx-insep">er</span>klärt</td>
+              <td>
+                <span class="example-line">Ich <span class="pfx-insep">er</span>kläre die Regel; <span class="pfx-insep">er</span>klärst du es kurz? Er <span class="pfx-insep">er</span>klärt den Weg.</span>
+                <span class="note-line">Prefix <span class="pfx-insep">er-</span> stays fixed before klär- and takes no ge- in Perfekt</span>
+              </td>
+            </tr>
+
+            <!-- =============================================================
+                 7. Special Verbs — Besondere Verben
+                 ============================================================= -->
+            <tr class="category-banner-row" data-cat="special">
+              <td colspan="6">
+                <div class="banner-inner">
+                  <span>Special Verbs — Besondere Verben</span>
+                  <span class="banner-sub">Reflexive pronouns, impersonal/weather verbs with es, and dative/accusative case notes</span>
+                </div>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="special">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label">Reflexive Verbs with <em>sich</em></span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">sich freuen</span></em><span class="rule-meaning"> (to be glad / look forward to)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="special">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">freu- (+ mich/dich/sich)</td>
+              <td><span class="badge badge-special">-e / -st / -t + refl. pronoun</span></td>
+              <td class="col-form form-special">ich freue mich, du freust dich, er freut sich</td>
+              <td>
+                <span class="example-line">Ich freue mich; du freust dich sehr; er freut sich darauf.</span>
+                <span class="note-line">Verb conjugates normally while reflexive pronoun matches subject (accusative mich/dich/sich)</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="special">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label">Impersonal &amp; Weather Verbs with <em>es</em></span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">regnen</span></em><span class="rule-meaning"> (to rain) &amp; <em>geben</em> (es gibt = there is/are)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="special">
+              <td class="col-pronoun">es</td>
+              <td class="col-english">it / there (impersonal)</td>
+              <td class="col-stem">regn- / gib-</td>
+              <td><span class="badge badge-special">-et / e&rarr;i + -t (3rd sg. es)</span></td>
+              <td class="col-form form-special">es regnet, es gibt</td>
+              <td>
+                <span class="example-line">Es regnet heute; hier gibt es viele Cafés.</span>
+                <span class="note-line">Used with dummy/weather subject es; regnen inserts -e- before -t; es gibt takes an accusative object</span>
+              </td>
+            </tr>
+
+            <tr class="sub-rule-row" data-cat="special">
+              <td colspan="6"><span class="rule-heading-parts"><span class="rule-label">Dative &amp; Accusative Case Notes</span><span class="rule-divider"> — </span><em class="rule-example"><span class="rule-source">helfen</span></em><span class="rule-meaning"> (+ Dativ) &amp; <em>kaufen</em> (+ Akkusativ)</span></span></td>
+            </tr>
+            <tr class="data-row" data-cat="special">
+              <td class="col-pronoun">ich / du / er·sie·es</td>
+              <td class="col-english">I / you sg. / he·she·it</td>
+              <td class="col-stem">helf- / hilf- &middot; kauf-</td>
+              <td><span class="badge badge-special">e&rarr;i + Dativ / weak + Akkusativ</span></td>
+              <td class="col-form form-special">ich helfe dir, du hilfst mir, er kauft den Tisch</td>
+              <td>
+                <span class="example-line">Ich helfe dir (Dativ); du hilfst mir (Dativ); er kauft den Tisch (Akkusativ).</span>
+                <span class="note-line">helfen shifts e &rarr; i in du/er/sie/es and governs the dative case; kaufen takes a direct accusative object</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div id="empty-state" class="empty-state is-hidden">
+          No conjugation rows match the selected category or search query.
+        </div>
+      </div>
+    </section>
+</section><section id="tense-perfekt" class="tense-panel" role="tabpanel" aria-labelledby="tab-perfekt" hidden>    <!-- Unified Conjugation Table Card -->
+    <section class="card table-card" aria-label="German Verb Conjugation Table">
+      <div class="toolbar">
+        <div class="toolbar-top">
+          <div>
+            <h2 class="toolbar-heading">Complete Perfect-Tense Conjugation Table</h2>
+            <p class="toolbar-sub">Seven formation-rule groups, one row per example verb. The participle stays the same; only haben / sein changes. The auxiliary conjugation and full verb lists are in the quick reference below.</p>
+          </div>
+          <div class="search-box">
+            <input
+              type="search"
+              id="perfekt-search-input"
+              class="search-input"
+              placeholder="Search verb, form, or example (e.g. gekommen, habe, teilnehmen)..."
+              aria-label="Search conjugations"
+            />
+            <button type="button" id="perfekt-clear-btn" class="clear-btn">Clear</button>
+          </div>
+        </div>
+
+        <div class="filter-group" role="group" aria-label="Filter by category">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="regular">Regular &amp; -et — Regelmäßig &amp; -et</button>
+          <button type="button" class="filter-btn" data-filter="vowel">Strong — Starke Verben</button>
+          <button type="button" class="filter-btn" data-filter="irregular">Mixed &amp; Special — Gemischt &amp; Sonderformen</button>
+          <button type="button" class="filter-btn" data-filter="modal">Modal Verbs — Modalverben</button>
+          <button type="button" class="filter-btn" data-filter="separable">Separable Prefixes — Trennbare Präfixe</button>
+          <button type="button" class="filter-btn" data-filter="inseparable">Inseparable Prefixes — Untrennbare Präfixe</button>
+          <button type="button" class="filter-btn" data-filter="special">-ieren Verbs — Verben auf -ieren</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="conjugation-table" id="perfekt-conjugation-table">
+          <thead><tr><th scope="col">Infinitiv</th><th scope="col">Hilfsverb</th><th scope="col">Partizip II / Ersatzinfinitiv</th><th scope="col">Example form</th><th scope="col">Example &amp; Note</th></tr></thead>
+          <tbody><tr class="category-banner-row" data-cat="regular"><td colspan="5"><div class="banner-inner"><span>Regular &amp; Stem Rules — Regelmäßige Verben &amp; Stammregeln</span><span class="banner-sub">Regular participles use -t; pronunciation can require -et.</span></div></td></tr><tr class="sub-rule-row" data-cat="regular"><td colspan="5"><span class="rule-label">Regular verbs: </span><span class="rule-formula">ge- + stem + -t</span></td></tr><tr class="data-row" data-cat="regular" data-search="machen gemacht"><td class="col-stem">machen</td><td>haben</td><td><span class="badge badge-regular">gemacht</span></td><td class="col-form">ich habe gemacht</td><td><span class="example-line">Ich habe … gemacht.</span><span class="note-line">Regular: ge-mach-t.</span></td></tr><tr class="sub-rule-row" data-cat="regular"><td colspan="5"><span class="rule-label">Stems in -d / -t: </span><span class="rule-formula">ge- + stem + -et</span></td></tr><tr class="data-row" data-cat="regular" data-search="arbeiten gearbeitet"><td class="col-stem">arbeiten</td><td>haben</td><td><span class="badge badge-regular">gearbeitet</span></td><td class="col-form">ich habe gearbeitet</td><td><span class="example-line">Ich habe … gearbeitet.</span><span class="note-line">Pronunciation: ge-arbeit-et.</span></td></tr><tr class="sub-rule-row" data-cat="regular"><td colspan="5"><span class="rule-label">Some consonant + m/n stems: </span><span class="rule-formula">ge- + stem + -et</span></td></tr><tr class="data-row" data-cat="regular" data-search="öffnen geöffnet"><td class="col-stem">öffnen</td><td>haben</td><td><span class="badge badge-regular">geöffnet</span></td><td class="col-form">ich habe geöffnet</td><td><span class="example-line">Ich habe … geöffnet.</span><span class="note-line">Pronunciation: ge-öffn-et.</span></td></tr><tr class="category-banner-row" data-cat="vowel"><td colspan="5"><div class="banner-inner"><span>Strong Verbs — Starke Verben</span><span class="banner-sub">Participle ends in -en; the stem may change. Learn the participle.</span></div></td></tr><tr class="sub-rule-row" data-cat="vowel"><td colspan="5"><span class="rule-label">Strong verbs — changed stem: </span><span class="rule-formula">ge- + changed stem + -en</span></td></tr><tr class="data-row" data-cat="vowel" data-search="nehmen genommen"><td class="col-stem">nehmen</td><td>haben</td><td><span class="badge badge-vowel">genommen</span></td><td class="col-form">ich habe genommen</td><td><span class="example-line">Ich habe … genommen.</span><span class="note-line">nehmen → genommen; the participle is not predictable from the du form.</span></td></tr><tr class="sub-rule-row" data-cat="vowel"><td colspan="5"><span class="rule-label">Strong verbs — unchanged stem: </span><span class="rule-formula">ge- + stem + -en</span></td></tr><tr class="data-row" data-cat="vowel" data-search="lesen gelesen"><td class="col-stem">lesen</td><td>haben</td><td><span class="badge badge-vowel">gelesen</span></td><td class="col-form">ich habe gelesen</td><td><span class="example-line">Ich habe … gelesen.</span><span class="note-line">lesen → gelesen; -en, not -t.</span></td></tr><tr class="category-banner-row" data-cat="irregular"><td colspan="5"><div class="banner-inner"><span>Mixed &amp; Special Forms — Gemischte Verben &amp; Sonderformen</span><span class="banner-sub">Mixed verbs change the stem but keep -t; special verbs need memorizing.</span></div></td></tr><tr class="sub-rule-row" data-cat="irregular"><td colspan="5"><span class="rule-label">Mixed verbs: </span><span class="rule-formula">ge- + changed stem + -t</span></td></tr><tr class="data-row" data-cat="irregular" data-search="bringen gebracht"><td class="col-stem">bringen</td><td>haben</td><td><span class="badge badge-irregular">gebracht</span></td><td class="col-form">ich habe gebracht</td><td><span class="example-line">Ich habe … gebracht.</span><span class="note-line">bringen → gebracht: stem change plus -t.</span></td></tr><tr class="data-row" data-cat="irregular" data-search="denken gedacht"><td class="col-stem">denken</td><td>haben</td><td><span class="badge badge-irregular">gedacht</span></td><td class="col-form">ich habe gedacht</td><td><span class="example-line">Ich habe … gedacht.</span><span class="note-line">denken → gedacht.</span></td></tr><tr class="sub-rule-row" data-cat="irregular"><td colspan="5"><span class="rule-label">Special forms: </span><span class="rule-formula">Memorize the Partizip II</span></td></tr><tr class="data-row" data-cat="irregular" data-search="sein gewesen"><td class="col-stem">sein</td><td>sein</td><td><span class="badge badge-irregular">gewesen</span></td><td class="col-form">ich bin gewesen</td><td><span class="example-line">Ich bin … gewesen.</span><span class="note-line">Perfekt of sein uses sein: ich bin gewesen.</span></td></tr><tr class="data-row" data-cat="irregular" data-search="haben gehabt"><td class="col-stem">haben</td><td>haben</td><td><span class="badge badge-irregular">gehabt</span></td><td class="col-form">ich habe gehabt</td><td><span class="example-line">Ich habe … gehabt.</span><span class="note-line">Perfekt of haben uses haben: ich habe gehabt.</span></td></tr><tr class="data-row" data-cat="irregular" data-search="werden geworden"><td class="col-stem">werden</td><td>sein</td><td><span class="badge badge-irregular">geworden</span></td><td class="col-form">ich bin geworden</td><td><span class="example-line">Ich bin … geworden.</span><span class="note-line">Becoming: geworden. Action passive uses worden instead.</span></td></tr><tr class="category-banner-row" data-cat="modal"><td colspan="5"><div class="banner-inner"><span>Modal Verbs — Modalverben</span><span class="banner-sub">All six modal verbs + möchten: haben is the auxiliary.</span></div></td></tr><tr class="sub-rule-row" data-cat="modal"><td colspan="5"><span class="rule-label">With another infinitive: </span><span class="rule-formula">haben + main infinitive + modal infinitive</span><br><span class="rule-label">Without another infinitive: </span><span class="rule-formula">haben + Partizip II</span></td></tr><tr class="data-row" data-cat="modal" data-search="können gekonnt"><td class="col-stem">können</td><td>haben</td><td><span class="badge badge-modal">gekonnt</span><span class="note-line">With another verb: können</span></td><td class="col-form">Ich habe schwimmen können.</td><td><span class="example-line">I was able to swim.</span><span class="note-line">Participle without another infinitive: … habe gekonnt. Two-infinitive pattern: … habe … können.</span></td></tr><tr class="data-row" data-cat="modal" data-search="müssen gemusst"><td class="col-stem">müssen</td><td>haben</td><td><span class="badge badge-modal">gemusst</span><span class="note-line">With another verb: müssen</span></td><td class="col-form">Ich habe arbeiten müssen.</td><td><span class="example-line">I had to work.</span><span class="note-line">Participle without another infinitive: … habe gemusst. Two-infinitive pattern: … habe … müssen.</span></td></tr><tr class="data-row" data-cat="modal" data-search="dürfen gedurft"><td class="col-stem">dürfen</td><td>haben</td><td><span class="badge badge-modal">gedurft</span><span class="note-line">With another verb: dürfen</span></td><td class="col-form">Ich habe früher gehen dürfen.</td><td><span class="example-line">I was allowed to leave earlier.</span><span class="note-line">Participle without another infinitive: … habe gedurft. Two-infinitive pattern: … habe … dürfen.</span></td></tr><tr class="data-row" data-cat="modal" data-search="sollen gesollt"><td class="col-stem">sollen</td><td>haben</td><td><span class="badge badge-modal">gesollt</span><span class="note-line">With another verb: sollen</span></td><td class="col-form">Ich habe den Chef anrufen sollen.</td><td><span class="example-line">I was supposed to call the boss.</span><span class="note-line">Participle without another infinitive: … habe gesollt. Two-infinitive pattern: … habe … sollen.</span></td></tr><tr class="data-row" data-cat="modal" data-search="wollen gewollt"><td class="col-stem">wollen</td><td>haben</td><td><span class="badge badge-modal">gewollt</span><span class="note-line">With another verb: wollen</span></td><td class="col-form">Ich habe Deutsch lernen wollen.</td><td><span class="example-line">I wanted to learn German.</span><span class="note-line">Participle without another infinitive: … habe gewollt. Two-infinitive pattern: … habe … wollen.</span></td></tr><tr class="data-row" data-cat="modal" data-search="mögen gemocht"><td class="col-stem">mögen</td><td>haben</td><td><span class="badge badge-modal">gemocht</span><span class="note-line">With another verb: mögen</span></td><td class="col-form">Ich habe den Kurs gemocht.</td><td><span class="example-line">I liked the course. With another infinitive (less common): Ich habe nicht mitkommen mögen.</span><span class="note-line">Participle without another infinitive: … habe gemocht. Two-infinitive pattern: … habe … mögen.</span></td></tr><tr class="sub-rule-row" data-cat="modal"><td colspan="5"><span class="rule-label">Sonderfall: </span><span class="rule-source">möchten</span></td></tr><tr class="data-row" data-cat="modal" data-search="möchten möchte wollte wollen gewollt"><td class="col-stem">möchten</td><td>haben (with wollen)</td><td>No separate Partizip II for the polite-wish form.</td><td class="col-form">Ich wollte einen Termin vereinbaren.</td><td><span class="example-line">I wanted to make an appointment.</span><span class="note-line">For a past wish use wollen: usually wollte; Perfekt: Ich habe einen Termin vereinbaren wollen. Gemocht means liked.</span></td></tr><tr class="category-banner-row" data-cat="separable"><td colspan="5"><div class="banner-inner"><span>Separable Prefixes — Trennbare Präfixe</span><span class="banner-sub">Insert ge- between the separable prefix and the verb stem.</span></div></td></tr><tr class="sub-rule-row" data-cat="separable"><td colspan="5"><span class="rule-label">Separable prefixes: </span><span class="rule-formula">prefix + ge- + stem + -t / -en</span></td></tr><tr class="data-row" data-cat="separable" data-search="einkaufen eingekauft"><td class="col-stem">einkaufen</td><td>haben</td><td><span class="badge badge-separable">eingekauft</span></td><td class="col-form">ich habe eingekauft</td><td><span class="example-line">Ich habe … eingekauft.</span><span class="note-line">ein-ge-kauft; the separable prefix stays attached in Partizip II.</span></td></tr><tr class="data-row" data-cat="separable" data-search="teilnehmen teilgenommen"><td class="col-stem">teilnehmen</td><td>haben</td><td><span class="badge badge-separable">teilgenommen</span></td><td class="col-form">ich habe teilgenommen</td><td><span class="example-line">Ich habe … teilgenommen.</span><span class="note-line">teil + genommen → teilgenommen.</span></td></tr><tr class="data-row" data-cat="separable" data-search="aufstehen aufgestanden"><td class="col-stem">aufstehen</td><td>sein</td><td><span class="badge badge-separable">aufgestanden</span></td><td class="col-form">ich bin aufgestanden</td><td><span class="example-line">Ich bin … aufgestanden.</span><span class="note-line">auf + gestanden → aufgestanden; auxiliary: sein.</span></td></tr><tr class="category-banner-row" data-cat="inseparable"><td colspan="5"><div class="banner-inner"><span>Inseparable Prefixes — Untrennbare Präfixe</span><span class="banner-sub">be-, emp-, ent-, er-, ge-, miss-, ver-, zer-: do not add ge-.</span></div></td></tr><tr class="sub-rule-row" data-cat="inseparable"><td colspan="5"><span class="rule-label">Inseparable prefixes: </span><span class="rule-formula">prefix + stem + -t / -en; no extra ge-</span></td></tr><tr class="data-row" data-cat="inseparable" data-search="besuchen besucht"><td class="col-stem">besuchen</td><td>haben</td><td><span class="badge badge-inseparable">besucht</span></td><td class="col-form">ich habe besucht</td><td><span class="example-line">Ich habe … besucht.</span><span class="note-line">be-sucht, not gebesucht.</span></td></tr><tr class="data-row" data-cat="inseparable" data-search="verstehen verstanden"><td class="col-stem">verstehen</td><td>haben</td><td><span class="badge badge-inseparable">verstanden</span></td><td class="col-form">ich habe verstanden</td><td><span class="example-line">Ich habe … verstanden.</span><span class="note-line">ver-standen; strong ending -en. Auxiliary is haben.</span></td></tr><tr class="category-banner-row" data-cat="special"><td colspan="5"><div class="banner-inner"><span>Verbs in -ieren — Verben auf -ieren</span><span class="banner-sub">Stem + -t, without ge-.</span></div></td></tr><tr class="sub-rule-row" data-cat="special"><td colspan="5"><span class="rule-label">Verbs ending in -ieren: </span><span class="rule-formula">stem + -t; no ge-</span></td></tr><tr class="data-row" data-cat="special" data-search="studieren studiert"><td class="col-stem">studieren</td><td>haben</td><td><span class="badge badge-special">studiert</span></td><td class="col-form">ich habe studiert</td><td><span class="example-line">Ich habe … studiert.</span><span class="note-line">studier-t, not gestudiert.</span></td></tr><tr class="data-row" data-cat="special" data-search="organisieren organisiert"><td class="col-stem">organisieren</td><td>haben</td><td><span class="badge badge-special">organisiert</span></td><td class="col-form">ich habe organisiert</td><td><span class="example-line">Ich habe … organisiert.</span><span class="note-line">organisier-t; Partizip II stays unchanged for every person.</span></td></tr></tbody>
+        </table>
+        <div id="perfekt-empty-state" class="empty-state is-hidden">
+          No conjugation rows match the selected category or search query.
+        </div>
+      </div>
+    </section>
+</section>  </div>
+
+  <script>document.querySelectorAll('.tense-panel').forEach(function(panel) { const getLocal = id => panel.querySelector('[id="' + (panel.id === 'tense-perfekt' ? 'perfekt-' : '') + id + '"]'); 
+      var buttons = panel.querySelectorAll(".filter-btn");
+      var dataRows = Array.prototype.slice.call(panel.querySelectorAll("tr.data-row"));
+      var subRows = Array.prototype.slice.call(panel.querySelectorAll("tr.sub-rule-row"));
+      var bannerRows = Array.prototype.slice.call(panel.querySelectorAll("tr.category-banner-row"));
+      var searchInput = getLocal("search-input");
+      var clearBtn = getLocal("clear-btn");
+      var emptyState = getLocal("empty-state");
+
+      var activeFilter = "all";
+
+      // Store original plain text of highlightable text nodes once so search highlighting is clean and reversible
+      var textTargets = [];
+      for (var i = 0; i < dataRows.length; i++) {
+        var row = dataRows[i];
+        var cells = row.querySelectorAll("td.col-pronoun, td.col-english, td.col-stem, td.col-form, .badge, .example-line, .note-line");
+        for (var c = 0; c < cells.length; c++) {
+          var hasNestedTarget = cells[c].querySelector(".example-line, .note-line, .badge");
+          if (!hasNestedTarget) {
+            textTargets.push({
+              el: cells[c],
+              originalText: cells[c].textContent
+            });
+          }
+        }
+      }
+
+      function escapeHtml(str) {
+        return str
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function applyHighlights(query) {
+        var trimmed = query.trim().toLowerCase();
+        for (var t = 0; t < textTargets.length; t++) {
+          var item = textTargets[t];
+          var orig = item.originalText;
+          if (!trimmed) {
+            item.el.textContent = orig;
+            continue;
+          }
+
+          var lowerOrig = orig.toLowerCase();
+          var idx = lowerOrig.indexOf(trimmed);
+          if (idx === -1) {
+            item.el.textContent = orig;
+          } else {
+            var out = "";
+            var cursor = 0;
+            var qLen = trimmed.length;
+            while (idx !== -1) {
+              out += escapeHtml(orig.slice(cursor, idx));
+              out += '<mark class="hl">' + escapeHtml(orig.slice(idx, idx + qLen)) + "</mark>";
+              cursor = idx + qLen;
+              idx = lowerOrig.indexOf(trimmed, cursor);
+            }
+            out += escapeHtml(orig.slice(cursor));
+            item.el.innerHTML = out;
+          }
+        }
+      }
+
+      function updateTableView() {
+        var query = (searchInput ? searchInput.value : "").trim().toLowerCase();
+        var visibleDataByCat = {
+          "regular": 0,
+          "vowel": 0,
+          "irregular": 0,
+          "modal": 0,
+          "separable": 0,
+          "inseparable": 0,
+          "special": 0
+        };
+        var totalVisible = 0;
+
+        applyHighlights(query);
+
+        // Filter data rows by active category + search query
+        for (var i = 0; i < dataRows.length; i++) {
+          var row = dataRows[i];
+          var rowCat = row.getAttribute("data-cat");
+          var matchesCategory = activeFilter === "all" || rowCat === activeFilter;
+          var matchesQuery = !query || (row.textContent + " " + (row.getAttribute("data-search") || "")).toLowerCase().indexOf(query) !== -1;
+
+          if (matchesCategory && matchesQuery) {
+            row.classList.remove("is-hidden");
+            if (Object.prototype.hasOwnProperty.call(visibleDataByCat, rowCat)) {
+              visibleDataByCat[rowCat] += 1;
+            }
+            totalVisible += 1;
+          } else {
+            row.classList.add("is-hidden");
+          }
+        }
+
+        // Show/hide sub-rule rows based on whether any following data row in that sub-rule is visible
+        for (var s = 0; s < subRows.length; s++) {
+          var subRow = subRows[s];
+          var subCat = subRow.getAttribute("data-cat");
+          var categoryAllowed = activeFilter === "all" || subCat === activeFilter;
+          var hasVisibleSibling = false;
+
+          var next = subRow.nextElementSibling;
+          while (next && !next.classList.contains("sub-rule-row") && !next.classList.contains("category-banner-row")) {
+            if (next.classList.contains("data-row") && !next.classList.contains("is-hidden")) {
+              hasVisibleSibling = true;
+              break;
+            }
+            next = next.nextElementSibling;
+          }
+
+          if (categoryAllowed && hasVisibleSibling) {
+            subRow.classList.remove("is-hidden");
+          } else {
+            subRow.classList.add("is-hidden");
+          }
+        }
+
+        // Show/hide category banner rows if their category has visible rows
+        for (var m = 0; m < bannerRows.length; m++) {
+          var bannerRow = bannerRows[m];
+          var catId = bannerRow.getAttribute("data-cat");
+          var categoryMatch = activeFilter === "all" || catId === activeFilter;
+          if (categoryMatch && visibleDataByCat[catId] > 0) {
+            bannerRow.classList.remove("is-hidden");
+          } else {
+            bannerRow.classList.add("is-hidden");
+          }
+        }
+
+        // Update filter button active state
+        for (var b = 0; b < buttons.length; b++) {
+          var btnFilter = buttons[b].getAttribute("data-filter");
+          if (btnFilter === activeFilter) {
+            buttons[b].classList.add("active");
+          } else {
+            buttons[b].classList.remove("active");
+          }
+        }
+
+        // Toggle empty state message
+        if (emptyState) {
+          if (totalVisible === 0) {
+            emptyState.classList.remove("is-hidden");
+          } else {
+            emptyState.classList.add("is-hidden");
+          }
+        }
+      }
+
+      for (var j = 0; j < buttons.length; j++) {
+        buttons[j].addEventListener("click", function () {
+          activeFilter = this.getAttribute("data-filter") || "all";
+          updateTableView();
+        });
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener("input", function () {
+          updateTableView();
+        });
+      }
+
+      if (clearBtn) {
+        clearBtn.addEventListener("click", function () {
+          if (searchInput) {
+            searchInput.value = "";
+            searchInput.focus();
+          }
+          activeFilter = "all";
+          updateTableView();
+        });
+      }
+
+      updateTableView();
+     });</script>
+<script src="../assets/js/conjugation-tabs.js" defer></script>
+</body>
+</html>

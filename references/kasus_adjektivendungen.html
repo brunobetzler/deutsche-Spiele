@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kasus, Endungen &amp; Pronomen · Deutsche Spiele</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Warm Amber / Brown base palette and distinct per-case color tokens */
+    :root {
+      --bg-page: #fdf8f2;
+      --card-bg: #ffffff;
+      --amber-light: #fef3c7;
+      --amber-soft: #fffbeb;
+      --amber-row: #fef9e7;
+      --brown-dark: #451a03;
+      --brown-mid: #78350f;
+      --brown-accent: #92400e;
+      --border-amber: #e6d5b8;
+      --border-strong: #d4b483;
+      --text-muted: #7c5838;
+
+      --masc-bg: #dbeafe;
+      --masc-fg: #1e3a8a;
+      --fem-bg: #fce7f3;
+      --fem-fg: #831843;
+      --neut-bg: #dcfce7;
+      --neut-fg: #14532d;
+      --plur-bg: #ede9fe;
+      --plur-fg: #4c1d95;
+
+      /* Case distinction colors (shared across top & bottom tables) */
+      --case-nom-bg: #e3f2d6;
+      --case-nom-tint: #f6faef;
+      --case-nom-border: #b7d69a;
+      --case-nom-fg: #2b4c14;
+
+      --case-akk-bg: #e4edf6;
+      --case-akk-tint: #f5f9fd;
+      --case-akk-border: #adc6e0;
+      --case-akk-fg: #1c3d5e;
+
+      --case-dat-bg: #fdd9b5;
+      --case-dat-tint: #fff6ec;
+      --case-dat-border: #eab682;
+      --case-dat-fg: #6c3608;
+
+      --case-gen-bg: #ebd3d9;
+      --case-gen-tint: #fbf4f6;
+      --case-gen-border: #d2a9b4;
+      --case-gen-fg: #5c2231;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--brown-dark);
+      padding: 16px 12px 36px;
+      line-height: 1.3;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: flex-start;
+      margin-bottom: 10px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 8px;
+      background-color: var(--amber-light);
+      color: var(--brown-mid);
+      border: 1px solid var(--border-strong);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .back-link:hover {
+      background-color: #fde68a;
+      transform: translateY(-1px);
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--brown-dark);
+      margin-bottom: 2px;
+    }
+
+    .subtitle {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-amber);
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(120, 53, 15, 0.05);
+    }
+
+    .table-wrap + .table-wrap {
+      margin-top: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+    }
+
+    /* Top four-case table styling */
+    .case-table th,
+    .case-table td {
+      border: 1px solid var(--border-amber);
+      padding: 7px 8px;
+      vertical-align: middle;
+      text-align: left;
+    }
+
+    .case-table thead th {
+      background-color: var(--amber-light);
+      color: var(--brown-mid);
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      padding: 6px 8px;
+    }
+
+    .case-table .case-label {
+      font-weight: 700;
+      font-size: 12px;
+      width: 120px;
+    }
+
+    .case-table .case-sub {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 500;
+      opacity: 0.8;
+      margin-top: 1px;
+    }
+
+    /* Per-case styling on top four-case rows */
+    .case-table tr.row-nom .case-label {
+      background-color: var(--case-nom-bg);
+      color: var(--case-nom-fg);
+      border-left: 3.5px solid var(--case-nom-border);
+    }
+    .case-table tr.row-nom td:not(.case-label) {
+      background-color: var(--case-nom-tint);
+    }
+
+    .case-table tr.row-akk .case-label {
+      background-color: var(--case-akk-bg);
+      color: var(--case-akk-fg);
+      border-left: 3.5px solid var(--case-akk-border);
+    }
+    .case-table tr.row-akk td:not(.case-label) {
+      background-color: var(--case-akk-tint);
+    }
+
+    .case-table tr.row-dat .case-label {
+      background-color: var(--case-dat-bg);
+      color: var(--case-dat-fg);
+      border-left: 3.5px solid var(--case-dat-border);
+    }
+    .case-table tr.row-dat td:not(.case-label) {
+      background-color: var(--case-dat-tint);
+    }
+
+    .case-table tr.row-gen .case-label {
+      background-color: var(--case-gen-bg);
+      color: var(--case-gen-fg);
+      border-left: 3.5px solid var(--case-gen-border);
+    }
+    .case-table tr.row-gen td:not(.case-label) {
+      background-color: var(--case-gen-tint);
+    }
+
+    .col-cell {
+      width: 210px;
+    }
+
+    .line-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      padding: 2.5px 6px;
+      border-radius: 6px;
+      font-size: 12px;
+      background-color: rgba(255, 255, 255, 0.85);
+    }
+
+    .line-row + .line-row {
+      margin-top: 2.5px;
+    }
+
+    .line-bestimmt {
+      font-weight: 600;
+      border: 1px solid rgba(120, 53, 15, 0.14);
+    }
+
+    .line-unbestimmt {
+      border: 1px dashed rgba(120, 53, 15, 0.28);
+    }
+
+    .line-kein {
+      background-color: rgba(254, 243, 199, 0.55);
+      border: 1px solid rgba(120, 53, 15, 0.12);
+    }
+
+    .article-text u {
+      text-decoration-color: var(--brown-accent);
+      text-underline-offset: 2px;
+      font-weight: 700;
+    }
+
+    .adj-tag {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      background-color: var(--amber-light);
+      color: var(--brown-mid);
+      border: 1px solid var(--border-strong);
+      white-space: nowrap;
+    }
+
+    .badge-m { background-color: var(--masc-bg); color: var(--masc-fg); border-color: #bfdbfe; }
+    .badge-f { background-color: var(--fem-bg); color: var(--fem-fg); border-color: #fbcfe8; }
+    .badge-n { background-color: var(--neut-bg); color: var(--neut-fg); border-color: #bbf7d0; }
+    .badge-pl { background-color: var(--plur-bg); color: var(--plur-fg); border-color: #ddd6fe; }
+
+    /* Bottom Possessivartikel table styling */
+    .poss-table th,
+    .poss-table td {
+      border: 1px solid var(--border-amber);
+      padding: 4px 7px;
+      font-size: 12px;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    .poss-table thead th {
+      background-color: var(--amber-light);
+      color: var(--brown-mid);
+      font-weight: 700;
+      padding: 6px 7px;
+    }
+
+    .poss-table .case-cell {
+      font-weight: 700;
+      width: 112px;
+    }
+
+    .poss-nom {
+      background-color: var(--case-nom-bg);
+      color: var(--case-nom-fg);
+      border-left: 3.5px solid var(--case-nom-border);
+    }
+    .poss-akk {
+      background-color: var(--case-akk-bg);
+      color: var(--case-akk-fg);
+      border-left: 3.5px solid var(--case-akk-border);
+    }
+    .poss-dat {
+      background-color: var(--case-dat-bg);
+      color: var(--case-dat-fg);
+      border-left: 3.5px solid var(--case-dat-border);
+    }
+    .poss-gen {
+      background-color: var(--case-gen-bg);
+      color: var(--case-gen-fg);
+      border-left: 3.5px solid var(--case-gen-border);
+    }
+
+    .poss-table .pronoun-cell {
+      font-weight: 600;
+      width: 92px;
+      color: var(--brown-mid);
+    }
+
+    .poss-table tr.poss-row-nom .pronoun-cell { background-color: rgba(227, 242, 214, 0.45); }
+    .poss-table tr.poss-row-nom td:not(.case-cell):not(.pronoun-cell) { background-color: var(--case-nom-tint); }
+
+    .poss-table tr.poss-row-akk .pronoun-cell { background-color: rgba(228, 237, 246, 0.5); }
+    .poss-table tr.poss-row-akk td:not(.case-cell):not(.pronoun-cell) { background-color: var(--case-akk-tint); }
+
+    .poss-table tr.poss-row-dat .pronoun-cell { background-color: rgba(253, 217, 181, 0.45); }
+    .poss-table tr.poss-row-dat td:not(.case-cell):not(.pronoun-cell) { background-color: var(--case-dat-tint); }
+
+    .poss-table tr.poss-row-gen .pronoun-cell { background-color: rgba(235, 211, 217, 0.45); }
+    .poss-table tr.poss-row-gen td:not(.case-cell):not(.pronoun-cell) { background-color: var(--case-gen-tint); }
+
+    .poss-table tbody td:not(.case-cell) {
+      color: var(--brown-dark);
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 12px 10px 32px;
+      }
+
+      h1 {
+        font-size: 20px;
+      }
+    }
+    .reference-table-title { margin: 28px 0 12px; font-size: 20px; font-weight: 700; }
+    .reference-note { margin: 12px 0; line-height: 1.6; }
+    .reflexive-table { width: 100%; border-collapse: collapse; }
+    .reflexive-table th, .reflexive-table td { padding: 12px 14px; border: 1px solid var(--border-amber); text-align: left; vertical-align: top; }
+    .reflexive-table thead th { background: var(--amber-light); }
+  </style>
+    <link rel="stylesheet" href="../assets/css/study-theme.css">
+  <style>
+    /* Compact only tables 2–4; the case/adjective table retains its existing styles. */
+    .kasus-reference .compact-reference-table {
+      max-height: 380px;
+      overflow: auto;
+      overscroll-behavior: contain;
+      scrollbar-color: #92afa0 #f0f5f1;
+    }
+    .kasus-reference .possessive-overview { max-width: 760px; }
+    .kasus-reference .pronoun-overview { max-width: 520px; }
+    .kasus-reference .reflexive-examples { max-width: 900px; }
+    .study-page.kasus-reference .compact-reference-table table {
+      min-width: 420px !important;
+      font-size: 13px !important;
+      line-height: 1.4;
+    }
+    .study-page.kasus-reference .possessive-overview table { min-width: 620px !important; }
+    .study-page.kasus-reference .reflexive-examples table { min-width: 640px !important; }
+    .study-page.kasus-reference .compact-reference-table th,
+    .study-page.kasus-reference .compact-reference-table td {
+      padding: 5px 9px !important;
+      font-size: 13px !important;
+      line-height: 1.4;
+      min-width: 0;
+    }
+    .kasus-reference .compact-reference-table thead th {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+    .study-page.kasus-reference .compact-reference-table tbody th[scope="colgroup"] {
+      background: #25665d !important;
+      color: #ffffff !important;
+      border-color: #25665d !important;
+      padding: 8px 10px !important;
+      font-weight: 700;
+    }
+    .study-page.kasus-reference .compact-reference-table tbody th[scope="colgroup"] .example-translation {
+      color: #e2f3ee !important;
+    }
+    .kasus-reference .compact-reference-table .example-translation {
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    .kasus-reference #possessivartikel,
+    .kasus-reference #reflexivpronomen,
+    .kasus-reference #reflexiv-verwendung { font-size: 18px; margin: 22px 0 10px; }
+    @media print {
+      .kasus-reference .compact-reference-table { max-height: none; overflow: visible; }
+    }
+  </style>
+    <script src="../assets/js/study-theme.js" defer></script>
+<style>.genitiv-ending-badge{display:inline-block;white-space:nowrap;padding:2px 8px;margin-left:4px;border:1px solid #b9d2c6;border-radius:999px;background:#e5f0e9;color:#14584d;font-size:12px;line-height:1.5;font-weight:600}</style></head>
+<body class="study-page study-reference kasus-reference">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../index.html">All chapters</a></nav>
+  <div class="container">
+    <!-- Top navigation link back to index.html -->
+    <div class="top-bar">
+      <a href="../index.html" class="back-link">&larr; Index</a>
+    </div>
+
+    <h1>Kasus, Endungen &amp; Pronomen</h1>
+    <p class="subtitle">Nominativ, Akkusativ, Dativ, Genitiv, Possessivartikel &amp; Reflexivpronomen</p>
+
+    <h2 class="reference-table-title" id="kasus-endungen">1. Artikel und Adjektivendungen nach Kasus <span class="topic-title-en" lang="en">— Articles and adjective endings by case</span></h2>
+    <!-- Primary four-case table -->
+    <div class="table-wrap">
+      <table class="case-table" aria-labelledby="kasus-endungen">
+        <thead>
+          <tr>
+            <th>Kasus</th>
+            <th><span class="adj-tag badge-m">Mask.</span></th>
+            <th><span class="adj-tag badge-f">Fem.</span></th>
+            <th><span class="adj-tag badge-n">Neut.</span></th>
+            <th><span class="adj-tag badge-pl">Plur.</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Nominativ -->
+          <tr class="row-nom">
+            <td class="case-label">Nominativ<span class="case-sub">wer? was?</span></td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">d<u>er</u></span><span class="adj-tag">-e</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein</span><span class="adj-tag">-er</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein</span><span class="adj-tag">-er</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">di<u>e</u></span><span class="adj-tag">-e</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein<u>e</u></span><span class="adj-tag">-e</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>e</u></span><span class="adj-tag">-e</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">da<u>s</u></span><span class="adj-tag">-e</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein</span><span class="adj-tag">-es</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein</span><span class="adj-tag">-es</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">di<u>e</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">&mdash;</span><span class="adj-tag">-e</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>e</u></span><span class="adj-tag">-en</span></div>
+            </td>
+          </tr>
+
+          <!-- Akkusativ -->
+          <tr class="row-akk">
+            <td class="case-label">Akkusativ<span class="case-sub">wen? was?</span></td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">d<u>en</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein<u>en</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>en</u></span><span class="adj-tag">-en</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">di<u>e</u></span><span class="adj-tag">-e</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein<u>e</u></span><span class="adj-tag">-e</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>e</u></span><span class="adj-tag">-e</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">da<u>s</u></span><span class="adj-tag">-e</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein</span><span class="adj-tag">-es</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein</span><span class="adj-tag">-es</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">di<u>e</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">&mdash;</span><span class="adj-tag">-e</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>e</u></span><span class="adj-tag">-en</span></div>
+            </td>
+          </tr>
+
+          <!-- Dativ -->
+          <tr class="row-dat">
+            <td class="case-label">Dativ<span class="case-sub">wem?</span></td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">d<u>em</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein<u>em</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>em</u></span><span class="adj-tag">-en</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">d<u>er</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein<u>er</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>er</u></span><span class="adj-tag">-en</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">d<u>em</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein<u>em</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>em</u></span><span class="adj-tag">-en</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">d<u>en</u> ... +n</span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">&mdash; ... +n</span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>en</u> ... +n</span><span class="adj-tag">-en</span></div>
+            </td>
+          </tr>
+
+          <!-- Genitiv -->
+          <tr class="row-gen">
+            <td class="case-label">Genitiv<span class="case-sub">wessen?</span></td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">d<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">d<u>er</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein<u>er</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>er</u></span><span class="adj-tag">-en</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">d<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">ein<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
+            </td>
+            <td class="col-cell">
+              <div class="line-row line-bestimmt"><span class="article-text">d<u>er</u></span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">&mdash;</span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-kein"><span class="article-text">kein<u>er</u></span><span class="adj-tag">-en</span></div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="reference-table-title" id="possessivartikel">2. Possessivartikel nach Person und Kasus <span class="topic-title-en" lang="en">— Possessive determiners by person and case</span></h2>
+    <!-- Possessivartikel reference table -->
+    <div class="table-wrap compact-reference-table possessive-overview">
+      <table class="poss-table" aria-labelledby="possessivartikel">
+        <thead>
+          <tr>
+            <th>Cases</th>
+            <th>Pronomen</th>
+            <th>Maskulin (der)</th>
+            <th>Feminin (die)</th>
+            <th>Neutral (das)</th>
+            <th>Plural (die)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Nominativ -->
+          <tr class="poss-row-nom">
+            <td rowspan="8" class="case-cell poss-nom">Nominativ</td>
+            <td class="pronoun-cell">ich</td>
+            <td>mein</td>
+            <td>meine</td>
+            <td>mein</td>
+            <td>meine</td>
+          </tr>
+          <tr class="poss-row-nom">
+            <td class="pronoun-cell">du</td>
+            <td>dein</td>
+            <td>deine</td>
+            <td>dein</td>
+            <td>deine</td>
+          </tr>
+          <tr class="poss-row-nom">
+            <td class="pronoun-cell">er, es</td>
+            <td>sein</td>
+            <td>seine</td>
+            <td>sein</td>
+            <td>seine</td>
+          </tr>
+          <tr class="poss-row-nom">
+            <td class="pronoun-cell">sie</td>
+            <td>ihr</td>
+            <td>ihre</td>
+            <td>ihr</td>
+            <td>ihre</td>
+          </tr>
+          <tr class="poss-row-nom">
+            <td class="pronoun-cell">wir</td>
+            <td>unser</td>
+            <td>unsere</td>
+            <td>unser</td>
+            <td>unsere</td>
+          </tr>
+          <tr class="poss-row-nom">
+            <td class="pronoun-cell">ihr</td>
+            <td>euer</td>
+            <td>eure</td>
+            <td>euer</td>
+            <td>eure</td>
+          </tr>
+          <tr class="poss-row-nom">
+            <td class="pronoun-cell">sie</td>
+            <td>ihr</td>
+            <td>ihre</td>
+            <td>ihr</td>
+            <td>ihre</td>
+          </tr>
+          <tr class="poss-row-nom">
+            <td class="pronoun-cell">Sie</td>
+            <td>Ihr</td>
+            <td>Ihre</td>
+            <td>Ihr</td>
+            <td>Ihre</td>
+          </tr>
+
+          <!-- Akkusativ -->
+          <tr class="poss-row-akk">
+            <td rowspan="8" class="case-cell poss-akk">Akkusativ</td>
+            <td class="pronoun-cell">ich</td>
+            <td>meinen</td>
+            <td>meine</td>
+            <td>mein</td>
+            <td>meine</td>
+          </tr>
+          <tr class="poss-row-akk">
+            <td class="pronoun-cell">du</td>
+            <td>deinen</td>
+            <td>deine</td>
+            <td>dein</td>
+            <td>deine</td>
+          </tr>
+          <tr class="poss-row-akk">
+            <td class="pronoun-cell">er, es</td>
+            <td>seinen</td>
+            <td>seine</td>
+            <td>sein</td>
+            <td>seine</td>
+          </tr>
+          <tr class="poss-row-akk">
+            <td class="pronoun-cell">sie</td>
+            <td>ihren</td>
+            <td>ihre</td>
+            <td>ihr</td>
+            <td>ihre</td>
+          </tr>
+          <tr class="poss-row-akk">
+            <td class="pronoun-cell">wir</td>
+            <td>unseren</td>
+            <td>unsere</td>
+            <td>unser</td>
+            <td>unsere</td>
+          </tr>
+          <tr class="poss-row-akk">
+            <td class="pronoun-cell">ihr</td>
+            <td>euren</td>
+            <td>eure</td>
+            <td>euer</td>
+            <td>eure</td>
+          </tr>
+          <tr class="poss-row-akk">
+            <td class="pronoun-cell">sie</td>
+            <td>ihren</td>
+            <td>ihre</td>
+            <td>ihr</td>
+            <td>ihre</td>
+          </tr>
+          <tr class="poss-row-akk">
+            <td class="pronoun-cell">Sie</td>
+            <td>Ihren</td>
+            <td>Ihre</td>
+            <td>Ihr</td>
+            <td>Ihre</td>
+          </tr>
+
+          <!-- Dativ -->
+          <tr class="poss-row-dat">
+            <td rowspan="8" class="case-cell poss-dat">Dativ</td>
+            <td class="pronoun-cell">ich</td>
+            <td>meinem</td>
+            <td>meiner</td>
+            <td>meinem</td>
+            <td>meinen <span class="genitiv-ending-badge" title="Ending">+n</span></td>
+          </tr>
+          <tr class="poss-row-dat">
+            <td class="pronoun-cell">du</td>
+            <td>deinem</td>
+            <td>deiner</td>
+            <td>deinem</td>
+            <td>deinen <span class="genitiv-ending-badge" title="Ending">+n</span></td>
+          </tr>
+          <tr class="poss-row-dat">
+            <td class="pronoun-cell">er, es</td>
+            <td>seinem</td>
+            <td>seiner</td>
+            <td>seinem</td>
+            <td>seinen <span class="genitiv-ending-badge" title="Ending">+n</span></td>
+          </tr>
+          <tr class="poss-row-dat">
+            <td class="pronoun-cell">sie</td>
+            <td>ihrem</td>
+            <td>ihrer</td>
+            <td>ihrem</td>
+            <td>ihren <span class="genitiv-ending-badge" title="Ending">+n</span></td>
+          </tr>
+          <tr class="poss-row-dat">
+            <td class="pronoun-cell">wir</td>
+            <td>unserem</td>
+            <td>unserer</td>
+            <td>unserem</td>
+            <td>unseren <span class="genitiv-ending-badge" title="Ending">+n</span></td>
+          </tr>
+          <tr class="poss-row-dat">
+            <td class="pronoun-cell">ihr</td>
+            <td>eurem</td>
+            <td>eurer</td>
+            <td>eurem</td>
+            <td>euren <span class="genitiv-ending-badge" title="Ending">+n</span></td>
+          </tr>
+          <tr class="poss-row-dat">
+            <td class="pronoun-cell">sie</td>
+            <td>ihrem</td>
+            <td>ihrer</td>
+            <td>ihrem</td>
+            <td>ihren <span class="genitiv-ending-badge" title="Ending">+n</span></td>
+          </tr>
+          <tr class="poss-row-dat">
+            <td class="pronoun-cell">Sie</td>
+            <td>Ihrem</td>
+            <td>Ihrer</td>
+            <td>Ihrem</td>
+            <td>Ihren <span class="genitiv-ending-badge" title="Ending">+n</span></td>
+          </tr>
+
+          <!-- Genitiv -->
+          <tr class="poss-row-gen">
+            <td rowspan="8" class="case-cell poss-gen">Genitiv</td>
+            <td class="pronoun-cell">ich</td>
+            <td>meines <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>meiner</td>
+            <td>meines <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>meiner</td>
+          </tr>
+          <tr class="poss-row-gen">
+            <td class="pronoun-cell">du</td>
+            <td>deines <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>deiner</td>
+            <td>deines <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>deiner</td>
+          </tr>
+          <tr class="poss-row-gen">
+            <td class="pronoun-cell">er, es</td>
+            <td>seines <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>seiner</td>
+            <td>seines <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>seiner</td>
+          </tr>
+          <tr class="poss-row-gen">
+            <td class="pronoun-cell">sie</td>
+            <td>ihres <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>ihrer</td>
+            <td>ihres <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>ihrer</td>
+          </tr>
+          <tr class="poss-row-gen">
+            <td class="pronoun-cell">wir</td>
+            <td>unseres <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>unserer</td>
+            <td>unseres <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>unserer</td>
+          </tr>
+          <tr class="poss-row-gen">
+            <td class="pronoun-cell">ihr</td>
+            <td>eures <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>eurer</td>
+            <td>eures <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>eurer</td>
+          </tr>
+          <tr class="poss-row-gen">
+            <td class="pronoun-cell">sie</td>
+            <td>ihres <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>ihrer</td>
+            <td>ihres <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>ihrer</td>
+          </tr>
+          <tr class="poss-row-gen">
+            <td class="pronoun-cell">Sie</td>
+            <td>Ihres <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>Ihrer</td>
+            <td>Ihres <span class="genitiv-ending-badge" title="Ending">+(e)s</span></td>
+            <td>Ihrer</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+<section aria-labelledby="reflexivpronomen">
+    <h2 class="reference-table-title" id="reflexivpronomen">3. Reflexivpronomen: Akkusativ und Dativ <span class="topic-title-en" lang="en">— Reflexive pronouns: accusative and dative</span></h2>
+    <div class="table-wrap compact-reference-table pronoun-overview">
+      <table class="reflexive-table" aria-labelledby="reflexivpronomen">
+        <thead><tr><th scope="col">Subjekt</th><th scope="col">Akkusativ · wen?</th><th scope="col">Dativ · wem?</th></tr></thead>
+        <tbody><tr><td>ich</td><td>mich</td><td>mir</td></tr>
+<tr><td>du</td><td>dich</td><td>dir</td></tr>
+<tr><td>er / sie / es</td><td>sich</td><td>sich</td></tr>
+<tr><td>wir</td><td>uns</td><td>uns</td></tr>
+<tr><td>ihr</td><td>euch</td><td>euch</td></tr>
+<tr><td>sie (Plural)</td><td>sich</td><td>sich</td></tr>
+<tr><td>Sie (höflich)</td><td>sich</td><td>sich</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap compact-reference-table reflexive-examples" style="margin-top: 12px;">
+      <table class="reflexive-table" aria-label="Wann benutzt man Reflexivpronomen?"><thead><tr><th scope="col">When / pattern</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th colspan="2" scope="colgroup">Alltag · Everyday patterns</th></tr>
+<tr><td><strong>Do something to yourself → Akkusativ.</strong></td><td><em>Ich wasche <strong>mich</strong>.</em><br><span class="example-translation" lang="en">I wash myself.</span></td></tr>
+<tr><td><strong>Do something for yourself → Dativ.</strong></td><td><em>Ich kaufe <strong>mir</strong> ein Buch.</em><br><span class="example-translation" lang="en">I buy myself a book.</span></td></tr>
+<tr><td><strong>Your body / clothing is affected → often Dativ.</strong><br>The body part or item is the accusative object.</td><td><em>Ich wasche <strong>mir die Hände</strong>. / Ich ziehe <strong>mir die Jacke</strong> an.</em><br><span class="example-translation" lang="en">I wash my hands. / I put my jacket on.</span></td></tr>
+<tr><td><strong>The verb requires a reflexive form.</strong><br>Not always “myself” in English; learn the whole expression.</td><td><em>Ich beeile <strong>mich</strong>. / Ich freue <strong>mich</strong> auf den Urlaub.</em><br><span class="example-translation" lang="en">I hurry. / I look forward to the holiday.</span></td></tr>
+<tr><td><strong>Some verb patterns require Dativ.</strong><br>Do not choose by the English translation alone.</td><td><em>Ich merke <strong>mir</strong> den Namen. / Ich stelle <strong>mir</strong> ein Haus vor.</em><br><span class="example-translation" lang="en">I remember the name. / I imagine a house.</span></td></tr>
+<tr><td><strong>Adding the reflexive form can change the meaning.</strong></td><td><em>Ich stelle <strong>mich</strong> vor. / Ich stelle <strong>den Plan</strong> vor.</em><br><span class="example-translation" lang="en">I introduce myself. / I present the plan.</span></td></tr>
+<tr><td><strong>After a preposition: referring to yourself.</strong><br>The preposition determines the case.</td><td><em>Ich achte auf <strong>mich</strong>. / Ich spreche mit <strong>mir</strong> selbst.</em><br><span class="example-translation" lang="en">I look after myself. / I talk to myself.</span></td></tr>
+<tr><th colspan="2" scope="colgroup">Weitere Konstruktionen · Other constructions</th></tr>
+<tr><td><strong>Each other: reciprocal meaning.</strong><br>With plural subjects, <em>uns / euch / sich</em> can mean <em>einander</em>.</td><td><em>Wir helfen <strong>uns</strong>. = Wir helfen <strong>einander</strong>.</em><br><span class="example-translation" lang="en">We help each other. (Context can also give uns a “ourselves” meaning.)</span></td></tr>
+<tr><td><strong>A change happens to a thing.</strong><br>The subject need not be a person; it is not acting deliberately.</td><td><em>Die Tür öffnet <strong>sich</strong>. / Das Wetter ändert <strong>sich</strong>.</em><br><span class="example-translation" lang="en">The door opens. / The weather changes.</span></td></tr>
+<tr><td><strong>sich lassen + infinitive = can be done.</strong></td><td><em>Die Tür lässt <strong>sich</strong> öffnen.</em><br><span class="example-translation" lang="en">The door can be opened.</span></td></tr>
+<tr><td><strong>How something works / feels in general.</strong><br>Fixed patterns; no literal “itself.”</td><td><em>Das Buch liest <strong>sich</strong> leicht. / Hier lebt es <strong>sich</strong> gut.</em><br><span class="example-translation" lang="en">The book is easy to read. / Life is good here.</span></td></tr>
+<tr><th colspan="2" scope="colgroup">Selten / gehoben · Rare / formal</th></tr>
+<tr><td><strong>Genitive reflexive forms also exist.</strong><br>Rare expressions use forms such as <em>meiner / deiner / seiner / ihrer selbst</em>; outside the everyday Akkusativ/Dativ chart.</td><td><em>Sie ist <strong>ihrer selbst</strong> sicher.</em><br><span class="example-translation" lang="en">She is sure of herself.</span></td></tr>
+<tr><th colspan="2" scope="colgroup">Grenze der Regel · What the rule does not mean</th></tr>
+<tr><td><strong>Not every action needs a reflexive pronoun.</strong><br>Use it when the verb/pattern calls for it. Another person takes a normal object pronoun.</td><td><em>Ich schlafe. / Ich wasche <strong>ihn</strong>.</em><br><span class="example-translation" lang="en">I sleep. / I wash him. (Not myself.)</span></td></tr>
+</tbody></table>
+    </div>
+    <h3 class="reference-table-title" id="reflexiv-verwendung">Reflexivpronomen und selbst: der Unterschied <span class="topic-title-en" lang="en">— Reflexive pronouns versus selbst</span></h3>
+    <div class="table-wrap compact-reference-table reflexive-examples">
+      <table class="reflexive-table" aria-labelledby="reflexiv-verwendung">
+        <thead><tr><th scope="col">Regel · Rule</th><th scope="col">Beispiel · Example</th></tr></thead>
+        <tbody>
+          <tr><th colspan="2" scope="colgroup">Reflexivpronomen <span class="example-translation" lang="en">— use one when an action “hits back” on the subject.</span></th></tr>
+          <tr><td><strong>Akkusativ:</strong> the person is the direct object.</td><td><em>Ich wasche <strong>mich</strong>.</em><br><span class="example-translation" lang="en">I wash myself.</span></td></tr>
+          <tr><td><strong>Dativ:</strong> in this pattern, a body part is the accusative object. Learn the case with the verb.</td><td><em>Ich wasche <strong>mir die Hände</strong>.</em><br><span class="example-translation" lang="en">I wash my hands.</span></td></tr>
+          <tr><th colspan="2" scope="colgroup">selbst <span class="example-translation" lang="en">— on one’s own / personally / without help.</span></th></tr>
+          <tr><td>Adds emphasis; it is not the reflexive object pronoun.</td><td><em>Ich mache das <strong>selbst</strong>.</em><br><span class="example-translation" lang="en">I do it myself / without help.</span><br><em>Das Kind zieht <strong>sich selbst</strong> an.</em><br><span class="example-translation" lang="en">The child gets dressed on their own / without help.</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    </section>
+  </div>
+</body>
+</html>

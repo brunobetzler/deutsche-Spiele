@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Sentence Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/study-theme.css">
+    <script src="../../assets/js/study-theme.js" defer></script>
+<link rel="stylesheet" href="../../assets/css/topic-tests.css">
+<script src="../../assets/js/quiz-topic-groups.js"></script>
+<script src="../../assets/js/topic-tests.js"></script>
+</head>
+<body class="study-page study-quiz">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
+
+<div class="container">
+    <div class="header">
+        <h1>🇩🇪 German Sentence Quiz</h1>
+        <span class="chapter-badge">Kapitel 6: Zeit mit Freunden</span>
+        <p class="chapter-topics">Feste &amp; Partys · Eine Mail schreiben · Auf dem Tisch</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">Progress: <strong id="progressText">0 / 0</strong></div>
+        <div class="stat-item">Score: <strong id="scoreText">0</strong></div>
+        <div class="stat-item">Accuracy: <strong id="accuracyText">100%</strong></div>
+    </div>
+
+    <!-- Question Prompt -->
+    <div class="prompt-card" id="promptContainer">
+        <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Input Area -->
+    <div id="quizForm">
+        <textarea id="userAnswer" placeholder="Type your German sentence translation here..." autocomplete="off" spellcheck="false" oninput="hideWarning()"></textarea>
+        <div id="warningMsg" class="warning-text">⚠️ Please type an answer first! You cannot submit an empty answer.</div>
+        <button id="submitBtn" class="btn-primary" onclick="checkAnswer()">Submit Answer</button>
+        <div class="keyboard-hint">Press <kbd>Enter</kbd> to submit or advance</div>
+    </div>
+
+    <!-- Feedback Message -->
+    <div id="feedback" class="feedback-card"></div>
+
+
+    <!-- New Grammar Cheat Sheet: mitbringen vs. mitnehmen -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 „mitbringen“ vs. „mitnehmen“ <span class="topic-title-en" lang="en">— Bringing along vs. taking along</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                No, <strong>mitbringen</strong> and <strong>mitnehmen</strong> are **not** the same, and the difference comes down to <strong>direction</strong> (where the object is going relative to the speaker)[cite: 13].
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Verb</th>
+                        <th>Direction & Definition</th>
+                        <th>Example / Context</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. mitbringen</strong><br>(to bring along / to bring with oneself)[cite: 13]</td>
+                        <td>Moving an object <strong>toward the place where you (or the speaker) are going</strong> or where people are currently gathered[cite: 13].</td>
+                        <td>
+                            • <em>„Ich bringe Kuchen mit.“</em> (I am bringing cake along.) You are taking the cake <strong>to</strong> a party, a friend's house, or a gathering where you and others will be[cite: 13].
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. mitnehmen</strong><br>(to take along)[cite: 13]</td>
+                        <td>Moving an object <strong>away</strong> from your current location, taking it with you as you leave[cite: 13].</td>
+                        <td>
+                            • <em>„Ich nehme einen Regenschirm mit.“</em> (I am taking an umbrella with me [as I leave the house].)[cite: 13]<br>
+                            • Also used for food/drinks you order to go (*zum Mitnehmen* = to take away / to-go)[cite: 13].
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <p style="margin-top: 10px; font-weight: 600; color: var(--text-dark);">Easy Rule of Thumb[cite: 13]:</p>
+            <ul style="margin-left: 16px; margin-bottom: 8px; font-size: 12px;">
+                <li><strong>Bringen</strong> = Bringing something <em>to</em> a destination[cite: 13].</li>
+                <li><strong>Nehmen</strong> = Taking something <em>away</em> with you[cite: 13].</li>
+            </ul>
+            <p style="font-size: 12px; margin-bottom: 6px;">
+                That is why the app chose <strong>mitbringen</strong> for bringing a cake to an event[cite: 13]!
+            </p>
+        </div>
+    </details>
+
+    <!-- New Grammar Cheat Sheet: wiederkommen vs. zurückkommen -->
+    <details class="grammar-tip" style="margin-top: 10px;">
+        <summary>📖 „wiederkommen“ vs. „zurückkommen“ <span class="topic-title-en" lang="en">— Coming again vs. coming back</span></summary>
+        <div style="margin-top: 8px;">
+            <p style="margin-bottom: 6px;">
+                They are **very close synonyms**, but they have a slight difference in nuance, which explains why the app preferred *wiederkommen* in your screenshot[cite: 12]!
+            </p>
+            <table class="cheat-table">
+                <thead>
+                    <tr>
+                        <th>Verb</th>
+                        <th>Nuance & Definition</th>
+                        <th>Example / Usage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. wiederkommen</strong><br>(to come back / to return / to come again)[cite: 12]</td>
+                        <td>Focuses on <strong>repetition or visiting again</strong>. It means to show up once more, often used for customers, guests, or general visits[cite: 12].</td>
+                        <td>
+                            • <em>„Komm bitte wieder!“</em> (Please come back / Come again!) is a friendly phrase used by a shopkeeper or host saying "Visit us again"[cite: 12].
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. zurückkommen</strong><br>(to come back / to return)[cite: 12]</td>
+                        <td>Focuses strictly on <strong>returning from somewhere else</strong> to a previous place or starting point (physical return)[cite: 12].</td>
+                        <td>
+                            • <em>„Ich komme morgen aus dem Urlaub zurück.“</em> (I am coming back from vacation tomorrow.)[cite: 12]
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <p style="margin-top: 10px; font-weight: 600; color: var(--text-dark);">Can you use them interchangeably?</p>
+            <p style="font-size: 12px; margin-bottom: 6px;">
+                Often, yes! If you are physically walking back to a room, both work[cite: 12]:
+            </p>
+            <ul style="margin-left: 16px; margin-bottom: 8px; font-size: 12px;">
+                <li><em>„Ich komme gleich wieder.“</em> = I'll be right back[cite: 12].</li>
+                <li><em>„Ich komme gleich zurück.“</em> = I'll be right back[cite: 12].</li>
+            </ul>
+            <p style="font-size: 12px; margin-bottom: 6px;">
+                However, for commercial phrases like **"Come again!"** or **"Come back soon!"** (like a store telling a customer), German idiomatically uses **wiederkommen** (*„Auf Wiedersehen“* literally means "Until seeing again"). You wouldn't typically tell a customer *„Komm bitte zurück“* unless they physically left your specific spot and you want them to return to you right now[cite: 12].
+            </p>
+        </div>
+    </details>
+<details class="grammar-tip" style="margin-top: 10px;">
+<summary>📖 Werden vs. sein: Veränderung oder Zustand? <span class="topic-title-en" lang="en">— Becoming something or being something?</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Form</th><th scope="col">Meaning</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><td><strong>werden + Adjektiv</strong></td><td><strong>get / become</strong><br>Something changes.</td><td><em>Das Essen <strong>wird kalt</strong>, bedien dich!</em><br><span class="example-translation" lang="en">The food is getting cold—go ahead and take some!</span></td></tr>
+<tr><td><strong>sein + Adjektiv</strong></td><td><strong>be</strong><br>Describes how something is.</td><td><em>Das Essen <strong>ist kalt</strong>.</em><br><span class="example-translation" lang="en">The food is cold.</span></td></tr>
+<tr><td><strong>Another pair</strong></td><td>Change ↔ condition</td><td><em>Ich <strong>werde müde</strong>. ↔ Ich <strong>bin müde</strong>.</em><br><span class="example-translation" lang="en">I’m getting tired. ↔ I’m tired.</span></td></tr>
+</tbody></table>
+<p><strong>sein does not mean “finished”:</strong> it simply describes a condition. Here <em>kalt</em> is an adjective, not Partizip II; this is not a passive construction.</p>
+</div>
+</details>
+
+<details class="grammar-tip" style="margin-top: 10px;">
+<summary>📖 Lassen + Infinitiv <span class="topic-title-en" lang="en">— Let, leave or have something done</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<p><strong>lassen + another verb in the infinitive, without zu.</strong> Conjugate <em>lassen</em>; put the other verb at the end.</p>
+<table><thead><tr><th scope="col">Use</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><td><strong>Leave something where / how it is</strong><br><em>liegen / stehen / hängen lassen</em></td><td><em><strong>Lass</strong> dein Handy nicht auf dem Tisch <strong>liegen</strong>!</em><br><span class="example-translation" lang="en">Don’t leave your phone lying on the table!</span><br><em>Ich <strong>lasse</strong> das Auto zu Hause <strong>stehen</strong>.</em><br><span class="example-translation" lang="en">I leave the car at home.</span></td></tr>
+<tr><td><strong>Let someone do something</strong><br>Person: Akkusativ</td><td><em><strong>Lass mich</strong> bitte <strong>ausreden</strong>!</em><br><span class="example-translation" lang="en">Please let me finish speaking!</span></td></tr>
+<tr><td><strong>Have someone do something for you</strong></td><td><em>Ich <strong>lasse</strong> mein Fahrrad <strong>reparieren</strong>.</em><br><span class="example-translation" lang="en">I have my bicycle repaired; someone else repairs it.</span></td></tr>
+<tr><td><strong>Suggest doing something together</strong><br><em>Lass uns …</em></td><td><em><strong>Lass uns</strong> ein Picknick <strong>machen</strong>!</em><br><span class="example-translation" lang="en">Let’s have a picnic!</span></td></tr>
+</tbody></table>
+<p><strong>Forms:</strong> ich lasse · du lässt · er/sie/es lässt · wir lassen · ihr lasst · sie/Sie lassen. <strong>Commands:</strong> Lass! · Lasst! · Lassen Sie!</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🎉 Feste &amp; Partys <span class="topic-title-en" lang="en">— Celebrations and parties</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>das Fest → die Feste</td><td>celebration / festival</td></tr>
+<tr><td>die Party → die Partys</td><td>party</td></tr>
+<tr><td>der Geburtstag → die Geburtstage</td><td>birthday</td></tr>
+<tr><td>die Hochzeit → die Hochzeiten</td><td>wedding</td></tr>
+<tr><td>die Einladung → die Einladungen</td><td>invitation</td></tr>
+<tr><td>der Gast → die Gäste</td><td>guest</td></tr>
+<tr><td>das Geschenk → die Geschenke</td><td>gift</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Einladen</td><td>Ich feiere am Samstag meinen Geburtstag. Hast du Lust zu kommen?</td><td>I’m celebrating my birthday on Saturday. Would you like to come?</td></tr>
+<tr><td>Planen</td><td>Wann geht es los? / Wo findet die Party statt?</td><td>When does it start? / Where is the party taking place?</td></tr>
+<tr><td>Mitbringen</td><td>Soll ich etwas mitbringen? — Bring bitte etwas zu trinken mit.</td><td>Should I bring anything? — Please bring something to drink.</td></tr>
+<tr><td>Zusagen / Absagen</td><td>Danke für die Einladung! Ich komme gern. / Leider kann ich nicht kommen.</td><td>Thanks for the invitation! I’d love to come. / Unfortunately, I can’t come.</td></tr>
+<tr><td>Gratulieren</td><td>Alles Gute zum Geburtstag! / Herzlichen Glückwunsch zur Hochzeit!</td><td>Happy birthday! / Congratulations on your wedding!</td></tr>
+<tr><td>Feiern & Verabschieden</td><td>Viel Spaß! / Danke für den schönen Abend!</td><td>Have fun! / Thanks for the lovely evening!</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>✉️ Eine Mail schreiben <span class="topic-title-en" lang="en">— Writing an email</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Betreff · Subject</td><td>Einladung zum Geburtstag / Unser Treffen am Samstag</td><td>Birthday invitation / Our meeting on Saturday</td></tr>
+<tr><td>Anrede: Freunde</td><td>Liebe Anna, / Lieber Max, / Hallo zusammen,</td><td>Dear Anna, / Dear Max, / Hi everyone,</td></tr>
+<tr><td>Anrede: formell</td><td>Sehr geehrte Frau Müller, / Sehr geehrter Herr Becker,</td><td>Dear Ms Müller, / Dear Mr Becker,</td></tr>
+<tr><td>Einleitung</td><td>vielen Dank für deine / Ihre Mail.</td><td>thank you for your email. (Informal / formal.)</td></tr>
+<tr><td>Grund nennen</td><td>ich schreibe dir / Ihnen wegen unseres Treffens.</td><td>I’m writing to you about our meeting.</td></tr>
+<tr><td>Einladen</td><td>ich möchte dich am Samstag zum Essen einladen.</td><td>I’d like to invite you to dinner on Saturday.</td></tr>
+<tr><td>Antworten</td><td>Danke für die Einladung. Ich bin gern dabei! / Leider bin ich schon verabredet.</td><td>Thanks for the invitation. I’d love to join! / Unfortunately, I already have plans.</td></tr>
+<tr><td>Fragen / Um Antwort bitten</td><td>Kannst du mir bitte Bescheid geben? / Könnten Sie mir bitte antworten?</td><td>Could you let me know, please? / Could you please reply? (Formal.)</td></tr>
+<tr><td>Schluss: Freunde</td><td>Ich freue mich auf deine Antwort. / Bis bald!</td><td>I look forward to your reply. / See you soon!</td></tr>
+<tr><td>Gruß: Freunde</td><td>Liebe Grüße / Viele Grüße<br>Anna</td><td>Best wishes / Kind regards<br>Anna</td></tr>
+<tr><td>Gruß: formell</td><td>Mit freundlichen Grüßen<br>Anna Nguyen</td><td>Yours sincerely / Kind regards<br>Anna Nguyen</td></tr>
+</tbody></table><p>After the comma in the greeting, continue with a lowercase letter unless the word normally begins with a capital (e.g. <em>Ihre</em>). No comma follows the closing greeting.</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🍽️ Auf dem Tisch <span class="topic-title-en" lang="en">— On the table</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular</th><th scope="col">Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><th colspan="3" scope="colgroup">Geschirr &amp; Besteck · Crockery and cutlery</th></tr>
+<tr><td>der Teller</td><td>die Teller</td><td>plate</td></tr>
+<tr><td>die Schüssel</td><td>die Schüsseln</td><td>bowl / serving bowl</td></tr>
+<tr><td>die Schale</td><td>die Schalen</td><td>small / shallow bowl (e.g. for rice or dessert)</td></tr>
+<tr><td>die Tasse</td><td>die Tassen</td><td>cup</td></tr>
+<tr><td>das Glas</td><td>die Gläser</td><td>glass</td></tr>
+<tr><td>die Gabel</td><td>die Gabeln</td><td>fork</td></tr>
+<tr><td>das Messer</td><td>die Messer</td><td>knife</td></tr>
+<tr><td>der Löffel</td><td>die Löffel</td><td>spoon</td></tr>
+<tr><td>der Teelöffel</td><td>die Teelöffel</td><td>teaspoon</td></tr>
+<tr><th colspan="3" scope="colgroup">Zum Decken &amp; Servieren · Setting and serving</th></tr>
+<tr><td>die Serviette</td><td>die Servietten</td><td>napkin</td></tr>
+<tr><td>die Tischdecke</td><td>die Tischdecken</td><td>tablecloth</td></tr>
+<tr><td>die Flasche</td><td>die Flaschen</td><td>bottle</td></tr>
+<tr><td>die Kanne</td><td>die Kannen</td><td>pot / jug</td></tr>
+<tr><td>der Salzstreuer</td><td>die Salzstreuer</td><td>salt shaker</td></tr>
+<tr><td>der Pfefferstreuer</td><td>die Pfefferstreuer</td><td>pepper shaker</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Tisch decken</td><td>Ich decke den Tisch. / Ich räume den Tisch ab.</td><td>I set the table. / I clear the table.</td></tr>
+<tr><td>Platzieren</td><td>Die Gabel liegt links, das Messer rechts neben dem Teller.</td><td>The fork is on the left, the knife on the right next to the plate.</td></tr>
+<tr><td>Bitten</td><td>Kannst du mir bitte das Salz reichen? / Ich brauche noch einen Löffel.</td><td>Could you pass me the salt, please? / I still need a spoon.</td></tr>
+</tbody></table><p><strong>das Geschirr</strong> = crockery; <strong>das Besteck</strong> = cutlery. These collective nouns usually stay singular when referring to the items on the table.</p>
+</div>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+<script>
+window.quizData = [
+        {"de":"Ich melde mich im Fitness-Studio zum Probetraining an.","vi":"Tôi đăng ký buổi tập thử tại phòng gym.","en":"I sign up for a trial session at the gym.","term":"ins Fitness-Studio gehen"},
+        {"de":"Beim Klettern sichere ich meinen Partner.","vi":"Khi leo núi, tôi giữ dây bảo hiểm cho bạn đồng hành.","en":"I belay my partner while climbing.","term":"klettern"},
+        {"de":"Ich lerne, auf steilen Pisten Ski zu fahren.","vi":"Tôi học trượt tuyết trên những sườn dốc.","en":"I learn to ski on steep slopes.","term":"Ski fahren"},
+        {"de":"Wir wandern auf einem ausgeschilderten Weg.","vi":"Chúng tôi đi bộ đường dài theo lối có biển chỉ dẫn.","en":"We hike along a signposted trail.","term":"wandern"},
+        {"de":"Wir machen einen Ausflug ins Grüne.","vi":"Chúng tôi đi chơi ở vùng thiên nhiên xanh mát.","en":"We take a trip into the countryside.","term":"einen Ausflug machen"},
+        {"de":"Für die Fahrradtour leihen wir uns Räder aus.","vi":"Chúng tôi thuê xe đạp cho chuyến đạp xe.","en":"We rent bikes for the bike tour.","term":"die Fahrradtour"},
+        {"de":"Zum Picknick bringen alle etwas mit.","vi":"Mỗi người đều mang một thứ đến buổi dã ngoại.","en":"Everyone brings something to the picnic.","term":"das Picknick"},
+        {"de":"Das Fest findet trotz Regen statt.","vi":"Buổi lễ vẫn diễn ra bất chấp trời mưa.","en":"The celebration takes place despite the rain.","term":"das Fest"},
+        {"de":"Wir feiern unseren Einzug mit den Nachbarn.","vi":"Chúng tôi mừng tân gia cùng hàng xóm.","en":"We celebrate moving in with the neighbours.","term":"feiern"},
+        {"de":"Zum Geburtstag wünsche ich mir einen Ausflug.","vi":"Tôi mong được đi chơi một chuyến vào sinh nhật.","en":"I wish for a day trip for my birthday.","term":"der Geburtstag"},
+        {"de":"Was möchtest du später werden?","vi":"Sau này bạn muốn làm nghề gì?","en":"What would you like to become in the future?","term":"werden"},
+        {"de":"Ich schenke meiner Mutter einen Blumenstrauß.","vi":"Tôi tặng mẹ một bó hoa.","en":"I give my mother a bouquet.","term":"schenken"},
+        {"de":"Ich packe das Geschenk in Geschenkpapier ein.","vi":"Tôi gói món quà bằng giấy gói quà.","en":"I wrap the present in wrapping paper.","term":"das Geschenk"},
+        {"de":"Ich lade dich zu meiner Einweihungsparty ein.","vi":"Tôi mời bạn đến tiệc tân gia của tôi.","en":"I invite you to my housewarming party.","term":"einladen"},
+        {"de":"Welches Datum soll ich im Formular eintragen?","vi":"Tôi nên điền ngày nào vào mẫu đơn?","en":"Which date should I enter on the form?","term":"das Datum"},
+        {"de":"Verrate bitte nichts von der Überraschung!","vi":"Đừng tiết lộ điều bất ngờ nhé!","en":"Please don’t reveal the surprise!","term":"die Überraschung"},
+        {"de":"Achtung, beim Aussteigen kommt ein Radfahrer!","vi":"Cẩn thận, có người đi xe đạp tới khi bạn xuống xe!","en":"Watch out, a cyclist is coming as you get off!","term":"Achtung!"},
+        {"de":"Weißt du, wo wir umsteigen müssen?","vi":"Bạn có biết chúng ta phải đổi tàu ở đâu không?","en":"Do you know where we need to change trains?","term":"wissen"},
+        {"de":"Bring bitte etwas Selbstgebackenes mit.","vi":"Hãy mang theo một món tự nướng nhé.","en":"Please bring something homemade from the oven.","term":"mitbringen"},
+        {"de":"Beim gemeinsamen Kochen haben wir viel Spaß.","vi":"Chúng tôi rất vui khi cùng nhau nấu ăn.","en":"We have lots of fun cooking together.","term":"Spaß haben"},
+        {"de":"Hoffentlich fällt unser Ausflug nicht ins Wasser.","vi":"Hy vọng chuyến đi chơi của chúng ta không bị hủy.","en":"Hopefully our outing won’t fall through.","term":"hoffentlich"},
+        {"de":"Ich beantworte deine Mail spätestens morgen.","vi":"Tôi sẽ trả lời email của bạn chậm nhất vào ngày mai.","en":"I’ll answer your email by tomorrow at the latest.","term":"die Mail"},
+        {"de":"Ich schicke dir die Einladung als Anhang.","vi":"Tôi gửi lời mời cho bạn dưới dạng tệp đính kèm.","en":"I send you the invitation as an attachment.","term":"schicken"},
+        {"de":"Im Betreff nenne ich den Anlass der Mail.","vi":"Ở tiêu đề, tôi nêu lý do viết email.","en":"In the subject line, I state the reason for the email.","term":"der Betreff"},
+        {"de":"Welche Anrede passt zu einer formellen Mail?","vi":"Lời chào nào phù hợp với email trang trọng?","en":"Which greeting suits a formal email?","term":"die Anrede"},
+        {"de":"Herzliche Grüße an deine Familie!","vi":"Gửi lời chào thân mến đến gia đình bạn!","en":"Warm regards to your family!","term":"herzliche Grüße"},
+        {"de":"Könnten Sie mir bitte die Speisekarte bringen?","vi":"Ông/bà có thể mang thực đơn cho tôi không?","en":"Could you please bring me the menu?","term":"die Speisekarte"},
+        {"de":"Ich hätte gern eine Apfelschorle ohne Eis.","vi":"Tôi muốn nước táo pha nước có ga, không đá.","en":"I’d like an apple juice spritzer without ice.","term":"die Schorle"},
+        {"de":"Das Eis schmilzt in der Sonne.","vi":"Kem tan chảy dưới nắng.","en":"The ice cream melts in the sun.","term":"das Eis"},
+        {"de":"Ist auf dieser Pizza Salami oder Schinken?","vi":"Pizza này có xúc xích salami hay giăm bông?","en":"Does this pizza have salami or ham on it?","term":"die Salami"},
+        {"de":"Zum Schnitzel hätte ich gern Bratkartoffeln.","vi":"Tôi muốn ăn khoai tây áp chảo kèm thịt tẩm bột chiên.","en":"I’d like fried potatoes with the schnitzel.","term":"das Schnitzel"},
+        {"de":"Können Sie die Tomatensuppe ohne Sahne servieren?","vi":"Ông/bà có thể phục vụ súp cà chua không kem không?","en":"Can you serve the tomato soup without cream?","term":"die Tomatensuppe"},
+        {"de":"Ich belege mein Sandwich mit Käse und Gurken.","vi":"Tôi kẹp phô mai và dưa chuột vào bánh sandwich.","en":"I fill my sandwich with cheese and cucumber.","term":"das Sandwich"},
+        {"de":"Vom Wandern bekomme ich Durst.","vi":"Đi bộ đường dài khiến tôi khát nước.","en":"Hiking makes me thirsty.","term":"der Durst"},
+        {"de":"Ich habe keinen Hunger mehr, ich bin satt.","vi":"Tôi không đói nữa, tôi no rồi.","en":"I’m no longer hungry; I’m full.","term":"der Hunger"},
+        {"de":"Leg die Speisekarte bitte auf den Tisch.","vi":"Hãy đặt thực đơn lên bàn nhé.","en":"Please put the menu on the table.","term":"auf dem Tisch"},
+        {"de":"Können wir unsere Bestellung noch ändern?","vi":"Chúng tôi còn có thể thay đổi món đã gọi không?","en":"Can we still change our order?","term":"die Bestellung"},
+        {"de":"Ich bestelle das Tagesgericht ohne Beilage.","vi":"Tôi gọi món trong ngày không kèm món ăn phụ.","en":"I order the dish of the day without a side dish.","term":"bestellen"},
+        {"de":"Könnten Sie uns noch zwei Gläser bringen?","vi":"Ông/bà mang thêm hai chiếc ly cho chúng tôi được không?","en":"Could you bring us two more glasses?","term":"bringen"},
+        {"de":"Für wen ist der Kaffee ohne Milch?","vi":"Cà phê không sữa này của ai?","en":"Who is the coffee without milk for?","term":"Für wen ist"},
+        {"de":"Kann ich den Restbetrag bar bezahlen?","vi":"Tôi có thể trả phần tiền còn lại bằng tiền mặt không?","en":"Can I pay the remaining amount in cash?","term":"bezahlen"},
+        {"de":"Ich zahle meinen Anteil getrennt.","vi":"Tôi thanh toán riêng phần của mình.","en":"I pay my share separately.","term":"zahlen"},
+        {"de":"Könnten Sie die Rechnung bitte aufteilen?","vi":"Ông/bà có thể chia hóa đơn ra không?","en":"Could you please split the bill?","term":"die Rechnung"},
+        {"de":"Zusammen, bitte. Ich übernehme die Rechnung.","vi":"Thanh toán chung nhé. Tôi sẽ trả hóa đơn.","en":"Together, please. I’ll cover the bill.","term":"Zusammen oder getrennt"},
+        {"de":"Ist das Trinkgeld im Preis enthalten?","vi":"Tiền boa đã được tính trong giá chưa?","en":"Is the tip included in the price?","term":"das Trinkgeld"},
+        {"de":"Geben Sie mir bitte auf zwanzig Euro heraus.","vi":"Hãy trả tiền thừa cho tôi từ tờ hai mươi euro.","en":"Please give me change from twenty euros.","term":"geben"},
+        {"de":"Stimmt so.","vi":"Khỏi cần thối lại tiền thừa.","en":"Keep the change.","term":"Stimmt so"},
+        {"de":"Lass dein Handy nicht auf dem Tisch liegen!","vi":"Đừng để quên điện thoại trên bàn!","en":"Don’t leave your phone on the table!","term":"Auf dem Tisch"},
+        {"de":"Mit der Gabel halte ich das Fleisch fest.","vi":"Tôi dùng nĩa giữ miếng thịt.","en":"I hold the meat in place with the fork.","term":"die Gabel"},
+        {"de":"Mit diesem stumpfen Messer kann ich kaum schneiden.","vi":"Tôi gần như không thể cắt bằng con dao cùn này.","en":"I can hardly cut with this blunt knife.","term":"das Messer"},
+        {"de":"Kannst du mir bitte einen Löffel reichen?","vi":"Bạn đưa cho tôi một chiếc thìa được không?","en":"Could you pass me a spoon, please?","term":"der Löffel"},
+        {"de":"Schenk mir bitte ein halbes Glas ein.","vi":"Rót cho tôi nửa ly nhé.","en":"Please pour me half a glass.","term":"das Glas"},
+        {"de":"Die Tasse hat einen Sprung.","vi":"Chiếc tách có một vết nứt.","en":"The cup has a crack.","term":"die Tasse"},
+        {"de":"Stell die Teller bitte aufeinander.","vi":"Hãy xếp chồng các đĩa lên nhau.","en":"Please stack the plates.","term":"der Teller"},
+        {"de":"Ich wische den Tisch mit einer Serviette ab.","vi":"Tôi lau bàn bằng khăn ăn.","en":"I wipe the table with a napkin.","term":"die Serviette"},
+        {"de":"Das Besteck kommt in die Schublade.","vi":"Dao nĩa thìa được cất vào ngăn kéo.","en":"The cutlery goes in the drawer.","term":"das Besteck"},
+        {"de":"In der Kneipe um die Ecke läuft Livemusik.","vi":"Quán rượu ở góc phố có nhạc sống.","en":"The pub around the corner has live music.","term":"die Kneipe"},
+        {"de":"Im Kaffeehaus bestellen wir ein Stück Sachertorte.","vi":"Chúng tôi gọi một miếng bánh Sachertorte tại quán cà phê.","en":"We order a slice of Sachertorte at the coffee house.","term":"das Kaffeehaus"},
+        {"de":"Für dieses Lokal sollte man vorab reservieren.","vi":"Nên đặt chỗ trước ở nhà hàng này.","en":"You should book ahead for this restaurant.","term":"das Lokal"},
+        {"de":"In diesem Biergarten darf man eigenes Essen mitbringen.","vi":"Ở quán bia ngoài trời này, được phép mang đồ ăn riêng.","en":"At this beer garden, you may bring your own food.","term":"der Biergarten"},
+        {"de":"Auf der Bank ist noch ein Platz frei.","vi":"Trên ghế dài vẫn còn một chỗ trống.","en":"There’s still a seat available on the bench.","term":"die Bank"},
+        {"de":"Bei Selbstbedienung holen wir die Getränke selbst.","vi":"Với hình thức tự phục vụ, chúng tôi tự lấy đồ uống.","en":"With self-service, we fetch the drinks ourselves.","term":"die Selbstbedienung"},
+        {"de":"Ist das Café auch an Feiertagen geöffnet?","vi":"Quán cà phê có mở cửa vào ngày lễ không?","en":"Is the café also open on public holidays?","term":"geöffnet"},
+        {"de":"Können wir trotz der Kälte draußen sitzen?","vi":"Chúng ta có thể ngồi ngoài dù trời lạnh không?","en":"Can we sit outside despite the cold?","term":"draußen"},
+        {"de":"Im Programm steht eine Führung durch die Altstadt.","vi":"Chương trình có chuyến tham quan phố cổ có hướng dẫn.","en":"The programme includes a guided tour of the old town.","term":"das Programm"},
+        {"de":"Was ist los?","vi":"Có chuyện gì diễn ra vậy?","en":"What's going on?","term":"los sein"},
+        {"de":"Ich habe keine Lust, allein auszugehen.","vi":"Tôi không muốn đi chơi một mình.","en":"I don’t feel like going out alone.","term":"keine Lust haben"},
+        {"de":"Kommst du mit zum Straßenfest?","vi":"Bạn có đi cùng đến lễ hội đường phố không?","en":"Are you coming along to the street festival?","term":"mitkommen"},
+        {"de":"Wir vereinbaren den Bahnhof als Treffpunkt.","vi":"Chúng tôi thống nhất lấy nhà ga làm điểm hẹn.","en":"We agree on the station as our meeting point.","term":"der Treffpunkt"},
+        {"de":"Für Kinder ist der Eintritt kostenlos.","vi":"Trẻ em được vào cửa miễn phí.","en":"Admission is free for children.","term":"der Eintritt"},
+        {"de":"Ist eine Anmeldung erforderlich?","vi":"Có cần đăng ký không?","en":"Is registration required?","term":"die Anmeldung"},
+        {"de":"Der Film beginnt mit einer Rückblende.","vi":"Bộ phim bắt đầu bằng một đoạn hồi tưởng.","en":"The film begins with a flashback.","term":"beginnen"},
+        {"de":"Der Kurs endet mit einer Abschlussprüfung.","vi":"Khóa học kết thúc bằng một kỳ thi cuối khóa.","en":"The course ends with a final exam.","term":"enden"},
+        {"de":"Gilt diese Karte auch für die Rückfahrt?","vi":"Vé này có dùng được cho lượt về không?","en":"Is this ticket also valid for the return trip?","term":"die Karte"},
+        {"de":"Ich hole dich direkt vor dem Eingang ab.","vi":"Tôi đón bạn ngay trước lối vào.","en":"I pick you up right outside the entrance.","term":"abholen"},
+        {"de":"Wann fängt die Vorstellung an?","vi":"Buổi biểu diễn bắt đầu lúc nào?","en":"When does the performance start?","term":"anfangen"},
+        {"de":"Ich rufe an, um einen Tisch zu reservieren.","vi":"Tôi gọi điện để đặt bàn.","en":"I’m calling to reserve a table.","term":"anrufen"},
+        {"de":"Hör bitte auf, mich zu unterbrechen!","vi":"Làm ơn đừng ngắt lời tôi nữa!","en":"Please stop interrupting me!","term":"aufhören"},
+        {"de":"Darf ich bei eurem Spiel mitmachen?","vi":"Tôi tham gia trò chơi của các bạn được không?","en":"May I join your game?","term":"mitmachen"},
+        {"de":"Ich glaube dir kein Wort.","vi":"Tôi không tin một lời nào của bạn.","en":"I don’t believe a word you say.","term":"glauben"},
+        {"de":"Wir laufen Gefahr, den Zug zu verpassen.","vi":"Chúng ta có nguy cơ lỡ tàu.","en":"We run the risk of missing the train.","term":"laufen"},
+        {"de":"Wir genießen den Sonnenuntergang am See.","vi":"Chúng tôi tận hưởng hoàng hôn bên hồ.","en":"We enjoy the sunset by the lake.","term":"genießen"},
+        {"de":"Was passiert, wenn wir zu spät kommen?","vi":"Điều gì xảy ra nếu chúng ta đến muộn?","en":"What happens if we arrive late?","term":"passieren"},
+        {"de":"Fühl dich bei uns wie zu Hause!","vi":"Cứ tự nhiên như ở nhà nhé!","en":"Make yourself at home with us!","term":"zu Hause"},
+        {"de":"Das Essen wird kalt, bedien dich!","vi":"Đồ ăn sắp nguội rồi, cứ lấy ăn nhé!","en":"The food is getting cold; help yourself!","term":"kalt"},
+        {"de":"Halt die Suppe bitte warm.","vi":"Hãy giữ ấm món súp nhé.","en":"Please keep the soup warm.","term":"warm"},
+        {"de":"Komm bitte wieder, sobald du Zeit hast.","vi":"Hãy lại đến chơi ngay khi bạn có thời gian nhé.","en":"Please come again as soon as you have time.","term":"wieder"},
+        {"de":"Das ist typisch für diese Region.","vi":"Điều đó đặc trưng cho vùng này.","en":"That is typical of this region.","term":"typisch"},
+        {"de":"Das Mitbringen eigener Getränke ist verboten.","vi":"Không được phép mang đồ uống riêng vào.","en":"Bringing your own drinks is forbidden.","term":"verboten","acceptedDe":["Eigene Getränke sind nicht gestattet.","Bitte keine eigenen Getränke mitbringen."]},
+        {"de":"Überall stehen Schilder mit Wegbeschreibungen.","vi":"Khắp nơi đều có biển chỉ đường.","en":"There are signs with directions everywhere.","term":"überall"},
+        {"de":"Besonders gut gefällt mir die Aussicht.","vi":"Tôi đặc biệt thích quang cảnh.","en":"I especially like the view.","term":"besonders"},
+        {"de":"Auf dem Spielplatz wechseln sich die Kinder ab.","vi":"Bọn trẻ thay phiên nhau ở sân chơi.","en":"The children take turns at the playground.","term":"der Spielplatz"},
+        {"de":"Je früher wir buchen, desto günstiger wird es.","vi":"Đặt càng sớm thì càng rẻ.","en":"The earlier we book, the cheaper it gets.","term":"früh"},
+        {"de":"Warum nicht?","vi":"Tại sao lại không nhỉ?","en":"Why not?","term":"Warum nicht"},
+        {"de":"Alles klar?","vi":"Mọi thứ ổn cả chứ?","en":"Is everything clear/okay?","term":"Alles klar"},
+        {"de":"Wann denn?","vi":"Khi nào vậy nhỉ?","en":"When then?","term":"Wann denn"},
+        {"de":"Klingt gut.","vi":"Nghe có vẻ hay đấy.","en":"Sounds good.","term":"Klingt gut"}
+    ];
+</script>
+<script src="../../assets/js/quiz-language-badges.js"></script>
+<script src="../../assets/js/quiz-engine.js"></script>
+
+</body>
+</html>

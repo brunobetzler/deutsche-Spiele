@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Sentence Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/study-theme.css">
+    <script src="../../assets/js/study-theme.js" defer></script>
+<link rel="stylesheet" href="../../assets/css/topic-tests.css">
+<script src="../../assets/js/quiz-topic-groups.js"></script>
+<script src="../../assets/js/topic-tests.js"></script>
+</head>
+<body class="study-page study-quiz">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
+
+<div class="container">
+    <div class="header">
+        <h1>🇩🇪 German Sentence Quiz</h1>
+        <span class="chapter-badge">Kapitel 1: Guten Tag</span>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">Progress: <strong id="progressText">0 / 0</strong></div>
+        <div class="stat-item">Score: <strong id="scoreText">0</strong></div>
+        <div class="stat-item">Accuracy: <strong id="accuracyText">100%</strong></div>
+    </div>
+
+    <!-- Question Prompt -->
+    <div class="prompt-card" id="promptContainer">
+        <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Input Address Form -->
+    <div id="quizForm">
+        <textarea id="userAnswer" placeholder="Type your German sentence translation here..." autocomplete="off" spellcheck="false" oninput="hideWarning()"></textarea>
+        <div id="warningMsg" class="warning-text">⚠️ Please type an answer first! You cannot submit an empty answer.</div>
+        <button id="submitBtn" class="btn-primary" onclick="checkAnswer()">Submit Answer</button>
+        <div class="keyboard-hint">Press <kbd>Enter</kbd> to submit or advance</div>
+    </div>
+
+    <!-- Feedback Message -->
+    <div id="feedback" class="feedback-card"></div>
+
+
+    <!-- Noticeable Pronouns Come Early Cheat Sheet -->
+    <details class="noticeable-tip" style="margin-top: 10px;">
+        <summary>📖 Pronomen im Satz <span class="topic-title-en" lang="en">— Pronoun placement</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <p style="font-weight: 700; color: #1d4ed8; margin-top: 4px;">1. Standard Word Order (Pronouns Come Early)</p>
+            <p style="margin-bottom: 6px;">In German, personal pronouns (like <em>mich, dich, ihn, uns</em>) are light and unaccented. Therefore, they always hug the conjugated verb right after the subject—appearing <strong>before</strong> adverbs of time or frequency like <strong>nie</strong> (never):</p>
+            <ul style="margin-left: 18px; margin-bottom: 8px;">
+                <li>✅ <em>„Er grüßt mich nie.“</em> (He never greets me.)</li>
+            </ul>
+            <p style="color: #991b1b; font-size: 12px; margin-bottom: 8px;">❌ <em>„Er grüßt nie mich“</em> sounds unnatural in standard German unless you are heavily emphasizing "me".</p>
+
+            <p style="font-weight: 700; color: #b45309; margin-top: 10px;">2. Contrastive Emphasis (When putting the pronoun last works)</p>
+            <p style="margin-bottom: 6px;">Placing <em>nie</em> directly in front of <em>mich</em> shifts the negation onto the pronoun itself ("never ME"), creating a strong contrast:</p>
+            <ul style="margin-left: 18px;">
+                <li><em>„Er grüßt alle anderen, aber er grüßt nie mich.“</em> (He greets everyone else, but he never greets me.)</li>
+            </ul>
+        </div>
+    </details>
+
+    <!-- Noticeable Email & Special Characters Cheat Sheet -->
+    <details class="noticeable-tip" style="margin-top: 10px;">
+        <summary>📧 E-Mail-Adressen und Sonderzeichen vorlesen <span class="topic-title-en" lang="en">— Reading email addresses and special characters</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <p style="margin-bottom: 8px;">
+                When spelling out email addresses or web links in German, special characters have specific names that you must use instead of English terms. Here is the complete list:
+            </p>
+
+            <table style="width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px;">
+                <tr style="background: #fef08a;">
+                    <th style="border: 1px solid #fde68a; padding: 6px; text-align: left;">Symbol</th>
+                    <th style="border: 1px solid #fde68a; padding: 6px; text-align: left;">German Name / Word</th>
+                    <th style="border: 1px solid #fde68a; padding: 6px; text-align: left;">English / Meaning</th>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: bold; text-align: center;">@</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #1d4ed8;">at / at-Zeichen</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">at sign (often pronounced simply as "at" in modern German)</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: bold; text-align: center;">.</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #047857;">Punkt</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">dot / period (used before de, com, etc.)</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: bold; text-align: center;">-</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #b45309;">Bindestrich</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">hyphen / dash</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: bold; text-align: center;">_</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #1d4ed8;">Unterstrich</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">underscore</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: bold; text-align: center;">/</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #047857;">Schrägstrich</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">slash / forward slash</td>
+                </tr>
+            </table>
+
+            <div style="background: #ffffff; padding: 10px 14px; border-radius: 8px; border: 1px solid #fde68a; margin-top: 10px;">
+                <p style="font-weight: 700; color: #b45309; margin-bottom: 4px;">📌 Example Email Reading:</p>
+                <p style="margin-bottom: 4px;"><strong>max.mustermann-test_123@gmx.de</strong></p>
+                <p style="color: #475569; font-style: italic;">
+                    &rarr; "max <strong>Punkt</strong> mustermann <strong>Bindestrich</strong> test <strong>Unterstrich</strong> 123 <strong>at</strong> gmx <strong>Punkt</strong> de"
+                </p>
+            </div>
+        </div>
+    </details>
+
+    <!-- Noticeable Grammar Cheat Sheet: Wie vs. Was -->
+    <details class="noticeable-tip" style="margin-top: 10px;">
+        <summary>📖 Wie vs. was <span class="topic-title-en" lang="en">— How vs. what</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <p style="font-weight: 700; color: #1d4ed8; margin-top: 4px;">1. When do we use Wie (How)?</p>
+            <p style="margin-bottom: 6px;">We use <em>wie</em> when asking about identifying details or personal attributes (like names, ages, addresses, or phone numbers). In English, you might say "What is your name?", but in German, you must use <em>wie</em> ("How").</p>
+            <ul style="margin-left: 18px; margin-bottom: 8px;">
+                <li><strong>Name:</strong> <em>„Wie heißt du?“</em> &rarr; Literally: "How are you called?" (What is your name?)</li>
+                <li><strong>Phone Number:</strong> <em>„Wie ist deine Telefonnummer?“</em> &rarr; Literally: "How is your phone number?"</li>
+                <li><strong>Address / Hometown:</strong> <em>„Wie ist deine Adresse?“</em> &rarr; "How is your address?"</li>
+            </ul>
+
+            <p style="font-weight: 700; color: #047857; margin-top: 10px;">2. When do we use Was (What)?</p>
+            <p style="margin-bottom: 6px;">We use <em>was</em> when asking about general facts, categories, or things (like your profession, hobbies, nationality, or marital status).</p>
+            <ul style="margin-left: 18px; margin-bottom: 10px;">
+                <li><strong>Profession / Job:</strong> <em>„Was bist du von Beruf?“</em> &rarr; "What are you by profession?"</li>
+                <li><strong>Hobbies:</strong> <em>„Was machst du in deiner Freizeit?“</em> &rarr; "What do you do in your free time?"</li>
+                <li><strong>Origin / Nationality:</strong> <em>„Was bist du von Herkunft?“</em> or <em>„Woher kommst du?“</em></li>
+            </ul>
+
+            <p style="font-weight: 700; color: #b45309; margin-top: 10px;">📌 Quick Cheat Sheet for Personal Info Questions:</p>
+            <table style="width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 13px;">
+                <tr style="background: #fef08a;">
+                    <th style="border: 1px solid #fde68a; padding: 6px; text-align: left;">German Question Word</th>
+                    <th style="border: 1px solid #fde68a; padding: 6px; text-align: left;">What it asks for</th>
+                    <th style="border: 1px solid #fde68a; padding: 6px; text-align: left;">Example</th>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #1d4ed8;">Wie? (How)</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">Name, Age, Phone number, Address</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;"><em>„Wie alt bist du?“</em> (How old are you?)</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #047857;">Was? (What)</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">Job, Hobbies, General categories</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;"><em>„Was ist dein Hobby?“</em> (What is your hobby?)</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #b45309;">Woher? (Where from)</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">Country or city of origin</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;"><em>„Woher kommst du?“</em> (Where do you come from?)</td>
+                </tr>
+            </table>
+        </div>
+    </details>
+
+    <!-- Classroom Commands Guide matching your textbook photo -->
+    <details class="noticeable-tip">
+        <summary>📖 Gesten und Befehle <span class="topic-title-en" lang="en">— Gestures and classroom commands</span></summary>
+        <div style="margin-top: 12px; line-height: 1.5;">
+            <p style="margin-bottom: 10px; font-size: 13px; color: #78350f;">
+                Instructions given by the teacher (`Das sagt der Lehrer / die Lehrerin`):
+            </p>
+
+            <div class="textbook-grid">
+                <!-- 1. Lesen Sie -->
+                <div class="tb-card">
+                    <div class="tb-icon">📖</div>
+                    <div class="tb-title">Lesen Sie.</div>
+                    <div class="tb-sub">Read.</div>
+                </div>
+
+                <!-- 2. Hören Sie -->
+                <div class="tb-card">
+                    <div class="tb-icon">👂</div>
+                    <div class="tb-title">Hören Sie.</div>
+                    <div class="tb-sub">Listen.</div>
+                </div>
+
+                <!-- 3. Schreiben Sie / Notieren Sie -->
+                <div class="tb-card">
+                    <div class="tb-icon">📝</div>
+                    <div class="tb-title">Schreiben / Notieren</div>
+                    <div class="tb-sub">Write / Take notes.</div>
+                </div>
+
+                <!-- 4. Berichten / Sprechen / Erzählen -->
+                <div class="tb-card">
+                    <div class="tb-icon">🗣️</div>
+                    <div class="tb-title">Berichten / Sprechen / Erzählen</div>
+                    <div class="tb-sub">Report / Speak / Tell.</div>
+                </div>
+
+                <!-- 5. Ergänzen Sie -->
+                <div class="tb-card">
+                    <div class="tb-icon">✏️📄</div>
+                    <div class="tb-title">Ergänzen Sie.</div>
+                    <div class="tb-sub">Complete / Fill in.</div>
+                </div>
+
+                <!-- 6. Unterstreichen Sie -->
+                <div class="tb-card">
+                    <div class="tb-icon">🖍️</div>
+                    <div class="tb-title">Unterstreichen Sie.</div>
+                    <div class="tb-sub">Underline.</div>
+                </div>
+
+                <!-- 7. Markieren Sie -->
+                <div class="tb-card">
+                    <div class="tb-icon">🖊️✨</div>
+                    <div class="tb-title">Markieren Sie.</div>
+                    <div class="tb-sub">Highlight / Mark.</div>
+                </div>
+
+                <!-- 8. Kreuzen Sie an -->
+                <div class="tb-card">
+                    <div class="tb-icon">☑️</div>
+                    <div class="tb-title">Kreuzen Sie an.</div>
+                    <div class="tb-sub">Check off / Tick.</div>
+                </div>
+
+                <!-- 9. Ordnen Sie zu -->
+                <div class="tb-card">
+                    <div class="tb-icon">🔀</div>
+                    <div class="tb-title">Ordnen Sie zu.</div>
+                    <div class="tb-sub">Assign / Match.</div>
+                </div>
+            </div>
+
+            <!-- Added Berichten vs Sprechen vs Erzählen directly underneath -->
+            <div style="margin-top: 15px; padding-top: 12px; border-top: 1px dashed #fde68a;">
+                <p style="font-weight: 700; color: #b45309; margin-bottom: 6px;">🔍 Berichten vs. Sprechen vs. Erzählen:</p>
+                <p style="margin-bottom: 4px;">• <strong>sprechen</strong> = to speak / talk generally (the physical act of producing spoken language or having a conversation).</p>
+                <p style="margin-bottom: 4px;">• <strong>berichten</strong> = to report or give an account of facts, events, or findings (more structured or formal reporting, e.g., reporting results to the class).</p>
+                <p>• <strong>erzählen</strong> = to tell or narrate a story, an experience, or personal details (more descriptive, storytelling, or sharing anecdotes).</p>
+            </div>
+        </div>
+    </details>
+
+    <!-- Noticeable Grammar Cheat Sheet: sagen vs. nennen -->
+    <details class="noticeable-tip" style="margin-top: 10px;">
+        <summary>📖 sagen vs. nennen <span class="topic-title-en" lang="en">— Saying vs. naming</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <p style="margin-bottom: 8px;">
+                In many contexts, you can technically use either <strong>sagen</strong> or <strong>nennen</strong>, but native speakers strongly prefer one over the other depending on whether you are communicating a full statement/contact detail or reciting a sequence/list of items.
+            </p>
+
+            <p style="font-weight: 700; color: #1d4ed8; margin-top: 10px;">1. E-Mail-Adresse / Telefonnummer sagen (To say/tell contact info)</p>
+            <ul style="margin-left: 18px; margin-bottom: 8px;">
+                <li><strong>Core Concept:</strong> An email address or phone number is a continuous string of specific characters, letters, symbols (like @ and .), and words that you recite or read out loud as a complete piece of contact info.</li>
+                <li><strong>Preference:</strong> <em>sagen</em> is heavily preferred here because you are "telling" or "stating" a piece of data to someone. (e.g., <em>„Ich kann meine Telefonnummer sagen.“</em>)</li>
+            </ul>
+
+            <p style="font-weight: 700; color: #047857; margin-top: 10px;">2. Die Zahlen von 0–20 / Sprachen / Länder nennen (To list/recite items)</p>
+            <ul style="margin-left: 18px; margin-bottom: 12px;">
+                <li><strong>Core Concept:</strong> <em>nennen</em> means to list, name, or recite items sequentially or point them out one by one.</li>
+                <li><strong>Preference:</strong> <em>nennen</em> is heavily preferred when dealing with a sequence, a inventory, or a set of items (e.g., counting off numbers, naming countries, listing languages). (e.g., <em>„Zahlen nennen“</em>, <em>„Länder nennen“</em>).</li>
+            </ul>
+
+            <p style="font-weight: 700; color: #b45309; margin-top: 10px;">📌 Preferred Situations Breakdown:</p>
+            <table style="width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 13px;">
+                <tr style="background: #fef08a;">
+                    <th style="border: 1px solid #fde68a; padding: 6px; text-align: left;">Situation / Context</th>
+                    <th style="border: 1px solid #fde68a; padding: 6px; text-align: left;">Preferred Verb</th>
+                    <th style="border: 1px solid #fde68a; padding: 6px; text-align: left;">Example</th>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">Phone numbers, email addresses, personal info string</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #1d4ed8;">sagen</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;"><em>Telefonnummer sagen</em></td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">Sequences, numbers (0–20), lists of items</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #047857;">nennen</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;"><em>Zahlen nennen</em></td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">Naming countries, languages, or vocabulary categories</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #047857;">nennen</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;"><em>Länder und Sprachen nennen</em></td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">Direct quotes, opinions, or general statements ("He says...")</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #1d4ed8;">sagen</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;"><em>Er sagt, dass...</em></td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #fde68a; padding: 6px;">Mentioning names, titles, or specific examples on request</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px; font-weight: 600; color: #047857;">nennen</td>
+                    <td style="border: 1px solid #fde68a; padding: 6px;"><em>Beispiele nennen</em></td>
+                </tr>
+            </table>
+        </div>
+    </details>
+
+    <!-- Noticeable Grammar Cheat Sheet: Countries & Languages -->
+    <details class="noticeable-tip" style="margin-top: 10px;">
+        <summary>🌍 Länder &amp; Sprachen <span class="topic-title-en" lang="en">— Countries and languages</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+            <p style="margin-bottom: 8px;">
+                Here is a quick guide to major European countries, key countries outside Europe, their native languages, and how to express them in German:
+            </p>
+
+            <p style="font-weight: 700; color: #1d4ed8; margin-top: 8px;">1. Major European Countries (DACH & Neighbors)</p>
+            <ul style="margin-left: 18px; margin-bottom: 8px;">
+                <li><strong>Deutschland</strong> (Germany) &rarr; Sprache: <em>Deutsch</em></li>
+                <li><strong>Österreich</strong> (Austria) &rarr; Sprache: <em>Deutsch</em></li>
+                <li><strong>die Schweiz</strong> (Switzerland) &rarr; Sprachen: <em>Deutsch, Französisch, Italienisch, Rätoromanisch</em></li>
+                <li><strong>Frankreich</strong> (France) &rarr; Sprache: <em>Französisch</em></li>
+                <li><strong>Spanien</strong> (Spain) &rarr; Sprache: <em>Spanisch</em></li>
+                <li><strong>Italien</strong> (Italy) &rarr; Sprache: <em>Italienisch</em></li>
+                <li><strong>das Vereinigte Königreich / Großbritannien</strong> (UK) &rarr; Sprache: <em>Englisch</em></li>
+                <li><strong>die Niederlande</strong> (Netherlands) &rarr; Sprache: <em>Niederländisch</em></li>
+                <li><strong>Polen</strong> (Poland) &rarr; Sprache: <em>Polnisch</em></li>
+                <li><strong>Tschechien</strong> (Czech Republic) &rarr; Sprache: <em>Tschechisch</em></li>
+            </ul>
+
+            <p style="font-weight: 700; color: #047857; margin-top: 10px;">2. Other European Countries</p>
+            <ul style="margin-left: 18px; margin-bottom: 8px;">
+                <li><strong>Portugal</strong> &rarr; Sprache: <em>Portugiesisch</em></li>
+                <li><strong>Griechenland</strong> (Greece) &rarr; Sprache: <em>Griechisch</em></li>
+                <li><strong>Schweden</strong> (Sweden) &rarr; Sprache: <em>Schwedisch</em></li>
+                <li><strong>Norwegen</strong> (Norway) &rarr; Sprache: <em>Norwegisch</em></li>
+                <li><strong>Dänemark</strong> (Denmark) &rarr; Sprache: <em>Dänisch</em></li>
+                <li><strong>Russland</strong> (Russia) &rarr; Sprache: <em>Russisch</em></li>
+                <li><strong>die Türkei</strong> (Turkey) &rarr; Sprache: <em>Türkisch</em></li>
+            </ul>
+
+            <p style="font-weight: 700; color: #b45309; margin-top: 10px;">3. Famous Countries Outside Europe</p>
+            <ul style="margin-left: 18px; margin-bottom: 8px;">
+                <li><strong>die USA / die Vereinigten Staaten</strong> &rarr; Sprache: <em>Englisch</em></li>
+                <li><strong>Kanada</strong> (Canada) &rarr; Sprachen: <em>Englisch, Französisch</em></li>
+                <li><strong>China</strong> &rarr; Sprache: <em>Chinesisch (Mandarin)</em></li>
+                <li><strong>Japan</strong> &rarr; Sprache: <em>Japanisch</em></li>
+                <li><strong>Australien</strong> (Australia) &rarr; Sprache: <em>Englisch</em></li>
+                <li><strong>Brasilien</strong> (Brazil) &rarr; Sprache: <em>Portugiesisch</em></li>
+                <li><strong>Indien</strong> (India) &rarr; Sprachen: <em>Hindi, Englisch u.v.m.</em></li>
+                <li><strong>Vietnam</strong> &rarr; Sprache: <em>Vietnamesisch</em></li>
+            </ul>
+
+            <div style="background: #ffffff; padding: 10px 14px; border-radius: 8px; border: 1px solid #fde68a; margin-top: 8px;">
+                <p style="font-weight: 700; color: #b45309; margin-bottom: 4px;">📌 Useful Sentence Patterns:</p>
+                <p style="margin-bottom: 4px;">• <em>„Ich spreche Deutsch und ein bisschen Englisch.“</em> (I speak German and a little bit of English.)</p>
+                <p>• <em>„Welche Sprache sprichst du?“</em> &rarr; <em>„Ich spreche Vietnamesisch.“</em></p>
+            </div>
+        </div>
+    </details>
+
+    <!-- Noticeable Grammar Cheat Sheet: raten vs. schätzen -->
+    <details class="noticeable-tip" style="margin-top: 10px;">
+        <summary>📖 raten vs. schätzen <span class="topic-title-en" lang="en">— Guessing, advising and estimating</span></summary>
+        <div style="margin-top: 12px; line-height: 1.6;">
+
+            <p style="font-weight: 700; color: #1d4ed8; margin-top: 6px;">1. raten (to guess / to advise)</p>
+            <ul style="margin-left: 18px; margin-bottom: 8px;">
+                <li><strong>Meaning & Focus:</strong> To guess something blindly or solve a riddle/quiz (like guessing an answer or a secret word without solid clues). It can also mean "to advise/recommend" someone.</li>
+                <li><strong>Nuance:</strong> Pure speculation or trial-and-error.</li>
+                <li><em>„Ich rate die Antwort.“</em> (I guess the answer / I am guessing the answer.)</li>
+                <li><em>„Ich rate dir, vorsichtig zu sein.“</em> (I advise you to be careful.)</li>
+            </ul>
+
+            <p style="font-weight: 700; color: #047857; margin-top: 10px;">2. schätzen (to estimate / to value / to appreciate)</p>
+            <ul style="margin-left: 18px;">
+                <li><strong>Meaning & Focus:</strong> To make an educated guess, estimate an amount, age, or distance based on observation. It is also commonly used to express appreciation or value (e.g., estimating someone's age or valuing a person).</li>
+                <li><strong>Nuance:</strong> An informed estimation or valuation rather than a random blind guess.</li>
+                <li><em>„Wie alt schätzt du ihn?“</em> (How old do you guess/estimate him to be?)</li>
+                <li><em>„Ich schätze deine Hilfe sehr.“</em> (I greatly appreciate your help.)</li>
+            </ul>
+
+        </div>
+    </details>
+</div>
+
+<script>
+window.quizData = [
+        { de: "Wie ist deine Telefonnummer, und wie heißt du mit Nachnamen?", vi: "Số điện thoại của bạn là gì, và họ của bạn là gì?", en: "What is your phone number, and what is your last name?" },
+        { de: "Sehen Sie Szene 2. Was wissen Sie über die Personen?", vi: "Hãy xem cảnh 2. Bạn biết gì về những người này?", en: "Watch scene 2. What do you know about the people?" },
+        { de: "Was sagen die Personen? Ordnen Sie die Sprechblasen den Fotos zu. Sehen Sie dann noch einmal den ganzen Film und kontrollieren Sie.", vi: "Những người này nói gì? Hãy sắp xếp các bóng thoại khớp với các bức ảnh. Sau đó hãy xem lại toàn bộ bộ phim và kiểm tra.", en: "What do the people say? Match the speech bubbles to the photos. Then watch the whole film again and check." },
+        { de: "Kennen Sie deutsche Namen oder bekannte deutsche Personen? Sammeln Sie.", vi: "Bạn có biết tên tiếng Đức hoặc những nhân vật nổi tiếng người Đức nào không? Hãy sưu tầm nhé.", en: "Do you know German names or famous German people? Collect them." },
+        { de: "Machen Sie zwei Interviews wie in 4b und stellen Sie danach eine Person vor.", vi: "Hãy thực hiện hai cuộc phỏng vấn như ở phần 4b và sau đó giới thiệu một người.", en: "Do two interviews as in 4b and then introduce one person." },
+        { de: "Wer ist das? Stellen Sie einen Partner / eine Partnerin vor. Die anderen raten den Namen.", vi: "Đây là ai? Hãy giới thiệu một bạn cặp của mình. Những người khác sẽ đoán tên.", en: "Who is that? Introduce a partner. The others guess the name." },
+        { de: "Hören Sie. Notieren Sie die Handynummern.", vi: "Hãy nghe. Hãy ghi lại các số điện thoại di động.", en: "Listen. Note down the mobile numbers." },
+        { de: "Fragen Sie Ihren Partner / Ihre Partnerin nach der Telefonnummer. Notieren Sie.", vi: "Hãy hỏi bạn cặp của bạn về số điện thoại. Hãy ghi chép lại.", en: "Ask your partner for the phone number. Take notes." },
+        { de: "Kennen Sie andere deutsche Wörter? Sammeln Sie und machen Sie ein Kursplakat.", vi: "Bạn có biết các từ tiếng Đức nào khác không? Hãy sưu tầm và làm một áp phích lớp học.", en: "Do you know other German words? Collect them and make a course poster." },
+        { de: "Variieren Sie den Dialog und verwenden Sie andere Namen.", vi: "Hãy thay đổi đoạn hội thoại và sử dụng những tên khác.", en: "Vary the dialogue and use different names." },
+        { de: "Das deutsche Alphabet hat sechsundzwanzig Buchstaben plus die Umlaute.", vi: "Bảng chữ cái tiếng Đức có 26 chữ cái cộng với các nguyên âm umlaut.", en: "The German alphabet has twenty-six letters plus the umlauts." },
+        { de: "Hören Sie den Buchstaben-Rap und lesen Sie dann laut mit.", vi: "Hãy nghe rap bảng chữ cái và sau đó đọc to theo.", en: "Listen to the alphabet rap and then read along loudly." },
+        { de: "Schreiben Sie fünf Sätze. Es gibt mehrere Möglichkeiten.", vi: "Hãy viết năm câu. Có nhiều cách khác nhau.", en: "Write five sentences. There are multiple possibilities." },
+        { de: "Schreiben Sie kurze Texte zu den Personen in 8e.", vi: "Hãy viết các đoạn văn ngắn về những người ở phần 8e.", en: "Write short texts about the people in 8e." },
+        { de: "Schreiben Sie Dialoge und spielen Sie die Situationen. Arbeiten Sie zu zweit und stellen Sie Ihre Person vor.", vi: "Hãy viết các đoạn hội thoại và đóng vai các tình huống. Hãy làm việc theo cặp và giới thiệu nhân vật của bạn.", en: "Write dialogues and play out the situations. Work in pairs and introduce your person." },
+        { de: "Ordnen Sie die Dialoge und hören Sie zur Kontrolle. Lesen Sie dann laut.", vi: "Hãy sắp xếp các đoạn hội thoại và nghe để kiểm tra. Sau đó hãy đọc to lên.", en: "Order the dialogues and listen to check. Then read aloud." },
+        { de: "Hören Sie und ordnen Sie die Dialoge den Bildern zu.", vi: "Hãy nghe và sắp xếp các đoạn hội thoại khớp với các bức tranh.", en: "Listen and assign the dialogues to the pictures." },
+        { de: "Welche Form ist richtig? Kreuzen Sie an.", vi: "Hình thức/dạng nào là đúng? Hãy đánh dấu tích vào.", en: "Which form is correct? Check the box." },
+        { de: "Schreiben Sie die Fragen mit du zu den Antworten.", vi: "Hãy viết các câu hỏi với đại từ 'du' tương ứng với các câu trả lời.", en: "Write the questions with 'du' for the answers." },
+        { de: "Ich will kein Fleisch essen, also wähle ich etwas vegetarisches.", vi: "Tôi không muốn ăn thịt, vì vậy tôi chọn món gì đó chay.", en: "I don't want to eat meat, so I choose something vegetarian." },
+        { de: "Ergänzen Sie die Sätze mit den Verben unten. Achten Sie auf die richtige Form.", vi: "Hãy điền vào các câu bằng các động từ ở dưới. Chú ý dạng đúng của động từ.", en: "Complete the sentences with the verbs below. Pay attention to the correct form." },
+        { de: "Dieser Satz ist ein einfacher Aussagesatz.", vi: "Câu này là một câu trần thuật đơn giản.", en: "This sentence is a simple declarative sentence." },
+        { de: "Lesen Sie den Chat. Ergänzen Sie die Informationen.", vi: "Hãy đọc đoạn chat. Hãy hoàn thành các thông tin.", en: "Read the chat. Complete the information." },
+        { de: "Hören Sie die Zahlen und sprechen Sie dann laut mit.", vi: "Hãy nghe các con số và sau đó nói to theo.", en: "Listen to the numbers and then speak along loudly." },
+        { de: "Spielen Sie zu zweit. Fragen Sie und notieren Sie die Antwort.", vi: "Hãy chơi theo cặp hai người. Hãy hỏi và ghi lại câu trả lời.", en: "Play in pairs. Ask and note down the answer." },
+        { de: "Ich kann meine Telefonnummer und E-Mail-Adresse sagen.", vi: "Ngoài ra, tôi có thể nói số điện thoại và địa chỉ email của mình.", en: "Besides, I can say my phone number and e-mail address.", term: "außerdem" },
+        { de: "Außerdem kann ich nach dem Befinden fragen und darauf antworten.", vi: "Ngoài ra, tôi có thể hỏi về sức khỏe/tình hình và trả lời lại.", en: "Besides, I can ask how someone is doing and answer to it.", term: "außerdem" },
+        { de: "Außerdem kann ich einfache Informationen über Personen verstehen.", vi: "Ngoài ra, tôi có thể hiểu những thông tin đơn giản về mọi người.", en: "Besides, I can understand simple information about people.", term: "außerdem" },
+        { de: "Außerdem kann ich die Zahlen von 0-20 nennen und verstehen.", vi: "Ngoài ra, tôi có thể đọc và hiểu các số từ 0 đến 20.", en: "Besides, I can name and understand numbers from 0-20.", term: "außerdem" },
+        { de: "Außerdem kann ich meinen Nachnamen buchstabieren und meine Adresse sagen.", vi: "Ngoài ra, tôi có thể đánh vần họ của mình và nói địa chỉ của mình.", en: "Besides, I can spell my last name and say my address.", term: "außerdem" },
+        { de: "Außerdem kann ich Länder und Sprachen nennen und verstehen.", vi: "Ngoài ra, tôi có thể kể tên và hiểu các quốc gia và ngôn ngữ.", en: "Besides, I can name and understand countries and languages.", term: "außerdem" },
+        { de: "Außerdem kann ich einen kurzen Text über mich und andere schreiben.", vi: "Ngoài ra, tôi có thể viết một đoạn văn ngắn về bản thân và những người khác.", en: "Besides, I can write a short text about myself and others.", term: "außerdem" },
+        { de: "Darf ich mich kurz vorstellen und Ihnen etwas über meine Familie erzählen?", vi: "Tôi xin phép được tự giới thiệu ngắn gọn và kể cho ngài một chút về gia đình tôi được không?", en: "May I briefly introduce myself and tell you something about my family?", term: "sich vorstellen" },
+        { de: "Ich kann sich und andere vorstellen", vi: "Tôi có thể giới thiệu bản thân và người khác", en: "I can introduce myself and others", term: "sich vorstellen" },
+        { de: "Ich muss mich jetzt von euch verabschieden.", vi: "Tôi phải tạm biệt các bạn ngay bây giờ.", en: "I have to say goodbye to you all now.", term: "sich verabschieden" },
+        { de: "Ich habe mich gestern von meinen Kollegen verabschiedet.", vi: "Hôm qua tôi đã chào tạm biệt các đồng nghiệp của mình.", en: "I said goodbye to my colleagues yesterday.", term: "sich verabschieden" },
+        { de: "Er grüßt mich nie.", vi: "Anh ấy không bao giờ chào tôi.", en: "He never says hi to me.", term: "grüßen" },
+        { de: "Grüßt euren Vater von mir.", vi: "Hãy gửi lời chào bố của các bạn giúp tôi.", en: "Say hello to your father for me.", term: "grüßen" },
+        { de: "Können Sie Ihren Nachnamen buchstabieren und Ihre E-Mail-Adresse langsam vorlesen?", vi: "Ngài có thể đánh vần họ của mình và đọc chậm địa chỉ email của mình được không?", en: "Can you spell your last name and read your email address aloud slowly?", term: "buchstabieren" },
+        { de: "Wien liegt in Österreich, aber Bern liegt in der Schweiz.", vi: "Vienna nằm ở Áo, nhưng Bern nằm ở Thụy Sĩ.", en: "Vienna is in Austria, but Bern is in Switzerland.", term: "Österreich" },
+        { de: "Deutschland ist ein Land in Europa, und dort spricht man Deutsch.", vi: "Đức là một quốc gia ở châu Âu, và ở đó người ta nói tiếng Đức.", en: "Germany is a country in Europe, and people speak German there.", term: "das Land" },
+        { de: "Er kommt aus den USA und lernt jetzt Deutsch in der Schweiz.", vi: "Anh ấy đến từ Mỹ và hiện đang học tiếng Đức ở Thụy Sĩ.", en: "He comes from the USA and is now learning German in Switzerland.", term: "aus" },
+        { de: "Wir sind neun Personen und kommen aus drei Ländern.", vi: "Chúng tôi có chín người và đến từ ba quốc gia.", en: "We are nine people and come from three countries.", term: "neun" },
+        { de: "Ich frage den Lehrer, aber er versteht meine Frage nicht.", vi: "Tôi hỏi thầy giáo, nhưng thầy không hiểu câu hỏi của tôi.", en: "I ask the teacher, but he does not understand my question.", term: "fragen" },
+        { de: "Wir hören einen Dialog und schreiben die Namen auf.", vi: "Chúng tôi nghe một đoạn hội thoại và ghi lại các tên.", en: "We listen to a dialogue and write down the names.", term: "hören" },
+        { de: "Wir machen zusammen eine Übung und vergleichen die Antworten.", vi: "Chúng tôi cùng làm một bài tập và so sánh các câu trả lời.", en: "We do an exercise together and compare the answers.", term: "machen" },
+        { de: "Ich rate die Antwort, aber ich bin mir nicht sicher.", vi: "Tôi đoán câu trả lời, nhưng tôi không chắc.", en: "I guess the answer, but I am not sure.", term: "raten" },
+        { de: "Ich rate dir, vorsichtig zu sein.", vi: "Tôi khuyên bạn nên cẩn thận.", en: "I advise you to be careful.", term: "raten" },
+        { de: "Wie alt schätzt du ihn?", vi: "Bạn đoán anh ấy bao nhiêu tuổi?", en: "How old do you estimate him to be?", term: "schätzen" },
+        { de: "Ich schätze deine Hilfe sehr.", vi: "Tôi rất trân trọng sự giúp đỡ của bạn.", en: "I greatly appreciate your help.", term: "schätzen" },
+        { de: "Lernen Sie wichtige Fragen und Antworten auswendig.", vi: "Hãy học thuộc lòng các câu hỏi và câu trả lời quan trọng.", en: "Memorize important questions and answers.", term: "auswendig lernen" },
+        { de: "Sagen Sie bitte Ihren Namen und buchstabieren Sie ihn.", vi: "Xin vui lòng nói tên của ngài và đánh vần tên đó.", en: "Please say your name and spell it.", term: "sagen" },
+        { de: "Ich schreibe meinen Namen und meine Telefonnummer auf.", vi: "Tôi ghi lại tên và số điện thoại của mình.", en: "I write down my name and my phone number.", term: "schreiben" },
+        { de: "Ich spreche mit meiner Partnerin über unsere Herkunft und unsere Sprachen.", vi: "Tôi nói chuyện với bạn học nữ của mình về nguồn gốc và các ngôn ngữ của chúng tôi.", en: "I talk with my female partner about our origins and our languages.", term: "die Partnerin" },
+        { de: "Auf dem Foto sind drei Personen. Die Frau links ist meine Lehrerin.", vi: "Trong ảnh có ba người. Người phụ nữ bên trái là cô giáo của tôi.", en: "There are three people in the photo. The woman on the left is my teacher.", term: "die Person" },
+        { de: "Ich kenne das Wort nicht. Können Sie es bitte erklären?", vi: "Tôi không biết từ này. Ngài có thể giải thích từ đó được không?", en: "I do not know the word. Can you please explain it?", term: "das Wort" },
+        { de: "Der Lehrer antwortet mir und erklärt die Aufgabe noch einmal.", vi: "Thầy giáo trả lời tôi và giải thích lại bài tập một lần nữa.", en: "The teacher answers me and explains the task once more.", term: "antworten" },
+        { de: "Wir fahren auf der Autobahn von Berlin nach Hamburg.", vi: "Chúng tôi đi trên đường cao tốc từ Berlin đến Hamburg.", en: "We are driving on the highway from Berlin to Hamburg.", term: "die Autobahn" },
+        { de: "Das Kind ist heute im Kindergarten und spielt mit anderen Kindern.", vi: "Hôm nay đứa trẻ ở trường mẫu giáo và chơi với những đứa trẻ khác.", en: "The child is at kindergarten today and plays with other children.", term: "der Kindergarten" },
+        { de: "Entschuldigung, das verstehe ich nicht. Können Sie den letzten Satz bitte wiederholen?", vi: "Xin lỗi, tôi không hiểu điều đó. Ngài có thể nhắc lại câu cuối cùng được không?", en: "Sorry, I do not understand that. Can you please repeat the last sentence?", term: "verstehen" }
+    ];
+</script>
+<script src="../../assets/js/quiz-language-badges.js"></script>
+<script src="../../assets/js/quiz-engine.js"></script>
+
+</body>
+</html>

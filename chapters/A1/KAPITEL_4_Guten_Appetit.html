@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Sentence Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/study-theme.css">
+    <script src="../../assets/js/study-theme.js" defer></script>
+<link rel="stylesheet" href="../../assets/css/topic-tests.css">
+<script src="../../assets/js/quiz-topic-groups.js"></script>
+<script src="../../assets/js/topic-tests.js"></script>
+</head>
+<body class="study-page study-quiz">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
+
+<div class="container">
+    <div class="header">
+        <h1>🇩🇪 German Sentence Quiz</h1>
+        <span class="chapter-badge">Kapitel 4: Guten Appetit!</span>
+        <p class="chapter-topics">Lebensmittel · Geschäfte · Preise sprechen · Einkaufen im Supermarkt · Farben &amp; Farbtöne · Gespräche beim Essen führen · Mahlzeiten &amp; Tageszeiten · Packungen &amp; Maße · Geschmack &amp; Konsistenz · Garzustand &amp; Bissfestigkeit</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">Progress: <strong id="progressText">0 / 0</strong></div>
+        <div class="stat-item">Score: <strong id="scoreText">0</strong></div>
+        <div class="stat-item">Accuracy: <strong id="accuracyText">100%</strong></div>
+    </div>
+
+    <!-- Question Prompt -->
+    <div class="prompt-card" id="promptContainer">
+        <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Input Area -->
+    <div id="quizForm">
+        <textarea id="userAnswer" placeholder="Type your German sentence translation here..." autocomplete="off" spellcheck="false" oninput="hideWarning()"></textarea>
+        <div id="warningMsg" class="warning-text">⚠️ Please type an answer first! You cannot submit an empty answer.</div>
+        <button id="submitBtn" class="btn-primary" onclick="checkAnswer()">Submit Answer</button>
+        <div class="keyboard-hint">Press <kbd>Enter</kbd> to submit or advance</div>
+    </div>
+
+    <!-- Feedback Message -->
+    <div id="feedback" class="feedback-card"></div>
+
+
+    <details class="grammar-tip">
+        <summary>📖 Essen oder mögen — zwei natürliche Möglichkeiten <span class="topic-title-en" lang="en">— Eating preferences: two natural expressions</span></summary>
+        <div>
+            <table aria-label="Eating routines and two natural ways to express food preferences">
+                <thead><tr><th scope="col">Beispiel</th><th scope="col">Meaning / Use</th></tr></thead>
+                <tbody>
+                    <tr><td><em>Mittags esse ich Reis.</em></td><td>I eat rice at lunchtime. — Describes a routine.</td></tr>
+                    <tr><td><em>Zum Frühstück esse ich sehr gerne Obst.</em></td><td>I really enjoy eating fruit for breakfast. — Focus on eating.</td></tr>
+                    <tr><td><em>Zum Frühstück mag ich sehr gerne Obst.</em></td><td>I really like fruit for breakfast. — Focus on the food preference. <strong>Also natural and correct.</strong></td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 10px;"><strong>Both preference forms are natural:</strong> <em>essen + gern(e)</em> and <em>mögen (+ gern(e))</em>. <em>Gern</em> and <em>gerne</em> mean the same thing.</p>
+        </div>
+    </details>
+    <details class="grammar-tip">
+        <summary>📖 antworten vs. beantworten <span class="topic-title-en" lang="en">— Replying vs. answering a question directly</span></summary>
+        <div>
+            <p><strong>Choose by what follows the verb.</strong> <em>Antworten</em> can stand alone or say who receives the reply. <em>Beantworten</em> takes the question or message being answered as its direct object.</p>
+            <table aria-label="Choose antworten or beantworten by sentence structure">
+                <thead><tr><th scope="col">You want to say…</th><th scope="col">Use this</th><th scope="col">Avoid this</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Answer me!</strong><br>The object is a person.</td><td><strong>Antworte mir!</strong><br><span class="example-translation" lang="en">Person: antworten + dative (mir, dir, ihm …).</span></td><td><s>Beantworte mich!</s><br><span class="example-translation" lang="en">A person is not the question or message being answered.</span></td></tr>
+                    <tr><td><strong>He is not answering.</strong><br>No question or message is named.</td><td><strong>Er antwortet nicht.</strong><br><span class="example-translation" lang="en">Antworten works without an object.</span></td><td><s>Er beantwortet nicht.</s><br><span class="example-translation" lang="en">As a complete sentence here, beantworten needs what he is not answering: e.g. die Frage.</span></td></tr>
+                    <tr><td><strong>Answer my question!</strong><br>The question follows directly.</td><td><strong>Beantworte meine Frage!</strong><br><span class="example-translation" lang="en">Beantworten + the question itself; no preposition.</span></td><td><s>Antworte meine Frage!</s><br><span class="example-translation" lang="en">Antworten cannot take meine Frage directly.</span></td></tr>
+                    <tr><td><strong>Reply to my question!</strong><br>You use auf before the question.</td><td><strong>Antworte auf meine Frage!</strong><br><span class="example-translation" lang="en">Antworten + auf + accusative.</span></td><td><s>Beantworte auf meine Frage!</s><br><span class="example-translation" lang="en">Do not put auf before the object of beantworten.</span></td></tr>
+                    <tr><td><strong>I answer the email.</strong><br>A message follows directly.</td><td><strong>Ich beantworte die E-Mail.</strong><br><span class="example-translation" lang="en">The email is the direct object. Also possible: Ich antworte auf die E-Mail.</span></td><td><s>Ich antworte die E-Mail.</s></td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Same idea, two correct structures:</strong><br><em>Ich antworte auf deine Frage.</em> = <em>Ich beantworte deine Frage.</em><br><span class="example-translation" lang="en">Both mean “I answer your question.” There is no rule requiring only one verb for this meaning; the sentence structure changes.</span></p>
+        </div>
+    </details>
+    <details class="grammar-tip">
+        <summary>📖 fragen vs. erfragen <span class="topic-title-en" lang="en">— Asking vs. finding out by asking</span></summary>
+        <div>
+            <table aria-label="Short comparison of fragen and erfragen">
+                <thead><tr><th scope="col">Verb</th><th scope="col">Meaning &amp; pattern</th><th scope="col">Example</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>fragen</strong></td><td>Ask a question.<br><strong>jemanden</strong> fragen (Akkusativ); <strong>nach etwas</strong> fragen (Dativ).</td><td><em>Ich frage den Verkäufer nach dem Preis.</em><br><span class="example-translation" lang="en">I ask the salesperson about the price.</span></td></tr>
+                    <tr><td><strong>erfragen</strong></td><td>Find out information by asking; more formal.<br><strong>etwas</strong> erfragen (Akkusativ); optionally <strong>bei jemandem</strong> (Dativ).</td><td><em>Ich erfrage den Preis beim Verkäufer.</em><br><span class="example-translation" lang="en">I find out the price by asking the salesperson.</span></td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 10px;"><strong>Everyday shopping:</strong> <em>Was kostet das?</em> is more usual than <em>Ich möchte den Preis erfragen.</em></p>
+        </div>
+    </details>
+    <details class="grammar-tip">
+        <summary>📖 bei Aachen vs. in Aachen <span class="topic-title-en" lang="en">— Near Aachen vs. in Aachen</span></summary>
+        <div>
+            <table aria-label="Bei and in with city names">
+                <thead><tr><th scope="col">Ausdruck</th><th scope="col">Meaning</th><th scope="col">Beispiel</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>bei Aachen</strong></td><td>Near Aachen / in the surrounding area, rather than in the city itself. It does not specify an exact distance.</td><td><em>Er wohnt bei München.</em><br><span class="example-translation" lang="en">He lives near Munich.</span></td></tr>
+                    <tr><td><strong>in Aachen</strong></td><td>In Aachen itself; not necessarily in the city center.</td><td><em>Er wohnt in München.</em><br><span class="example-translation" lang="en">He lives in Munich.</span></td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><em>Die Familie Küppers hat einen kleinen Bauernhof <strong>bei Aachen</strong> und produziert Obst und Gemüse.</em><br><span class="example-translation" lang="en">The Küppers family has a small farm near Aachen and produces fruit and vegetables.</span></p>
+        </div>
+    </details>
+    <details class="grammar-tip nullartikel-guide">
+        <summary>📖 Essen &amp; Trinken ohne Artikel — der Nullartikel <span class="topic-title-en" lang="en">— Food and drink without articles</span></summary>
+        <div>
+            <p><strong>The noun still has a grammatical gender.</strong> You learn <em>das Wasser, der Käse, die Milch</em>, but the dictionary article is not required in every sentence. The article depends on what you mean.</p>
+            <details class="nullartikel-section" open><summary>Artikel wählen — Regeln &amp; Verneinung <span class="topic-title-en" lang="en">— Choosing articles: rules and negation</span></summary><div><div class="table-wrap nullartikel-scroll"><table aria-label="Article choice and negation for food and drink nouns">
+                <thead><tr><th scope="col">What do you mean?</th><th scope="col">Article?</th><th scope="col">Example</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Ich mag …</strong>: substances as food in general</td><td><strong>Singular, no article.</strong> The food is understood as a substance, not individual units.</td><td><em>Ich mag Käse, Reis und Milch.</em><span class="example-translation" lang="en">I like cheese, rice and milk in general.</span><em>Ich mag Brot und Butter.</em><span class="example-translation" lang="en">I like bread and butter as foods generally.</span>
+<em>Ich mag Schokolade und Eis.</em><span class="example-translation" lang="en">I like chocolate and ice cream generally, not a particular bar or serving.</span>
+<em>Ich mag Kaffee und Tee.</em><span class="example-translation" lang="en">I like coffee and tea as drinks generally.</span>
+<em>Ich mag frisches Gemüse.</em><span class="example-translation" lang="en">I like fresh vegetables. German uses the singular collective noun Gemüse.</span></td></tr>
+                    <tr><td><strong>Ich mag …</strong>: countable foods in general</td><td><strong>Plural, no article.</strong> You mean the whole category, not one individual item.</td><td><em>Ich mag Äpfel, Eier und Oliven.</em><span class="example-translation" lang="en">I like apples, eggs and olives generally.</span><em>Ich mag Bananen und Birnen.</em><span class="example-translation" lang="en">I like bananas and pears generally.</span>
+<em>Ich mag Tomaten und Gurken.</em><span class="example-translation" lang="en">I like tomatoes and cucumbers generally.</span>
+<em>Ich mag Kartoffeln und Nudeln.</em><span class="example-translation" lang="en">I like potatoes and pasta. These food words are normally plural in this general meaning.</span>
+<em>Ich mag Brötchen und Kekse.</em><span class="example-translation" lang="en">I like bread rolls and cookies. Brötchen has the same singular and plural spelling; here it is plural.</span></td></tr>
+                    <tr><td>A substance, with no specific portion identified</td><td><strong>No article</strong></td><td><em>Ich trinke Wasser. Ich kaufe Käse. Ich brauche Milch.</em><span class="example-translation" lang="en">I drink water. I buy cheese. I need milk.</span></td></tr>
+                    <tr><td>Countable foods in general</td><td><strong>Plural, no article</strong></td><td><em>Ich mag Äpfel. Ich esse gern Eier.</em><span class="example-translation" lang="en">I like apples. I like eating eggs.</span></td></tr>
+                    <tr><td>One individual item</td><td><strong>ein / eine</strong>, with the correct case ending</td><td><em>Ich esse einen Apfel. Ich kaufe eine Gurke.</em><span class="example-translation" lang="en">I eat an apple. I buy a cucumber.</span></td></tr>
+                    <tr><td>A specific, identifiable item or amount</td><td><strong>der / die / das</strong>, with the correct case form</td><td><em>Die Milch im Kühlschrank ist kalt. Ich nehme den Käse hier.</em><span class="example-translation" lang="en">The milk in the fridge is cold. I will take this cheese here.</span></td></tr>
+                    <tr><td>A portion, container or measure</td><td>The article or number goes with the <strong>unit</strong>; the food usually has no article</td><td><em>ein Glas Wasser · eine Flasche Milch · zweihundert Gramm Käse</em><span class="example-translation" lang="en">a glass of water · a bottle of milk · two hundred grams of cheese</span></td></tr>
+                    <tr><td>A serving or a whole item implied by the context</td><td><strong>ein / eine</strong> is possible</td><td><em>Ich möchte einen Kaffee.</em> <span class="example-translation" lang="en">= one cup of coffee</span><em>Ich kaufe ein Brot.</em> <span class="example-translation" lang="en">= one loaf of bread</span></td></tr>
+                    <tr><td>A substance described by an adjective</td><td>An adjective alone does <strong>not</strong> require an article</td><td><em>Ich trinke kaltes Wasser. Ich kaufe frisches Brot.</em><span class="example-translation" lang="en">I drink cold water. I buy fresh bread.</span></td></tr>
+                <tr><td>Negate an unspecified noun</td><td>Use <em>kein/keine</em>, with the correct ending.</td><td><em>Ich trinke kein Wasser. Ich esse keine Äpfel.</em><span class="example-translation" lang="en">I do not drink water. I do not eat apples.</span></td></tr>
+                    <tr><td>Negate the action with a specific item</td><td>Keep the article; use <em>nicht</em> to negate the statement.</td><td><em>Ich trinke das Wasser nicht.</em><span class="example-translation" lang="en">I am not drinking that particular water.</span></td></tr>
+                </tbody>
+            </table></div></div></details>
+                        <p style="margin-top: 12px;"><strong>„Ich mag“ does not cause the plural.</strong> Choose singular or plural according to what the food means: a substance (<em>Käse</em>), a category of countable items (<em>Äpfel</em>), or a particular item (<em>den Apfel hier</em>).</p>
+            <details class="nullartikel-section"><summary>Gleiches Wort, andere Bedeutung <span class="topic-title-en" lang="en">— Same word, different meaning</span></summary><div><p><strong>No food or drink noun must always be article-free.</strong> Choose the article according to the situation:</p>
+            <div class="table-wrap nullartikel-scroll"><table aria-label="Contrasting food and drink article choices in everyday situations">
+                <thead><tr><th scope="col">Situation</th><th scope="col">Ohne Artikel</th><th scope="col">Andere Bedeutung / bestimmtes Beispiel</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Water: any water or this water?</strong></td><td><em>Ich möchte Wasser.</em><span class="example-translation" lang="en">I would like water. No particular glass or bottle is identified.</span></td><td><em>Ich trinke das Wasser in meinem Glas.</em><span class="example-translation" lang="en">I drink the water in my glass. That specific water is identified.</span></td></tr>
+                    <tr><td><strong>Milk: shopping item or an identified bottle?</strong></td><td><em>Wir brauchen Milch.</em><span class="example-translation" lang="en">We need milk. Any suitable milk will do.</span></td><td><em>Die Milch im Kühlschrank ist kalt.</em><span class="example-translation" lang="en">The milk in the fridge is cold. We know which milk is meant.</span></td></tr>
+                    <tr><td><strong>Cheese: general preference or a particular cheese?</strong></td><td><em>Ich mag Käse.</em><span class="example-translation" lang="en">I like cheese in general.</span></td><td><em>Ich mag den Käse auf diesem Brot.</em><span class="example-translation" lang="en">I like the particular cheese on this bread.</span></td></tr>
+                    <tr><td><strong>Bread: food, one loaf or the loaf we know?</strong></td><td><em>Ich kaufe Brot.</em><span class="example-translation" lang="en">I buy bread; the amount is not specified.</span></td><td><em>Ich kaufe ein Brot.</em><span class="example-translation" lang="en">One loaf, not yet identified.</span><em>Ich schneide das Brot auf dem Tisch.</em><span class="example-translation" lang="en">The specific loaf on the table.</span></td></tr>
+                    <tr><td><strong>Coffee: drink, one serving or a particular cup?</strong></td><td><em>Ich trinke gern Kaffee.</em><span class="example-translation" lang="en">I like drinking coffee generally.</span></td><td><em>Ich bestelle einen Kaffee.</em><span class="example-translation" lang="en">I order one cup of coffee.</span><em>Der Kaffee vor mir ist kalt.</em><span class="example-translation" lang="en">The particular coffee in front of me is cold.</span></td></tr>
+                    <tr><td><strong>Apples: general, one apple or specific apples?</strong></td><td><em>Ich esse gern Äpfel.</em><span class="example-translation" lang="en">I like eating apples generally; plural with no article.</span></td><td><em>Ich esse einen Apfel.</em><span class="example-translation" lang="en">One unspecified apple.</span><em>Ich wasche die Äpfel in der Schüssel.</em><span class="example-translation" lang="en">The specific apples in the bowl.</span></td></tr>
+                    <tr><td><strong>Fruit and vegetables also take articles</strong></td><td><em>Obst ist gesund. Ich kaufe Gemüse.</em><span class="example-translation" lang="en">Fruit generally; an unspecified amount of vegetables.</span></td><td><em>Das Obst in der Schüssel ist frisch. Das Gemüse in dieser Suppe ist lecker.</em><span class="example-translation" lang="en">The specific fruit in the bowl; the vegetables in this soup.</span></td></tr>
+                <tr><td><strong>Pizza: food generally or individual pizzas?</strong></td><td><em>Ich mag Pizza.</em><span class="example-translation" lang="en">I like pizza as a food generally.</span></td><td><em>Ich mag Pizzen mit Pilzen.</em><span class="example-translation" lang="en">I like pizzas with mushrooms: plural, still without an article.</span><em>Ich mag diese Pizza.</em><span class="example-translation" lang="en">I like this particular pizza. Both general singular and general plural are possible with different viewpoints.</span></td></tr>
+                <tr><td><strong>Olives: any olives or these olives?</strong></td><td><em>Ich mag Oliven.</em><span class="example-translation" lang="en">I like olives generally; plural without an article.</span></td><td><em>Ich mag die Oliven in diesem Salat.</em><span class="example-translation" lang="en">I like the particular olives in this salad; plural with the definite article.</span></td></tr>
+                    <tr><td><strong>Chocolate: generally or this chocolate?</strong></td><td><em>Ich mag Schokolade.</em><span class="example-translation" lang="en">I like chocolate generally; singular without an article.</span></td><td><em>Ich mag diese Schokolade.</em><span class="example-translation" lang="en">I like this particular chocolate. Diese identifies it instead of an article.</span></td></tr>
+                    <tr><td><strong>Apples: category or this individual apple?</strong></td><td><em>Ich mag Äpfel.</em><span class="example-translation" lang="en">I like apples as a category; plural.</span></td><td><em>Ich mag den Apfel hier.</em><span class="example-translation" lang="en">I like this particular apple; singular. Der becomes den because it is the direct object of mag.</span></td></tr>
+                </tbody>
+            </table></div></div></details>
+            <p style="margin-top: 12px;"><strong>Why <em>einen / den</em>?</strong> <em>Der Apfel</em> and <em>der Kaffee</em> are masculine. As direct objects they take the accusative: <em>einen Apfel / den Apfel · einen Kaffee / den Kaffee</em>. Compare <em>eine Gurke / die Gurke</em> and <em>ein Brot / das Brot</em>.</p>
+        </div>
+    </details>
+
+    <details class="grammar-tip">
+        <summary>🍴 Mensa vs. Kantine <span class="topic-title-en" lang="en">— Student dining hall vs. workplace canteen</span></summary>
+        <div>
+            <table aria-label="Short comparison of Mensa and Kantine">
+                <thead><tr><th scope="col">Wort &amp; Plural</th><th scope="col">Typical use</th><th scope="col">Beispiel</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>die Mensa → die Mensen</strong></td><td>Dining hall at a university or school, mainly for students and pupils.</td><td><em>Die Studierenden essen in der Mensa.</em><br><span class="example-translation" lang="en">The students eat in the university dining hall.</span></td></tr>
+                    <tr><td><strong>die Kantine → die Kantinen</strong></td><td>Canteen at a workplace or institution, mainly for staff.</td><td><em>Die Mitarbeiter essen in der Kantine.</em><br><span class="example-translation" lang="en">The employees eat in the staff canteen.</span></td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 10px;"><strong>Quick distinction:</strong> <em>Uni / Schule → meist Mensa; Arbeitsplatz → meist Kantine.</em> Both serve meals; the names can overlap depending on the institution.</p>
+        </div>
+    </details>
+
+    
+
+    <details class="noticeable-tip reference-details">
+        <summary>🍽️ Lebensmittel <span class="topic-title-en" lang="en">— Food and groceries</span></summary>
+        <div>
+            <p><strong>—</strong> = normally no plural in the everyday food sense. Plurals can refer to types, portions or whole items.</p>
+            <table class="food-vocabulary-table" aria-label="Essen und Trinken: Singular, Plural und Bedeutung">
+            <thead><tr><th scope="col">Singular</th><th scope="col">Plural</th><th scope="col">English</th></tr></thead>
+            <tbody><tr class="food-category-row"><th colspan="3" scope="colgroup">Obst</th></tr>
+            <tr><td><strong>der Apfel</strong></td><td>die Äpfel</td><td>apple</td></tr>
+            <tr><td><strong>die Banane</strong></td><td>die Bananen</td><td>banana</td></tr>
+            <tr><td><strong>die Birne</strong></td><td>die Birnen</td><td>pear</td></tr>
+            <tr><td><strong>die Erdbeere</strong></td><td>die Erdbeeren</td><td>strawberry</td></tr>
+            <tr><td><strong>das Obst</strong></td><td>—</td><td>fruit</td></tr>
+            <tr><td><strong>die Orange</strong></td><td>die Orangen</td><td>orange</td></tr>
+            <tr><td><strong>die Zitrone</strong></td><td>die Zitronen</td><td>lemon</td></tr>
+            </tbody>
+            <tbody><tr class="food-category-row"><th colspan="3" scope="colgroup">Gemüse</th></tr>
+            <tr><td><strong>das Gemüse</strong></td><td>—</td><td>vegetables</td></tr>
+            <tr><td><strong>die Gurke</strong></td><td>die Gurken</td><td>cucumber</td></tr>
+            <tr><td><strong>die Karotte</strong></td><td>die Karotten</td><td>carrot</td></tr>
+            <tr><td><strong>die Kartoffel</strong></td><td>die Kartoffeln</td><td>potato</td></tr>
+            <tr><td><strong>die Olive</strong></td><td>die Oliven</td><td>olive</td></tr>
+            <tr><td><strong>die Paprika</strong></td><td>die Paprikas / Paprika</td><td>bell pepper</td></tr>
+            <tr><td><strong>der Champignon</strong></td><td>die Champignons</td><td>button mushroom</td></tr>
+            <tr><td><strong>der Pilz</strong></td><td>die Pilze</td><td>mushroom</td></tr>
+            <tr><td><strong>der Salat</strong></td><td>die Salate</td><td>salad / lettuce</td></tr>
+            <tr><td><strong>die Tomate</strong></td><td>die Tomaten</td><td>tomato</td></tr>
+            <tr><td><strong>die Zwiebel</strong></td><td>die Zwiebeln</td><td>onion</td></tr>
+            </tbody>
+            <tbody><tr class="food-category-row"><th colspan="3" scope="colgroup">Brot &amp; Frühstück</th></tr>
+            <tr><td><strong>das Brot</strong></td><td>die Brote</td><td>bread</td></tr>
+            <tr><td><strong>das Brötchen</strong></td><td>die Brötchen</td><td>bread roll</td></tr>
+            <tr><td><strong>der Honig</strong></td><td>—</td><td>honey</td></tr>
+            <tr><td><strong>die Marmelade</strong></td><td>die Marmeladen</td><td>jam</td></tr>
+            <tr><td><strong>das Müsli</strong></td><td>die Müslis</td><td>Müsli</td></tr>
+            <tr><td><strong>der Toast</strong></td><td>die Toasts</td><td>toast</td></tr>
+            </tbody>
+            <tbody><tr class="food-category-row"><th colspan="3" scope="colgroup">Milchprodukte &amp; Eier</th></tr>
+            <tr><td><strong>die Butter</strong></td><td>—</td><td>butter</td></tr>
+            <tr><td><strong>das Ei</strong></td><td>die Eier</td><td>egg</td></tr>
+            <tr><td><strong>der Joghurt</strong></td><td>die Joghurts</td><td>yogurt</td></tr>
+            <tr><td><strong>der Käse</strong></td><td>die Käse</td><td>cheese</td></tr>
+            <tr><td><strong>die Milch</strong></td><td>—</td><td>milk</td></tr>
+            <tr><td><strong>der Quark</strong></td><td>—</td><td>quark / fresh curd cheese</td></tr>
+            <tr><td><strong>die Sahne</strong></td><td>—</td><td>cream</td></tr>
+            </tbody>
+            <tbody><tr class="food-category-row"><th colspan="3" scope="colgroup">Fleisch &amp; Fisch</th></tr>
+            <tr><td><strong>der Fisch</strong></td><td>die Fische</td><td>fish</td></tr>
+            <tr><td><strong>das Fleisch</strong></td><td>—</td><td>meat</td></tr>
+            <tr><td><strong>das Hähnchen</strong></td><td>die Hähnchen</td><td>chicken</td></tr>
+            <tr><td><strong>das Rindfleisch</strong></td><td>—</td><td>beef</td></tr>
+            <tr><td><strong>der Schinken</strong></td><td>die Schinken</td><td>ham</td></tr>
+            <tr><td><strong>das Schweinefleisch</strong></td><td>—</td><td>pork</td></tr>
+            <tr><td><strong>die Wurst</strong></td><td>die Würste</td><td>sausage</td></tr>
+            <tr><td><strong>das Würstchen</strong></td><td>die Würstchen</td><td>small sausage</td></tr>
+            </tbody>
+            <tbody><tr class="food-category-row"><th colspan="3" scope="colgroup">Beilagen &amp; Gerichte</th></tr>
+            <tr><td><strong>die Nudel</strong></td><td>die Nudeln</td><td>noodle / pasta</td></tr>
+            <tr><td><strong>die Pizza</strong></td><td>die Pizzen / Pizzas</td><td>pizza</td></tr>
+            <tr><td><strong>— (nur Plural)</strong></td><td>die Pommes frites</td><td>fries</td></tr>
+            <tr><td><strong>der Reis</strong></td><td>—</td><td>rice</td></tr>
+            <tr><td><strong>das Sandwich</strong></td><td>die Sandwiches</td><td>sandwich</td></tr>
+            <tr><td><strong>die Suppe</strong></td><td>die Suppen</td><td>soup</td></tr>
+            </tbody>
+            <tbody><tr class="food-category-row"><th colspan="3" scope="colgroup">Süßes</th></tr>
+            <tr><td><strong>das Eis</strong></td><td>—</td><td>ice cream</td></tr>
+            <tr><td><strong>der Keks</strong></td><td>die Kekse</td><td>cookie</td></tr>
+            <tr><td><strong>der Kuchen</strong></td><td>die Kuchen</td><td>cake</td></tr>
+            <tr><td><strong>die Schokolade</strong></td><td>die Schokoladen</td><td>chocolate</td></tr>
+            </tbody>
+            <tbody><tr class="food-category-row"><th colspan="3" scope="colgroup">Würzen &amp; Kochen</th></tr>
+            <tr><td><strong>der Essig</strong></td><td>die Essige</td><td>vinegar</td></tr>
+            <tr><td><strong>der Knoblauch</strong></td><td>—</td><td>garlic</td></tr>
+            <tr><td><strong>das Öl</strong></td><td>die Öle</td><td>oil</td></tr>
+            <tr><td><strong>der Pfeffer</strong></td><td>—</td><td>pepper</td></tr>
+            <tr><td><strong>das Salz</strong></td><td>—</td><td>salt</td></tr>
+            <tr><td><strong>der Zucker</strong></td><td>—</td><td>sugar</td></tr>
+            </tbody>
+            <tbody><tr class="food-category-row"><th colspan="3" scope="colgroup">Getränke</th></tr>
+            <tr><td><strong>der Apfelsaft</strong></td><td>die Apfelsäfte</td><td>apple juice</td></tr>
+            <tr><td><strong>die Apfelschorle</strong></td><td>die Apfelschorlen</td><td>apple juice with sparkling water</td></tr>
+            <tr><td><strong>das Bier</strong></td><td>die Biere</td><td>beer</td></tr>
+            <tr><td><strong>die Cola</strong></td><td>die Colas</td><td>cola</td></tr>
+            <tr><td><strong>das Getränk</strong></td><td>die Getränke</td><td>drink</td></tr>
+            <tr><td><strong>der Kaffee</strong></td><td>die Kaffees</td><td>coffee</td></tr>
+            <tr><td><strong>die Limonade</strong></td><td>die Limonaden</td><td>lemonade / soft drink</td></tr>
+            <tr><td><strong>das Mineralwasser</strong></td><td>—</td><td>mineral water</td></tr>
+            <tr><td><strong>der Saft</strong></td><td>die Säfte</td><td>juice</td></tr>
+            <tr><td><strong>der Tee</strong></td><td>die Tees</td><td>tea</td></tr>
+            <tr><td><strong>das Wasser</strong></td><td>—</td><td>water</td></tr>
+            <tr><td><strong>der Wein</strong></td><td>die Weine</td><td>wine</td></tr>
+            </tbody>
+            <tbody><tr class="food-category-row"><th colspan="3" scope="colgroup">Mahlzeiten &amp; Sammelbegriffe</th></tr>
+            <tr><td><strong>das Abendessen</strong></td><td>die Abendessen</td><td>dinner</td></tr>
+            <tr><td><strong>das Essen</strong></td><td>die Essen</td><td>food / meal</td></tr>
+            <tr><td><strong>das Frühstück</strong></td><td>die Frühstücke</td><td>breakfast</td></tr>
+            <tr><td><strong>das Gericht</strong></td><td>die Gerichte</td><td>dish</td></tr>
+            <tr><td><strong>das Mittagessen</strong></td><td>die Mittagessen</td><td>lunch</td></tr>
+            <tr><td><strong>der Nachtisch</strong></td><td>die Nachtische</td><td>dessert</td></tr>
+            </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Examples:</strong> <em>Käse</em> = cheese; <em>verschiedene Käse</em> = different cheeses. <em>Zwei Kaffees</em> = two coffees.<br><strong>Ordering:</strong> <em>Ich hätte gern …</em> · <em>Ein Wasser ohne Kohlensäure, bitte.</em></p>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details">
+        <summary>🏪 Geschäfte <span class="topic-title-en" lang="en">— Shops</span></summary>
+        <div>
+            <table aria-label="Geschäfte: Singular, Plural, English and typical products">
+                <thead><tr><th scope="col">Singular</th><th scope="col">Plural</th><th scope="col">English</th><th scope="col">Was kauft man dort?</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>das Geschäft</strong></td><td>die Geschäfte</td><td>shop / store</td><td>verschiedene Waren</td></tr>
+                    <tr><td><strong>der Laden</strong></td><td>die Läden</td><td>shop</td><td>verschiedene Waren</td></tr>
+                    <tr><td><strong>die Bäckerei</strong></td><td>die Bäckereien</td><td>bakery</td><td>Brot, Brötchen, Kuchen</td></tr>
+                    <tr><td><strong>die Metzgerei</strong></td><td>die Metzgereien</td><td>butcher’s shop</td><td>Fleisch, Wurst, Schinken</td></tr>
+                    <tr><td><strong>der Supermarkt</strong></td><td>die Supermärkte</td><td>supermarket</td><td>Lebensmittel, Getränke</td></tr>
+                    <tr><td><strong>der Markt</strong></td><td>die Märkte</td><td>market</td><td>Obst, Gemüse, Käse</td></tr>
+                    <tr><td><strong>der Wochenmarkt</strong></td><td>die Wochenmärkte</td><td>weekly market</td><td>frische Lebensmittel</td></tr>
+                    <tr><td><strong>der Bioladen</strong></td><td>die Bioläden</td><td>organic food shop</td><td>Bio-Obst, Bio-Gemüse</td></tr>
+                    <tr><td><strong>die Konditorei</strong></td><td>die Konditoreien</td><td>pastry shop</td><td>Torten, Kuchen, Gebäck</td></tr>
+                    <tr><td><strong>die Drogerie</strong></td><td>die Drogerien</td><td>toiletries / household goods shop</td><td>Shampoo, Seife, Waschmittel</td></tr>
+                    <tr><td><strong>die Apotheke</strong></td><td>die Apotheken</td><td>pharmacy</td><td>Medikamente</td></tr>
+                    <tr><td><strong>die Buchhandlung</strong></td><td>die Buchhandlungen</td><td>bookshop</td><td>Bücher, Wörterbücher</td></tr>
+                    <tr><td><strong>das Kaufhaus</strong></td><td>die Kaufhäuser</td><td>department store</td><td>Kleidung, Haushaltswaren</td></tr>
+                    <tr><td><strong>das Bekleidungsgeschäft</strong></td><td>die Bekleidungsgeschäfte</td><td>clothing shop</td><td>Hosen, Hemden, Jacken</td></tr>
+                    <tr><td><strong>das Schuhgeschäft</strong></td><td>die Schuhgeschäfte</td><td>shoe shop</td><td>Schuhe, Stiefel</td></tr>
+                    <tr><td><strong>der Blumenladen</strong></td><td>die Blumenläden</td><td>flower shop</td><td>Blumen, Pflanzen</td></tr>
+                    <tr><td><strong>der Kiosk</strong></td><td>die Kioske</td><td>kiosk / small convenience shop</td><td>Zeitungen, Getränke, Snacks</td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Wo?</strong> <em>in der Bäckerei · im Supermarkt · auf dem Markt</em><br><strong>Wohin?</strong> <em>in die Bäckerei · in den Supermarkt · auf den Markt</em></p>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details">
+        <summary>💶 Preise sprechen <span class="topic-title-en" lang="en">— Saying prices and half quantities</span></summary>
+        <div>
+            <table aria-label="How to say euro prices in German">
+                <thead><tr><th scope="col">Preis</th><th scope="col">Mit Euro / Cent</th><th scope="col">Kurz im Alltag</th></tr></thead>
+                <tbody>
+                    <tr><td>1,00 €</td><td>ein Euro</td><td>ein Euro</td></tr>
+                    <tr><td>2,00 €</td><td>zwei Euro</td><td>zwei Euro</td></tr>
+                    <tr><td>0,50 €</td><td>fünfzig Cent</td><td>fünfzig Cent</td></tr>
+                    <tr><td>1,50 €</td><td>ein Euro fünfzig Cent</td><td>eins fünfzig</td></tr>
+                    <tr><td>2,05 €</td><td>zwei Euro fünf Cent</td><td>zwei null fünf</td></tr>
+                    <tr><td>3,20 €</td><td>drei Euro zwanzig Cent</td><td>drei zwanzig</td></tr>
+                    <tr><td>12,99 €</td><td>zwölf Euro neunundneunzig Cent</td><td>zwölf neunundneunzig</td></tr>
+                    <tr><td>100,00 €</td><td>hundert Euro</td><td>hundert Euro</td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Merke:</strong> Beim Preis trennt das Komma Euro und Cent: <em>2,05 € = 2 Euro + 5 Cent.</em> Die Kurzform passt, wenn klar ist, dass es um Preise geht.<br><strong>Beispiel:</strong> <em>Was kostet das? — Das kostet drei Euro zwanzig.</em></p>
+        <h3 style="margin-top: 20px;">Halbe Mengen <span class="topic-title-en" lang="en">— Half quantities</span></h3>
+            <p>Common ways to say halves in shopping and everyday speech. The decimal forms use a German comma.</p>
+            <table aria-label="Half, one and a half, and larger half quantities in German">
+                <thead><tr><th scope="col">Menge</th><th scope="col">So sagt man es</th><th scope="col">Beispiel</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>½ = 0,5</strong><br>half</td><td><strong>ein halb</strong> (the number)<br><strong>null Komma fünf</strong> (decimal)<br><strong>ein halber / eine halbe / ein halbes</strong> before a noun</td><td><em>ein halbes Kilo = null Komma fünf Kilo</em><br><span class="example-translation" lang="en">Half a kilo.</span></td></tr>
+                    <tr><td><strong>1½ = 1,5</strong><br>one and a half</td><td><strong>eineinhalb = anderthalb</strong><br><strong>eins Komma fünf</strong></td><td><em>eineinhalb Kilo / anderthalb Kilo / eins Komma fünf Kilo</em></td></tr>
+                    <tr><td><strong>2½ = 2,5</strong><br>two and a half</td><td><strong>zweieinhalb</strong><br><strong>zwei Komma fünf</strong></td><td><em>zweieinhalb Euro = zwei Euro fünfzig</em><br><span class="example-translation" lang="en">Two and a half euros = two euros fifty.</span></td></tr>
+                    <tr><td><strong>3½ = 3,5</strong><br>three and a half</td><td><strong>dreieinhalb</strong><br><strong>drei Komma fünf</strong></td><td><em>dreieinhalb Liter / drei Komma fünf Liter</em></td></tr>
+                    <tr><td><strong>4½, 5½, …</strong></td><td><strong>viereinhalb, fünfeinhalb, …</strong><br>Continue with number + <strong>einhalb</strong>, written as one word.</td><td><em>zehneinhalb Kilo = zehn Komma fünf Kilo</em></td></tr>
+                    <tr><td><strong>Another way: smaller units</strong></td><td>Express the same amount in grams or milliliters.</td><td><em>ein halbes Kilo = fünfhundert Gramm</em><br><em>anderthalb Kilo = ein Kilo und fünfhundert Gramm</em><br><em>ein halber Liter = fünfhundert Milliliter</em></td></tr>
+                    <tr><td><strong>Half of something</strong></td><td><strong>die Hälfte von …</strong><br>Use this when dividing a particular whole.</td><td><em>die Hälfte vom Kuchen = der halbe Kuchen</em><br><span class="example-translation" lang="en">Half of the cake = half the cake.</span></td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Ordering half:</strong> <em>Ich nehme einen halben Liter Milch, eine halbe Melone und ein halbes Brot.</em><br><span class="example-translation" lang="en">I will take half a liter of milk, half a melon and half a loaf. Halber/halbe/halbes changes with gender and case; a masculine direct object uses einen halben.</span></p>
+            <p style="margin-top: 8px;"><strong>After 1½ or more:</strong> <em>eineinhalb Stunden · dreieinhalb Flaschen</em> (plural); standard quantity forms stay <em>anderthalb Kilo · dreieinhalb Liter</em>. <em>Eineinhalb</em> and <em>anderthalb</em> do not change endings.<br><strong>Time warning:</strong> <em>halb vier</em> = 3:30, not the quantity <em>dreieinhalb</em>.</p>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details">
+        <summary>🛒 Einkaufen im Supermarkt <span class="topic-title-en" lang="en">— Shopping at the supermarket</span></summary>
+        <div>
+            <p><strong>Höflich fragen:</strong> Start with <em>Entschuldigung</em> and use <em>Sie</em> with staff. The replies below are examples.</p>
+            <table aria-label="Supermarket shopping: customer questions and staff replies">
+                <thead><tr><th scope="col">Situation</th><th scope="col">Kunde / Kundin</th><th scope="col">Mitarbeiter / Mitarbeiterin</th></tr></thead>
+                <tbody>
+                    <tr><th colspan="3" scope="colgroup">1. Produkte finden — Finding products</th></tr>
+                    <tr><td>Ask where it is</td><td><strong>Entschuldigung, wo finde ich die Milch?</strong><br>Excuse me, where can I find the milk?<p class="shopping-phrase"><strong>Wo steht der Zucker?</strong><br>Where is the sugar?</p><p class="shopping-phrase"><strong>In welchem Gang finde ich Nudeln?</strong><br>In which aisle can I find pasta?</p><p class="shopping-phrase"><strong>Können Sie mir bitte sagen, wo der Reis ist?</strong><br>Could you please tell me where the rice is?</p><p class="shopping-phrase"><strong>Ich suche Kaffee. Bin ich hier richtig?</strong><br>I am looking for coffee. Am I in the right place?</p></td><td><strong>Die Milch finden Sie in Gang drei.</strong><br>You can find the milk in aisle three.<p class="shopping-phrase"><strong>Der Zucker steht im Regal ganz unten. / Der Zucker steht im untersten Regal.</strong><br>The sugar is on the bottom shelf.</p><p class="shopping-phrase"><strong>Die Nudeln finden Sie in Gang vier, auf der rechten Seite.</strong><br>You can find pasta in aisle four, on the right.</p><p class="shopping-phrase"><strong>Der Reis steht neben den Nudeln.</strong><br>The rice is next to the pasta.</p><p class="shopping-phrase"><strong>Der Kaffee steht im nächsten Gang.</strong><br>The coffee is in the next aisle.</p></td></tr>
+                    <tr><td>Ask for a section</td><td><strong>Wo ist die Obst- und Gemüseabteilung?</strong><br>Where is the fruit and vegetable section?<p class="shopping-phrase"><strong>Wo finde ich die Getränke?</strong><br>Where can I find the drinks?</p><p class="shopping-phrase"><strong>Wo ist die Kühlabteilung?</strong><br>Where is the refrigerated section?</p></td><td><strong>Gehen Sie geradeaus und dann nach links.</strong><br>Go straight ahead and then left.<p class="shopping-phrase"><strong>Die Getränke sind hinten links.</strong><br>The drinks are at the back on the left.</p><p class="shopping-phrase"><strong>Die Kühlabteilung ist am Ende dieses Gangs.</strong><br>The refrigerated section is at the end of this aisle.</p></td></tr>
+                    <tr><td>Ask for help</td><td><strong>Können Sie mir bitte helfen? Ich suche Reis.</strong><br>Could you please help me? I am looking for rice.<p class="shopping-phrase"><strong>Entschuldigung, arbeiten Sie hier?</strong><br>Excuse me, do you work here?</p><p class="shopping-phrase"><strong>Können Sie mir bitte zeigen, wo die Butter steht?</strong><br>Could you please show me where the butter is?</p><p class="shopping-phrase"><strong>Ich kann die Eier nicht finden.</strong><br>I cannot find the eggs.</p></td><td><strong>Natürlich. Kommen Sie bitte mit.</strong><br>Of course. Please come with me.<p class="shopping-phrase"><strong>Ja. Was suchen Sie?</strong><br>Yes. What are you looking for?</p><p class="shopping-phrase"><strong>Ich zeige es Ihnen.</strong><br>I will show you.</p><p class="shopping-phrase"><strong>Einen Moment bitte, ich frage meine Kollegin.</strong><br>One moment, please. I will ask my colleague.</p></td></tr>
+                    <tr><td>Ask if it is available</td><td><strong>Haben Sie Hafermilch?</strong><br>Do you have oat milk?<p class="shopping-phrase"><strong>Gibt es hier glutenfreies Brot?</strong><br>Is gluten-free bread available here?</p><p class="shopping-phrase"><strong>Haben Sie noch Eier?</strong><br>Do you have any eggs left?</p><p class="shopping-phrase"><strong>Ist die Milch noch vorrätig?</strong><br>Is the milk still in stock?</p></td><td><strong>Ja, im Regal neben der Milch.</strong><br>Yes, on the shelf next to the milk.<br><strong>Leider ist sie ausverkauft.</strong><br>Unfortunately, it is sold out.<p class="shopping-phrase"><strong>Ja, im Regal links neben der Bäckerei.</strong><br>Yes, on the shelf to the left of the bakery.</p><p class="shopping-phrase"><strong>Ich schaue kurz im Lager nach.</strong><br>I will quickly check the stockroom.</p><p class="shopping-phrase"><strong>Leider haben wir im Moment keine mehr.</strong><br>Unfortunately, we have none left at the moment.</p></td></tr>
+                    <tr><td>Staff offer help</td><td><strong>Danke, ich schaue mich nur um.</strong><br>Thank you, I am just looking.</td><td><strong>Kann ich Ihnen helfen?</strong><br>Can I help you?</td></tr>
+                    <tr><td>Find a shopping cart</td><td><strong>Entschuldigung, wo finde ich die Einkaufswagen?</strong><br>Excuse me, where can I find the shopping carts?<p class="shopping-phrase"><strong>Wo stehen die Einkaufswagen?</strong><br>Where are the shopping carts?</p></td><td><strong>Die Einkaufswagen stehen draußen vor dem Eingang.</strong><br>The shopping carts are outside, in front of the entrance.<p class="shopping-phrase"><strong>Sie finden sie neben dem Eingang.</strong><br>You can find them next to the entrance.</p></td></tr>
+                    <tr><th colspan="3" scope="colgroup">2. Preis &amp; Menge — Price and quantity</th></tr>
+                    <tr><td>Ask the price</td><td><p class="shopping-phrase"><strong>Wie viel kostet das? / Was kostet diese Packung?</strong><br><span class="example-translation" lang="en">How much does that cost? / How much is this pack?</span></p><p class="shopping-phrase"><strong>Was kosten die Äpfel? / Wie teuer sind die Äpfel?</strong><br><span class="example-translation" lang="en">How much are the apples? Plural: kosten / sind; singular: kostet / ist.</span></p><p class="shopping-phrase"><strong>Wie teuer ist das?</strong><br><span class="example-translation" lang="en">How much is that?</span></p><p class="shopping-phrase"><strong>Was kostet ein Kilo Tomaten?</strong><br><span class="example-translation" lang="en">How much is a kilo of tomatoes?</span></p><p class="shopping-phrase"><strong>Gilt der Preis pro Stück oder pro Kilo?</strong><br><span class="example-translation" lang="en">Is the price per item or per kilo?</span></p><p class="shopping-phrase"><strong>Können Sie mir bitte sagen, was das kostet?</strong><br><span class="example-translation" lang="en">Could you please tell me how much that costs?</span></p></td><td><p class="shopping-phrase"><strong>Das kostet zwei Euro.</strong><br><span class="example-translation" lang="en">That costs two euros.</span></p><p class="shopping-phrase"><strong>Die Äpfel kosten drei Euro pro Kilo.</strong><br><span class="example-translation" lang="en">The apples cost three euros per kilo.</span></p><p class="shopping-phrase"><strong>Ein Kilo kostet zwei Euro neunundneunzig.</strong><br><span class="example-translation" lang="en">A kilo costs two euros ninety-nine.</span></p><p class="shopping-phrase"><strong>Die Packung kostet einen Euro fünfzig.</strong><br><span class="example-translation" lang="en">The pack costs one euro fifty.</span></p><p class="shopping-phrase"><strong>Der Preis gilt pro Stück.</strong><br><span class="example-translation" lang="en">The price is per item.</span></p></td></tr>
+                    <tr><td>React to a high price</td><td><strong>Haben Sie etwas Günstigeres?</strong><br>Do you have something cheaper?<p class="shopping-phrase"><strong>Das ist aber teuer! Also gut, ich nehme es trotzdem.</strong><br>That is really expensive! All right, I will take it anyway. (Accepting the original price.)
+<p class="shopping-phrase"><strong>Das ist zu teuer. Also gut …</strong><br>That is too expensive. All right … (Hesitant acceptance; the dots show a pause.)</p>
+</p></td><td><strong>Diese Packung ist günstiger.</strong><br>This pack is cheaper.<p class="shopping-phrase"><strong>Wir haben auch eine günstigere Marke.</strong><br>We also have a cheaper brand.</p><p class="shopping-phrase"><strong>Diese Packung ist im Angebot.</strong><br>This pack is on special offer.</p></td></tr>
+                    <tr><td>Order at the counter</td><td><strong>Ich hätte gern zweihundert Gramm Käse.</strong><br>I would like two hundred grams of cheese.<p class="shopping-phrase"><strong>Ich möchte gern drei Scheiben Schinken.</strong><br>I would like three slices of ham.</p><p class="shopping-phrase"><strong>Ein halbes Kilo Käse, bitte.</strong><br>Half a kilo of cheese, please.</p><p class="shopping-phrase"><strong>Von diesem Käse bitte zweihundert Gramm.</strong><br>Two hundred grams of this cheese, please.</p></td><td><strong>Gern. Darf es sonst noch etwas sein?</strong><br>Certainly. Would you like anything else?<p class="shopping-phrase"><strong>Welchen Schinken möchten Sie?</strong><br>Which ham would you like?</p><p class="shopping-phrase"><strong>Am Stück oder in Scheiben?</strong><br>In one piece or sliced?</p><p class="shopping-phrase"><strong>Darf es noch etwas sein?</strong><br>Would you like anything else?</p></td></tr>
+                    <tr><td>Add something else</td><td><strong>Ja, ich nehme noch hundertfünfzig Gramm Schinken.</strong><br>Yes, I will also take another 150 grams of ham.<p class="shopping-phrase"><strong>Ja, ich hätte gern noch zweihundert Gramm Käse.</strong><br>Yes, I would also like another 200 grams of cheese.</p><p class="shopping-phrase"><strong>Und noch zwei Brötchen, bitte.</strong><br>And two more bread rolls, please.</p></td><td><strong>Darf es noch etwas sein?</strong><br>Would you like anything else?<p class="shopping-phrase"><strong>Gern. Sonst noch etwas?</strong><br>Certainly. Anything else?</p><p class="shopping-phrase"><strong>Natürlich. Welchen Schinken möchten Sie?</strong><br>Of course. Which ham would you like?</p></td></tr>
+                    <tr><td>Finish ordering</td><td><strong>Nein, danke. Das ist alles.</strong><br>No, thank you. That is everything.</td><td><strong>Vielen Dank. Einen schönen Tag noch!</strong><br>Thank you. Have a nice day!</td></tr>
+                    <tr><th colspan="3" scope="colgroup">3. An der Kasse — At the checkout</th></tr>
+                    <tr><td>Ask where to pay</td><td><strong>Wo ist die Kasse?</strong><br>Where is the checkout?<p class="shopping-phrase"><strong>Wo kann ich bezahlen?</strong><br>Where can I pay?</p>
+<p class="shopping-phrase"><strong>Wo muss ich bezahlen?</strong><br>Where do I need to pay?</p>
+<p class="shopping-phrase"><strong>An welcher Kasse kann ich bezahlen?</strong><br>Which checkout can I pay at?</p>
+<p class="shopping-phrase"><strong>Kann ich hier bezahlen?</strong><br>Can I pay here?</p>
+<p class="shopping-phrase"><strong>Muss ich dafür an eine andere Kasse gehen?</strong><br>Do I need to go to another checkout for this?</p></td><td><strong>Die Kasse ist vorne rechts.</strong><br>The checkout is at the front on the right.<p class="shopping-phrase"><strong>Sie können an Kasse drei bezahlen.</strong><br>You can pay at checkout three.</p>
+<p class="shopping-phrase"><strong>Bitte gehen Sie zur Kasse am Eingang.</strong><br>Please go to the checkout by the entrance.</p>
+<p class="shopping-phrase"><strong>Ja, Sie können hier bezahlen.</strong><br>Yes, you can pay here.</p>
+<p class="shopping-phrase"><strong>Diese Kasse ist geschlossen. Kasse zwei ist geöffnet.</strong><br>This checkout is closed. Checkout two is open.</p>
+<p class="shopping-phrase"><strong>Sie können auch die Selbstbedienungskasse benutzen.</strong><br>You can also use the self-service checkout.</p></td></tr>
+                    <tr><td>Hear the total</td><td><p class="shopping-phrase"><strong>Was macht das zusammen?</strong><br><span class="example-translation" lang="en">What does that come to altogether?</span></p><p class="shopping-phrase"><strong>Entschuldigung, können Sie das bitte wiederholen?</strong><br><span class="example-translation" lang="en">Sorry, could you please repeat that?</span></p></td><td><p class="shopping-phrase"><strong>Das macht zwölf Euro fünfzig.</strong><br><span class="example-translation" lang="en">That comes to twelve euros fifty.</span></p><p class="shopping-phrase"><strong>Das sind zusammen zwölf Euro fünfzig.</strong><br><span class="example-translation" lang="en">That is twelve euros fifty altogether.</span></p><p class="shopping-phrase"><strong>Das wären zwölf Euro fünfzig, bitte.</strong><br><span class="example-translation" lang="en">That would be twelve euros fifty, please.</span></p><p class="shopping-phrase"><strong>Sie zahlen zwölf Euro fünfzig.</strong><br><span class="example-translation" lang="en">You pay twelve euros fifty.</span></p></td></tr>
+                    <tr><td>Payment method &amp; card payment</td><td><p class="shopping-phrase"><strong>Kann ich mit Karte bezahlen?</strong><br><span class="example-translation" lang="en">Can I pay by card?</span></p><p class="shopping-phrase"><strong>Mit Karte, bitte. / Ich bezahle bar.</strong><br><span class="example-translation" lang="en">By card, please. / I will pay cash.</span></p><p class="shopping-phrase"><strong>Kann ich kontaktlos bezahlen?</strong><br><span class="example-translation" lang="en">Can I pay contactless?</span></p><p class="shopping-phrase"><strong>Ich möchte mit meinem Handy bezahlen.</strong><br><span class="example-translation" lang="en">I would like to pay with my phone.</span></p></td><td><p class="shopping-phrase"><strong>Bar oder mit Karte?</strong><br><span class="example-translation" lang="en">Cash or card?</span></p><p class="shopping-phrase"><strong>Ja, natürlich. Das geht.</strong><br><span class="example-translation" lang="en">Yes, of course. You can.</span></p><p class="shopping-phrase"><strong>Bitte halten Sie Ihre Karte an das Gerät.</strong><br><span class="example-translation" lang="en">Please hold your card against the terminal.</span></p><p class="shopping-phrase"><strong>Bitte geben Sie Ihre PIN ein.</strong><br><span class="example-translation" lang="en">Please enter your PIN.</span></p><p class="shopping-phrase"><strong>Leider funktioniert das Kartengerät gerade nicht.</strong><br><span class="example-translation" lang="en">Unfortunately, the card terminal is not working right now.</span></p></td></tr>
+                    
+                    <tr><td>Ask for a bag</td><td><strong>Eine Tüte, bitte.</strong><br>A bag, please.<p class="shopping-phrase"><strong>Haben Sie eine Papiertüte?</strong><br>Do you have a paper bag?</p><p class="shopping-phrase"><strong>Nein danke, ich habe eine Tasche dabei.</strong><br>No, thank you. I have a bag with me.</p></td><td><strong>Brauchen Sie eine Tüte?</strong><br>Do you need a bag?<p class="shopping-phrase"><strong>Eine Tüte kostet zwanzig Cent.</strong><br>A bag costs twenty cents.</p><p class="shopping-phrase"><strong>Möchten Sie eine kleine oder eine große Tüte?</strong><br>Would you like a small or a large bag?</p></td></tr>
+                    <tr><td>Get the receipt</td><td><strong>Den Kassenbon, bitte.</strong><br>The receipt, please.<p class="shopping-phrase"><strong>Kann ich bitte den Kassenbon haben?</strong><br>Could I please have the receipt?</p><p class="shopping-phrase"><strong>Nein danke, den Bon brauche ich nicht.</strong><br>No, thank you. I do not need the receipt.</p><p class="shopping-phrase"><strong>Den Kassenzettel, bitte.</strong><br>The receipt, please.</p></td><td><strong>Möchten Sie den Kassenbon?</strong><br>Would you like the receipt?<p class="shopping-phrase"><strong>Hier ist Ihr Kassenbon.</strong><br>Here is your receipt.</p><p class="shopping-phrase"><strong>Brauchen Sie den Bon?</strong><br>Do you need the receipt?</p><p class="shopping-phrase"><strong>Möchten Sie den Kassenzettel?</strong><br>Would you like the receipt?</p></td></tr>
+                    <tr><td>Say goodbye</td><td><strong>Danke, ebenfalls. Auf Wiedersehen!</strong><br>Thank you, you too. Goodbye!</td><td><strong>Vielen Dank. Einen schönen Tag noch!</strong><br>Thank you. Have a nice day!</td></tr>
+                                    <tr><th colspan="3" scope="colgroup">4. Mehr Fragen zu Produkten — More product questions</th></tr>
+                    <tr><td>Ask for a specific kind</td><td><strong>Haben Sie auch laktosefreie Milch?</strong><br>Do you also have lactose-free milk?</td><td><strong>Ja, sie steht neben der normalen Milch.</strong><br>Yes, it is next to the regular milk.</td></tr>
+                    <tr><td>Ask for an alternative</td><td><strong>Haben Sie eine andere Marke?</strong><br>Do you have another brand?</td><td><strong>Ja, diese Marke haben wir auch.</strong><br>Yes, we have this brand too.</td></tr>
+                    <tr><td>Ask for a smaller pack</td><td><strong>Gibt es das auch in einer kleineren Packung?</strong><br>Is this available in a smaller pack too?</td><td><strong>Ja, hier ist die kleine Packung.</strong><br>Yes, here is the small pack.</td></tr>
+                    <tr><td>Ask about an offer</td><td><strong>Ist dieser Kaffee im Angebot?</strong><br>Is this coffee on special offer?</td><td><strong>Ja, das Angebot gilt bis Samstag.</strong><br>Yes, the offer is valid until Saturday.</td></tr>
+                    <tr><td>Ask when stock arrives</td><td><strong>Wann bekommen Sie wieder frisches Brot?</strong><br>When will you have fresh bread again?</td><td><strong>Morgen früh bekommen wir neues Brot.</strong><br>We will get more bread tomorrow morning.</td></tr>
+                    <tr><td>Check an ingredient</td><td><strong>Ist in diesem Brot Milch?</strong><br>Does this bread contain milk?</td><td><strong>Ich schaue in der Zutatenliste nach.</strong><br>I will check the ingredients list.</td></tr>
+                    <tr><th colspan="3" scope="colgroup">5. Obst, Gemüse &amp; Frischetheke — Produce and the fresh-food counter</th></tr>
+                    <tr><td>Ask about weighing</td><td><strong>Muss ich die Äpfel selbst wiegen?</strong><br>Do I have to weigh the apples myself?</td><td><strong>Nein, wir wiegen sie an der Kasse.</strong><br>No, we weigh them at the checkout.</td></tr>
+                    <tr><td>Find the scales</td><td><strong>Wo ist die Waage?</strong><br>Where are the scales?</td><td><strong>Die Waage steht neben dem Gemüse.</strong><br>The scales are next to the vegetables.</td></tr>
+                    <tr><td>Order sliced cheese</td><td><strong>Können Sie den Käse bitte in Scheiben schneiden?</strong><br>Could you please slice the cheese?</td><td><strong>Natürlich. Dünn oder dick?</strong><br>Of course. Thin or thick?</td></tr>
+                    <tr><td>Accept a little more</td><td><strong>Ja, das ist in Ordnung.</strong><br>Yes, that is fine.<br><strong>Nein, bitte nur zweihundert Gramm.</strong><br>No, just two hundred grams, please.</td><td><strong>Darf es etwas mehr sein?</strong><br>May it be a little more?</td></tr>
+                    <tr><th colspan="3" scope="colgroup">6. Weitere Fragen an der Kasse — More checkout situations</th></tr>
+                    <tr><td>Check whether a till is open</td><td><strong>Ist diese Kasse geöffnet?</strong><br>Is this checkout open?</td><td><strong>Nein, bitte gehen Sie zu Kasse zwei.</strong><br>No, please go to checkout two.</td></tr>
+                    <tr><td>Ask whose turn it is</td><td><strong>Ich bin dran.</strong><br>It is my turn.<br><strong>Sie sind vor mir dran.</strong><br>You are before me.</td><td><strong>Wer ist als Nächstes dran?</strong><br>Who is next?<p class="shopping-phrase"><strong>Wer kommt dran?</strong><br>Who is next?</p></td></tr>
+                    <tr><td>Use a bottle-deposit voucher</td><td><strong>Hier ist mein Pfandbon.</strong><br>Here is my bottle-deposit voucher.</td><td><strong>Danke, ich scanne ihn ein.</strong><br>Thank you, I will scan it.</td></tr>
+                    <tr><td>Answer a loyalty-card question</td><td><p class="shopping-phrase"><strong>Nein, ich habe keine Kundenkarte.</strong><br><span class="example-translation" lang="en">No, I do not have a loyalty card. Full answer.</span></p><p class="shopping-phrase"><strong>Nein, habe ich nicht.</strong><br><span class="example-translation" lang="en">No, I do not. Natural short reply when the card is already understood.</span></p><p class="shopping-phrase"><strong>Nein, ich hab&rsquo; keine.</strong><br><span class="example-translation" lang="en">No, I do not have one. Casual; keine refers to die Kundenkarte.</span></p><p class="shopping-phrase"><strong>Nein, leider nicht.</strong><br><span class="example-translation" lang="en">No, unfortunately not. Polite and brief.</span></p><p class="shopping-phrase"><strong>Nein, hab&rsquo; ich nicht.</strong><br><span class="example-translation" lang="en">No, I do not. Very casual spoken form.</span></p></td><td><p class="shopping-phrase"><strong>Haben Sie eine Kundenkarte?</strong><br><span class="example-translation" lang="en">Do you have a loyalty card?</span></p></td></tr>
+                    <tr><td>Card payment fails</td><td><strong>Kann ich es noch einmal versuchen?</strong><br>Can I try again?</td><td><strong>Die Zahlung hat nicht funktioniert. Bitte versuchen Sie es noch einmal.</strong><br>The payment did not go through. Please try again.</td></tr>
+                    <tr><td>Ask for change</td><td><strong>Können Sie auf zwanzig Euro herausgeben?</strong><br>Can you give change for twenty euros?<p class="shopping-phrase"><strong>Können Sie wechseln, bitte?</strong><br>Can you give me change, please?</p><p class="shopping-phrase"><strong>Ich habe leider nichts Kleines, können Sie herausgeben?</strong><br><span class="example-translation" lang="en">Unfortunately, I have no small change or smaller notes. Can you give me change?</span></p>
+<p class="shopping-phrase"><strong>Ich habe nur einen Fünfzig-Euro-Schein.</strong><br><span class="example-translation" lang="en">I only have a fifty-euro note.</span></p>
+<p class="shopping-phrase"><strong>Geht auch ein großer Schein?</strong><br><span class="example-translation" lang="en">Is a large note okay too?</span></p></td><td><strong>Ja. Hier ist Ihr Wechselgeld.</strong><br>Yes. Here is your change.<p class="shopping-phrase"><strong>Haben Sie es kleiner?</strong><br><span class="example-translation" lang="en">Do you have a smaller note or closer to the right amount?</span></p>
+<p class="shopping-phrase"><strong>Haben Sie einen kleineren Schein?</strong><br><span class="example-translation" lang="en">Do you have a smaller note?</span></p>
+<p class="shopping-phrase"><strong>Ja, ich kann auf fünfzig Euro herausgeben.</strong><br><span class="example-translation" lang="en">Yes, I can give change for fifty euros.</span></p>
+<p class="shopping-phrase"><strong>Leider habe ich nicht genug Wechselgeld.</strong><br><span class="example-translation" lang="en">Unfortunately, I do not have enough change.</span></p></td></tr>
+                    <tr><th colspan="3" scope="colgroup">7. Wenn etwas nicht stimmt — When something is wrong</th></tr>
+                    <tr><td>Question a price</td><td><strong>Am Regal steht ein anderer Preis.</strong><br>The shelf label shows a different price.</td><td><strong>Ich prüfe den Preis für Sie.</strong><br>I will check the price for you.</td></tr>
+                    <tr><td>Report a receipt mistake</td><td><strong>Entschuldigung, der Artikel steht zweimal auf dem Kassenbon.</strong><br>Excuse me, this item appears twice on the receipt.</td><td><strong>Ich schaue mir den Kassenbon an.</strong><br>I will look at the receipt.</td></tr>
+                    <tr><td>Report damaged packaging</td><td><strong>Die Packung ist beschädigt. Kann ich eine andere nehmen?</strong><br>The packaging is damaged. Can I take another one?</td><td><strong>Ja, ich hole Ihnen eine neue Packung.</strong><br>Yes, I will get you a new pack.</td></tr>
+                    <tr><td>Ask about a return</td><td><strong>Kann ich diesen Artikel zurückgeben?</strong><br>Can I return this item?</td><td><strong>Haben Sie den Kassenbon dabei? Ich frage kurz nach.</strong><br>Do you have the receipt with you? I will check.</td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Ortsangaben:</strong> <em>in Gang zwei</em> — in aisle two · <em>im Kühlregal</em> — in the refrigerated section · <em>neben der Kasse</em> — next to the checkout · <em>hinten links</em> — at the back on the left.</p>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details">
+        <summary>🎨 Farben &amp; Farbtöne <span class="topic-title-en" lang="en">— Colors and shades</span></summary>
+        <div>
+            <table aria-label="German colors and their light and dark shades">
+                <thead><tr><th scope="col">Farbe</th><th scope="col">English</th><th scope="col">Hell</th><th scope="col">Dunkel</th></tr></thead>
+                <tbody>
+                    <tr><td>rot</td><td>red</td><td>hellrot</td><td>dunkelrot</td></tr>
+                    <tr><td>orange</td><td>orange</td><td>hellorange</td><td>dunkelorange</td></tr>
+                    <tr><td>gelb</td><td>yellow</td><td>hellgelb</td><td>dunkelgelb</td></tr>
+                    <tr><td>grün</td><td>green</td><td>hellgrün</td><td>dunkelgrün</td></tr>
+                    <tr><td>blau</td><td>blue</td><td>hellblau</td><td>dunkelblau</td></tr>
+                    <tr><td>lila / violett</td><td>purple / violet</td><td>helllila / hellviolett</td><td>dunkellila / dunkelviolett</td></tr>
+                    <tr><td>rosa</td><td>pink</td><td>hellrosa</td><td>dunkelrosa</td></tr>
+                    <tr><td>pink</td><td>bright pink</td><td>hellpink</td><td>dunkelpink</td></tr>
+                    <tr><td>braun</td><td>brown</td><td>hellbraun</td><td>dunkelbraun</td></tr>
+                    <tr><td>grau</td><td>grey</td><td>hellgrau</td><td>dunkelgrau</td></tr>
+                    <tr><td>beige</td><td>beige</td><td>hellbeige</td><td>dunkelbeige</td></tr>
+                    <tr><td>türkis</td><td>turquoise</td><td>helltürkis</td><td>dunkeltürkis</td></tr>
+                    <tr><td>schwarz</td><td>black</td><td>For a lighter shade, use <em>dunkelgrau</em>.</td><td><em>tiefschwarz</em> = deep black</td></tr>
+                    <tr><td>weiß</td><td>white</td><td><em>reinweiß</em> = pure white</td><td><em>gebrochenes Weiß</em> = off-white</td></tr>
+                    <tr><td>gold / silber</td><td>gold / silver</td><td colspan="2">Metallic colors: <em>goldfarben / silberfarben</em> = gold-colored / silver-colored.</td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Spelling:</strong> Write <em>hell- / dunkel-</em> together with the color: <em>hellblau, dunkelgrün</em>. <em>hell + lila = helllila</em> (three l’s). Avoid literal forms such as <em>hellschwarz</em> or <em>dunkelweiß</em> in ordinary descriptions.</p>
+            <table aria-label="Using colors and shades in German sentences">
+                <thead><tr><th scope="col">Use</th><th scope="col">Example</th></tr></thead>
+                <tbody>
+                    <tr><td>After <em>sein</em>: no adjective ending</td><td><em>Das Hemd ist hellblau. Die Schuhe sind dunkelrot.</em></td></tr>
+                    <tr><td>Before a noun: adjective endings apply</td><td><em>ein hellblaues Hemd · die dunkelroten Schuhe</em></td></tr>
+                    <tr><td><em>rosa / lila</em>: normally unchanged; <em>-farben</em> allows endings</td><td><em>ein rosa Hemd / ein rosafarbenes Hemd · eine lila Tasche / eine lilafarbene Tasche</em></td></tr>
+                    <tr><td>Ask about color</td><td><em>Welche Farbe hat das Hemd? — Es ist hellblau.</em></td></tr>
+                    <tr><td>Lighter / darker</td><td><em>Dieses Blau ist heller. Das andere ist dunkler.</em></td></tr>
+                    <tr><td>Pale / vivid / very dark</td><td><em>blassblau · kräftiges Rot · sehr dunkles Grün</em></td></tr>
+                    <tr><td>Color as a noun: capitalize it</td><td><em>das Blau · ein dunkles Rot · in Hellblau</em></td></tr>
+                    <tr><td>Two colors / multicolored</td><td><em>schwarz-weiß · ein blau-weißes Hemd · bunt</em></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details">
+        <summary>🍽️ Gespräche beim Essen führen <span class="topic-title-en" lang="en">— Conversations at mealtimes</span></summary>
+        <div>
+            <table aria-label="Mealtime conversations: useful phrases and possible replies">
+                <thead><tr><th scope="col">Situation</th><th scope="col">Was sagt man?</th><th scope="col">Mögliche Antwort</th></tr></thead>
+                <tbody>
+                    <tr><th colspan="3" scope="colgroup">Vor dem Essen — Before the meal</th></tr>
+                    <tr><td>Raise a glass</td><td><strong>Prost!</strong><br><span class="example-translation" lang="en">Cheers! A common toast when raising drinks.</span><p class="shopping-phrase"><strong>Zum Wohl!</strong><br><span class="example-translation" lang="en">Cheers! Another toast, often a little more formal. Both wish others well as you drink.</span></p></td><td><strong>Prost! / Zum Wohl!</strong><br><span class="example-translation" lang="en">Cheers! You can reply with either expression.</span></td></tr>
+                    <tr><td>Greet someone around lunchtime</td><td><strong>Mahlzeit!</strong><br><span class="example-translation" lang="en">A greeting around mealtime, especially among colleagues at work. It can also wish someone a good meal; it is not a toast.</span></td><td><strong>Mahlzeit!</strong><br><span class="example-translation" lang="en">The usual reply to this greeting.</span><p class="shopping-phrase"><strong>Danke, gleichfalls!</strong><br><span class="example-translation" lang="en">Thank you, you too! Also possible when it is meant as a mealtime wish.</span></p></td></tr>
+                    <tr><td>Wish someone a good meal</td><td><strong>Guten Appetit!</strong><br><span class="example-translation" lang="en">Enjoy your meal!</span></td><td><strong>Danke, gleichfalls!</strong><br><span class="example-translation" lang="en">Thank you, you too!</span></td></tr>
+                    <tr><td>Invite someone to help themselves</td><td><strong>Bedien dich! / Bedienen Sie sich!</strong><br><span class="example-translation" lang="en">Help yourself! — Go ahead and take some. (informal / formal)</span><p class="shopping-phrase"><strong>Bedient euch!</strong><br><span class="example-translation" lang="en">Everyone, go ahead and take some! (Informal, several people.)</span></p>
+<p class="shopping-phrase"><strong>Nimm dir etwas Brot!</strong><br><span class="example-translation" lang="en">Go ahead and take some bread! (Informal, one person.)</span></p>
+<p class="shopping-phrase"><strong>Nehmen Sie sich etwas Salat!</strong><br><span class="example-translation" lang="en">Please take some salad! (Formal.)</span></p>
+<p class="shopping-phrase"><strong>Greif zu!</strong><br><span class="example-translation" lang="en">Go ahead, take some! / Dig in! (Informal, one person.)</span></p>
+<p class="shopping-phrase"><strong>Greift zu!</strong><br><span class="example-translation" lang="en">Go ahead, everyone, take some! (Informal, several people.)</span></p>
+<p class="shopping-phrase"><strong>Du kannst dir gern noch etwas nehmen.</strong><br><span class="example-translation" lang="en">Feel free to take some more.</span></p></td><td><strong>Danke, ich nehme etwas Salat.</strong><br><span class="example-translation" lang="en">Thank you, I will have some salad.</span><p class="shopping-phrase"><strong>Danke, gern!</strong><br><span class="example-translation" lang="en">Thank you, I would love some!</span></p>
+<p class="shopping-phrase"><strong>Dann nehme ich mir etwas Brot.</strong><br><span class="example-translation" lang="en">Then I will take some bread.</span></p>
+<p class="shopping-phrase"><strong>Danke, ich habe schon genug.</strong><br><span class="example-translation" lang="en">Thank you, I already have enough.</span></p></td></tr>
+                    <tr><td>Offer a drink</td><td><strong>Was möchtest du trinken?</strong><br><span class="example-translation" lang="en">What would you like to drink?</span><p class="shopping-phrase"><strong>Wasser oder Saft?</strong><br><span class="example-translation" lang="en">Water or juice?</span></p></td><td><strong>Ein Wasser, bitte.</strong><br><span class="example-translation" lang="en">A water, please.</span></td></tr>
+                    <tr><td>Ask about ingredients</td><td><strong>Ist da Fleisch drin?</strong><br><span class="example-translation" lang="en">Is there meat in it?</span><p class="shopping-phrase"><strong>Ist das vegetarisch?</strong><br><span class="example-translation" lang="en">Is this vegetarian?</span></p></td><td><strong>Nein, das ist ohne Fleisch.</strong><br><span class="example-translation" lang="en">No, it has no meat.</span><p class="shopping-phrase"><strong>Ja, der Salat ist vegetarisch.</strong><br><span class="example-translation" lang="en">Yes, the salad is vegetarian.</span></p></td></tr>
+                    <tr><td>Explain a dietary need</td><td><strong>Ich esse kein Fleisch.</strong><br><span class="example-translation" lang="en">I do not eat meat.</span><p class="shopping-phrase"><strong>Ich bin gegen Nüsse allergisch.</strong><br><span class="example-translation" lang="en">I am allergic to nuts.</span></p></td><td><strong>Danke für den Hinweis. Ich prüfe die Zutaten.</strong><br><span class="example-translation" lang="en">Thank you for telling me. I will check the ingredients.</span></td></tr>
+                    <tr><th colspan="3" scope="colgroup">Beim Essen — During the meal</th></tr>
+                    <tr><td>Ask someone to pass something</td><td><strong>Kannst du mir bitte das Salz geben?</strong><br><span class="example-translation" lang="en">Could you please pass me the salt?</span><p class="shopping-phrase"><strong>Reichst du mir bitte das Brot?</strong><br><span class="example-translation" lang="en">Could you please pass me the bread?</span></p></td><td><strong>Ja, gern. Hier, bitte.</strong><br><span class="example-translation" lang="en">Yes, of course. Here you are.</span></td></tr>
+                    <tr><td>Ask how it tastes</td><td><strong>Schmeckt es dir? / Wie schmeckt die Suppe?</strong><br><span class="example-translation" lang="en">Do you like it? / How does the soup taste?</span><p class="shopping-phrase"><strong>Schmeckt&rsquo;s?</strong><br><span class="example-translation" lang="en">Does it taste good? / Enjoying it? (Short and informal; short for Schmeckt es?)</span></p></td><td><strong>Sehr gut! Das schmeckt wirklich lecker.</strong><br><span class="example-translation" lang="en">Very good! This tastes really delicious.</span></td></tr>
+                    <tr><td>Compliment the cook</td><td><strong>Das hast du sehr gut gekocht!</strong><br><span class="example-translation" lang="en">You cooked this very well!</span><p class="shopping-phrase"><strong>Kannst du mir das Rezept geben?</strong><br><span class="example-translation" lang="en">Could you give me the recipe?</span></p></td><td><strong>Danke! Das freut mich.</strong><br><span class="example-translation" lang="en">Thank you! I am glad.</span><p class="shopping-phrase"><strong>Natürlich, ich schicke es dir.</strong><br><span class="example-translation" lang="en">Of course, I will send it to you.</span></p></td></tr>
+                    <tr><td>Describe the taste</td><td><strong>Die Suppe ist etwas salzig.</strong><br><span class="example-translation" lang="en">The soup is a little salty.</span><p class="shopping-phrase"><strong>Ist das scharf?</strong><br><span class="example-translation" lang="en">Is this spicy?</span></p></td><td><strong>Möchtest du etwas Wasser?</strong><br><span class="example-translation" lang="en">Would you like some water?</span><p class="shopping-phrase"><strong>Nur ein bisschen.</strong><br><span class="example-translation" lang="en">Only a little.</span></p></td></tr>
+                    <tr><td>Offer more food</td><td><strong>Möchtest du noch etwas?</strong><br><span class="example-translation" lang="en">Would you like anything else / some more?</span><p class="shopping-phrase"><strong>Nimm dir ruhig noch etwas!</strong><br><span class="example-translation" lang="en">Go ahead and help yourself to some more!</span></p></td><td><strong>Ja, gern. Noch etwas Gemüse, bitte.</strong><br><span class="example-translation" lang="en">Yes, please. Some more vegetables, please.</span><p class="shopping-phrase"><strong>Nein danke, ich bin satt.</strong><br><span class="example-translation" lang="en">No, thank you. I am full.</span></p></td></tr>
+                    <tr><td>Decline politely</td><td><strong>Danke, aber für mich bitte keinen Fisch.</strong><br><span class="example-translation" lang="en">Thank you, but no fish for me, please.</span></td><td><strong>Kein Problem. Möchtest du lieber Gemüse?</strong><br><span class="example-translation" lang="en">No problem. Would you prefer vegetables?</span></td></tr>
+                    <tr><th colspan="3" scope="colgroup">Nach dem Essen — After the meal</th></tr>
+                    <tr><td>Say you have finished</td><td><strong>Ich bin fertig.</strong><br><span class="example-translation" lang="en">I have finished.</span><p class="shopping-phrase"><strong>Ich bin satt.</strong><br><span class="example-translation" lang="en">I am full. (Different meaning from being finished.)</span></p></td><td><strong>Darf ich deinen Teller mitnehmen?</strong><br><span class="example-translation" lang="en">May I take your plate?</span></td></tr>
+                    <tr><td>Offer dessert</td><td><strong>Möchtest du noch einen Nachtisch?</strong><br><span class="example-translation" lang="en">Would you like dessert?</span></td><td><strong>Ja, gern. Was gibt es?</strong><br><span class="example-translation" lang="en">Yes, please. What is there?</span></td></tr>
+                    <tr><td>Thank your host</td><td><strong>Vielen Dank für das Essen und die Einladung!</strong><br><span class="example-translation" lang="en">Thank you very much for the meal and the invitation!</span></td><td><strong>Gern geschehen. Schön, dass du da warst!</strong><br><span class="example-translation" lang="en">You are welcome. It was lovely to have you here!</span></td></tr>
+                    <tr><td>Offer to help clear up</td><td><strong>Soll ich beim Abräumen helfen?</strong><br><span class="example-translation" lang="en">Shall I help clear the table?</span></td><td><strong>Ja, danke. Du kannst die Teller in die Küche bringen.</strong><br><span class="example-translation" lang="en">Yes, thank you. You can take the plates to the kitchen.</span></td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Höfliche Form:</strong> <em>Schmeckt es Ihnen? Möchten Sie noch etwas? Können Sie mir bitte das Salz geben?</em><br><span class="example-translation" lang="en">Formal versions: Do you like it? Would you like some more? Could you please pass me the salt?</span></p>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details">
+        <summary>🕒 Mahlzeiten &amp; Tageszeiten <span class="topic-title-en" lang="en">— Meals and times of day</span></summary>
+        <div>
+            <h3>Tageszeiten</h3>
+            <table aria-label="Times of day and their common German expressions">
+                <thead><tr><th scope="col">Tageszeit</th><th scope="col">Wann?</th><th scope="col">Regelmäßig</th><th scope="col">English</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>der Morgen</strong></td><td>am Morgen</td><td>morgens</td><td>morning / in the mornings</td></tr>
+                    <tr><td><strong>der Vormittag</strong></td><td>am Vormittag</td><td>vormittags</td><td>morning before noon / in the mornings</td></tr>
+                    <tr><td><strong>der Mittag</strong></td><td>am Mittag</td><td>mittags</td><td>midday / at lunchtime</td></tr>
+                    <tr><td><strong>der Nachmittag</strong></td><td>am Nachmittag</td><td>nachmittags</td><td>afternoon / in the afternoons</td></tr>
+                    <tr><td><strong>der Abend</strong></td><td>am Abend</td><td>abends</td><td>evening / in the evenings</td></tr>
+                    <tr><td><strong>die Nacht</strong></td><td><strong>in der Nacht</strong></td><td>nachts</td><td>night / at night</td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 10px;"><strong>Compare:</strong> <em>Am Morgen trinke ich Kaffee.</em> / <em>Morgens trinke ich Kaffee.</em> Both can describe a routine; the <em>-s</em> form often emphasizes a usual or repeated time.<br><strong>Specific day:</strong> <em>heute Morgen · heute Nachmittag · heute Abend · morgen früh</em>. <em>morgen</em> = tomorrow; <em>der Morgen</em> = morning. Time boundaries vary; <em>Vormittag</em> is before noon.</p>
+            <h3 style="margin-top: 20px;">Mahlzeiten</h3>
+            <p><strong>die Mahlzeit → die Mahlzeiten</strong> = meal → meals. These are the main meals and common additional eating occasions. Times vary by person; they are not fixed rules.</p>
+            <table aria-label="Meals, plurals, usual times and examples">
+                <thead><tr><th scope="col">Singular → Plural</th><th scope="col">English / Wann?</th><th scope="col">Beispiel</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>das Frühstück → die Frühstücke</strong></td><td>Breakfast · morgens</td><td><em>Zum Frühstück esse ich Brot.</em><br><span class="example-translation" lang="en">I eat bread for breakfast.</span></td></tr>
+                    <tr><td><strong>der Brunch → die Brunchs</strong></td><td>A combined breakfast and lunch · am späten Vormittag</td><td><em>Am Sonntag treffen wir uns zum Brunch.</em><br><span class="example-translation" lang="en">On Sunday we meet for brunch.</span></td></tr>
+                    <tr><td><strong>das Mittagessen → die Mittagessen</strong></td><td>Lunch · mittags</td><td><em>Was gibt es zum Mittagessen?</em><br><span class="example-translation" lang="en">What is for lunch?</span></td></tr>
+                    <tr><td><strong>das Abendessen → die Abendessen</strong></td><td>Dinner / evening meal · abends</td><td><em>Wir essen zusammen zu Abend.</em><br><span class="example-translation" lang="en">We have dinner together.</span></td></tr>
+                    <tr><td><strong>das Abendbrot → die Abendbrote</strong></td><td>Evening meal, often bread with toppings · abends</td><td><em>Zum Abendbrot gibt es Brot und Käse.</em><br><span class="example-translation" lang="en">We are having bread and cheese for our evening meal.</span></td></tr>
+                    <tr><td><strong>die Zwischenmahlzeit → die Zwischenmahlzeiten</strong></td><td>A small meal between main meals</td><td><em>Als Zwischenmahlzeit esse ich einen Apfel.</em><br><span class="example-translation" lang="en">I eat an apple as a snack between meals.</span></td></tr>
+                    <tr><td><strong>der Snack → die Snacks</strong></td><td>Snack · zwischendurch</td><td><em>Ich nehme einen kleinen Snack mit.</em><br><span class="example-translation" lang="en">I take a small snack with me.</span></td></tr>
+                    <tr><td><strong>der Imbiss → die Imbisse</strong></td><td>A quick, small meal; also a snack bar</td><td><em>Wir machen eine Pause für einen kleinen Imbiss.</em><br><span class="example-translation" lang="en">We take a break for a small bite to eat.</span></td></tr>
+                    <tr><td><strong>Kaffee und Kuchen</strong><br>A phrase, not one meal noun</td><td>Coffee and cake · often nachmittags</td><td><em>Kommst du zum Kaffee und Kuchen?</em><br><span class="example-translation" lang="en">Are you coming for coffee and cake?</span></td></tr>
+                    <tr><td><strong>der Mitternachtssnack → die Mitternachtssnacks</strong></td><td>Midnight / late-night snack</td><td><em>Wir essen noch einen Mitternachtssnack.</em><br><span class="example-translation" lang="en">We have a late-night snack.</span></td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Plural note:</strong> Meal names are often singular in everyday speech; their plurals can describe several separate meals or servings. <em>Abendessen</em> and <em>Abendbrot</em> can name the same evening meal, not necessarily two different meals.</p>
+            <table aria-label="Common expressions for meals">
+                <thead><tr><th scope="col">Ausdruck</th><th scope="col">Beispiel &amp; Bedeutung</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>frühstücken</strong></td><td><em>Ich frühstücke um sieben Uhr.</em><br><span class="example-translation" lang="en">I have breakfast at seven.</span></td></tr>
+                    <tr><td><strong>zu Mittag essen / zu Abend essen</strong></td><td><em>Wir essen um zwölf zu Mittag und um sieben zu Abend.</em><br><span class="example-translation" lang="en">We have lunch at twelve and dinner at seven.</span></td></tr>
+                    <tr><td><strong>zum Frühstück / zum Mittagessen / zum Abendessen</strong></td><td><em>Zum Abendessen gibt es Suppe.</em><br><span class="example-translation" lang="en">There is soup for dinner. Zum = zu dem.</span></td></tr>
+                    <tr><td><strong>vor / nach dem Essen</strong></td><td><em>Nach dem Essen trinken wir Tee.</em><br><span class="example-translation" lang="en">After the meal, we drink tea.</span></td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Not a separate meal:</strong> <em>die Vorspeise</em> (starter), <em>das Hauptgericht</em> (main course) and <em>der Nachtisch / das Dessert</em> (dessert) are courses within a meal.</p>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details">
+        <summary>📦 Packungen &amp; Maße <span class="topic-title-en" lang="en">— Packaging and measurements</span></summary>
+        <div>
+            <table aria-label="Packaging, containers and measurements with plural forms">
+                <thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th><th scope="col">Beispiel</th></tr></thead>
+                <tbody>
+                    <tr><th colspan="3" scope="colgroup">Packungen &amp; Behälter</th></tr>
+                    <tr><td><strong>die Packung → die Packungen</strong></td><td>pack / packet</td><td>eine Packung Reis</td></tr>
+                    <tr><td><strong>das Päckchen → die Päckchen</strong></td><td>small packet</td><td>ein Päckchen Backpulver</td></tr>
+                    <tr><td><strong>die Tüte → die Tüten</strong></td><td>bag</td><td>eine Tüte Chips</td></tr>
+                    <tr><td><strong>die Dose → die Dosen</strong></td><td>can / tin</td><td>eine Dose Tomaten</td></tr>
+                    <tr><td><strong>die Flasche → die Flaschen</strong></td><td>bottle</td><td>eine Flasche Wasser</td></tr>
+                    <tr><td><strong>der Karton → die Kartons</strong></td><td>carton / box</td><td>ein Karton Milch</td></tr>
+                    <tr><td><strong>der Becher → die Becher</strong></td><td>pot / disposable cup</td><td>ein Becher Joghurt</td></tr>
+                    <tr><td><strong>das Glas → die Gläser</strong></td><td>glass / jar</td><td>ein Glas Wasser / ein Glas Marmelade</td></tr>
+                    <tr><td><strong>die Tasse → die Tassen</strong></td><td>cup</td><td>eine Tasse Tee</td></tr>
+                    <tr><td><strong>die Schachtel → die Schachteln</strong></td><td>box</td><td>eine Schachtel Pralinen</td></tr>
+                    <tr><td><strong>die Schale → die Schalen</strong></td><td>bowl / punnet</td><td>eine Schale Erdbeeren</td></tr>
+                    <tr><td><strong>das Paket → die Pakete</strong></td><td>packet / package</td><td>ein Paket Kaffee</td></tr>
+                    <tr><td><strong>der Kasten → die Kästen</strong></td><td>crate</td><td>ein Kasten Bier / zwei Kästen Wasser</td></tr>
+                    <tr><td><strong>das Netz → die Netze</strong></td><td>net bag</td><td>ein Netz Orangen</td></tr>
+                    <tr><th colspan="3" scope="colgroup">Portionen &amp; einzelne Mengen</th></tr>
+                    <tr><td><strong>das Stück → die Stücke</strong></td><td>piece</td><td>ein Stück Kuchen / zwei Stück Kuchen</td></tr>
+                    <tr><td><strong>die Scheibe → die Scheiben</strong></td><td>slice</td><td>eine Scheibe Brot / drei Scheiben Käse</td></tr>
+                    <tr><td><strong>die Tafel → die Tafeln</strong></td><td>bar of chocolate</td><td>eine Tafel Schokolade</td></tr>
+                    <tr><td><strong>die Portion → die Portionen</strong></td><td>portion / serving</td><td>eine Portion Pommes</td></tr>
+                    <tr><td><strong>das Bund → die Bunde</strong></td><td>bunch</td><td>ein Bund Petersilie / zwei Bund Petersilie</td></tr>
+                    <tr><th colspan="3" scope="colgroup">Gewicht, Volumen &amp; Küchenmaße</th></tr>
+                    <tr><td><strong>das Pfund → die Pfunde</strong><br>After a number: <strong>Pfund</strong></td><td>In German shopping: 500 grams</td><td>ein Pfund Kartoffeln = 500 g / zwei Pfund = 1 kg</td></tr>
+                    <tr><td><strong>das Gramm → die Gramme</strong><br>As a unit after a number: <strong>Gramm</strong></td><td>gram (g)</td><td>zweihundert Gramm Käse (200 g)</td></tr>
+                    <tr><td><strong>das Kilogramm → die Kilogramme</strong><br>After a number: <strong>Kilogramm</strong></td><td>kilogram (kg)</td><td>ein Kilogramm Äpfel / zwei Kilogramm Äpfel</td></tr>
+                    <tr><td><strong>das Kilo → die Kilos</strong><br>After a number: <strong>Kilo</strong></td><td>kilo; everyday form of Kilogramm</td><td>ein halbes Kilo Tomaten</td></tr>
+                    <tr><td><strong>der Liter → die Liter</strong></td><td>liter (l)</td><td>ein Liter Milch / zwei Liter Milch</td></tr>
+                    <tr><td><strong>der Milliliter → die Milliliter</strong></td><td>milliliter (ml)</td><td>zweihundertfünfzig Milliliter Sahne (250 ml)</td></tr>
+                    <tr><td><strong>der Esslöffel → die Esslöffel</strong></td><td>tablespoon (EL)</td><td>zwei Esslöffel Öl</td></tr>
+                    <tr><td><strong>der Teelöffel → die Teelöffel</strong></td><td>teaspoon (TL)</td><td>ein Teelöffel Zucker</td></tr>
+                    <tr><td><strong>die Prise → die Prisen</strong></td><td>pinch</td><td>eine Prise Salz</td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>Common shopping forms:</strong> <em>zwei Stück Kuchen · zwei Bund Petersilie · zweihundert Gramm Käse</em>. Measure words such as <em>Gramm</em> stay unchanged after a number; containers such as <em>Flaschen</em> use the plural.</p>
+            <p style="margin-top: 8px;"><strong>Buying:</strong> <em>Ich kaufe eine Flasche Wasser, einen Becher Joghurt und ein Glas Marmelade.</em><br><span class="example-translation" lang="en">I buy a bottle of water, a pot of yogurt and a jar of jam. The container takes the article; the food normally follows without one.</span></p>
+                    <h3 style="margin-top: 20px;">Mehrere Packungen — was wird Plural?</h3>
+            <p><strong>The package and its contents are counted separately.</strong> More packages normally means a plural container word. It does not automatically make the food noun plural.</p>
+            <table aria-label="Plural containers and the number of food nouns">
+                <thead><tr><th scope="col">Eine Menge</th><th scope="col">Mehrere Mengen</th><th scope="col">Why?</th></tr></thead>
+                <tbody>
+                    <tr><td><em>eine Packung Reis</em></td><td><strong>zwei Packungen Reis</strong></td><td>Count the packs: <em>Packung → Packungen</em>. Rice stays a substance: <em>Reis</em>, not a plural.</td></tr>
+                    <tr><td><em>eine Flasche Milch</em></td><td><strong>drei Flaschen Milch</strong></td><td>Plural bottles, but <em>Milch</em> remains singular.</td></tr>
+                    <tr><td><em>ein Becher Joghurt</em></td><td><strong>zwei Becher Joghurt</strong></td><td><em>Becher</em> has identical singular and plural forms. Joghurt names the contents and stays singular here.</td></tr>
+                    <tr><td><em>ein Glas Marmelade</em></td><td><strong>zwei Gläser Marmelade</strong></td><td><em>Glas → Gläser</em>; jam remains a substance.</td></tr>
+                    <tr><td><em>eine Dose Tomaten</em></td><td><strong>zwei Dosen Tomaten</strong></td><td>Both are plural because there are several cans and several tomatoes. Even one can can contain plural <em>Tomaten</em>.</td></tr>
+                    <tr><td><em>ein Netz Orangen</em></td><td><strong>zwei Netze Orangen</strong></td><td><em>Netz → Netze</em>. Oranges are countable items; <em>Orangen</em> is already plural in one net.</td></tr>
+                    <tr><td><em>ein Kilogramm Äpfel</em></td><td><strong>zwei Kilogramm Äpfel</strong></td><td>The unit <em>Kilogramm</em> stays unchanged after a number. The contents are plural apples.</td></tr>
+                    <tr><td><em>ein Liter Wasser</em></td><td><strong>zwei Liter Wasser</strong></td><td>The unit remains <em>Liter</em>; water remains a substance.</td></tr>
+                    <tr><td><em>ein Stück Kuchen</em></td><td><strong>zwei Stück Kuchen</strong></td><td>In this quantity expression, <em>Stück</em> stays unchanged; <em>Kuchen</em> means cake as food.</td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 10px;"><strong>Quick choice:</strong> <em>How many containers?</em> → choose the container form. <em>What is inside?</em> → substance (<em>Reis, Milch</em>) or countable items (<em>Tomaten, Orangen</em>). The second noun does not copy the first noun’s number.</p>
+        </div>
+    </details>
+    <details class="noticeable-tip reference-details">
+        <summary>😋 Geschmack &amp; Konsistenz <span class="topic-title-en" lang="en">— Taste and texture</span></summary>
+        <div>
+            <table aria-label="Food tastes and textures with examples">
+                <thead><tr><th scope="col">Wort</th><th scope="col">English / Tiếng Việt</th><th scope="col">Beispiel</th></tr></thead>
+                <tbody>
+                    <tr><th colspan="3" scope="colgroup">Geschmack — Taste · Vị</th></tr>
+                    <tr><td><strong>süß</strong></td><td><span lang="en">sweet</span><br><span class="example-translation" lang="vi">VI: ngọt</span></td><td><em>Der Kuchen ist süß.</em><br><span class="example-translation" lang="en">The cake is sweet.</span> <span class="example-translation" lang="vi">· VI: Bánh ngọt có vị ngọt.</span></td></tr>
+                    <tr><td><strong>salzig</strong></td><td><span lang="en">salty</span><br><span class="example-translation" lang="vi">VI: mặn</span></td><td><em>Die Suppe ist etwas salzig.</em><br><span class="example-translation" lang="en">The soup is a little salty.</span> <span class="example-translation" lang="vi">· VI: Súp hơi mặn.</span></td></tr>
+                    <tr><td><strong>sauer</strong></td><td><span lang="en">sour</span><br><span class="example-translation" lang="vi">VI: chua</span></td><td><em>Die Zitrone schmeckt sauer.</em><br><span class="example-translation" lang="en">The lemon tastes sour.</span> <span class="example-translation" lang="vi">· VI: Quả chanh có vị chua.</span></td></tr>
+                    <tr><td><strong>bitter</strong></td><td><span lang="en">bitter</span><br><span class="example-translation" lang="vi">VI: đắng</span></td><td><em>Der Kaffee schmeckt bitter.</em><br><span class="example-translation" lang="en">The coffee tastes bitter.</span> <span class="example-translation" lang="vi">· VI: Cà phê có vị đắng.</span></td></tr>
+                    <tr><td><strong>scharf</strong></td><td><span lang="en">spicy / hot from chili or pepper</span><br><span class="example-translation" lang="vi">VI: cay do ớt hoặc tiêu</span></td><td><em>Die Soße ist scharf.</em><br><span class="example-translation" lang="en">The sauce is spicy.</span> <span class="example-translation" lang="vi">· VI: Nước sốt có vị cay.</span></td></tr>
+                    <tr><td><strong>mild</strong></td><td><span lang="en">mild / gentle in flavor</span><br><span class="example-translation" lang="vi">VI: vị dịu, nhẹ</span></td><td><em>Ich möchte einen milden Käse.</em><br><span class="example-translation" lang="en">I would like a mild cheese.</span> <span class="example-translation" lang="vi">· VI: Tôi muốn một loại phô mai có vị dịu.</span></td></tr>
+                    <tr><td><strong>würzig</strong></td><td><span lang="en">well-seasoned / flavorful; not necessarily chili-hot</span><br><span class="example-translation" lang="vi">VI: đậm đà, nêm gia vị thơm ngon; không nhất thiết cay</span></td><td><em>Das Gemüse schmeckt würzig.</em><br><span class="example-translation" lang="en">The vegetables taste well-seasoned.</span> <span class="example-translation" lang="vi">· VI: Rau củ được nêm đậm đà.</span></td></tr>
+                    <tr><td><strong>herzhaft</strong></td><td><span lang="en">savory / hearty, rather than sweet</span><br><span class="example-translation" lang="vi">VI: vị mặn, đậm đà thay vì ngọt</span></td><td><em>Ich mag ein herzhaftes Frühstück.</em><br><span class="example-translation" lang="en">I like a savory breakfast.</span> <span class="example-translation" lang="vi">· VI: Tôi thích bữa sáng với món mặn.</span></td></tr>
+                    <tr><td><strong>fade</strong></td><td><span lang="en">bland / lacking flavor</span><br><span class="example-translation" lang="vi">VI: nhạt nhẽo, thiếu vị</span></td><td><em>Der Reis schmeckt fade.</em><br><span class="example-translation" lang="en">The rice tastes bland.</span> <span class="example-translation" lang="vi">· VI: Cơm có vị nhạt nhẽo.</span></td></tr>
+                    <tr><td><strong>versalzen</strong></td><td><span lang="en">over-salted</span><br><span class="example-translation" lang="vi">VI: quá mặn do cho nhiều muối</span></td><td><em>Die Suppe ist versalzen.</em><br><span class="example-translation" lang="en">The soup has too much salt.</span> <span class="example-translation" lang="vi">· VI: Súp bị cho quá nhiều muối.</span></td></tr>
+                    <tr><td><strong>lecker / köstlich</strong></td><td><span lang="en">tasty / delicious</span><br><span class="example-translation" lang="vi">VI: ngon / rất ngon</span></td><td><em>Das Essen ist köstlich!</em><br><span class="example-translation" lang="en">The food is delicious!</span> <span class="example-translation" lang="vi">· VI: Đồ ăn ngon tuyệt!</span></td></tr>
+                    <tr><th colspan="3" scope="colgroup">Konsistenz &amp; Zubereitung — Texture and preparation · Kết cấu và cách chế biến</th></tr>
+                    <tr><td><strong>knusprig</strong></td><td><span lang="en">crispy / crunchy</span><br><span class="example-translation" lang="vi">VI: giòn</span></td><td><em>Die Pommes sind knusprig.</em><br><span class="example-translation" lang="en">The fries are crispy.</span> <span class="example-translation" lang="vi">· VI: Khoai tây chiên giòn.</span></td></tr>
+                    <tr><td><strong>saftig / trocken</strong></td><td><span lang="en">juicy or moist / dry</span><br><span class="example-translation" lang="vi">VI: mọng nước hoặc mềm ẩm / khô</span></td><td><em>Der Kuchen ist saftig, nicht trocken.</em><br><span class="example-translation" lang="en">The cake is moist, not dry.</span> <span class="example-translation" lang="vi">· VI: Bánh mềm ẩm, không bị khô.</span></td></tr>
+                    <tr><td><strong>cremig</strong></td><td><span lang="en">creamy</span><br><span class="example-translation" lang="vi">VI: sánh mịn như kem</span></td><td><em>Der Joghurt ist cremig.</em><br><span class="example-translation" lang="en">The yogurt is creamy.</span> <span class="example-translation" lang="vi">· VI: Sữa chua sánh mịn.</span></td></tr>
+                    <tr><td><strong>weich / hart</strong></td><td><span lang="en">soft / hard</span><br><span class="example-translation" lang="vi">VI: mềm / cứng</span></td><td><em>Das Brot ist hart geworden.</em><br><span class="example-translation" lang="en">The bread has gone hard.</span> <span class="example-translation" lang="vi">· VI: Bánh mì đã bị cứng.</span></td></tr>
+                    <tr><td><strong>zart / zäh</strong></td><td><span lang="en">tender / tough or chewy</span><br><span class="example-translation" lang="vi">VI: mềm, dễ nhai / dai, khó nhai</span></td><td><em>Das Fleisch ist zart.</em><br><span class="example-translation" lang="en">The meat is tender.</span> <span class="example-translation" lang="vi">· VI: Thịt mềm.</span></td></tr>
+                    <tr><td><strong>fettig</strong></td><td><span lang="en">greasy</span><br><span class="example-translation" lang="vi">VI: nhiều dầu mỡ</span></td><td><em>Die Pommes sind mir zu fettig.</em><br><span class="example-translation" lang="en">The fries are too greasy for me.</span> <span class="example-translation" lang="vi">· VI: Khoai tây chiên quá nhiều dầu mỡ đối với tôi.</span></td></tr>
+                    <tr><td><strong>verbrannt</strong></td><td><span lang="en">burnt</span><br><span class="example-translation" lang="vi">VI: bị cháy, khét</span></td><td><em>Der Toast ist verbrannt.</em><br><span class="example-translation" lang="en">The toast is burnt.</span> <span class="example-translation" lang="vi">· VI: Bánh mì nướng bị cháy.</span></td></tr>
+                    <tr><th colspan="3" scope="colgroup">Praktische Sätze — Useful phrases · Câu hữu ích</th></tr>
+                    <tr><td><strong>Wie schmeckt …?</strong></td><td><span lang="en">How does … taste?</span><br><span class="example-translation" lang="vi">VI: … có vị thế nào?</span></td><td><em>Wie schmeckt die Suppe?</em></td></tr>
+                    <tr><td><strong>etwas / ziemlich / zu</strong></td><td><span lang="en">a little / quite / too</span><br><span class="example-translation" lang="vi">VI: hơi / khá / quá</span></td><td><em>etwas salzig · ziemlich süß · zu scharf</em></td></tr>
+                    <tr><td><strong>nicht … genug</strong></td><td><span lang="en">not … enough</span><br><span class="example-translation" lang="vi">VI: chưa đủ …</span></td><td><em>Die Suppe ist nicht würzig genug.</em><br><span class="example-translation" lang="en">The soup is not flavorful enough.</span> <span class="example-translation" lang="vi">· VI: Súp chưa đủ đậm đà.</span></td></tr>
+                    <tr><td><strong>mir zu …</strong></td><td><span lang="en">too … for me</span><br><span class="example-translation" lang="vi">VI: quá … đối với tôi</span></td><td><em>Das ist mir zu süß.</em><br><span class="example-translation" lang="en">That is too sweet for me.</span> <span class="example-translation" lang="vi">· VI: Món đó quá ngọt đối với tôi.</span></td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 12px;"><strong>scharf ≠ heiß:</strong> <em>scharf</em> describes spicy heat; <em>heiß</em> describes temperature. <em>Die Suppe ist heiß, aber nicht scharf.</em><br><span class="example-translation" lang="en">The soup is hot in temperature, but not spicy.</span> <span class="example-translation" lang="vi">· VI: Súp nóng nhưng không cay.</span></p>
+        </div>
+    </details>
+
+
+    <details class="noticeable-tip reference-details">
+        <summary>🍳 Garzustand &amp; Bissfestigkeit <span class="topic-title-en" lang="en">— Doneness and firmness</span></summary>
+        <div>
+            <p><strong>Garzustand</strong> = doneness <span lang="vi">· VI: độ chín</span>. <strong>Konsistenz</strong> = texture <span lang="vi">· VI: kết cấu khi nhai</span>. They describe different things: <em>gar und bissfest</em> can both be true. <span lang="vi">VI: Món ăn có thể vừa chín vừa còn độ chắc khi nhai.</span></p>
+            <table aria-label="Grouped doneness and texture vocabulary with English and Vietnamese explanations">
+                <thead><tr><th scope="col">Gruppe / Lebensmittel</th><th scope="col">Use this — not that</th><th scope="col">Beispiel · EN / VI</th></tr></thead>
+                <tbody>
+                    <tr><th colspan="3" scope="colgroup">1. Garzustand — Cooked or not? · Đã chín hay chưa?</th></tr>
+                    <tr><td><strong>Kartoffeln, Gemüse</strong><br>Potatoes, vegetables · Khoai tây, rau củ</td><td><strong>gar / noch nicht gar</strong> = cooked / not cooked yet · chín / chưa chín.<br>Use this to say whether cooking is finished. <em>Bissfest</em> alone describes firmness, not whether the food has been cooked sufficiently.<br><span lang="vi">VI: Dùng để nói đã chín hay chưa; bissfest chỉ độ chắc khi nhai.</span></td><td><em>Die Kartoffeln sind gar.</em><br><em>Die Kartoffeln sind noch nicht gar.</em><br><span class="example-translation" lang="en">The potatoes are cooked / not cooked yet.</span><br><span class="example-translation" lang="vi">VI: Khoai tây đã chín / chưa chín.</span></td></tr>
+                    <tr><td><strong>Fleisch / Steak</strong><br>Meat / steak · Thịt / bít tết</td><td><strong>durch / noch nicht durch</strong> = cooked through / not yet cooked through · chín hẳn / chưa chín hẳn.<br><strong>medium</strong> = a steak doneness level · mức chín vừa của bít tết.<br>Not <s>bissfest</s> for the meat’s doneness. <span lang="vi">VI: Không dùng bissfest để nói độ chín của thịt.</span></td><td><em>Das Fleisch ist durch.</em><br><em>Das Steak ist medium.</em><br><span class="example-translation" lang="en">The meat is cooked through. The steak is medium.</span><br><span class="example-translation" lang="vi">VI: Thịt đã chín hẳn. Bít tết chín vừa.</span></td></tr>
+                    <tr><th colspan="3" scope="colgroup">2. Konsistenz nach Lebensmittel — Texture by food type · Kết cấu theo loại thực phẩm</th></tr>
+                    <tr><td><strong>Nudeln, Risotto; gegartes Gemüse</strong><br>Pasta, risotto; cooked vegetables · Mì, risotto; rau củ đã nấu</td><td><strong>bissfest</strong> = cooked but still slightly firm · chín nhưng vẫn còn độ chắc, không nhũn.<br>Typical for pasta and vegetables such as carrots, broccoli or asparagus. Not a synonym for <s>roh</s>.<br><span lang="vi">VI: Thường dùng với mì, cà rốt, bông cải, măng tây sau khi nấu; không có nghĩa là còn sống.</span></td><td><em>Die Nudeln sind bissfest.</em><br><span class="example-translation" lang="en">The pasta is cooked but still slightly firm.</span><br><span class="example-translation" lang="vi">VI: Mì đã chín nhưng vẫn còn độ dai vừa phải.</span></td></tr>
+                    <tr><td><strong>Fleisch</strong><br>Meat · Thịt</td><td><strong>zart / saftig</strong> = tender / juicy · mềm, dễ nhai / mọng nước.<br>Use these for pleasant meat texture, rather than <s>bissfest</s>. They do not specify a doneness level.<br><span lang="vi">VI: Dùng để tả thịt mềm hoặc mọng nước; không cho biết thịt chín đến mức nào.</span></td><td><em>Das Fleisch ist zart und saftig.</em><br><span class="example-translation" lang="en">The meat is tender and juicy.</span><br><span class="example-translation" lang="vi">VI: Thịt mềm và mọng nước.</span></td></tr>
+                    <tr><td><strong>Brotkruste, Pommes, Chips</strong><br>Crust, fries, chips · Vỏ bánh mì, khoai tây chiên</td><td><strong>knusprig / kross</strong> = crispy · giòn do nướng hoặc chiên.<br>More natural than <s>bissfest</s> for these foods.<br><span lang="vi">VI: Tả độ giòn của món nướng, chiên; không dùng bissfest trong cách tả thông thường.</span></td><td><em>Die Pommes sind knusprig.</em><br><span class="example-translation" lang="en">The fries are crispy.</span><br><span class="example-translation" lang="vi">VI: Khoai tây chiên giòn.</span></td></tr>
+                    <tr><td><strong>Frische Äpfel / rohes Gemüse</strong><br>Fresh apples / raw vegetables · Táo tươi / rau sống</td><td><strong>knackig</strong> = fresh and crisp · giòn tươi.<br>Usually <em>knackig</em>, not <s>bissfest</s>, for a fresh apple. <em>Knackig</em> can also describe crisp cooked vegetables.<br><span lang="vi">VI: Táo tươi thường dùng knackig; từ này cũng có thể tả rau đã nấu nhưng còn giòn.</span></td><td><em>Der Apfel ist knackig.</em><br><span class="example-translation" lang="en">The apple is crisp and crunchy.</span><br><span class="example-translation" lang="vi">VI: Quả táo giòn tươi.</span></td></tr>
+                    <tr><td><strong>Kartoffelsorte</strong><br>Potato type · Loại khoai tây</td><td><strong>festkochend</strong> = a potato type that holds its shape when cooked · loại khoai giữ được hình dạng khi nấu.<br>Not interchangeable with <em>gar</em> or <em>bissfest</em>.<br><span lang="vi">VI: Đây là đặc tính của giống khoai, không phải cách nói đã chín hay còn độ dai.</span></td><td><em>Für Kartoffelsalat nehme ich festkochende Kartoffeln.</em><br><span class="example-translation" lang="en">I use waxy potatoes for potato salad.</span><br><span class="example-translation" lang="vi">VI: Tôi dùng khoai tây chắc, ít bở để làm salad khoai tây.</span></td></tr>
+                    <tr><th colspan="3" scope="colgroup">3. Unerwünschte Zustände — Problems · Trạng thái không mong muốn</th></tr>
+                    <tr><td><strong>Zu lange gekocht / zu weich</strong><br>Cooked too long / too soft · Nấu quá lâu / quá mềm</td><td><strong>verkocht</strong> = overcooked · nấu quá chín.<br><strong>matschig</strong> = mushy · nhũn, nát.<br>Different meanings: <em>verkocht</em> describes overcooking; <em>matschig</em> describes texture.<br><span lang="vi">VI: Verkocht nói nguyên nhân nấu quá lâu; matschig nói kết cấu nhũn nát.</span></td><td><em>Die Nudeln sind verkocht und matschig.</em><br><span class="example-translation" lang="en">The pasta is overcooked and mushy.</span><br><span class="example-translation" lang="vi">VI: Mì bị nấu quá chín và nhũn nát.</span></td></tr>
+                    <tr><td><strong>Noch roh / verbrannt</strong><br>Still raw / burnt · Còn sống / bị cháy</td><td><strong>roh</strong> = uncooked · sống, chưa nấu.<br><strong>verbrannt</strong> = burnt · cháy, khét.<br>Neither is the same as <em>bissfest</em>.<br><span lang="vi">VI: Không nhầm sống hoặc cháy với độ chắc vừa phải khi nhai.</span></td><td><em>Das Fleisch ist innen noch roh.</em><br><em>Der Toast ist verbrannt.</em><br><span class="example-translation" lang="en">The meat is still raw inside. The toast is burnt.</span><br><span class="example-translation" lang="vi">VI: Bên trong thịt vẫn còn sống. Bánh mì nướng bị cháy.</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+</div>
+
+<script>
+window.quizData = [
+        { de: "Ich träume davon, reich zu sein.", vi: "Tôi mơ ước được giàu có.", en: "I dream of being rich.", term: "davon träumen" },
+        { de: "Ich habe eine Vorliebe für Süßigkeiten.", vi: "Tôi đặc biệt thích đồ ngọt.", en: "I have a fondness for sweets.", term: "eine Vorliebe für" },
+        { de: "Außerdem kann ich Preise erfragen und verstehen.", vi: "Ngoài ra, tôi có thể hỏi và hiểu giá cả.", en: "In addition, I can ask about and understand prices.", term: "Preise erfragen" },
+        { de: "Schlechte Gewohnheiten abzulegen ist schwierig.", vi: "Từ bỏ những thói quen xấu là điều khó khăn.", en: "Getting rid of bad habits is hard.", term: "Gewohnheiten ablegen" },
+        { de: "Was mögen Sie wann? Beschreiben Sie Ihre Essgewohnheiten.", vi: "Bạn thích ăn gì vào lúc nào? Hãy mô tả thói quen ăn uống của bạn.", en: "What do you like to eat, and when? Describe your eating habits.", term: "die Essgewohnheiten" },
+        { de: "Notieren Sie die Antworten zu den Fragen in 11a in Stichpunkten.", vi: "Hãy ghi câu trả lời cho các câu hỏi ở phần 11a dưới dạng các ý ngắn gọn.", en: "Note down the answers to the questions in 11a in bullet points.", term: "in Stichpunkten" },
+        { de: "Die Situation ist aber schwierig. Viele Leute kaufen Obst und Gemüse im Supermarkt und nicht auf dem Markt. „Unsere Qualität ist doch so gut. Alles ist ganz frisch. Warum gehen die Leute in den Supermarkt?“", vi: "Nhưng tình hình lại khó khăn. Nhiều người mua trái cây và rau củ ở siêu thị chứ không mua ở chợ. Chất lượng của chúng tôi tốt như vậy mà. Mọi thứ đều rất tươi. Tại sao mọi người lại đi siêu thị?", en: "But the situation is difficult. Many people buy fruit and vegetables at the supermarket rather than at the market. Our quality is so good, after all. Everything is really fresh. Why do people go to the supermarket?", term: "die Qualität" },
+        { de: "Die Familie Küppers hat einen kleinen Bauernhof bei Aachen und produziert Obst und Gemüse.", vi: "Gia đình Küppers có một trang trại nhỏ gần Aachen và sản xuất trái cây cùng rau củ.", en: "The Küppers family has a small farm near Aachen and produces fruit and vegetables.", term: "der Bauernhof" },
+        { de: "Morgens 6:30 Uhr auf einem Markt in Aachen - Anna Küppers ist noch müde, aber sie baut ihren Stand auf.", vi: "Sáu giờ rưỡi sáng tại một khu chợ ở Aachen - Anna Küppers vẫn còn mệt, nhưng cô ấy đang dựng quầy hàng của mình.", en: "6:30 in the morning at a market in Aachen - Anna Küppers is still tired, but she is setting up her stall.", term: "den Stand aufbauen" },
+        { de: "Notieren Sie Lebensmittel im Singular und im Plural auf je zwei Kärtchen. Legen Sie alle Kärtchen auf den Tisch (Schrift nach unten). Spielen Sie dann zu viert. Wer findet die meisten Paare?", vi: "Hãy viết tên thực phẩm ở dạng số ít và số nhiều lên hai thẻ cho mỗi từ. Đặt tất cả các thẻ lên bàn (mặt có chữ úp xuống). Sau đó chơi theo nhóm bốn người. Ai tìm được nhiều cặp nhất?", en: "Write each food word in the singular and plural on two cards, one form per card. Put all the cards on the table with the writing facing down. Then play in groups of four. Who finds the most pairs?", term: "auf je zwei Kärtchen" },
+        { de: "Welches Wort passt nicht? Streichen Sie durch.", vi: "Từ nào không phù hợp? Hãy gạch bỏ.", en: "Which word does not fit? Cross it out.", term: "durchstreichen" },
+        { de: "Bevorzugst du ein herzhaftes Frühstück?", vi: "Bạn thích bữa sáng có món mặn hơn phải không?", en: "Do you prefer a savory breakfast?", term: "zum Frühstück" },
+        { de: "Was kommt in den Kühlschrank? Was nicht?", vi: "Những gì cần cho vào tủ lạnh? Những gì thì không?", en: "What goes in the fridge? What does not?", term: "der Kühlschrank" },
+        { de: "Sie möchten Ihren Lieblingskuchen backen. Was brauchen Sie?", vi: "Bạn muốn nướng món bánh ngọt yêu thích của mình. Bạn cần những gì?", en: "You would like to bake your favorite cake. What do you need?", term: "der Lieblingskuchen" },
+        { de: "Berufswahl leicht gemacht", vi: "Lựa chọn nghề nghiệp trở nên dễ dàng.", en: "Choosing a career made easy.", term: "die Berufswahl" },
+        { de: "Der Landwirt baut Kartoffeln an.", vi: "Người nông dân trồng khoai tây.", en: "The farmer grows potatoes.", term: "anbauen" },
+        { de: "Die Hotelfachfrau begrüßt die Gäste.", vi: "Nữ nhân viên nghiệp vụ khách sạn chào đón các vị khách.", en: "The hotel professional welcomes the guests.", term: "begrüßen" },
+        { de: "Meine Chefin plant den Einkauf.", vi: "Sếp nữ của tôi lên kế hoạch mua sắm.", en: "My boss plans the shopping.", term: "den Einkauf planen" },
+        { de: "Meine Arbeitszeiten ändern sich oft.", vi: "Giờ làm việc của tôi thường thay đổi.", en: "My working hours often change.", term: "sich ändern" },
+        { de: "Wörter lernen. Lernen Sie Wörter mit vielen Methoden: in thematischen Gruppen/Mindmaps; in Paaren. Sammeln Sie: Was fällt Ihnen zu einem Wort ein? (freie Assoziationen)", vi: "Học từ vựng. Hãy học từ bằng nhiều phương pháp: theo nhóm chủ đề/sơ đồ tư duy; theo cặp. Hãy tập hợp ý tưởng: Khi nghĩ đến một từ, bạn liên tưởng đến điều gì? (liên tưởng tự do)", en: "Learning vocabulary. Learn words using many methods: in thematic groups/mind maps; in pairs. Collect ideas: What comes to mind when you think of a word? (free associations)", term: "Wörter lernen" },
+        { de: "Was passt für Sie zusammen? Bilden Sie Wortgruppen.", vi: "Theo bạn, những gì phù hợp với nhau? Hãy tạo các nhóm từ.", en: "What goes together for you? Form word groups.", term: "Wortgruppen bilden" },
+        { de: "Wörter in Paaren lernen. Welche Wörter stehen oft zusammen? Finden Sie eigene Paare zum Thema Essen.", vi: "Học từ theo cặp. Những từ nào thường đi cùng nhau? Hãy tự tìm các cặp từ về chủ đề ăn uống.", en: "Learn words in pairs. Which words often go together? Find your own pairs on the topic of food.", term: "Wörter in Paaren lernen" },
+        { de: "Ich mag die Gewürze im asiatischen Essen.", vi: "Tôi thích các loại gia vị trong đồ ăn châu Á.", en: "I like the spices in Asian food.", term: "asiatisch" },
+        { de: "Am Wochenende frühstücke ich am Morgen nicht - ich schlafe lang.", vi: "Vào cuối tuần, tôi không ăn sáng vào buổi sáng - tôi ngủ đến muộn.", en: "At the weekend, I do not have breakfast in the morning - I sleep late.", term: "am Wochenende" },
+        { de: "Zum Frühstück mag ich sehr gerne Obst. Mittags essen wir meistens nichts.", vi: "Tôi rất thích trái cây vào bữa sáng. Buổi trưa, chúng tôi thường không ăn gì.", en: "I really like fruit for breakfast. At lunchtime, we usually eat nothing.", term: "meistens" },
+        { de: "Von Montag bis Freitag frühstücke ich nur schnell und allein: Ich bin schon um halb sechs wach. Vormittags esse ich dann oft noch einen Joghurt.", vi: "Từ thứ Hai đến thứ Sáu, tôi chỉ ăn sáng vội và một mình: tôi đã thức từ năm giờ rưỡi. Vào buổi sáng, tôi thường ăn thêm một hộp sữa chua.", en: "From Monday to Friday, I just have a quick breakfast on my own: I am already awake at half past five. Later in the morning, I often have a yogurt as well.", term: "vormittags" },
+        { de: "Die Ergebnisse der Umfrage liegen jetzt vor.", vi: "Kết quả của cuộc khảo sát hiện đã có.", en: "The results of the survey are now available.", term: "die Umfrage" },
+        { de: "Recherchieren Sie die Preise für drei bis fünf Lebensmittel in D-A-C-H und berichten Sie.", vi: "Hãy tìm hiểu giá của ba đến năm loại thực phẩm ở Đức, Áo và Thụy Sĩ rồi báo cáo kết quả.", en: "Research the prices of three to five food items in Germany, Austria and Switzerland and report your findings.", term: "recherchieren" },
+        { de: "Wer kommt dran? Ich, bitte.", vi: "Đến lượt ai? Tôi, làm ơn.", en: "Who's next? Me, please.", term: "drankommen" },
+        { de: "Mario räumt die Einkäufe ein.", vi: "Mario cất những món đồ vừa mua vào chỗ.", en: "Mario puts the groceries away.", term: "nach dem Einkauf" },
+        { de: "Mario und Elena planen eine Grillparty. Schreiben Sie die Einkaufszettel für Mario und Elena.", vi: "Mario và Elena đang lên kế hoạch tổ chức một bữa tiệc nướng. Hãy viết các danh sách mua sắm cho Mario và Elena.", en: "Mario and Elena are planning a barbecue party. Write the shopping lists for Mario and Elena.", term: "der Einkaufszettel" },
+        { de: "Ich schäle die Gurke.", vi: "Tôi gọt vỏ quả dưa chuột.", en: "I peel the cucumber.", term: "die Gurke" },
+        { de: "Den Salat bitte ohne Dressing.", vi: "Cho tôi món salad không có sốt trộn, làm ơn.", en: "The salad without dressing, please.", term: "der Salat" },
+        { de: "Ich mag Oliven.", vi: "Tôi thích quả ô liu.", en: "I like olives.", term: "die Olive" },
+        { de: "Zum Frühstück toaste ich das Brot.", vi: "Tôi nướng bánh mì bằng máy cho bữa sáng.", en: "I toast the bread for breakfast.", term: "das Brot" },
+        { de: "Ich hätte gern zwei Vollkornbrötchen.", vi: "Tôi muốn mua hai chiếc bánh mì nhỏ nguyên cám.", en: "I would like two wholegrain bread rolls.", term: "das Brötchen" },
+        { de: "Das Kind zerbröselt den Keks.", vi: "Đứa trẻ bóp vụn chiếc bánh quy.", en: "The child crumbles the cookie.", term: "der Keks" },
+        { de: "Der Kuchen ist saftig, nicht trocken.", vi: "Bánh ngọt mềm ẩm, không bị khô.", en: "The cake is moist, not dry.", term: "der Kuchen" },
+        { de: "Ich verzichte auf Fleisch.", vi: "Tôi kiêng ăn thịt.", en: "I choose not to eat meat.", term: "das Fleisch" },
+        { de: "Den Schinken bitte in dünnen Scheiben.", vi: "Cho tôi giăm bông thái lát mỏng, làm ơn.", en: "The ham in thin slices, please.", term: "der Schinken" },
+        { de: "Ich bestreiche das Brot mit Butter.", vi: "Tôi phết bơ lên bánh mì.", en: "I spread butter on the bread.", term: "die Butter" },
+        { de: "Ich rühre den Joghurt um.", vi: "Tôi khuấy đều sữa chua.", en: "I stir the yogurt.", term: "der Joghurt" },
+        { de: "Die Milch ist sauer geworden.", vi: "Sữa đã bị chua.", en: "The milk has gone sour.", term: "die Milch" },
+        { de: "Ich schlage die Sahne steif.", vi: "Tôi đánh kem tươi đến khi bông cứng.", en: "I whip the cream until stiff.", term: "die Sahne" },
+        { de: "Ich würze die Suppe mit Pfeffer.", vi: "Tôi nêm món súp bằng tiêu.", en: "I season the soup with pepper.", term: "der Pfeffer" },
+        { de: "Dem Essen fehlt noch Salz.", vi: "Món ăn vẫn còn thiếu muối.", en: "The food still needs salt.", term: "das Salz" },
+        { de: "Ich ersetze Zucker durch Honig.", vi: "Tôi thay đường bằng mật ong.", en: "I replace sugar with honey.", term: "der Zucker" },
+        { de: "Ich schmecke den Salat mit Essig ab.", vi: "Tôi nêm món salad bằng giấm cho vừa vị.", en: "I adjust the salad seasoning with vinegar.", term: "der Essig" },
+        { de: "Die Flasche Öl ist undicht.", vi: "Chai dầu bị rò rỉ.", en: "The bottle of oil is leaking.", term: "das Öl" },
+        { de: "Ich koche die Nudeln bissfest.", vi: "Tôi luộc mì vừa chín tới, còn độ dai.", en: "I cook the pasta al dente.", term: "die Nudel" },
+        { de: "Ich bevorzuge dunkle Schokolade.", vi: "Tôi thích sô-cô-la đen hơn.", en: "I prefer dark chocolate.", term: "die Schokolade" },
+        { de: "Die Marmelade enthält wenig Zucker.", vi: "Mứt chứa ít đường.", en: "The jam contains little sugar.", term: "die Marmelade" },
+        { de: "Ich mische Haferflocken ins Müsli.", vi: "Tôi trộn yến mạch cán vào Müsli.", en: "I mix rolled oats into the Müsli.", term: "das Müsli" },
+        { de: "Ein stilles Wasser, bitte.", vi: "Cho tôi một nước không có ga, làm ơn.", en: "A still water, please.", term: "das Wasser" },
+        { de: "Haben Sie zuckerfreie Cola?", vi: "Ngài có cola không đường không?", en: "Do you have sugar-free cola?", term: "die Cola" },
+        { de: "Die Bäckerei backt mehrmals täglich.", vi: "Tiệm bánh nướng bánh nhiều lần mỗi ngày.", en: "The bakery bakes several times a day.", term: "die Bäckerei" },
+        { de: "Auf dem Markt kaufe ich regionales Gemüse.", vi: "Tôi mua rau củ địa phương ở chợ.", en: "I buy locally grown vegetables at the market.", term: "der Markt" },
+        { de: "Ich kaufe im Supermarkt ein.", vi: "Tôi mua sắm ở siêu thị.", en: "I shop in the supermarket.", term: "der Supermarkt" },
+        { de: "Die Packung Reis ist aufgerissen.", vi: "Gói gạo bị rách toạc.", en: "The pack of rice is torn open.", term: "die Packung" },
+        { de: "Ein Becher Joghurt kostet einen Euro.", vi: "Một hộp sữa chua giá một euro.", en: "A cup of yogurt costs one euro.", term: "der Becher" },
+        { de: "Die Dose Cola ist eingedrückt.", vi: "Lon cola bị móp.", en: "The can of cola is dented.", term: "die Dose" },
+        { de: "Ich nehme zwei Stück Kuchen.", vi: "Tôi lấy hai miếng bánh ngọt.", en: "I'll take two pieces of cake.", term: "das Stück" },
+        { de: "Ist die Tüte kostenpflichtig?", vi: "Túi này có mất phí không?", en: "Is there a charge for the bag?", term: "die Tüte" },
+        { de: "Ich kaufe 200 Gramm Käse.", vi: "Tôi mua 200 gam phô mai.", en: "I buy 200 grams of cheese.", term: "das Gramm" },
+        { de: "Ich wiege ein Kilogramm Äpfel ab.", vi: "Tôi cân lấy đúng một ki-lô-gam táo.", en: "I weigh out one kilogram of apples.", term: "das Kilogramm" },
+        { de: "Ich messe einen Liter Milch ab.", vi: "Tôi đong lấy một lít sữa.", en: "I measure out one liter of milk.", term: "der Liter" },
+        { de: "Für den Einkaufswagen brauche ich eine Münze.", vi: "Tôi cần một đồng xu để lấy xe đẩy hàng.", en: "I need a coin for the shopping cart.", term: "der Einkaufswagen" },
+        { de: "Einen entkoffeinierten Kaffee, bitte.", vi: "Cho tôi một cà phê đã khử caffein, làm ơn.", en: "A decaffeinated coffee, please.", term: "möchten" },
+        { de: "Der Reis steht im untersten Regal.", vi: "Gạo nằm trên kệ dưới cùng.", en: "The rice is on the bottom shelf.", term: "finden" },
+        { de: "Entschuldigung, wo finde ich die Milch?", vi: "Xin lỗi, tôi tìm sữa ở đâu?", en: "Excuse me, where do I find the milk?", term: "wo finde ich" },
+        { de: "Ist das Brot von heute?", vi: "Bánh mì này được làm hôm nay phải không?", en: "Was this bread made today?", term: "Wo gibt es" },
+        { de: "Das Brot kostet zweieinhalb Euro.", vi: "Bánh mì có giá hai euro rưỡi.", en: "The bread costs two and a half euros.", term: "kosten" },
+        { de: "Das macht zehn Euro, bitte.", vi: "Tổng cộng là mười euro, xin vui lòng.", en: "That makes ten euros, please.", term: "Das macht ... Euro" },
+        { de: "Ich nehme den Kassenzettel.", vi: "Tôi lấy hóa đơn.", en: "I'll take the receipt.", term: "der Kassenzettel" },
+        { de: "Ich möchte Geld wechseln.", vi: "Tôi muốn đổi tiền.", en: "I would like to change money.", term: "wechseln" },
+        { de: "Können Sie wechseln, bitte?", vi: "Ngài có thể đổi tiền lẻ giúp tôi được không?", en: "Can you change money, please?", term: "Können Sie wechseln" },
+        { de: "Guten Appetit!", vi: "Chúc ngon miệng!", en: "Bon appetit!", term: "Guten Appetit" },
+        { de: "Danke, gleichfalls.", vi: "Cảm ơn, chúc bạn cũng vậy.", en: "Thank you, same to you.", term: "Danke, gleichfalls" },
+        { de: "Ich bin fertig.", vi: "Tôi đã xong rồi.", en: "I am finished.", term: "fertig" },
+        { de: "Ich lasse den Tee ziehen.", vi: "Tôi để trà ngấm.", en: "I let the tea steep.", term: "nehmen" },
+        { de: "Ich frühstücke ausnahmsweise unterwegs.", vi: "Hôm nay tôi phá lệ ăn sáng trên đường.", en: "For a change, I have breakfast on the go.", term: "frühstücken" },
+        { de: "Zum Abendessen wärmen wir Reste auf.", vi: "Chúng tôi hâm nóng đồ ăn còn lại cho bữa tối.", en: "We reheat leftovers for dinner.", term: "das Abendessen" },
+        { de: "Das Gericht ist sehr lecker.", vi: "Món ăn này rất ngon.", en: "The dish is very delicious.", term: "das Gericht" },
+        { de: "Ich bestelle eine Pizza zum Mitnehmen.", vi: "Tôi gọi một chiếc pizza mang đi.", en: "I order a pizza to take away.", term: "die Pizza" },
+        { de: "Die Pommes frites sind knusprig.", vi: "Khoai tây chiên giòn.", en: "The fries are crispy.", term: "die Pommes frites" },
+        { de: "Mittags esse ich in der Kantine.", vi: "Vào các buổi trưa tôi ăn ở căng tin.", en: "At lunchtime I eat in the canteen.", term: "mittags" },
+        { de: "Danke für die Einladung zum Abendessen.", vi: "Cảm ơn vì lời mời ăn tối.", en: "Thank you for the dinner invitation.", term: "die Einladung" },
+        { de: "Obst ist gesund.", vi: "Trái cây tốt cho sức khỏe.", en: "Fruit is healthy.", term: "gesund" },
+        { de: "Ich halbiere die Tomaten.", vi: "Tôi cắt đôi những quả cà chua.", en: "I cut the tomatoes in half.", term: "waschen" },
+        { de: "Ich schneide das Brot in Scheiben.", vi: "Tôi cắt bánh mì thành từng lát.", en: "I slice the bread.", term: "schneiden" },
+        { de: "Die Würstchen sind noch nicht durch.", vi: "Những chiếc xúc xích vẫn chưa chín hẳn.", en: "The sausages are not cooked through yet.", term: "grillen" },
+        { de: "Die Suppe schmeckt etwas versalzen.", vi: "Món súp có vị hơi quá mặn.", en: "The soup tastes a little too salty.", term: "probieren" },
+        { de: "Ich vertrage keinen starken Kaffee.", vi: "Tôi không uống được cà phê đậm.", en: "I cannot tolerate strong coffee.", term: "wenig" },
+        { de: "Ich achte auf ausgewogenes Essen.", vi: "Tôi chú ý ăn uống cân bằng.", en: "I pay attention to eating balanced meals.", term: "wichtig" }
+    ];
+</script>
+<script src="../../assets/js/quiz-language-badges.js"></script>
+<script src="../../assets/js/quiz-engine.js"></script>
+
+</body>
+</html>

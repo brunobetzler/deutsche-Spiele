@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deutsches Sätze-Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/study-theme.css">
+    <script src="../../assets/js/study-theme.js" defer></script>
+<link rel="stylesheet" href="../../assets/css/topic-tests.css">
+<script src="../../assets/js/quiz-topic-groups.js"></script>
+<script src="../../assets/js/topic-tests.js"></script>
+</head>
+<body class="study-page study-quiz">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
+
+<div class="container">
+    <div class="header">
+        <h1>🇩🇪 Deutsches Sätze-Quiz</h1>
+        <span class="chapter-badge">Kapitel 10: Studium und Beruf</span>
+        <p class="chapter-topics">Arbeit und Bewerbung · Berufe und Arbeitsorte · Studium und Weiterbildung · Telefonieren im Beruf · Kultur und Veranstaltungen · Medien und Informationen · Freizeit und Sport</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">Fortschritt: <strong id="progressText">0 / 0</strong></div>
+        <div class="stat-item">Punkte: <strong id="scoreText">0</strong></div>
+        <div class="stat-item">Genauigkeit: <strong id="accuracyText">100%</strong></div>
+    </div>
+
+    <!-- Question Prompt -->
+    <div class="prompt-card" id="promptContainer">
+        <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Input Area -->
+    <div id="quizForm">
+        <textarea id="userAnswer" placeholder="Tippen Sie hier Ihre deutsche Satzübersetzung ein..." autocomplete="off" spellcheck="false" oninput="hideWarning()"></textarea>
+        <div id="warningMsg" class="warning-text">⚠️ Bitte geben Sie eine Antwort ein! Sie können keine leere Antwort absenden.</div>
+        <button id="submitBtn" class="btn-primary" onclick="handleButtonClick()">Antwort absenden</button>
+        <div class="keyboard-hint">Drücken Sie <kbd>Enter</kbd> zum Absenden oder Weiter</div>
+    </div>
+
+    <!-- Feedback Message -->
+    <div id="feedback" class="feedback-card"></div>
+
+    <!-- Leitfaden-Sektion -->
+    <div class="guide-section">
+        <!-- Box 1: Präpositionen für "at" -->
+        <details class="guide-details">
+            <summary>📖 Wann welche Präposition für „at“ verwenden? <span class="topic-title-en" lang="en">— Choosing German prepositions for English at</span></summary>
+            <div class="guide-content">
+                <p>Das englische Wort <strong>„at“</strong> kann im Deutschen je nach Kontext mit verschiedenen Präpositionen übersetzt werden. Es lässt sich nicht 1:1 übertragen:</p>
+
+                <h3>1. bei + Dativ (Arbeitsplatz, Unternehmen & Personen)</h3>
+                <p>Wird verwendet, wenn man bei einer Firma, einer Institution oder direkt bei einer Person angestellt ist oder arbeitet.</p>
+                <ul>
+                    <li><strong>Kontext:</strong> Firmen, Unternehmen, Organisationen oder Personen.</li>
+                    <li><strong>Beispiele:</strong>
+                        <blockquote>„Er arbeitet <strong>bei</strong> einer Computerfirma.“ (He works at a computer company.)</blockquote>
+                        <blockquote>„Sie arbeitet <strong>bei</strong> Siemens / <strong>bei</strong> einem Arzt.“</blockquote>
+                    </li>
+                </ul>
+
+                <h3>2. in + Dativ (Geschlossene Gebäude & Institutionen)</h3>
+                <p>Wird verwendet, wenn man sich physisch im Inneren eines Gebäudes oder einer Institution befindet.</p>
+                <ul>
+                    <li><strong>Kontext:</strong> Gebäude mit Wänden/Dach (Schule, Universität, Kaufhaus, Krankenhaus).</li>
+                    <li><strong>Beispiele:</strong>
+                        <blockquote>„Der Professor arbeitet <strong>in</strong> der Universität.“ (The professor works at the university.)</blockquote>
+                        <blockquote>„Sie arbeitet <strong>in</strong> einem Kaufhaus.“</blockquote>
+                    </li>
+                </ul>
+
+                <h3>3. an + Dativ (Flächen, Gewässer oder Linien / „an der Grenze zu“)</h3>
+                <p>Wird verwendet, wenn sich etwas an einer bestimmten Linie, Oberfläche, einem Gewässer oder einem bestimmten Punkt befindet.</p>
+                <ul>
+                    <li><strong>Kontext:</strong> Seen, Flüssen, Grenzen, bestimmten physischen Punkten (z. B. Rezeption/Kasse).</li>
+                    <li><strong>Beispiele:</strong>
+                        <blockquote>„Der Segellehrer arbeitet <strong>am</strong> (= an dem) See.“ (The sailing instructor works at the lake.)</blockquote>
+                        <blockquote>„Er steht <strong>an</strong> der Tür / <strong>an</strong> der Kasse.“</blockquote>
+                    </li>
+                </ul>
+
+                <h3>4. auf + Dativ (Offene Plätze & Oberflächen)</h3>
+                <p>Wird verwendet, wenn man sich auf einer offenen Fläche, einer Baustelle oder einer horizontalen Oberfläche befindet.</p>
+                <ul>
+                    <li><strong>Kontext:</strong> Baustellen, Märkte, Plätze oder oberflächliche Bereiche.</li>
+                    <li><strong>Beispiele:</strong>
+                        <blockquote>„Mein Vater arbeitet <strong>auf</strong> einer Baustelle.“ (He works at a construction site.)</blockquote>
+                        <blockquote>„Die Händlerin arbeitet <strong>auf</strong> dem Markt.“</blockquote>
+                    </li>
+                </ul>
+
+                <h3>Übersichtstabelle (Cheat Sheet)</h3>
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Deutschen Präposition</th>
+                            <th>Häufiger Anwendungsbereich / Bedeutung</th>
+                            <th>Beispiel (Englisch „at“)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>bei</strong> + Dativ</td>
+                            <td>Unternehmen, Firmen, Marken, Personen</td>
+                            <td>work <strong>at</strong> a company (bei einer Firma)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>in</strong> + Dativ</td>
+                            <td>In einem Gebäude / geschlossenen Raum</td>
+                            <td>work <strong>at</strong> the university (in der Universität)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </details>
+
+        <!-- Box 2: Der Händler vs. Der Verkäufer -->
+        <details class="guide-details">
+            <summary>📖 Der Händler vs. Der Verkäufer <span class="topic-title-en" lang="en">— Dealer vs. salesperson</span></summary>
+            <div class="guide-content">
+                <p>Im Deutschen gibt es einen wichtigen Unterschied zwischen diesen beiden Begriffen:</p>
+                <ul>
+                    <li><strong>1. Der Händler = Trader / Dealer / Merchant / Retailer</strong><br>
+                        A <em>Händler</em> usually refers to a business, company, or professional merchant who buys and sells goods on a larger scale. They own the inventory or run the shop.
+                        <ul>
+                            <li><strong>Focus:</strong> Business ownership, wholesale/retail, operating a store or dealership.</li>
+                            <li><strong>Examples:</strong>
+                                <ul>
+                                    <li><em>Autohändler</em> (car dealer)</li>
+                                    <li><em>Großhändler</em> (wholesaler)</li>
+                                    <li><em>Online-Händler</em> (online retailer / e-commerce seller)</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li style="margin-top: 10px;"><strong>2. Der Verkäufer = Salesperson / Seller</strong><br>
+                        A <em>Verkäufer</em> is a person whose job is to sell products, either by interacting with customers face-to-face or handling transactions. They don't necessarily own the business.
+                        <ul>
+                            <li><strong>Focus:</strong> Customer service, sales work, human interaction on the shop floor.</li>
+                            <li><strong>Examples:</strong>
+                                <ul>
+                                    <li>A retail worker helping you find shoes in a store (<em>Verkäufer im Laden</em>).</li>
+                                    <li>Someone selling their used phone on a marketplace (<em>Privatverkäufer</em>).</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3 style="margin-top: 15px;">Vergleichstabelle (Cheat Sheet)</h3>
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>German Term</th>
+                            <th>English Equivalent</th>
+                            <th>Who/What are they?</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Der Händler</strong></td>
+                            <td><em>Trader / Merchant / Dealer</em></td>
+                            <td>The business owner or commercial entity selling goods (e.g., a car dealership or Amazon merchant).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Der Verkäufer</strong></td>
+                            <td><em>Salesperson / Seller</em></td>
+                            <td>The employee working in a shop, or a private person selling something.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </details>
+
+        <!-- Box 3: die Leitung vs. der Anschluss -->
+        <details class="guide-details">
+            <summary>📖 Die Leitung vs. der Anschluss <span class="topic-title-en" lang="en">— Phone line vs. connection</span></summary>
+            <div class="guide-content">
+                <p>👉 <strong>die Leitung</strong> (Đường dây / Kênh truyền): Dùng khi nói về "đường truyền", "tín hiệu", hoặc cuộc gọi đang diễn ra.</p>
+                <ul>
+                    <li><strong>Tình huống 1: Gọi điện thoại bị bận</strong>
+                        <ul>
+                            <li>Tiếng Đức: <em>„Die Leitung ist besetzt.“ / „Der Anschluss ist besetzt.“</em></li>
+                            <li>Ý nghĩa: Đường dây/kênh điện thoại đang có người sử dụng.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Tình huống 2: Chất lượng cuộc gọi kém, bị chập chờn</strong>
+                        <ul>
+                            <li>Tiếng Đức: <em>„Die Leitung ist schlecht, ich kann dich kaum hören.“</em></li>
+                            <li>Ý nghĩa: Đường truyền kém quá, tôi nghe bạn không rõ.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Tình huống 3: Dây điện / Dây cáp thể chất nói chung</strong>
+                        <ul>
+                            <li>Tiếng Đức: <em>„Passt auf, da liegt eine Wasserleitung / Stromleitung!“</em></li>
+                            <li>Ý nghĩa: Cẩn thận, ở đó có đường ống nước / đường dây điện!</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <p style="margin-top: 15px;">👉 <strong>der Anschluss</strong> (Điểm kết nối / Cổng cắm / Gói dịch vụ): Dùng khi nói về "cổng cắm", "đầu nối", hoặc "hợp đồng lắp đặt mạng/điện thoại".</p>
+                <ul>
+                    <li><strong>Tình huống 1: Đăng ký kéo mạng / lắp điện thoại khi chuyển nhà</strong>
+                        <ul>
+                            <li>Tiếng Đức: <em>„Ich möchte einen neuen Internet-Anschluss beantragen.“</em></li>
+                            <li>Ý nghĩa: Tôi muốn đăng ký lắp một đường truyền / điểm kết nối Internet mới (hợp đồng dịch vụ).</li>
+                        </ul>
+                    </li>
+                    <li><strong>Tình huống 2: Cổng cắm trên thiết bị (USB, HDMI, tai nghe...)</strong>
+                        <ul>
+                            <li>Tiếng Đức: <em>„Wo ist der USB-Anschluss an diesem Laptop?“</em></li>
+                            <li>Ý nghĩa: Cổng cắm USB trên máy tính này nằm ở đâu?</li>
+                        </ul>
+                    </li>
+                    <li><strong>Tình huống 3: Ổ cắm trên tường (ổ cắm mạng, ổ cắm tivi)</strong>
+                        <ul>
+                            <li>Tiếng Đức: <em>„Der Anschluss in meinem Zimmer funktioniert nicht.“</em></li>
+                            <li>Ý nghĩa: Ổ cắm kết nối trong phòng tôi không hoạt động.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Tình huống 4: Tàu / Xe chuyển tiếp (Bắt chuyển xe nối)</strong>
+                        <ul>
+                            <li>Tiếng Đức: <em>„Ich muss den Anschluss nach Berlin erwischen.“</em></li>
+                            <li>Ý nghĩa: Tôi phải kịp chuyển tàu/xe nối chuyến đi Berlin.</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3 style="margin-top: 20px;">Real-World Usage Comparison</h3>
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Phrase[cite: 11]</th>
+                            <th>Nuance[cite: 11]</th>
+                            <th>Where you hear/use it[cite: 11]</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>„Die Leitung ist besetzt.“</strong>[cite: 11]</td>
+                            <td>Natural, everyday spoken German[cite: 11]</td>
+                            <td>What you say to a friend when someone doesn't pick up because they're on another call[cite: 11].</td>
+                        </tr>
+                        <tr>
+                            <td><strong>„Der Anschluss ist besetzt.“</strong>[cite: 11]</td>
+                            <td>Formal / Technical telecom phrasing[cite: 11]</td>
+                            <td>What an automated phone operator system or formal prompt says[cite: 11].</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 style="margin-top: 20px;">Bảng tóm tắt nhanh</h3>
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Từ</th>
+                            <th>Nghĩa tiếng Việt</th>
+                            <th>Tình huống sử dụng thực tế</th>
+                            <th>Ví dụ câu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>die Leitung</strong></td>
+                            <td>Đường dây / Đường truyền</td>
+                            <td>Gọi điện bị bận, đường truyền giật lag, dây điện/ống nước</td>
+                            <td><em>Die Leitung ist besetzt.</em></td>
+                        </tr>
+                        <tr>
+                            <td><strong>der Anschluss</strong></td>
+                            <td>Cổng cắm / Điểm kết nối</td>
+                            <td>Đăng ký mạng, cổng USB/HDMI, ổ cắm tường, chuyến xe chuyển tiếp</td>
+                            <td><em>Ich brauche einen neuen Internet-Anschluss.</em></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </details>
+    </div>
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>💼 Arbeit und Bewerbung <span class="topic-title-en" lang="en">— Work and job applications</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><th colspan="2" scope="colgroup">Jobsuche &amp; Bewerbung · Job search and applications</th></tr>
+<tr><td>die Stelle → die Stellen / der Job → die Jobs</td><td>position / job</td></tr>
+<tr><td>der Arbeitsplatz → die Arbeitsplätze</td><td>workplace / job</td></tr>
+<tr><td>der Saisonjob → die Saisonjobs / der Nebenjob → die Nebenjobs</td><td>seasonal job / secondary or part-time job alongside another activity</td></tr>
+<tr><td>die Bewerbung → die Bewerbungen</td><td>job application</td></tr>
+<tr><td>der Lebenslauf → die Lebensläufe</td><td>CV / résumé</td></tr>
+<tr><td>das Profil → die Profile</td><td>profile</td></tr>
+<tr><td>das Vorstellungsgespräch → die Vorstellungsgespräche</td><td>job interview</td></tr>
+<tr><th colspan="2" scope="colgroup">Arbeitsleben · Working life</th></tr>
+<tr><td>die Karriere → die Karrieren</td><td>career</td></tr>
+<tr><td>das Projekt → die Projekte</td><td>project</td></tr>
+<tr><td>das Gehalt → die Gehälter</td><td>salary</td></tr>
+<tr><td>der Arbeitsvertrag → die Arbeitsverträge</td><td>employment contract</td></tr>
+<tr><td>die Kündigung → die Kündigungen</td><td>dismissal / notice of termination</td></tr>
+<tr><td>der Feierabend → die Feierabende</td><td>end of the working day / free time after work</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Eine Stelle finden</td><td>arbeitslos sein / eine Stelle suchen / sich um eine Stelle bewerben</td><td>be unemployed / look for a position / apply for a position</td></tr>
+<tr><td>Bewerbung einreichen</td><td>Ich reiche meine Bewerbung über ein Jobportal ein.</td><td>I submit my application through a job portal.</td></tr>
+<tr><td>Vertrag & Arbeitszeit</td><td>befristet ↔ unbefristet / in Vollzeit ↔ in Teilzeit arbeiten</td><td>fixed-term ↔ permanent / work full-time ↔ part-time</td></tr>
+<tr><td>Gehalt & Karriere</td><td>Wie viel verdient man? / Karriere machen / Berufserfahrung sammeln</td><td>How much does one earn? / build a career / gain work experience</td></tr>
+<tr><td>Aufgaben & Urlaub</td><td>ein Projekt betreuen / eine Aufgabe abschließen / Urlaub nehmen</td><td>oversee a project / complete a task / take leave</td></tr>
+<tr><td>Im Ausland arbeiten</td><td>Ich sammle im Ausland Berufserfahrung und bleibe mit meiner Heimat in Kontakt.</td><td>I gain work experience abroad and stay in touch with my home country.</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🧑‍💼 Berufe und Arbeitsorte <span class="topic-title-en" lang="en">— Professions and workplaces</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Beruf · Singular → Plural</th><th scope="col">Arbeitsort / Tätigkeit</th><th scope="col">English</th></tr></thead><tbody>
+<tr><th colspan="3" scope="colgroup">Handel &amp; Dienstleistungen · Trade and services</th></tr>
+<tr><td>der Händler → die Händler<br>die Händlerin → die Händlerinnen</td><td>auf dem Markt / Waren einkaufen und verkaufen</td><td>trader / dealer: buys and sells goods</td></tr>
+<tr><td>der Sekretär → die Sekretäre<br>die Sekretärin → die Sekretärinnen</td><td>im Büro / Termine koordinieren, Anrufe weiterleiten</td><td>secretary: coordinates appointments and forwards calls</td></tr>
+<tr><td>der Hotelchef → die Hotelchefs<br>die Hotelchefin → die Hotelchefinnen</td><td>im Hotel / Personal einstellen, Schichten einteilen</td><td>hotel manager: hires staff and schedules shifts</td></tr>
+<tr><th colspan="3" scope="colgroup">Lehre &amp; Ausbildung · Teaching and training</th></tr>
+<tr><td>der Professor → die Professoren<br>die Professorin → die Professorinnen</td><td>an der Universität / Vorlesungen halten, Abschlussarbeiten betreuen</td><td>professor: lectures and supervises dissertations</td></tr>
+<tr><td>der Segellehrer → die Segellehrer<br>die Segellehrerin → die Segellehrerinnen</td><td>an der Segelschule / Segeln und Sicherheitsregeln unterrichten</td><td>sailing instructor: teaches sailing and safety rules</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>die Baustelle → die Baustellen</td><td>construction site</td></tr>
+<tr><td>die Computerfirma → die Computerfirmen</td><td>computer company</td></tr>
+<tr><td>das Kaufhaus → die Kaufhäuser</td><td>department store</td></tr>
+<tr><td>die Werkstatt → die Werkstätten</td><td>workshop / repair garage</td></tr>
+<tr><td>die Ware → die Waren</td><td>goods / merchandise</td></tr>
+</tbody></table><p><em>Ich arbeite <strong>als Sekretär</strong> <strong>bei einer Computerfirma</strong>. / Sie arbeitet <strong>auf einer Baustelle</strong>. / Er arbeitet <strong>in einer Werkstatt</strong>.</em><br><span class="example-translation" lang="en">I work as a secretary at a computer company. / She works on a construction site. / He works in a workshop.</span></p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🎓 Studium und Weiterbildung <span class="topic-title-en" lang="en">— University studies and further education</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>das Studium → die Studien</td><td>university studies / degree programme</td></tr>
+<tr><td>das Semester → die Semester</td><td>semester / term</td></tr>
+<tr><td>die Vorlesung → die Vorlesungen</td><td>lecture</td></tr>
+<tr><td>das Seminar → die Seminare</td><td>seminar</td></tr>
+<tr><td>der Kurs → die Kurse</td><td>course</td></tr>
+<tr><td>die Prüfung → die Prüfungen</td><td>exam</td></tr>
+<tr><td>die Abschlussarbeit → die Abschlussarbeiten</td><td>dissertation / final thesis</td></tr>
+<tr><td>die Statistik → die Statistiken</td><td>statistics / statistical report</td></tr>
+<tr><td>die Liste → die Listen / die Warteliste → die Wartelisten</td><td>list / waiting list</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Kurswahl</td><td>einen Kurs belegen / sich für ein Seminar anmelden</td><td>take a course / register for a seminar</td></tr>
+<tr><td>Unterricht</td><td>Der Unterricht findet online oder vor Ort statt.</td><td>Classes take place online or in person.</td></tr>
+<tr><td>Prüfungen</td><td>sich auf eine Prüfung vorbereiten / eine Prüfung bestehen ↔ nicht bestehen</td><td>prepare for an exam / pass ↔ fail an exam</td></tr>
+<tr><td>Lernen</td><td>fleißig lernen / sich Notizen machen / gezielt nachfragen</td><td>study diligently / take notes / ask specific follow-up questions</td></tr>
+<tr><td>Organisation</td><td>Ich lasse mich auf die Warteliste setzen. / Wann ist die Prüfungszeit vorbei?</td><td>I have my name put on the waiting list. / When is the exam period over?</td></tr>
+<tr><td>Ergebnisse</td><td>Die Statistik zeigt einen Anstieg. / Ich werte die Ergebnisse aus.</td><td>The statistics show an increase. / I analyse the results.</td></tr>
+</tbody></table><p><strong>das Studium</strong> means university studies; <strong>studieren</strong> = study at university, while <strong>lernen</strong> = learn or study material. <strong>der Unterricht</strong> = instruction / classes (normally singular in this meaning).</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>☎️ Telefonieren im Beruf <span class="topic-title-en" lang="en">— Telephone calls at work</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>der Anruf → die Anrufe / der Rückruf → die Rückrufe</td><td>call / callback</td></tr>
+<tr><td>der Anschluss → die Anschlüsse</td><td>telephone connection / subscriber line</td></tr>
+<tr><td>die Leitung → die Leitungen</td><td>line</td></tr>
+<tr><td>die Durchwahl → die Durchwahlen</td><td>direct extension</td></tr>
+<tr><td>die Nachricht → die Nachrichten</td><td>message</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Sich melden</td><td>Firma Weber, Nguyen, guten Tag. / Ich melde mich wegen Ihrer Stellenanzeige.</td><td>Weber company, Nguyen speaking, hello. / I’m calling about your job advert.</td></tr>
+<tr><td>Verbinden lassen</td><td>Können Sie mich bitte mit Frau Schmitz verbinden?</td><td>Could you connect me to Ms Schmitz, please?</td></tr>
+<tr><td>Weiterverbinden</td><td>Einen Moment, ich verbinde Sie mit der Personalabteilung.</td><td>One moment, I’ll connect you to HR.</td></tr>
+<tr><td>Durchwahl erfragen</td><td>Wie lautet die Durchwahl von Frau Schmitz?</td><td>What is Ms Schmitz’s extension?</td></tr>
+<tr><td>Besetzt / nicht erreichbar</td><td>Die Leitung ist besetzt. / Unter diesem Anschluss ist niemand erreichbar.</td><td>The line is busy. / Nobody can be reached at this number.</td></tr>
+<tr><td>Rückruf & Nachricht</td><td>Könnten Sie mich zurückrufen? / Soll ich eine Nachricht ausrichten?</td><td>Could you call me back? / Shall I pass on a message?</td></tr>
+<tr><td>Nachfragen</td><td>Wie bitte? Könnten Sie das wiederholen? / Könnten Sie den Namen buchstabieren?</td><td>Pardon? Could you repeat that? / Could you spell the name?</td></tr>
+<tr><td>Verabschieden</td><td>Vielen Dank für Ihre Hilfe. Auf Wiederhören!</td><td>Thank you for your help. Goodbye!</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🎭 Kultur und Veranstaltungen <span class="topic-title-en" lang="en">— Culture and events</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><th colspan="2" scope="colgroup">Angebote &amp; Orte · Events and places</th></tr>
+<tr><td>die Veranstaltung → die Veranstaltungen</td><td>event</td></tr>
+<tr><td>der Weihnachtsmarkt → die Weihnachtsmärkte</td><td>Christmas market</td></tr>
+<tr><td>das Karussell → die Karussells</td><td>carousel / merry-go-round</td></tr>
+<tr><td>die Attraktion → die Attraktionen</td><td>attraction</td></tr>
+<tr><td>die Bühne → die Bühnen</td><td>stage</td></tr>
+<tr><td>die Oper → die Opern</td><td>opera / opera house</td></tr>
+<tr><td>das Konzert → die Konzerte</td><td>concert</td></tr>
+<tr><th colspan="2" scope="colgroup">Kunst &amp; Beteiligte · Art and participants</th></tr>
+<tr><td>der Künstler → die Künstler<br>die Künstlerin → die Künstlerinnen</td><td>artist</td></tr>
+<tr><td>der Statist → die Statisten<br>die Statistin → die Statistinnen</td><td>extra (film / stage)</td></tr>
+<tr><td>der Zuschauer → die Zuschauer<br>die Zuschauerin → die Zuschauerinnen</td><td>spectator / audience member</td></tr>
+<tr><td>der Sänger → die Sänger<br>die Sängerin → die Sängerinnen</td><td>singer</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Termin & Eintritt</td><td>Wann findet die Veranstaltung statt? / Muss man im Voraus buchen?</td><td>When does the event take place? / Do you need to book in advance?</td></tr>
+<tr><td>Kunst</td><td>Bilder malen / Werke ausstellen / für seine Kunst berühmt sein</td><td>paint pictures / exhibit works / be famous for one’s art</td></tr>
+<tr><td>Auf der Bühne</td><td>auftreten / auf den Einsatz warten / eine Zugabe geben</td><td>perform / wait for a cue / give an encore</td></tr>
+<tr><td>Im Publikum</td><td>Beifall klatschen / um eine Zugabe bitten</td><td>applaud / ask for an encore</td></tr>
+<tr><td>Anfang & Ende</td><td>Am Anfang gibt es eine Begrüßung, am Ende einen Applaus.</td><td>There is a welcome at the beginning and applause at the end.</td></tr>
+<tr><td>Öffnung</td><td>Das Museum bietet rund ums Jahr Führungen an.</td><td>The museum offers guided tours all year round.</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>📻 Medien und Informationen <span class="topic-title-en" lang="en">— Media and information</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>das Medium → die Medien</td><td>medium / media</td></tr>
+<tr><td>die Nachricht → die Nachrichten</td><td>message; news (plural)</td></tr>
+<tr><td>die Radiosendung → die Radiosendungen</td><td>radio programme</td></tr>
+<tr><td>der Bericht → die Berichte</td><td>report</td></tr>
+<tr><td>der Beitrag → die Beiträge</td><td>article / post / broadcast segment</td></tr>
+<tr><td>die Quelle → die Quellen</td><td>source</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Sich informieren</td><td>die Nachrichten verfolgen / eine Radiosendung hören</td><td>follow the news / listen to a radio programme</td></tr>
+<tr><td>Internet nutzen</td><td>im Internet recherchieren / zuverlässige Quellen vergleichen</td><td>research online / compare reliable sources</td></tr>
+<tr><td>Sendungen verfolgen</td><td>Ich höre die Sendung live oder zeitversetzt.</td><td>I listen to the programme live or after its original broadcast.</td></tr>
+<tr><td>Berichten</td><td>In den Nachrichten wurde über den Streik berichtet.</td><td>The news reported on the strike.</td></tr>
+<tr><td>Programme</td><td>Die Sendung läuft um neun. / Das Programm läuft im Hintergrund.</td><td>The programme is on at nine. / The software runs in the background.</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🎾 Freizeit und Sport <span class="topic-title-en" lang="en">— Leisure and sport</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>der Spaziergang → die Spaziergänge</td><td>walk / stroll</td></tr>
+<tr><td>der Tennisplatz → die Tennisplätze</td><td>tennis court</td></tr>
+<tr><td>das Training → die Trainings</td><td>training session</td></tr>
+<tr><td>der Wettkampf → die Wettkämpfe</td><td>competition</td></tr>
+<tr><td>die Ausrüstung → die Ausrüstungen</td><td>equipment / sets of equipment</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Aktivitäten</td><td>einen Spaziergang machen / Tennis spielen / segeln</td><td>go for a walk / play tennis / sail</td></tr>
+<tr><td>Platz buchen</td><td>Ich möchte den Tennisplatz für eine Stunde reservieren.</td><td>I’d like to reserve the tennis court for an hour.</td></tr>
+<tr><td>Training</td><td>Ich trainiere gezielt für den Wettkampf. / Wir wärmen uns vorher auf.</td><td>I train specifically for the competition. / We warm up beforehand.</td></tr>
+<tr><td>Ausrüstung</td><td>Kann man hier die Ausrüstung ausleihen?</td><td>Can you rent the equipment here?</td></tr>
+<tr><td>Verabreden</td><td>Hast du Lust, am Samstag mitzuspielen?</td><td>Would you like to join us for a game on Saturday?</td></tr>
+</tbody></table>
+</div>
+</details>
+
+</div>
+
+<script>
+window.quizData = [
+        {"de":"Seit der Kündigung ist mein Bruder arbeitslos.","vi":"Anh trai tôi thất nghiệp từ khi bị cho thôi việc.","en":"My brother has been unemployed since being dismissed.","term":"arbeitslos"},
+        {"de":"Mein Arbeitsplatz ist mit öffentlichen Verkehrsmitteln erreichbar.","vi":"Có thể đến chỗ làm của tôi bằng phương tiện công cộng.","en":"My workplace is accessible by public transport.","term":"der Arbeitsplatz"},
+        {"de":"Die ausgeschriebene Stelle ist bereits besetzt.","vi":"Vị trí được đăng tuyển đã có người đảm nhận.","en":"The advertised position has already been filled.","term":"die Stelle","achtung":"no article"},
+        {"de":"Für den Job sind gute Deutschkenntnisse erforderlich.","vi":"Công việc yêu cầu trình độ tiếng Đức tốt.","en":"Good German skills are required for the job.","term":"der Job"},
+        {"de":"Der Saisonjob ist auf drei Monate befristet.","vi":"Công việc thời vụ có thời hạn ba tháng.","en":"The seasonal job is limited to three months.","term":"der Saisonjob"},
+        {"de":"Sie möchte Karriere im Vertrieb machen.","vi":"Cô ấy muốn phát triển sự nghiệp trong lĩnh vực bán hàng.","en":"She wants to build a career in sales.","term":"die Karriere","achtung":"Dieses Nomen verwendet keinen Artikel (kein 'eine/die')!"},
+        {"de":"Wie viel verdient man hier als Berufseinsteiger?","vi":"Người mới vào nghề ở đây kiếm được bao nhiêu?","en":"How much does someone starting their career earn here?","term":"verdienen"},
+        {"de":"Wir schließen das Projekt fristgerecht ab.","vi":"Chúng tôi hoàn thành dự án đúng hạn.","en":"We complete the project on time.","term":"das Projekt"},
+        {"de":"Ich reiche meine Bewerbung online ein.","vi":"Tôi nộp hồ sơ ứng tuyển trực tuyến.","en":"I submit my application online.","term":"die Bewerbung"},
+        {"de":"Ich aktualisiere mein berufliches Profil.","vi":"Tôi cập nhật hồ sơ nghề nghiệp.","en":"I update my professional profile.","term":"das Profil"},
+        {"de":"Im Internet recherchiere ich nach Weiterbildungsmöglichkeiten.","vi":"Tôi tìm hiểu các cơ hội học nâng cao trên mạng.","en":"I research further training opportunities on the internet.","term":"das Internet","achtung":"Don't forget the preposition 'nach'!"},
+        {"de":"Durch eine Empfehlung bin ich auf die Stelle aufmerksam geworden.","vi":"Nhờ một lời giới thiệu, tôi biết đến vị trí này.","en":"A recommendation brought the position to my attention.","term":"durch"},
+        {"de":"Nach Feierabend bin ich dienstlich nicht erreichbar.","vi":"Sau giờ làm, không thể liên lạc với tôi về công việc.","en":"After work, I’m not available for work calls.","term":"der Feierabend"},
+        {"de":"Ich nehme den restlichen Urlaub am Stück.","vi":"Tôi nghỉ liền một đợt số ngày phép còn lại.","en":"I take my remaining holiday in one block.","term":"Urlaub nehmen"},
+        {"de":"Der Händler bezieht seine Ware aus der Region.","vi":"Người bán lấy hàng từ địa phương.","en":"The trader sources his goods locally.","term":"der Händler"},
+        {"de":"Die Händlerin handelt mit gebrauchten Möbeln.","vi":"Nữ thương nhân kinh doanh nội thất đã qua sử dụng.","en":"The trader deals in second-hand furniture.","term":"die Händlerin"},
+        {"de":"Ich verkaufe das Fahrrad gegen Barzahlung.","vi":"Tôi bán xe đạp và nhận tiền mặt.","en":"I sell the bicycle for cash.","term":"verkaufen"},
+        {"de":"Beschädigte Ware kann umgetauscht werden.","vi":"Hàng bị hư hỏng có thể được đổi.","en":"Damaged goods can be exchanged.","term":"die Ware","achtung":"Do not use 'Produkte' (use 'Ware' instead)."},
+        {"de":"Der Künstler stellt seine Werke im Rathaus aus.","vi":"Nam nghệ sĩ trưng bày tác phẩm tại tòa thị chính.","en":"The artist exhibits his works in the town hall.","term":"der Künstler"},
+        {"de":"Die Künstlerin lebt von ihren Aufträgen.","vi":"Nữ nghệ sĩ sống bằng các đơn đặt hàng.","en":"The artist earns her living from commissions.","term":"die Künstlerin"},
+        {"de":"Ich male die Wand mit einer Rolle.","vi":"Tôi dùng con lăn sơn tường.","en":"I paint the wall with a roller.","term":"malen"},
+        {"de":"Der Professor betreut meine Abschlussarbeit.","vi":"Nam giáo sư hướng dẫn luận văn tốt nghiệp của tôi.","en":"The professor supervises my dissertation.","term":"der Professor"},
+        {"de":"Die Professorin hält eine Vorlesung über Wirtschaft.","vi":"Nữ giáo sư giảng bài về kinh tế.","en":"The professor gives a lecture on economics.","term":"die Professorin"},
+        {"de":"Der Segellehrer erklärt uns die Sicherheitsregeln.","vi":"Nam huấn luyện viên thuyền buồm giải thích quy tắc an toàn.","en":"The sailing instructor explains the safety rules to us.","term":"der Segellehrer"},
+        {"de":"Die Segellehrerin bringt uns das Wenden bei.","vi":"Nữ huấn luyện viên dạy chúng tôi cách đổi hướng thuyền buồm.","en":"The sailing instructor teaches us how to tack.","term":"die Segellehrerin"},
+        {"de":"Bei starkem Wind segeln wir nicht hinaus.","vi":"Chúng tôi không ra khơi bằng thuyền buồm khi gió mạnh.","en":"We don’t sail out in strong winds.","term":"segeln"},
+        {"de":"Der Sekretär koordiniert die Termine der Abteilung.","vi":"Nam thư ký điều phối lịch hẹn của phòng ban.","en":"The secretary coordinates the department’s appointments.","term":"der Sekretär"},
+        {"de":"Die Sekretärin leitet die Anrufe weiter.","vi":"Nữ thư ký chuyển tiếp các cuộc gọi.","en":"The secretary forwards the calls.","term":"die Sekretärin"},
+        {"de":"Ich betreue das Projekt bis zum Abschluss.","vi":"Tôi phụ trách dự án đến khi hoàn thành.","en":"I oversee the project through to completion.","term":"betreuen"},
+        {"de":"Der Hotelchef stellt neue Mitarbeiter ein.","vi":"Nam quản lý khách sạn tuyển nhân viên mới.","en":"The hotel manager hires new staff.","term":"der Hotelchef"},
+        {"de":"Die Hotelchefin teilt die Schichten ein.","vi":"Nữ quản lý khách sạn phân ca làm việc.","en":"The hotel manager schedules the shifts.","term":"die Hotelchefin"},
+        {"de":"Auf der Baustelle ist ein Helm vorgeschrieben.","vi":"Bắt buộc đội mũ bảo hộ tại công trường.","en":"A helmet is compulsory on the building site.","term":"die Baustelle"},
+        {"de":"Die Computerfirma entwickelt maßgeschneiderte Software.","vi":"Công ty máy tính phát triển phần mềm theo yêu cầu.","en":"The computer company develops customised software.","term":"die Computerfirma"},
+        {"de":"Im Kaufhaus leite ich die Haushaltsabteilung.","vi":"Tôi quản lý quầy đồ gia dụng ở cửa hàng bách hóa.","en":"At the department store, I manage the household goods department.","term":"das Kaufhaus"},
+        {"de":"In der Werkstatt lasse ich die Bremsen prüfen.","vi":"Tôi mang xe đến xưởng kiểm tra phanh.","en":"I have the brakes checked at the workshop.","term":"die Werkstatt"},
+        {"de":"Ich finanziere mein Studium mit einem Nebenjob.","vi":"Tôi trang trải việc học đại học bằng công việc làm thêm.","en":"I finance my studies with a part-time job.","term":"das Studium"},
+        {"de":"Dieses Semester belege ich einen Sprachkurs.","vi":"Học kỳ này tôi đăng ký một khóa ngoại ngữ.","en":"This semester, I take a language course.","term":"das Semester"},
+        {"de":"Der Unterricht findet abwechselnd online und vor Ort statt.","vi":"Các buổi học luân phiên trực tuyến và trực tiếp.","en":"Classes alternate between online and in person.","term":"der Unterricht","achtung":"Don't use 'der Kurs' (use 'der Unterricht' instead)."},
+        {"de":"Ich melde mich rechtzeitig zur Prüfung an.","vi":"Tôi đăng ký thi kịp thời.","en":"I register for the exam in good time.","term":"die Prüfung"},
+        {"de":"Die Statistik zeigt einen deutlichen Anstieg.","vi":"Số liệu thống kê cho thấy mức tăng rõ rệt.","en":"The statistics show a clear increase.","term":"die Statistik"},
+        {"de":"Ich lasse meinen Namen auf die Warteliste setzen.","vi":"Tôi xin ghi tên vào danh sách chờ.","en":"I have my name put on the waiting list.","term":"die Liste"},
+        {"de":"Trotz fleißigen Lernens habe ich die Prüfung nicht bestanden.","vi":"Dù học chăm chỉ, tôi vẫn không đỗ kỳ thi.","en":"Despite studying hard, I didn’t pass the exam.","term":"fleißig"},
+        {"de":"Zum Glück ist die Prüfungszeit vorbei.","vi":"May là kỳ thi đã qua.","en":"Fortunately, the exam period is over.","term":"vorbei sein"},
+        {"de":"Ich erwarte einen Rückruf auf meinen Anruf.","vi":"Tôi đang chờ được gọi lại sau cuộc gọi của mình.","en":"I’m expecting a callback in response to my call.","term":"der Anruf"},
+        {"de":"Unter diesem Anschluss ist niemand erreichbar.","vi":"Không liên lạc được với ai qua số này.","en":"Nobody can be reached at this number.","term":"der Anschluss","achtung":"the person you are trying to call is already on another call (or their phone line is currently busy)."},
+        {"de":"Bleiben Sie dran, die Leitung ist noch besetzt.","vi":"Xin giữ máy, đường dây vẫn đang bận.","en":"Stay on the line; the line is still busy.","term":"besetzt","achtung":"the person you are trying to call is already on another call (or their phone line is currently busy)."},
+        {"de":"Ich melde mich wegen Ihrer Stellenanzeige.","vi":"Tôi liên hệ về tin tuyển dụng của quý vị.","en":"I’m contacting you about your job advert.","term":"melden"},
+        {"de":"Bei Unklarheiten frage ich gezielt nach.","vi":"Khi chưa rõ, tôi hỏi lại cụ thể.","en":"When something is unclear, I ask specific follow-up questions.","term":"nachfragen"},
+        {"de":"Ich verbinde Sie direkt mit der Personalabteilung.","vi":"Tôi sẽ nối máy trực tiếp đến phòng nhân sự.","en":"I’ll connect you directly to the HR department.","term":"verbinden"},
+        {"de":"Können Sie mich bitte mit der zuständigen Person verbinden?","vi":"Ông/bà có thể nối máy cho tôi với người phụ trách không?","en":"Could you connect me to the person responsible?","term":"Können Sie mich"},
+        {"de":"Unter welcher Durchwahl erreiche ich Sie direkt?","vi":"Tôi có thể liên hệ trực tiếp với ông/bà qua số máy lẻ nào?","en":"At which extension can I reach you directly?","term":"die Durchwahl"},
+        {"de":"Könnten Sie mir die Durchwahl von Frau Schmitz durchgeben?","vi":"Ông/bà có thể cho tôi số máy lẻ của bà Schmitz không?","en":"Could you give me Ms Schmitz’s extension?","term":"Durchwahl von"},
+        {"de":"Wie bitte? Die Verbindung ist gerade unterbrochen.","vi":"Xin lỗi, ông/bà nói gì? Kết nối vừa bị ngắt.","en":"Pardon? The connection has just cut out.","term":"Wie bitte"},
+        {"de":"Vielen Dank. Auf Wiederhören!","vi":"Cảm ơn rất nhiều. Tạm biệt!","en":"Thank you very much. Goodbye (on phone)!","term":"Auf Wiederhören"},
+        {"de":"Für die Veranstaltung ist eine Voranmeldung nötig.","vi":"Sự kiện yêu cầu đăng ký trước.","en":"Advance registration is required for the event.","term":"die Veranstaltung"},
+        {"de":"Für das Karussell brauchen wir Fahrchips.","vi":"Chúng tôi cần xu đi trò chơi để lên vòng quay ngựa gỗ.","en":"We need ride tokens for the carousel.","term":"das Karussell"},
+        {"de":"Auf dem Weihnachtsmarkt riecht es nach Zimt.","vi":"Chợ Giáng sinh có mùi quế.","en":"The Christmas market smells of cinnamon.","term":"der Weihnachtsmarkt"},
+        {"de":"Die Hauptattraktion ist wegen Wartung geschlossen.","vi":"Điểm tham quan chính đóng cửa để bảo trì.","en":"The main attraction is closed for maintenance.","term":"die Attraktion"},
+        {"de":"Die Sängerin tritt gleich auf die Bühne.","vi":"Nữ ca sĩ sắp bước lên sân khấu.","en":"The singer is about to step onto the stage.","term":"die Bühne"},
+        {"de":"Als Statist stehe ich im Hintergrund.","vi":"Là diễn viên quần chúng nam, tôi đứng ở phía sau.","en":"As an extra, I stand in the background.","term":"der Statist"},
+        {"de":"Die Statistin wartet auf ihren Einsatz.","vi":"Nữ diễn viên quần chúng chờ đến lượt diễn.","en":"The extra waits for her cue.","term":"die Statistin"},
+        {"de":"Die Zuschauer erheben sich zum Applaus.","vi":"Khán giả đứng dậy vỗ tay.","en":"The audience rises to applaud.","term":"der Zuschauer"},
+        {"de":"Die Zuschauerin bittet um eine Zugabe.","vi":"Nữ khán giả yêu cầu biểu diễn thêm.","en":"The spectator asks for an encore.","term":"die Zuschauerin"},
+        {"de":"Für die Oper ziehe ich Abendgarderobe an.","vi":"Tôi mặc trang phục dạ hội để đi xem opera.","en":"I put on evening dress for the opera.","term":"die Oper"},
+        {"de":"Bei schlechtem Wetter findet das Konzert drinnen statt.","vi":"Nếu thời tiết xấu, buổi hòa nhạc diễn ra trong nhà.","en":"In bad weather, the concert takes place indoors.","term":"stattfinden"},
+        {"de":"Am Anfang fiel mir das Deutschlernen schwer.","vi":"Ban đầu tôi thấy học tiếng Đức khó.","en":"At first, learning German was difficult for me.","term":"der Anfang"},
+        {"de":"Am Ende kommt es auf die Erfahrung an.","vi":"Cuối cùng, kinh nghiệm mới là điều quan trọng.","en":"In the end, it’s experience that matters.","term":"das Ende"},
+        {"de":"In meiner Heimat werden andere Feste gefeiert.","vi":"Ở quê hương tôi, mọi người tổ chức những lễ hội khác.","en":"Different festivals are celebrated in my home country.","term":"die Heimat"},
+        {"de":"Im Ausland sammle ich Berufserfahrung.","vi":"Tôi tích lũy kinh nghiệm nghề nghiệp ở nước ngoài.","en":"I gain work experience abroad.","term":"das Ausland"},
+        {"de":"Meine Ehefrau arbeitet in Teilzeit.","vi":"Vợ tôi làm việc bán thời gian.","en":"My wife works part-time.","term":"die Ehefrau"},
+        {"de":"Mein Ehemann übernimmt die Kinderbetreuung.","vi":"Chồng tôi đảm nhận việc chăm sóc con.","en":"My husband takes care of childcare.","term":"der Ehemann"},
+        {"de":"Beide Bewerber erfüllen die Voraussetzungen.","vi":"Cả hai ứng viên đều đáp ứng yêu cầu.","en":"Both applicants meet the requirements.","term":"beide"},
+        {"de":"Die Stadt ist für ihre Festspiele berühmt.","vi":"Thành phố nổi tiếng với lễ hội nghệ thuật.","en":"The town is famous for its arts festival.","term":"berühmt"},
+        {"de":"Ich habe es eilig, mein Anschlusszug wartet nicht.","vi":"Tôi đang vội, chuyến tàu nối tiếp không chờ đâu.","en":"I’m in a hurry; my connecting train won’t wait.","term":"eilig"},
+        {"de":"Trotz der Beschwerde bleibt sie freundlich.","vi":"Dù có lời phàn nàn, cô ấy vẫn thân thiện.","en":"Despite the complaint, she remains friendly.","term":"freundlich"},
+        {"de":"Bitte gib das Formular nicht leer ab.","vi":"Đừng nộp mẫu đơn để trống nhé.","en":"Please don’t submit the form blank.","term":"leer"},
+        {"de":"Am Anfang ist Unsicherheit ganz normal.","vi":"Ban đầu cảm thấy không chắc chắn là hoàn toàn bình thường.","en":"Feeling unsure at first is completely normal.","term":"normal"},
+        {"de":"Wegen des Streiks fliegen wir einen Tag später.","vi":"Do đình công, chúng tôi bay muộn hơn một ngày.","en":"Because of the strike, we fly a day later.","term":"fliegen"},
+        {"de":"Früher hätte ich mich das nicht getraut.","vi":"Trước đây tôi sẽ không dám làm điều đó.","en":"In the past, I wouldn’t have dared to do that.","term":"früher"},
+        {"de":"Insgesamt belaufen sich die Kosten auf hundert Euro.","vi":"Tổng chi phí lên đến một trăm euro.","en":"The costs total one hundred euros.","term":"insgesamt"},
+        {"de":"Ich habe kaum Gelegenheit, Deutsch zu sprechen.","vi":"Tôi hầu như không có cơ hội nói tiếng Đức.","en":"I hardly have any opportunity to speak German.","term":"kaum"},
+        {"de":"Das Programm läuft im Hintergrund weiter.","vi":"Chương trình tiếp tục chạy ngầm.","en":"The programme keeps running in the background.","term":"laufen"},
+        {"de":"Letzte Woche habe ich meine Bewerbung zurückgezogen.","vi":"Tuần trước tôi đã rút hồ sơ ứng tuyển.","en":"Last week, I withdrew my application.","term":"letzte"},
+        {"de":"Ist die Teilnahme wirklich verpflichtend?","vi":"Việc tham gia có thực sự bắt buộc không?","en":"Is participation really compulsory?","term":"wirklich"},
+        {"de":"Schau dir das mal genauer an!","vi":"Hãy xem kỹ cái đó một chút!","en":"Take a closer look at that!","term":"mal"},
+        {"de":"In den Nachrichten wurde darüber berichtet.","vi":"Tin tức đã đưa tin về việc đó.","en":"It was reported in the news.","term":"die Nachrichten"},
+        {"de":"Ich höre die Radiosendung zeitversetzt.","vi":"Tôi nghe chương trình phát thanh sau giờ phát sóng gốc.","en":"I listen to the radio programme after its original broadcast.","term":"die Radiosendung"},
+        {"de":"Das Museum bietet rund ums Jahr Führungen an.","vi":"Bảo tàng có các chuyến tham quan có hướng dẫn quanh năm.","en":"The museum offers guided tours all year round.","term":"rund ums Jahr"},
+        {"de":"Bei einem Spaziergang bekomme ich den Kopf frei.","vi":"Đi dạo giúp tôi thư giãn đầu óc.","en":"A walk helps me clear my head.","term":"der Spaziergang"},
+        {"de":"Den Tennisplatz muss man im Voraus buchen.","vi":"Phải đặt sân tennis trước.","en":"You have to book the tennis court in advance.","term":"der Tennisplatz"},
+        {"de":"Ich trainiere gezielt für den Wettkampf.","vi":"Tôi tập luyện có mục tiêu cho cuộc thi.","en":"I train specifically for the competition.","term":"trainieren"}
+    ];
+</script>
+<script src="../../assets/js/quiz-language-badges.js"></script>
+<script src="../../assets/js/quiz-engine.js"></script>
+
+</body>
+</html>

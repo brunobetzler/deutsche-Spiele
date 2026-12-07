@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deutsches Sätze-Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/study-theme.css">
+    <script src="../../assets/js/study-theme.js" defer></script>
+<link rel="stylesheet" href="../../assets/css/topic-tests.css">
+<script src="../../assets/js/quiz-topic-groups.js"></script>
+<script src="../../assets/js/topic-tests.js"></script>
+</head>
+<body class="study-page study-quiz">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
+
+<div class="container">
+    <div class="header">
+        <h1>🇩🇪 Deutsches Sätze-Quiz</h1>
+        <span class="chapter-badge">Kapitel 11: Die Jacke gefällt mir</span>
+        <p class="chapter-topics">Kleidung und Accessoires · Größen, Passform und Kaufberatung · Geschäfte und Orientierung im Kaufhaus · Waren und Abteilungen · Onlinebestellungen, Lieferung und Rückgabe · Mode und Design · Kleidung pflegen und reparieren</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stat-item">Fortschritt: <strong id="progressText">0 / 0</strong></div>
+        <div class="stat-item">Punkte: <strong id="scoreText">0</strong></div>
+        <div class="stat-item">Genauigkeit: <strong id="accuracyText">100%</strong></div>
+    </div>
+
+    <!-- Question Prompt -->
+    <div class="prompt-card" id="promptContainer">
+        <!-- Rendered dynamically -->
+    </div>
+
+    <!-- Input Area -->
+    <div id="quizForm">
+        <textarea id="userAnswer" placeholder="Tippen Sie Ihre deutsche Übersetzung hier ein..." autocomplete="off" spellcheck="false"></textarea>
+        <button id="submitBtn" class="btn-primary" onclick="checkAnswer()">Antwort absenden</button>
+        <div class="keyboard-hint">Drücken Sie <kbd>Eingabe</kbd> zum Absenden oder Fortfahren</div>
+    </div>
+
+    <!-- Feedback Message -->
+    <div id="feedback" class="feedback-card"></div>
+
+    <!-- Guiding Notes Section (German) -->
+    <div class="guide-section">
+        <details class="guide-details">
+            <summary>📖 Ausdruck von &quot;Offen&quot; &amp; &quot;Geschlossen&quot; / Öffnungszeiten <span class="topic-title-en" lang="en">— Open, closed and opening hours</span></summary>
+            <div class="guide-content">
+                <h3>1. Ausdruck von "Geöffnet / Offen"</h3>
+                <ul>
+                    <li>
+                        <strong>geöffnet sein / öffnen</strong> (Standard / Förmlich)
+                        <blockquote>„Das Geschäft ist heute geöffnet.“</blockquote>
+                        <blockquote>„Der Laden öffnet um neun Uhr.“</blockquote>
+                    </li>
+                    <li>
+                        <strong>auf sein</strong> (Umgangssprachlich & Sehr geläufig)
+                        <blockquote>„Der Laden ist heute auf.“</blockquote>
+                    </li>
+                </ul>
+
+                <h3>2. Ausdruck von "Geschlossen"</h3>
+                <ul>
+                    <li>
+                        <strong>geschlossen sein</strong> (Standard / Förmlich)
+                        <blockquote>„Das Geschäft ist heute geschlossen.“ (Das Geschäft hat geschlossen.)</blockquote>
+                    </li>
+                    <li>
+                        <strong>zu sein / zu haben</strong> (Umgangssprachlich & Sehr geläufig)
+                        <blockquote>„Der Supermarkt ist schon zu.“</blockquote>
+                        <blockquote>„Der Laden hat heute zu.“</blockquote>
+                    </li>
+                </ul>
+
+                <h3>3. Spezifische & Höflichere Varianten</h3>
+                <ul>
+                    <li>
+                        <strong>zu sein / zugemacht haben</strong> (Aktiv)
+                        <blockquote>„Sie haben die Tür schon zugemacht.“</blockquote>
+                    </li>
+                    <li>
+                        <strong>Dicht sein / dichtmachen</strong> (Umgangssprachlich / Umgangssprache)
+                        <blockquote>„Die Bar ist heute dicht.“</blockquote>
+                        <blockquote>„Um 22 Uhr machen sie dicht.“</blockquote>
+                        <em>(Bedeutet auch oft, dass ein Laden dauerhaft aufgibt/insolvent ist).</em>
+                    </li>
+                    <li>
+                        <strong>Ruhetag haben</strong> (Gastro & Geschäfte)
+                        <blockquote>„Das Restaurant hat montags Ruhetag.“ (Es ist wegen des wöchentlichen Ruhetags geschlossen).</blockquote>
+                    </li>
+                    <li>
+                        <strong>Außerhalb der Öffnungszeiten</strong> (Formell)
+                        <blockquote>„Sie rufen außerhalb unserer Öffnungszeiten an.“</blockquote>
+                    </li>
+                </ul>
+            </div>
+        </details>
+
+        <details class="guide-details">
+            <summary>📖 Verwendung von &quot;Was meinst du?&quot; vs. &quot;Was denkst du?&quot; <span class="topic-title-en" lang="en">— Asking what someone means or thinks</span></summary>
+            <div class="guide-content">
+                <h3>Situation 1: Nach einer Meinung oder Vorschlägen fragen („Was meinst du?“)</h3>
+                <p>Wenn Sie die Perspektive, einen Vorschlag oder die Reaktion von jemandem zu einer Idee hören möchten, ist <strong>Was meinst du?</strong> die gebräuchlichste und natürlichste Wendung im Alltag.</p>
+                <ul>
+                    <li><strong>Kontext:</strong> Einkaufen, Pläne schmieden oder Entscheidungen treffen.</li>
+                    <li><strong>Beispiele:</strong>
+                        <blockquote>„Sollen wir heute Pizza oder Pasta essen? Was meinst du?“</blockquote>
+                        <blockquote>„Das rote Kleidungsstück sieht gut aus. Was meinst du?“</blockquote>
+                    </li>
+                </ul>
+                <p><em>Hinweis: <strong>Was denkst du?</strong> existiert ebenfalls, aber <strong>Was meinst du?</strong> klingt viel natürlicher und umgangssprachlicher, wenn man nach einer Meinung zu einem Plan oder Gegenstand fragt!</em></p>
+
+                <h3>Situation 2: Nach einer Klarstellung fragen („Wie meinst du das? / Was meinst du?“)</h3>
+                <p>Wenn jemand etwas Unklares, Verwirrendes oder Überraschendes sagt und Sie eine Erklärung wünschen.</p>
+                <ul>
+                    <li><strong>Kontext:</strong> Missverständnisse oder Nachfragen zu Details.</li>
+                    <li><strong>Beispiele:</strong>
+                        <blockquote>„Ich kann morgen doch nicht kommen.“ — „Was meinst du? Warum denn nicht?“</blockquote>
+                    </li>
+                </ul>
+            </div>
+        </details>
+
+        <details class="guide-details">
+            <summary>📖 Entfernungsangaben <span class="topic-title-en" lang="en">— Describing distances</span></summary>
+            <div class="guide-content">
+                <h3>Übersichtstabelle der Entfernungen</h3>
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Deutsch</th>
+                            <th>Bedeutung</th>
+                            <th>Entfernungsstufe / Kontext</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>hier</strong></td>
+                            <td>hier</td>
+                            <td>Direkt neben Ihnen / in Ihrer unmittelbaren Nähe</td>
+                        </tr>
+                        <tr>
+                            <td><strong>da</strong></td>
+                            <td>hier / da</td>
+                            <td>In der Nähe / allgemeiner Standort</td>
+                        </tr>
+                        <tr>
+                            <td><strong>dort</strong></td>
+                            <td>dort</td>
+                            <td>Weiter entfernt (sichtbar)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>da drüben / dort drüben</strong></td>
+                            <td>da drüben / dort drüben</td>
+                            <td>Am anderen Ende des Raumes / weiter entfernt</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </details>
+
+        <details class="guide-details">
+            <summary>📖 Verwendung von &quot;ohne&quot; ohne Artikel <span class="topic-title-en" lang="en">— Using ohne without an article</span></summary>
+            <div class="guide-content">
+                <p>Es liegt an der Präposition <strong>ohne</strong>!</p>
+                <p>Im Deutschen entfällt der Artikel komplett, wenn auf <strong>ohne</strong> ein Nomen im Singular folgt – insbesondere bei festgelegten Begriffen wie Kleidung, Accessoires oder Zuständen.</p>
+
+                <h3>Die Logik hinter "ohne"</h3>
+                <p>Stellen Sie sich <strong>ohne</strong> wie die Endung <em>„-los“</em> oder den Ausdruck <em>„gar kein / ohne jegliche(n)“</em> vor:</p>
+                <ul>
+                    <li><strong>Ohne Hut</strong> = hutlos / ohne einen Hut</li>
+                    <li><strong>Ohne Zucker</strong> = zuckerfrei / ohne Zucker</li>
+                    <li><strong>Ohne Jacke</strong> = ohne eine Jacke</li>
+                </ul>
+
+                <p>Wenn Sie einen allgemeinen Zustand des Fehlens von etwas beschreiben (wie ein Mann, der keinen Hut trägt), lässt das Deutsche den Artikel natürlicherweise weg:</p>
+                <blockquote>„Ohne Hut gefällt er mir besser.“</blockquote>
+            </div>
+        </details>
+
+        <details class="guide-details">
+            <summary>📖 Verwendung von &quot;anprobieren&quot; vs. &quot;probieren&quot; <span class="topic-title-en" lang="en">— Trying on vs. trying</span></summary>
+            <div class="guide-content">
+                <p>Ja, genau! Obwohl beide Verben im Englischen „to try“ oder „to try on“ bedeuten, unterscheidet das Deutsche streng danach, <strong>was</strong> getestet wird:</p>
+
+                <h3>1. anprobieren = Anziehen von Kleidung & Accessoires</h3>
+                <p>Das Präfix <strong>an-</strong> signalisiert „am eigenen Körper anziehen“. Verwenden Sie dies ausschließlich für Kleidung, Schuhe, Hüte oder Accessoires.</p>
+                <ul>
+                    <li><strong>Formel:</strong> <code>anprobieren</code> (Trennbares Verb: <em>probiere ... an</em>)</li>
+                    <li><strong>Beispiele:</strong>
+                        <blockquote>„Kann ich diese Hose <strong>anprobieren</strong>?“ (Kann ich diese Hose anziehen/testen?)</blockquote>
+                        <blockquote>„Ich <strong>probiere</strong> das Hemd <strong>an</strong>.“ (Ich ziehe das Hemd zur Probe an.)</blockquote>
+                    </li>
+                </ul>
+
+                <h3>2. probieren = Testen von Essen, Getränken oder allgemeinen Aufgaben</h3>
+                <p>Verwenden Sie das einfache Verb <strong>probieren</strong> (ohne Präfix), wenn Sie Speisen verkosten, Getränke probieren oder im Sinne von „etwas versuchen“ handeln.</p>
+                <ul>
+                    <li><strong>Beispiele:</strong>
+                        <blockquote>„Möchtest du die Suppe <strong>probieren</strong>?“ (Möchtest du sie kosten?)</blockquote>
+                        <blockquote>„Ich <strong>probiere</strong> es noch einmal.“ (Ich versuche es noch einmal.)</blockquote>
+                    </li>
+                </ul>
+            </div>
+        </details>
+
+        <details class="guide-details">
+            <summary>📖 &quot;Es steht mir gut&quot; vs. &quot;Es passt mir gut&quot; <span class="topic-title-en" lang="en">— It suits me vs. it fits me</span></summary>
+            <div class="guide-content">
+                <p>Nein, sie bedeuten <strong>nicht</strong> dasselbe! Sie beziehen sich auf zwei völlig unterschiedliche Aspekte von Kleidung: <strong>Aussehen/Stil</strong> vs. <strong>Größe/Passform</strong>.</p>
+
+                <h3>1. Es steht mir gut. = It looks good on me. / It suits me.</h3>
+                <p>Bezieht sich auf Stil, Farbe oder den Gesamteindruck. Es bedeutet, dass das Kleidungsstück zu Ihrem Aussehen oder Ihrem Typ passt und Sie kleidet.</p>
+                <ul>
+                    <li><strong>Fokus:</strong> Ästhetik und Stil.</li>
+                    <li><strong>Beispiele:</strong>
+                        <blockquote>„Die rote Jacke <strong>steht dir gut!</strong>“ <em>(The red jacket looks great on you! — Farbe und Stil passen zu deinem Gesicht/Typ.)</em></blockquote>
+                        <blockquote>„Der Hut steht ihm nicht.“ <em>(The hat doesn't suit him / doesn't look good on him.)</em></blockquote>
+                    </li>
+                </ul>
+
+                <h3>2. Es passt mir gut. = It fits me well.</h3>
+                <p>Bezieht sich streng auf die Größe, Maße oder die physische Passform. Es bedeutet, dass das Kleidungsstück weder zu groß noch zu klein ist.</p>
+                <ul>
+                    <li><strong>Fokus:</strong> Größe & physische Passform (oder zeitliche Verfügbarkeit).</li>
+                    <li><strong>Beispiele:</strong>
+                        <blockquote>„Die Hose in Größe M <strong>passt mir gut.</strong>“ <em>(The pants in size M fit me well. — Die Maße stimmen.)</em></blockquote>
+                        <blockquote>„Schuhe in Größe 42 passen mir immer.“ <em>(Shoes in size 42 always fit me.)</em></blockquote>
+                    </li>
+                </ul>
+                <p><em>Zusatzhinweis: „Es passt mir“ kann auch bedeuten, dass ein Termin oder Zeitplan für Sie passt:</em></p>
+                <blockquote>„Freitag um 14 Uhr <strong>passt mir gut.</strong>“ <em>(Friday at 2 PM works well for me.)</em></blockquote>
+
+                <h3>Vergleichstabelle (Cheat Sheet)</h3>
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Deutscher Ausdruck</th>
+                            <th>Englische Bedeutung</th>
+                            <th>Wann verwenden?</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Es steht mir gut.</strong></td>
+                            <td>It suits me / looks good on me.</td>
+                            <td>Bei Fragen zu Stil, Farbe, Schnitt oder Gesamteindruck.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Es passt mir gut.</strong></td>
+                            <td>It fits me well.</td>
+                            <td>Bei Fragen zu Größe, Maßen oder Komfort.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </details>
+
+        <details class="guide-details">
+            <summary>📖 Verschiedene Möglichkeiten, &quot;Bist du böse auf mich?&quot; zu fragen <span class="topic-title-en" lang="en">— Ways to ask if someone is angry with you</span></summary>
+            <div class="guide-content">
+                <p>Wenn Sie im Deutschen fragen möchten, ob jemand wütend oder verstimmt ist, gibt es verschiedene gebräuchliche Ausdrücke:</p>
+
+                <h3>1. „Bist du böse auf mich?“ (Der Standard aus dem Lehrbuch)</h3>
+                <ul>
+                    <li><strong>Bedeutung:</strong> Are you angry with me? / Are you mad at me?</li>
+                    <li><strong>Kontext:</strong> Sehr gebräuchlich, sowohl im Alltag als auch unter Freunden oder Partnern (trotz des Wortes „böse“ meint man hier meistens einfach „wütend / verärgert über mich“).</li>
+                </ul>
+
+                <h3>2. „Bist du sauer auf mich?“ (Umgangssprachlich & Sehr häufig)</h3>
+                <ul>
+                    <li><strong>Bedeutung:</strong> Are you pissed off / annoyed / mad at me?</li>
+                    <li><strong>Kontext:</strong> Im alltäglichen deutschen Sprachgebrauch sogar noch geläufiger als „böse auf jemanden sein“.</li>
+                    <li><strong>Beispiel:</strong>
+                        <blockquote>„Hey, sprichst du nicht mit mir? Bist du etwa sauer auf mich?“</blockquote>
+                    </li>
+                </ul>
+
+                <h3>3. „Bist du wütend auf mich?“ (Etwas stärker / Ernsthafter)</h3>
+                <ul>
+                    <li><strong>Bedeutung:</strong> Are you furious / angry with me?</li>
+                    <li><strong>Kontext:</strong> Wird verwendet, wenn es einen echten Streit oder tiefen Ärger gab. Klingt intensiver als „sauer“ oder „böse“.</li>
+                </ul>
+
+                <h3>Übersicht / Vergleich</h3>
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Deutscher Ausdruck</th>
+                            <th>Intensität / Stil</th>
+                            <th>Englische Entsprechung</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>böse sein auf + Akk.</strong></td>
+                            <td>Standard / Üblich</td>
+                            <td>to be mad / angry at someone</td>
+                        </tr>
+                        <tr>
+                            <td><strong>sauer sein auf + Akk.</strong></td>
+                            <td>Umgangssprachlich (Sehr häufig)</td>
+                            <td>to be pissed / upset with someone</td>
+                        </tr>
+                        <tr>
+                            <td><strong>wütend sein auf + Akk.</strong></td>
+                            <td>Stärker / Ernsthaft</td>
+                            <td>to be furious / angry with someone</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </details>
+
+        <details class="guide-details">
+            <summary>📖 Wege, um auszudrücken, dass etwas hässlich ist oder nicht gefällt <span class="topic-title-en" lang="en">— Saying something is ugly or you dislike it</span></summary>
+            <div class="guide-content">
+                <p>Wenn Sie im Deutschen sagen möchten, dass Ihnen ein Gegenstand, ein Kleidungsstück oder eine Sache nicht gefällt bzw. hässlich ist, gibt es verschiedene Möglichkeiten je nach Kontext und Intensität:</p>
+
+                <h3>1. „Ich finde den Hut doof.“ (Umgangssprachlich, locker)</h3>
+                <ul>
+                    <li><strong>Bedeutung:</strong> I think the hat is silly / unappealing.</li>
+                    <li><strong>Kontext:</strong> Sehr natürlich im Alltag, wenn man seine persönliche Meinung zu etwas Äußerlichem abgibt. (Nutzt das Verb <em>finden</em> für persönliche Ansichten).</li>
+                </ul>
+
+                <h3>2. „Das ist hässlich.“ / „Der Hut ist hässlich.“ (Direkt)</h3>
+                <ul>
+                    <li><strong>Bedeutung:</strong> That's ugly. / The hat is ugly.</li>
+                    <li><strong>Kontext:</strong> Wörtliche Übersetzung für „hässlich“. Kann je nach Tonfall sehr direkt oder humorvoll klingen.</li>
+                </ul>
+
+                <h3>3. „Das gefällt mir nicht.“ (Höflich & Neutral)</h3>
+                <ul>
+                    <li><strong>Bedeutung:</strong> I don't like that.</li>
+                    <li><strong>Kontext:</strong> Die sicherste und gängigste Methode, um auszudrücken, dass man von etwas kein Fan ist, ohne jemanden oder den Gegenstand hart zu beleidigen.</li>
+                </ul>
+
+                <h3>4. „Das ist nicht mein Fall.“ / „Das ist nicht so mein Ding.“ (Idiomatisch)</h3>
+                <ul>
+                    <li><strong>Bedeutung:</strong> That's not my cup of tea / not really my thing.</li>
+                    <li><strong>Kontext:</strong> Sehr elegant und typisch deutsch, um auszudrücken, dass ein Geschmack oder Stil einfach nicht zu einem passt.</li>
+                </ul>
+
+                <h3>Übersicht / Vergleich</h3>
+                <table class="guide-table">
+                    <thead>
+                        <tr>
+                            <th>Deutscher Ausdruck</th>
+                            <th>Bedeutung / Tonalität</th>
+                            <th>Englische Entsprechung</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>etwas doof finden</strong></td>
+                            <td>Locker / Alltäglich</td>
+                            <td>to think something is silly / uncool</td>
+                        </tr>
+                        <tr>
+                            <td><strong>hässlich sein</strong></td>
+                            <td>Direkt / Beschreibend</td>
+                            <td>ugly</td>
+                        </tr>
+                        <tr>
+                            <td><strong>jemandem nicht gefallen</strong></td>
+                            <td>Neutral & Höflich</td>
+                            <td>not to like something</td>
+                        </tr>
+                        <tr>
+                            <td><strong>nicht mein Fall sein</strong></td>
+                            <td>Idiomatisch / Stilvoll</td>
+                            <td>not my cup of tea / not my thing</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </details>
+    </div>
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>👕 Kleidung und Accessoires <span class="topic-title-en" lang="en">— Clothing and accessories</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><th colspan="2" scope="colgroup">Alltag &amp; Oberteile · Everyday wear and tops</th></tr>
+<tr><td>die Hose → die Hosen / die Jeans → die Jeans</td><td>trousers / jeans</td></tr>
+<tr><td>das T-Shirt → die T-Shirts / das Sweatshirt → die Sweatshirts</td><td>T-shirt / sweatshirt</td></tr>
+<tr><td>das Hemd → die Hemden / die Bluse → die Blusen</td><td>shirt / blouse</td></tr>
+<tr><td>der Pullover → die Pullover / der Rock → die Röcke</td><td>jumper / skirt</td></tr>
+<tr><td>das Kleid → die Kleider</td><td>dress</td></tr>
+<tr><th colspan="2" scope="colgroup">Draußen &amp; festliche Kleidung · Outerwear and formal wear</th></tr>
+<tr><td>die Jacke → die Jacken / der Mantel → die Mäntel</td><td>jacket / coat</td></tr>
+<tr><td>der Anzug → die Anzüge / die Krawatte → die Krawatten</td><td>suit / tie</td></tr>
+<tr><td>der Schuh → die Schuhe / der Stiefel → die Stiefel</td><td>shoe / boot</td></tr>
+<tr><th colspan="2" scope="colgroup">Accessoires · Accessories</th></tr>
+<tr><td>der Schal → die Schals / das Tuch → die Tücher</td><td>scarf / cloth or scarf</td></tr>
+<tr><td>die Mütze → die Mützen / der Hut → die Hüte</td><td>soft cap or knitted hat / hat</td></tr>
+<tr><td>die Tasche → die Taschen / der Gürtel → die Gürtel</td><td>bag / belt</td></tr>
+<tr><td>die Uhr → die Uhren / der Ring → die Ringe</td><td>watch / ring</td></tr>
+<tr><td>die Kette → die Ketten / der Ohrring → die Ohrringe</td><td>necklace or chain / earring</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Sich anziehen</td><td>Ich ziehe mich fürs Ausgehen schick an. / Zieh bitte die Schuhe aus.</td><td>I dress smartly to go out. / Please take off your shoes.</td></tr>
+<tr><td>Tragen & Kombinieren</td><td>Ich trage den Schal zum Mantel. / Die Krawatte passt farblich zum Hemd.</td><td>I wear the scarf with the coat. / The tie matches the shirt in colour.</td></tr>
+</tbody></table><p><strong>die Kleidung</strong> and <strong>der Schmuck</strong> are normally singular collective nouns: clothing and jewellery. <strong>die Klamotten</strong> = clothes (informal plural); <strong>das Kleidungsstück → die Kleidungsstücke</strong> = individual item(s) of clothing.</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>📏 Größen, Passform und Kaufberatung <span class="topic-title-en" lang="en">— Sizes, fit and shopping advice</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Größe suchen</td><td>Haben Sie diese Hose in Größe vierzig? / Gibt es sie eine Nummer größer?</td><td>Do you have these trousers in size forty? / Are they available one size larger?</td></tr>
+<tr><td>Anprobieren</td><td>Wo sind die Umkleidekabinen? / Darf ich das anprobieren?</td><td>Where are the changing rooms? / May I try this on?</td></tr>
+<tr><td>Passform</td><td>zu eng ↔ zu weit / zu kurz ↔ zu lang / bequem / viel zu klein</td><td>too tight ↔ too loose / too short ↔ too long / comfortable / much too small</td></tr>
+<tr><td>Körperstellen</td><td>Die Hose sitzt an der Taille zu eng. / Die Schuhe drücken an der Ferse.</td><td>The trousers are too tight at the waist. / The shoes pinch at the heel.</td></tr>
+<tr><td>Beratung</td><td>Welche Größe würden Sie mir empfehlen? / Was meinen Sie zu diesem Schnitt?</td><td>Which size would you recommend? / What do you think of this cut?</td></tr>
+<tr><td>Aussehen & Geschmack</td><td>Die Farbe steht dir gut. / Mir gefällt der Schnitt. / Die dunklere Jacke finde ich besser.</td><td>The colour suits you. / I like the cut. / I prefer the darker jacket.</td></tr>
+<tr><td>Entscheiden</td><td>Ich nehme die Jacke. / Ich überlege es mir noch. / Das ist nicht mein Stil.</td><td>I’ll take the jacket. / I’ll think about it. / That’s not my style.</td></tr>
+</tbody></table><p>For the detailed difference between <em>stehen, passen</em> and <em>gefallen</em>, see the existing comparison block in this chapter.</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🏬 Geschäfte und Orientierung im Kaufhaus <span class="topic-title-en" lang="en">— Shops and finding your way in a department store</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>das Kleidergeschäft → die Kleidergeschäfte</td><td>clothing shop</td></tr>
+<tr><td>das Kaufhaus → die Kaufhäuser</td><td>department store</td></tr>
+<tr><td>der Laden → die Läden / der Shop → die Shops</td><td>shop</td></tr>
+<tr><td>der Buchladen → die Buchläden</td><td>bookshop</td></tr>
+<tr><td>der Secondhand-Laden → die Secondhand-Läden</td><td>second-hand shop</td></tr>
+<tr><td>die Abteilung → die Abteilungen</td><td>department / section</td></tr>
+<tr><td>das Untergeschoss → die Untergeschosse</td><td>basement level / lower floor</td></tr>
+<tr><td>die Rolltreppe → die Rolltreppen</td><td>escalator</td></tr>
+<tr><td>die Kasse → die Kassen / das Schild → die Schilder</td><td>checkout / sign</td></tr>
+<tr><td>die Öffnungszeit → die Öffnungszeiten</td><td>opening time / opening hours</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Eine Abteilung finden</td><td>Wo finde ich die Haushaltsabteilung? — Im Untergeschoss, neben der Rolltreppe.</td><td>Where can I find the household department? — On the basement level, beside the escalator.</td></tr>
+<tr><td>Waren erfragen</td><td>Führen Sie auch Übergrößen? / Können Sie das für mich nachbestellen?</td><td>Do you also stock larger sizes? / Can you order that in for me?</td></tr>
+<tr><td>Öffnungszeiten</td><td>Wie lange haben Sie heute auf? / Wann schließt die Kasse?</td><td>How late are you open today? / When does the checkout close?</td></tr>
+<tr><td>Bezahlen</td><td>Ich möchte diesen Gutschein einlösen. / Kann ich kontaktlos bezahlen?</td><td>I’d like to redeem this voucher. / Can I pay contactlessly?</td></tr>
+<tr><td>Angebote vergleichen</td><td>Ist der Artikel reduziert? / Die beiden Jacken kosten gleich viel.</td><td>Is the item reduced? / The two jackets cost the same.</td></tr>
+</tbody></table><p>The existing opening-hours block explains <em>öffnen, schließen, auf sein, zu sein</em> and <em>zuhaben</em> in more detail.</p>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🛍️ Waren und Abteilungen <span class="topic-title-en" lang="en">— Goods and departments</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><th colspan="2" scope="colgroup">Schreibwaren &amp; Lesen · Stationery and reading</th></tr>
+<tr><td>das Papier (meist Singular)</td><td>paper (normally singular as a material)</td></tr>
+<tr><td>der Kugelschreiber → die Kugelschreiber</td><td>ballpoint pen</td></tr>
+<tr><td>der Bleistift → die Bleistifte</td><td>pencil</td></tr>
+<tr><td>die Zeitschrift → die Zeitschriften</td><td>magazine</td></tr>
+<tr><td>das Heft → die Hefte</td><td>exercise book / notebook</td></tr>
+<tr><th colspan="2" scope="colgroup">Kosmetik &amp; Körperpflege · Cosmetics and personal care</th></tr>
+<tr><td>die Kosmetik (meist Singular)</td><td>cosmetics / beauty products (collective)</td></tr>
+<tr><td>das Parfüm → die Parfüms</td><td>perfume</td></tr>
+<tr><td>das Duschgel → die Duschgels</td><td>shower gel</td></tr>
+<tr><td>die Hautcreme → die Hautcremes</td><td>skin cream</td></tr>
+<tr><th colspan="2" scope="colgroup">Technik, Haushalt &amp; Geschenke · Electronics, household and gifts</th></tr>
+<tr><td>die Kamera → die Kameras</td><td>camera</td></tr>
+<tr><td>der USB-Stick → die USB-Sticks</td><td>USB flash drive</td></tr>
+<tr><td>der Haushalt → die Haushalte</td><td>household</td></tr>
+<tr><td>der Staubsauger → die Staubsauger</td><td>vacuum cleaner</td></tr>
+<tr><td>das Produkt → die Produkte</td><td>product</td></tr>
+<tr><td>das Souvenir → die Souvenirs</td><td>souvenir</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Schreibwaren</td><td>Haben Sie Bleistifte und recyceltes Papier?</td><td>Do you have pencils and recycled paper?</td></tr>
+<tr><td>Kosmetik auswählen</td><td>Ist das Duschgel für empfindliche Haut geeignet? / Ist es frei von Duftstoffen?</td><td>Is the shower gel suitable for sensitive skin? / Is it fragrance-free?</td></tr>
+<tr><td>Technik prüfen</td><td>Ist das Objektiv austauschbar? / Wie viel Speicherplatz hat der USB-Stick?</td><td>Is the lens interchangeable? / How much storage does the USB drive have?</td></tr>
+<tr><td>Eigenschaften</td><td>praktisch / sparsam / handgemacht / gut verarbeitet</td><td>practical / economical / handmade / well made</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>📦 Onlinebestellungen, Lieferung und Rückgabe <span class="topic-title-en" lang="en">— Online orders, delivery and returns</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>die Bestellung → die Bestellungen</td><td>order</td></tr>
+<tr><td>das Paket → die Pakete / die Lieferung → die Lieferungen</td><td>parcel / delivery</td></tr>
+<tr><td>der Kassenbon → die Kassenbons</td><td>receipt</td></tr>
+<tr><td>der Rücksendeschein → die Rücksendescheine</td><td>return slip / return form</td></tr>
+<tr><td>die Rückgabefrist → die Rückgabefristen</td><td>return period</td></tr>
+<tr><td>die Erstattung → die Erstattungen</td><td>refund</td></tr>
+<tr><td>der Materialfehler → die Materialfehler</td><td>material defect</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Vor dem Bestellen</td><td>Online vergleiche ich Preise, Versandkosten und Lieferzeiten.</td><td>Online, I compare prices, shipping costs and delivery times.</td></tr>
+<tr><td>Bestellen</td><td>Ich lege den Artikel in den Warenkorb und gebe die Bestellung auf.</td><td>I put the item in the basket and place the order.</td></tr>
+<tr><td>Lieferung verfolgen</td><td>Wann kommt das Paket an? / Die Lieferung wurde im Hof abgestellt.</td><td>When will the parcel arrive? / The delivery was left in the courtyard.</td></tr>
+<tr><td>Schaden melden</td><td>Das Paket ist beschädigt angekommen. / Das Produkt weist einen Materialfehler auf.</td><td>The parcel arrived damaged. / The product has a material defect.</td></tr>
+<tr><td>Umtauschen</td><td>Ich möchte die Hose gegen eine größere umtauschen.</td><td>I’d like to exchange the trousers for a larger pair.</td></tr>
+<tr><td>Zurückschicken</td><td>Wie kann ich den Artikel zurückschicken? / Wer trägt die Rücksendekosten?</td><td>How can I return the item? / Who pays the return shipping costs?</td></tr>
+<tr><td>Erstattung erfragen</td><td>Wann erhalte ich mein Geld zurück? / Ich warte seit vorgestern auf die Erstattung.</td><td>When will I get my money back? / I’ve been waiting for the refund since the day before yesterday.</td></tr>
+<tr><td>Beleg behalten</td><td>Bewahre den Kassenbon auf jeden Fall auf. / Ohne Beleg ist es schwieriger.</td><td>Be sure to keep the receipt. / It is more difficult without proof of purchase.</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🎨 Mode und Design <span class="topic-title-en" lang="en">— Fashion and design</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Deutsch</th><th scope="col">English / use</th></tr></thead><tbody>
+<tr><td>die Mode / das Design</td><td>fashion / design (usually singular in these general senses)</td></tr>
+<tr><td>der Schnitt → die Schnitte / der Stoff → die Stoffe</td><td>cut of a garment / fabric</td></tr>
+<tr><td>gemustert ↔ einfarbig / gestreift / gepunktet</td><td>patterned ↔ plain / striped / polka-dot</td></tr>
+<tr><td>modern / topaktuell / originell / kreativ</td><td>modern / right up to date / original / creative</td></tr>
+<tr><td>attraktiv / nachhaltig / zeitlos</td><td>attractive / sustainable / timeless</td></tr>
+<tr><td>der Trend → die Trends / die Modemesse → die Modemessen</td><td>trend / fashion trade fair</td></tr>
+<tr><td>die Erfindung → die Erfindungen</td><td>invention</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Kombinieren</td><td>Der gemusterte Schal passt zum einfarbigen Mantel.</td><td>The patterned scarf goes with the plain coat.</td></tr>
+<tr><td>Design bewerten</td><td>Das Design verbindet Funktion und Komfort. / Die Idee ist originell.</td><td>The design combines function and comfort. / The idea is original.</td></tr>
+<tr><td>Über Mode sprechen</td><td>Ich entdecke gern neue Trends, kaufe aber lieber zeitlose Kleidung.</td><td>I enjoy discovering new trends but prefer buying timeless clothes.</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details class="noticeable-tip reference-details" style="margin-top: 10px;">
+<summary>🧵 Kleidung pflegen und reparieren <span class="topic-title-en" lang="en">— Caring for and repairing clothing</span></summary>
+<div style="margin-top: 12px; line-height: 1.6;">
+<table><thead><tr><th scope="col">Singular → Plural</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>der Knopf → die Knöpfe</td><td>button</td></tr>
+<tr><td>der Reißverschluss → die Reißverschlüsse</td><td>zip / zipper</td></tr>
+<tr><td>der Ärmel → die Ärmel</td><td>sleeve</td></tr>
+<tr><td>die Naht → die Nähte</td><td>seam</td></tr>
+<tr><td>die Reinigung → die Reinigungen</td><td>dry-cleaning shop / cleaning</td></tr>
+<tr><td>die Änderungsschneiderei → die Änderungsschneidereien</td><td>alterations shop</td></tr>
+</tbody></table><table><thead><tr><th scope="col">Situation</th><th scope="col">Deutsch</th><th scope="col">English</th></tr></thead><tbody>
+<tr><td>Waschen & Pflege</td><td>Die Jeans läuft ein. / Das T-Shirt färbt ab. / Ich bügle das Hemd.</td><td>The jeans shrink. / The T-shirt’s dye bleeds. / I iron the shirt.</td></tr>
+<tr><td>Fehler beschreiben</td><td>Der Reißverschluss klemmt. / Ein Knopf fehlt. / Die Naht ist aufgegangen.</td><td>The zip is stuck. / A button is missing. / The seam has come undone.</td></tr>
+<tr><td>Reparatur wünschen</td><td>Können Sie den Knopf annähen und den Reißverschluss ersetzen?</td><td>Can you sew on the button and replace the zip?</td></tr>
+<tr><td>Ändern lassen</td><td>Ich lasse die Hose kürzen und die Jacke enger machen.</td><td>I have the trousers shortened and the jacket taken in.</td></tr>
+<tr><td>Nachfragen</td><td>Was kostet die Änderung? / Wann kann ich die Sachen abholen?</td><td>How much does the alteration cost? / When can I collect the items?</td></tr>
+</tbody></table>
+</div>
+</details>
+
+</div>
+
+<script>
+window.quizData = [
+        {"de":"Ich sortiere meine alten Klamotten aus.","vi":"Tôi phân loại bỏ bớt quần áo cũ.","en":"I sort out my old clothes.","achtung":"Umgangssprachlich: Alltag, Freunde, Einkaufen mit Bekannten","term":"die Klamotten"},
+        {"de":"Die Hose muss gekürzt werden.","vi":"Quần cần được cắt ngắn lại.","en":"The trousers need to be shortened.","term":"die Hose"},
+        {"de":"Die Jeans läuft beim Waschen ein.","vi":"Quần jean co lại khi giặt.","en":"The jeans shrink in the wash.","term":"die Jeans"},
+        {"de":"Das T-Shirt färbt auf die Wäsche ab.","vi":"Áo thun bị phai màu sang đồ giặt khác.","en":"The T-shirt’s colour bleeds onto the laundry.","term":"das T-Shirt"},
+        {"de":"Ich bügle das Hemd vor dem Vorstellungsgespräch.","vi":"Tôi ủi áo sơ mi trước buổi phỏng vấn xin việc.","en":"I iron the shirt before the job interview.","term":"das Hemd"},
+        {"de":"Der Pullover kratzt auf der Haut.","vi":"Áo len gây ngứa khi chạm vào da.","en":"The jumper feels scratchy against the skin.","term":"der Pullover"},
+        {"de":"Das Sweatshirt hat eine Kapuze.","vi":"Áo nỉ có mũ trùm đầu.","en":"The sweatshirt has a hood.","term":"das Sweatshirt"},
+        {"de":"Der Rock lässt sich in der Weite verstellen.","vi":"Có thể điều chỉnh độ rộng của váy.","en":"The skirt’s width can be adjusted.","term":"der Rock"},
+        {"de":"Die Bluse muss in die Reinigung.","vi":"Áo blouse cần được giặt khô.","en":"The blouse needs dry-cleaning.","term":"die Bluse"},
+        {"de":"Für den Anzug nehme ich Maß.","vi":"Tôi lấy số đo để may bộ com lê.","en":"I take measurements for the suit.","term":"der Anzug"},
+        {"de":"Die Krawatte passt farblich zum Hemd.","vi":"Cà vạt hợp màu với áo sơ mi.","en":"The tie matches the shirt in colour.","term":"die Krawatte"},
+        {"de":"Ich wickle mir den Schal um den Hals.","vi":"Tôi quấn khăn quanh cổ.","en":"I wrap the scarf around my neck.","achtung":"Lang und rechteckig","term":"der Schal"},
+        {"de":"Am Mantel fehlt ein Knopf.","vi":"Áo khoác dài bị thiếu một chiếc cúc.","en":"A button is missing from the coat.","term":"der Mantel"},
+        {"de":"Der Mantel reicht mir bis zu den Knien.","vi":"Áo khoác dài đến đầu gối tôi.","en":"The coat reaches down to my knees.","term":"der Mantel"},
+        {"de":"Der Reißverschluss meiner Jacke klemmt.","vi":"Khóa kéo áo khoác của tôi bị kẹt.","en":"My jacket’s zip is stuck.","term":"die Jacke"},
+        {"de":"Die Schuhe drücken an der Ferse.","vi":"Giày bó vào gót chân.","en":"The shoes pinch at the heel.","term":"der Schuh"},
+        {"de":"Die Stiefel sind mit Fell gefüttert.","vi":"Ủng được lót lông.","en":"The boots are lined with fur.","term":"die Stiefel"},
+        {"de":"Die Mütze schützt meine Ohren vor Kälte.","vi":"Mũ len bảo vệ tai tôi khỏi lạnh.","en":"The hat protects my ears from the cold.","term":"die Mütze"},
+        {"de":"Der Hut sitzt zu locker.","vi":"Chiếc mũ đội quá lỏng.","en":"The hat fits too loosely.","term":"der Hut"},
+        {"de":"Das Tuch lässt sich vielseitig kombinieren.","vi":"Khăn có thể phối theo nhiều cách.","en":"The scarf can be combined in many ways.","achtung":"Oft quadratisch","term":"das Tuch"},
+        {"de":"Die Tasche hat ein separates Innenfach.","vi":"Túi có một ngăn riêng bên trong.","en":"The bag has a separate inner compartment.","term":"die Tasche"},
+        {"de":"Ich lasse die Batterie meiner Uhr wechseln.","vi":"Tôi mang đồng hồ đi thay pin.","en":"I have my watch battery replaced.","term":"die Uhr"},
+        {"de":"Zum Sport lege ich meinen Schmuck ab.","vi":"Tôi tháo trang sức khi tập thể thao.","en":"I take off my jewellery for sport.","achtung":"„jewelry“ ist ein Sammelbegriff (wie Geld, Wasser, Musik oder Brot).","term":"der Schmuck"},
+        {"de":"Das Kleidergeschäft bietet eine Änderungsschneiderei an.","vi":"Cửa hàng quần áo có dịch vụ sửa đồ.","en":"The clothing shop offers an alterations service.","term":"das Kleidergeschäft"},
+        {"de":"Im Kaufhaus lasse ich mich beraten.","vi":"Tôi nhờ tư vấn tại cửa hàng bách hóa.","en":"I get advice at the department store.","term":"das Kaufhaus"},
+        {"de":"Der Laden führt auch Übergrößen.","vi":"Cửa hàng còn bán cỡ lớn.","en":"The shop also stocks larger sizes.","achtung":"Verwende die informelle Variante für 'Geschäft/Shop' — Nicht verwenden: auf sein","term":"der Laden"},
+        {"de":"Der Buchladen bestellt das Buch für mich nach.","vi":"Hiệu sách đặt thêm cuốn sách cho tôi.","en":"The bookshop orders the book in for me.","term":"der Buchladen"},
+        {"de":"Im Secondhand-Laden finde ich gut erhaltene Kleidung.","vi":"Tôi tìm được quần áo còn tốt ở cửa hàng đồ cũ.","en":"I find clothes in good condition at the second-hand shop.","term":"der Secondhand-Laden"},
+        {"de":"Der Shop bietet kostenlosen Rückversand an.","vi":"Cửa hàng có dịch vụ gửi trả hàng miễn phí.","en":"The shop offers free return shipping.","achtung":"Nicht verwenden: Geschäft oder Laden","term":"der Shop"},
+        {"de":"Beim Shoppen achte ich auf die Verarbeitung.","vi":"Khi mua sắm, tôi chú ý đến chất lượng gia công.","en":"When shopping, I pay attention to workmanship.","achtung":"Nicht verwenden: einkaufen gehen","term":"shoppen"},
+        {"de":"An der Kasse löse ich meinen Gutschein ein.","vi":"Tôi dùng phiếu quà tặng tại quầy thanh toán.","en":"I redeem my voucher at the checkout.","term":"die Kasse"},
+        {"de":"Nachhaltige Mode ist mir den Aufpreis wert.","vi":"Với tôi, thời trang bền vững đáng để trả thêm tiền.","en":"Sustainable fashion is worth the extra cost to me.","term":"die Mode"},
+        {"de":"Die bequemen Schuhe bieten guten Halt.","vi":"Đôi giày thoải mái nâng đỡ chân tốt.","en":"The comfortable shoes provide good support.","term":"bequem"},
+        {"de":"Die Hose sitzt an der Taille zu eng.","vi":"Quần quá chật ở eo.","en":"The trousers are too tight at the waist.","term":"eng"},
+        {"de":"Können Sie die Jacke etwas enger machen? Sie ist zu weit.","vi":"Ông/bà có thể bóp áo khoác lại không? Áo rộng quá.","en":"Can you take the jacket in a little? It’s too loose.","term":"weit"},
+        {"de":"Die Ärmel sind viel zu lang.","vi":"Tay áo quá dài.","en":"The sleeves are much too long.","term":"viel zu"},
+        {"de":"Die dunklere Farbe steht dir besser.","vi":"Màu đậm hơn hợp với bạn hơn.","en":"The darker colour suits you better.","term":"besser"},
+        {"de":"Der Verschluss ist kaputt und muss ersetzt werden.","vi":"Khóa cài bị hỏng và phải thay.","en":"The fastening is broken and must be replaced.","term":"kaputt"},
+        {"de":"Ich finde es doof, ständig neue Kleidung zu kaufen.","vi":"Tôi thấy việc liên tục mua quần áo mới thật ngớ ngẩn.","en":"I think it’s silly to keep buying new clothes.","achtung":"Verwende das Verb für persönliche Meinung (nicht denken/meinen)","term":"doof"},
+        {"de":"Die Jacke ist reduziert, also nehme ich sie.","vi":"Áo khoác đang giảm giá, vì vậy tôi lấy chiếc này.","en":"The jacket is reduced, so I’ll take it.","term":"also"},
+        {"de":"Kann man dieses Hemd auch offen tragen?","vi":"Có thể mặc áo sơ mi này không cài cúc không?","en":"Can this shirt also be worn unbuttoned?","term":"tragen"},
+        {"de":"Steht mir der gemusterte Stoff oder der einfarbige besser?","vi":"Vải có họa tiết hay vải trơn hợp với tôi hơn?","en":"Does the patterned fabric or the plain one suit me better?","term":"stehen"},
+        {"de":"An der Jacke gefällt mir der Schnitt.","vi":"Điều tôi thích ở áo khoác là kiểu cắt may.","en":"What I like about the jacket is the cut.","achtung":"Nicht verwenden: mögen","term":"gefallen"},
+        {"de":"Die Hose passt mir an der Hüfte nicht.","vi":"Quần không vừa ở hông tôi.","en":"The trousers don’t fit me at the hips.","term":"passen"},
+        {"de":"Mit „weit“ meine ich den Schnitt, nicht die Größe.","vi":"Khi nói “rộng”, tôi muốn nói kiểu may, không phải kích cỡ.","en":"By “loose”, I mean the cut, not the size.","term":"meinen"},
+        {"de":"Was meinst du mit „sportlich“?","vi":"Bạn nói “phong cách thể thao” là có ý gì?","en":"What do you mean by “sporty”?","achtung":"Nicht verwenden: denken","term":"Was meinst du?"},
+        {"de":"Ich ziehe mich für die Feier schick an.","vi":"Tôi ăn mặc lịch sự cho buổi tiệc.","en":"I dress smartly for the celebration.","term":"anziehen"},
+        {"de":"Zieh bitte die nassen Schuhe aus.","vi":"Hãy cởi đôi giày ướt ra.","en":"Please take off your wet shoes.","term":"ausziehen"},
+        {"de":"Darf ich die Hose in einer Nummer kleiner anprobieren?","vi":"Tôi có thể thử quần nhỏ hơn một cỡ không?","en":"May I try the trousers on one size smaller?","term":"anprobieren"},
+        {"de":"Welche Größe würden Sie mir empfehlen?","vi":"Ông/bà khuyên tôi nên chọn cỡ nào?","en":"Which size would you recommend for me?","term":"empfehlen"},
+        {"de":"Online vergleiche ich die Preise verschiedener Anbieter.","vi":"Tôi so sánh giá của các nhà cung cấp trên mạng.","en":"Online, I compare prices from different suppliers.","achtung":"Standard / Formell: Geschäfte, Formulare, Arbeit, Schilder","term":"online"},
+        {"de":"Beim Stöbern entdecke ich ein Sonderangebot.","vi":"Khi xem hàng, tôi phát hiện một món đang khuyến mãi.","en":"While browsing, I discover a special offer.","term":"entdecken"},
+        {"de":"Beim Bestellen im Internet prüfe ich die Rückgabefrist.","vi":"Khi đặt hàng trên mạng, tôi kiểm tra thời hạn trả hàng.","en":"When ordering online, I check the return period.","term":"im Internet bestellen"},
+        {"de":"Wo kriege ich einen Rücksendeschein her?","vi":"Tôi lấy nhãn gửi trả hàng ở đâu?","en":"Where can I get a return label?","achtung":"Nicht verwenden: bekommen","term":"kriegen"},
+        {"de":"Das Paket ist beschädigt angekommen.","vi":"Bưu kiện đến nơi trong tình trạng hư hỏng.","en":"The parcel arrived damaged.","term":"ankommen"},
+        {"de":"Ich schicke die Hose auf eigene Kosten zurück.","vi":"Tôi tự trả phí gửi trả quần.","en":"I send the trousers back at my own expense.","term":"zurückschicken"},
+        {"de":"Kann ich die Jacke gegen eine größere umtauschen?","vi":"Tôi có thể đổi áo khoác lấy cỡ lớn hơn không?","en":"Can I exchange the jacket for a larger one?","term":"umtauschen"},
+        {"de":"Mich nervt, dass der Reißverschluss ständig klemmt.","vi":"Tôi bực vì khóa kéo liên tục bị kẹt.","en":"It annoys me that the zip keeps sticking.","term":"nerven"},
+        {"de":"Das Produkt weist einen Materialfehler auf.","vi":"Sản phẩm có lỗi chất liệu.","en":"The product has a material defect.","term":"das Produkt"},
+        {"de":"Ich drucke den Beleg auf recyceltem Papier.","vi":"Tôi in biên lai trên giấy tái chế.","en":"I print the receipt on recycled paper.","term":"das Papier"},
+        {"de":"Der Kugelschreiber schreibt nicht mehr.","vi":"Bút bi không viết được nữa.","en":"The ballpoint pen no longer writes.","term":"der Kugelschreiber"},
+        {"de":"Ich spitze den Bleistift an.","vi":"Tôi gọt bút chì.","en":"I sharpen the pencil.","term":"der Bleistift"},
+        {"de":"Ich abonniere die Zeitschrift für ein Jahr.","vi":"Tôi đăng ký mua tạp chí trong một năm.","en":"I subscribe to the magazine for a year.","term":"die Zeitschrift"},
+        {"de":"Diese Kosmetik ist für empfindliche Haut geeignet.","vi":"Mỹ phẩm này phù hợp với da nhạy cảm.","en":"These cosmetics are suitable for sensitive skin.","term":"die Kosmetik"},
+        {"de":"Das Parfüm ist mir zu aufdringlich.","vi":"Với tôi, nước hoa này có mùi quá nồng.","en":"The perfume is too overpowering for me.","term":"das Parfüm"},
+        {"de":"Das Duschgel ist frei von Duftstoffen.","vi":"Sữa tắm không chứa hương liệu.","en":"The shower gel is fragrance-free.","term":"das Duschgel"},
+        {"de":"Bei der Kamera ist das Objektiv austauschbar.","vi":"Máy ảnh có thể thay ống kính.","en":"The camera has an interchangeable lens.","term":"die Kamera"},
+        {"de":"Ich sichere die Datei auf einem USB-Stick.","vi":"Tôi sao lưu tệp vào USB.","en":"I back up the file on a USB drive.","term":"der USB-Stick"},
+        {"de":"Für den Haushalt brauchen wir einen sparsamen Staubsauger.","vi":"Chúng tôi cần máy hút bụi tiết kiệm điện cho gia đình.","en":"We need an energy-efficient vacuum cleaner for the household.","term":"der Haushalt"},
+        {"de":"Die abnehmbaren Träger sind besonders praktisch.","vi":"Dây đeo tháo rời đặc biệt tiện dụng.","en":"The detachable straps are especially practical.","term":"praktisch"},
+        {"de":"Die Rolltreppe führt ins Untergeschoss.","vi":"Thang cuốn dẫn xuống tầng hầm.","en":"The escalator leads to the basement level.","term":"das Untergeschoss"},
+        {"de":"Die Öffnungszeiten weichen an Feiertagen ab.","vi":"Giờ mở cửa thay đổi vào ngày lễ.","en":"The opening hours differ on public holidays.","term":"die Öffnungszeiten"},
+        {"de":"Der Laden öffnet erst nach der Mittagspause.","vi":"Cửa hàng chỉ mở sau giờ nghỉ trưa.","en":"The shop only opens after the lunch break.","achtung":"Verwende die informelle Variante für 'Geschäft/Shop'","term":"öffnen"},
+        {"de":"Bitte schließen Sie das Fach nach Gebrauch.","vi":"Vui lòng đóng ngăn sau khi sử dụng.","en":"Please close the compartment after use.","achtung":"Verwende die informelle Variante für 'Geschäft/Shop' & 20 Uhr","term":"schließen"},
+        {"de":"Trotz Umbau ist das Geschäft täglich von neun bis achtzehn Uhr geöffnet.","vi":"Dù đang sửa sang, cửa hàng vẫn mở hằng ngày từ chín giờ đến mười tám giờ.","en":"Despite renovation work, the shop is open daily from nine to six.","term":"täglich geöffnet von"},
+        {"de":"Das Angebot gilt von Montag bis Freitag.","vi":"Ưu đãi có hiệu lực từ thứ Hai đến thứ Sáu.","en":"The offer is valid from Monday to Friday.","term":"von ... bis ..."},
+        {"de":"Hat die Änderungsschneiderei noch auf?","vi":"Tiệm sửa quần áo còn mở cửa không?","en":"Is the alterations shop still open?","achtung":"Verwende die informelle Variante für 'Geschäft/Shop' & auf sein","term":"auf sein"},
+        {"de":"Um diese Uhrzeit ist die Kasse schon zu.","vi":"Giờ này quầy thanh toán đã đóng rồi.","en":"At this time, the checkout is already closed.","achtung":"Verwende die informelle Variante für 'Geschäft/Shop' & zu sein","term":"zu sein"},
+        {"de":"Der Laden hat wegen Inventur zu.","vi":"Cửa hàng đóng cửa để kiểm kê.","en":"The shop is closed for stocktaking.","achtung":"Verwende die formelle Variante für 'Geschäft/Shop' & zuhaben","term":"zuhaben"},
+        {"de":"Auf dem Schild steht „Nur Barzahlung“.","vi":"Biển ghi “Chỉ nhận tiền mặt”.","en":"The sign says “Cash only”.","term":"das Schild"},
+        {"de":"In der Hauptstadt finden zahlreiche Modemessen statt.","vi":"Nhiều hội chợ thời trang diễn ra ở thủ đô.","en":"Numerous fashion fairs take place in the capital.","term":"die Hauptstadt"},
+        {"de":"Das moderne Design verbindet Funktion und Komfort.","vi":"Thiết kế hiện đại kết hợp công năng và sự thoải mái.","en":"The modern design combines function and comfort.","term":"das Design"},
+        {"de":"Im Schaufenster sieht man topaktuelle Trends.","vi":"Cửa kính trưng bày những xu hướng mới nhất.","en":"The display window shows the latest trends.","term":"topaktuell"},
+        {"de":"Beim Kombinieren wird sie besonders kreativ.","vi":"Cô ấy đặc biệt sáng tạo khi phối đồ.","en":"She becomes particularly creative when combining outfits.","term":"kreativ"},
+        {"de":"Die originelle Verpackung fällt sofort auf.","vi":"Bao bì độc đáo lập tức thu hút sự chú ý.","en":"The original packaging immediately catches the eye.","term":"originell"},
+        {"de":"Der Preisnachlass macht das Angebot attraktiv.","vi":"Mức giảm giá khiến ưu đãi hấp dẫn.","en":"The discount makes the offer attractive.","term":"attraktiv"},
+        {"de":"Die Architektur verbindet Altbau und Neubau.","vi":"Kiến trúc kết hợp nhà cũ với nhà mới.","en":"The architecture combines old and new buildings.","term":"die Architektur"},
+        {"de":"Als Souvenir nehme ich etwas Handgemachtes mit.","vi":"Tôi mang về một món thủ công làm quà lưu niệm.","en":"I take something handmade as a souvenir.","term":"das Souvenir"},
+        {"de":"Diese Erfindung erleichtert den Alltag.","vi":"Phát minh này giúp cuộc sống hằng ngày dễ dàng hơn.","en":"This invention makes everyday life easier.","term":"die Erfindung"},
+        {"de":"Meine Sachen lasse ich in der Umkleidekabine.","vi":"Tôi để đồ của mình trong phòng thử đồ.","en":"I leave my things in the changing cubicle.","term":"die Sache"},
+        {"de":"Die Lieferung wird im Hof abgestellt.","vi":"Hàng giao được đặt ở sân trong.","en":"The delivery is left in the courtyard.","term":"der Hof"},
+        {"de":"Für Jugendliche gilt ein ermäßigter Eintrittspreis.","vi":"Thanh thiếu niên được hưởng giá vé vào cửa ưu đãi.","en":"A reduced admission price applies to young people.","term":"der/die Jugendliche"},
+        {"de":"Zum Ausgehen leihe ich mir ein Kleid.","vi":"Tôi mượn một chiếc váy để đi chơi.","en":"I borrow a dress to go out in.","term":"ausgehen"},
+        {"de":"Beim Fernsehen sehe ich ständig Werbung.","vi":"Khi xem tivi, tôi liên tục thấy quảng cáo.","en":"When watching TV, I constantly see adverts.","term":"fernsehen"},
+        {"de":"Das lässt sich ganz einfach reparieren.","vi":"Cái đó sửa rất dễ.","en":"That is very easy to repair.","term":"einfach"},
+        {"de":"Bewahre den Kassenbon auf jeden Fall auf.","vi":"Nhất định hãy giữ hóa đơn.","en":"Be sure to keep the receipt.","term":"auf jeden Fall"},
+        {"de":"So ein Quatsch, der Rabatt gilt erst morgen!","vi":"Vớ vẩn, ngày mai mới bắt đầu giảm giá!","en":"What nonsense, the discount only starts tomorrow!","term":"Quatsch"},
+        {"de":"Bist du mir wegen der Absage böse?","vi":"Bạn giận tôi vì tôi hủy hẹn à?","en":"Are you angry with me about the cancellation?","term":"böse"},
+        {"de":"Die Jacken kosten gleich viel.","vi":"Những chiếc áo khoác có giá bằng nhau.","en":"The jackets cost the same amount.","achtung":"Nicht verwenden: dasselbe","term":"gleich"},
+        {"de":"Seit vorgestern warte ich auf die Erstattung.","vi":"Tôi chờ hoàn tiền từ hôm kia.","en":"I’ve been waiting for the refund since the day before yesterday.","term":"vorgestern"},
+        {"de":"Ohne Kassenbon ist ein Umtausch schwierig.","vi":"Không có hóa đơn thì khó đổi hàng.","en":"Exchanging an item without a receipt is difficult.","term":"ohne"}
+    ];
+</script>
+<script src="../../assets/js/quiz-language-badges.js"></script>
+<script src="../../assets/js/quiz-engine.js"></script>
+
+</body>
+</html>

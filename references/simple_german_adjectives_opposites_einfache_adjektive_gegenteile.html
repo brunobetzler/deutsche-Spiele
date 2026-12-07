@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adjektive &amp; Gegenteile · Deutsche Spiele</title>
+  <style>
+    /* =====================================================================
+       Design Tokens & Reset
+       ===================================================================== */
+    :root {
+      --bg-page: #f1f5f9;
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-header: #0f172a;
+      --border-card: #cbd5e1;
+      --border-row: #e2e8f0;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+
+      --accent: #1e3a8a;
+      --accent-soft: #e0e7ff;
+      --opp-accent: #0f766e;
+
+      --tag-bg: #f1f5f9;
+      --tag-border: #cbd5e1;
+
+      --radius-card: 14px;
+      --radius-pill: 999px;
+      --shadow-card: 0 6px 22px rgba(15, 23, 42, 0.06);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      background-color: var(--bg-page);
+    }
+
+    body {
+      padding: 24px 16px 48px;
+    }
+
+    .page-container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+    }
+
+    /* =====================================================================
+       Header Section
+       ===================================================================== */
+    .header-card {
+      padding: 24px 28px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .level-pill {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #a5b4fc;
+    }
+
+    .rule-note {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .page-title {
+      margin: 0 0 8px;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
+
+    .page-subtitle {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================================
+       Filter & Search Toolbar
+       ===================================================================== */
+    .table-card {
+      overflow: hidden;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border-card);
+      background: var(--bg-card);
+    }
+
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toolbar-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .search-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 0 1 320px;
+      min-width: 220px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border-card);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 150ms ease, background-color 150ms ease;
+    }
+
+    .search-input:focus {
+      background: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .clear-btn {
+      appearance: none;
+      border: 1px solid var(--border-card);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 11px;
+      border-radius: 10px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .clear-btn:hover {
+      background: #e2e8f0;
+      color: var(--text-primary);
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      border: 1px solid var(--border-card);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+
+    .filter-btn:hover {
+      background: #e2e8f0;
+      color: var(--text-primary);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    /* =====================================================================
+       Side-by-Side Adjectives & Opposites Table
+       ===================================================================== */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table.adj-table {
+      width: 100%;
+      min-width: 820px;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    table.adj-table thead th {
+      background: var(--bg-header);
+      color: #f8fafc;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 12px 16px;
+      white-space: nowrap;
+    }
+
+    table.adj-table thead th:first-child {
+      padding-left: 24px;
+    }
+
+    table.adj-table thead th:last-child {
+      padding-right: 24px;
+    }
+
+    table.adj-table tbody td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-row);
+      vertical-align: top;
+    }
+
+    table.adj-table tbody td:first-child {
+      padding-left: 24px;
+    }
+
+    table.adj-table tbody td:last-child {
+      padding-right: 24px;
+    }
+
+    table.adj-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.adj-table tbody tr:hover td {
+      background: var(--bg-subtle);
+    }
+
+    .adj-main {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--accent);
+    }
+
+    .adj-opp {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--opp-accent);
+    }
+
+    .en-sub {
+      display: block;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 400;
+      margin-top: 2px;
+    }
+
+    .badge-row {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .group-pill {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      font-size: 11.5px;
+      font-weight: 700;
+      background: var(--tag-bg);
+      border: 1px solid var(--tag-border);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .ex-de {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .ex-en {
+      display: block;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .is-hidden {
+      display: none;
+    }
+
+    .empty-state {
+      padding: 26px 24px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 14px 10px 36px;
+      }
+
+      .header-card,
+      .toolbar {
+        padding: 16px;
+      }
+
+      .page-title {
+        font-size: 21px;
+      }
+
+      .search-wrap {
+        flex: 1 1 100%;
+        min-width: 0;
+      }
+    }
+  </style>
+    <link rel="stylesheet" href="../assets/css/study-theme.css">
+    <script src="../assets/js/study-theme.js" defer></script>
+</head>
+<body class="study-page study-reference">
+<nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../index.html">All chapters</a></nav>
+  <div class="page-container">
+    <!-- Top Header -->
+    <header class="card header-card">
+      <div class="header-top">
+        <span class="level-pill">German Grammar &middot; Einfache Adjektive</span>
+        <span class="rule-note">No ending change in predicate position after <em>sein / werden / bleiben</em></span>
+      </div>
+      <h1 class="page-title">Adjektive &amp; Gegenteile</h1>
+      <p class="page-subtitle">
+        Side-by-side reference of simple German adjectives and their opposites, combining the core adjective set with all worksheet items (1–20).
+      </p>
+    </header>
+
+    <!-- Filter Toolbar & Table -->
+    <section class="card table-card" aria-label="Simple German Adjectives and Opposites Table">
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <h2 class="toolbar-title">Adjectives &amp; Opposites</h2>
+          <div class="search-wrap">
+            <input
+              type="search"
+              id="adj-search"
+              class="search-input"
+              placeholder="Search German, opposite, or English..."
+              aria-label="Search adjectives and opposites"
+            />
+            <button type="button" id="adj-clear" class="clear-btn">Clear</button>
+          </div>
+        </div>
+
+        <div class="filter-group" id="adj-filters" role="group" aria-label="Filter adjectives by category">
+          <button type="button" class="filter-btn active" data-group="all">All — Alle</button>
+          <button type="button" class="filter-btn" data-group="size">Size &amp; Length — Größe &amp; Länge</button>
+          <button type="button" class="filter-btn" data-group="body">Age, Body &amp; Health — Alter, Körper &amp; Gesundheit</button>
+          <button type="button" class="filter-btn" data-group="feeling">Feelings &amp; Speed — Gefühle &amp; Tempo</button>
+          <button type="button" class="filter-btn" data-group="quality">Temp, Price &amp; Quality — Temperatur, Preis &amp; Qualität</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="adj-table">
+          <thead>
+            <tr>
+              <th scope="col">Adjective</th>
+              <th scope="col">Opposite Adjective</th>
+              <th scope="col">Group</th>
+              <th scope="col">Example</th>
+            </tr>
+          </thead>
+          <tbody id="adj-tbody">
+            <!-- Size & Length -->
+            <tr data-group="size">
+              <td>
+                <span class="adj-main">groß</span>
+                <span class="en-sub">big / tall</span>
+              </td>
+              <td>
+                <span class="adj-opp">klein</span>
+                <span class="en-sub">small / short</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Size &amp; Length — Größe &amp; Länge</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Er ist groß, aber das Kind ist klein.</span>
+                <span class="ex-en">He is tall, but the child is small.</span>
+              </td>
+            </tr>
+            <tr data-group="size">
+              <td>
+                <span class="adj-main">lang</span>
+                <span class="en-sub">long</span>
+              </td>
+              <td>
+                <span class="adj-opp">kurz</span>
+                <span class="en-sub">short</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Size &amp; Length — Größe &amp; Länge</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Der Weg ist lang, die Pause ist kurz.</span>
+                <span class="ex-en">The path is long, the break is short.</span>
+              </td>
+            </tr>
+
+            <!-- Age, Body & Health -->
+            <tr data-group="body">
+              <td>
+                <span class="adj-main">jung</span>
+                <span class="en-sub">young</span>
+              </td>
+              <td>
+                <span class="adj-opp">alt</span>
+                <span class="en-sub">old</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Age, Body &amp; Health — Alter, Körper &amp; Gesundheit</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Das Kind ist jung, der Mann ist alt.</span>
+                <span class="ex-en">The child is young, the man is old.</span>
+              </td>
+            </tr>
+            <tr data-group="body">
+              <td>
+                <span class="adj-main">stark</span>
+                <span class="en-sub">strong</span>
+              </td>
+              <td>
+                <span class="adj-opp">schwach</span>
+                <span class="en-sub">weak</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Age, Body &amp; Health — Alter, Körper &amp; Gesundheit</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Er ist stark und nicht schwach.</span>
+                <span class="ex-en">He is strong and not weak.</span>
+              </td>
+            </tr>
+            <tr data-group="body">
+              <td>
+                <span class="adj-main">dick</span>
+                <span class="en-sub">fat / thick</span>
+              </td>
+              <td>
+                <span class="adj-opp">dünn</span>
+                <span class="en-sub">thin / slim</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Age, Body &amp; Health — Alter, Körper &amp; Gesundheit</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Er ist dick; sie ist dünn.</span>
+                <span class="ex-en">He is chubby; she is thin.</span>
+              </td>
+            </tr>
+            <tr data-group="body">
+              <td>
+                <span class="adj-main">krank</span>
+                <span class="en-sub">sick / ill</span>
+              </td>
+              <td>
+                <span class="adj-opp">gesund</span>
+                <span class="en-sub">healthy</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Age, Body &amp; Health — Alter, Körper &amp; Gesundheit</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Heute ist er krank, morgen ist er gesund.</span>
+                <span class="ex-en">Today he is sick, tomorrow he is healthy.</span>
+              </td>
+            </tr>
+
+            <!-- Feelings & Speed -->
+            <tr data-group="feeling">
+              <td>
+                <span class="adj-main">glücklich</span>
+                <span class="en-sub">happy</span>
+              </td>
+              <td>
+                <span class="adj-opp">traurig</span>
+                <span class="en-sub">sad</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Feelings &amp; Speed — Gefühle &amp; Tempo</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Sie ist glücklich, er ist traurig.</span>
+                <span class="ex-en">She is happy, he is sad.</span>
+              </td>
+            </tr>
+            <tr data-group="feeling">
+              <td>
+                <span class="adj-main">hungrig</span>
+                <span class="en-sub">hungry</span>
+              </td>
+              <td>
+                <span class="adj-opp">satt</span>
+                <span class="en-sub">full (not hungry)</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Feelings &amp; Speed — Gefühle &amp; Tempo</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Jetzt bin ich hungrig, später bin ich satt.</span>
+                <span class="ex-en">Now I am hungry, later I am full.</span>
+              </td>
+            </tr>
+            <tr data-group="feeling">
+              <td>
+                <span class="adj-main">schnell</span>
+                <span class="en-sub">fast</span>
+              </td>
+              <td>
+                <span class="adj-opp">langsam</span>
+                <span class="en-sub">slow</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Feelings &amp; Speed — Gefühle &amp; Tempo</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Er läuft schnell, sie ist langsam.</span>
+                <span class="ex-en">He runs fast, she is slow.</span>
+              </td>
+            </tr>
+            <tr data-group="feeling">
+              <td>
+                <span class="adj-main">müde</span>
+                <span class="en-sub">tired</span>
+              </td>
+              <td>
+                <span class="adj-opp">wach / fit</span>
+                <span class="en-sub">awake / fit</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Feelings &amp; Speed — Gefühle &amp; Tempo</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Abends bin ich müde, morgens bin ich wach.</span>
+                <span class="ex-en">In the evening I am tired, in the morning I am awake.</span>
+              </td>
+            </tr>
+            <tr data-group="feeling">
+              <td>
+                <span class="adj-main">froh</span>
+                <span class="en-sub">glad / cheerful</span>
+              </td>
+              <td>
+                <span class="adj-opp">traurig</span>
+                <span class="en-sub">sad</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Feelings &amp; Speed — Gefühle &amp; Tempo</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Wir sind froh und nicht traurig.</span>
+                <span class="ex-en">We are glad and not sad.</span>
+              </td>
+            </tr>
+
+            <!-- Temp, Price & Quality -->
+            <tr data-group="quality">
+              <td>
+                <span class="adj-main">reich</span>
+                <span class="en-sub">rich</span>
+              </td>
+              <td>
+                <span class="adj-opp">arm</span>
+                <span class="en-sub">poor</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Temp, Price &amp; Quality — Temperatur, Preis &amp; Qualität</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Er ist reich; sie ist arm.</span>
+                <span class="ex-en">He is rich; she is poor.</span>
+              </td>
+            </tr>
+            <tr data-group="quality">
+              <td>
+                <span class="adj-main">warm</span>
+                <span class="en-sub">warm</span>
+              </td>
+              <td>
+                <span class="adj-opp">kalt</span>
+                <span class="en-sub">cold</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Temp, Price &amp; Quality — Temperatur, Preis &amp; Qualität</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Es ist warm im Zimmer, kalt draußen.</span>
+                <span class="ex-en">It is warm inside, cold outside.</span>
+              </td>
+            </tr>
+            <tr data-group="quality">
+              <td>
+                <span class="adj-main">heiß</span>
+                <span class="en-sub">hot</span>
+              </td>
+              <td>
+                <span class="adj-opp">kalt</span>
+                <span class="en-sub">cold</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Temp, Price &amp; Quality — Temperatur, Preis &amp; Qualität</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Es ist heiß am Strand, kalt im Wasser.</span>
+                <span class="ex-en">It is hot on the beach, cold in the water.</span>
+              </td>
+            </tr>
+            <tr data-group="quality">
+              <td>
+                <span class="adj-main">billig</span>
+                <span class="en-sub">cheap / inexpensive</span>
+              </td>
+              <td>
+                <span class="adj-opp">teuer</span>
+                <span class="en-sub">expensive</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Temp, Price &amp; Quality — Temperatur, Preis &amp; Qualität</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Das Ticket ist billig, das Auto ist teuer.</span>
+                <span class="ex-en">The ticket is cheap, the car is expensive.</span>
+              </td>
+            </tr>
+            <tr data-group="quality">
+              <td>
+                <span class="adj-main">sauber</span>
+                <span class="en-sub">clean</span>
+              </td>
+              <td>
+                <span class="adj-opp">schmutzig</span>
+                <span class="en-sub">dirty</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Temp, Price &amp; Quality — Temperatur, Preis &amp; Qualität</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Das Hemd ist sauber, der Boden ist schmutzig.</span>
+                <span class="ex-en">The shirt is clean, the floor is dirty.</span>
+              </td>
+            </tr>
+            <tr data-group="quality">
+              <td>
+                <span class="adj-main">gut</span>
+                <span class="en-sub">good</span>
+              </td>
+              <td>
+                <span class="adj-opp">schlecht</span>
+                <span class="en-sub">bad</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Temp, Price &amp; Quality — Temperatur, Preis &amp; Qualität</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Das Essen ist gut, das Wetter ist schlecht.</span>
+                <span class="ex-en">The food is good, the weather is bad.</span>
+              </td>
+            </tr>
+            <tr data-group="quality">
+              <td>
+                <span class="adj-main">neu</span>
+                <span class="en-sub">new</span>
+              </td>
+              <td>
+                <span class="adj-opp">alt</span>
+                <span class="en-sub">old</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Temp, Price &amp; Quality — Temperatur, Preis &amp; Qualität</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Mein Handy ist neu, dein Buch ist alt.</span>
+                <span class="ex-en">My phone is new, your book is old.</span>
+              </td>
+            </tr>
+            <tr data-group="quality">
+              <td>
+                <span class="adj-main">einfach</span>
+                <span class="en-sub">easy / simple</span>
+              </td>
+              <td>
+                <span class="adj-opp">schwer</span>
+                <span class="en-sub">difficult / heavy</span>
+              </td>
+              <td>
+                <div class="badge-row"><span class="group-pill">Temp, Price &amp; Quality — Temperatur, Preis &amp; Qualität</span></div>
+              </td>
+              <td>
+                <span class="ex-de">Die Frage ist einfach, die Prüfung ist schwer.</span>
+                <span class="ex-en">The question is easy, the exam is difficult.</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div id="adj-empty" class="empty-state is-hidden">
+          No adjectives match your current filter or search query.
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        var filterButtons = document.querySelectorAll("#adj-filters .filter-btn");
+        var searchInput = document.getElementById("adj-search");
+        var clearButton = document.getElementById("adj-clear");
+        var tbody = document.getElementById("adj-tbody");
+        var emptyState = document.getElementById("adj-empty");
+        var rows = tbody ? Array.prototype.slice.call(tbody.querySelectorAll("tr")) : [];
+        var activeGroup = "all";
+
+        function updateRows() {
+          var query = searchInput ? searchInput.value.trim().toLowerCase() : "";
+          var visibleCount = 0;
+
+          for (var i = 0; i < rows.length; i++) {
+            var row = rows[i];
+            var group = row.getAttribute("data-group") || "";
+            var matchesGroup = activeGroup === "all" || group === activeGroup;
+            var matchesQuery = !query || row.textContent.toLowerCase().indexOf(query) !== -1;
+
+            if (matchesGroup && matchesQuery) {
+              row.classList.remove("is-hidden");
+              visibleCount += 1;
+            } else {
+              row.classList.add("is-hidden");
+            }
+          }
+
+          if (emptyState) {
+            if (visibleCount === 0) {
+              emptyState.classList.remove("is-hidden");
+            } else {
+              emptyState.classList.add("is-hidden");
+            }
+          }
+        }
+
+        for (var b = 0; b < filterButtons.length; b++) {
+          filterButtons[b].addEventListener("click", function () {
+            activeGroup = this.getAttribute("data-group") || "all";
+            for (var k = 0; k < filterButtons.length; k++) {
+              filterButtons[k].classList.remove("active");
+            }
+            this.classList.add("active");
+            updateRows();
+          });
+        }
+
+        if (searchInput) {
+          searchInput.addEventListener("input", updateRows);
+        }
+
+        if (clearButton) {
+          clearButton.addEventListener("click", function () {
+            activeGroup = "all";
+            if (searchInput) {
+              searchInput.value = "";
+              searchInput.focus();
+            }
+            for (var k = 0; k < filterButtons.length; k++) {
+              var isAll = filterButtons[k].getAttribute("data-group") === "all";
+              filterButtons[k].classList.toggle("active", isAll);
+            }
+            updateRows();
+          });
+        }
+      } catch (err) {
+        if (window.console && typeof window.console.error === "function") {
+          window.console.error("Error initializing adjective filter:", err);
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
