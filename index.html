@@ -12,6 +12,8 @@
   <script src="assets/js/topic-groups.js" defer></script>
   <script src="assets/js/index-topics.js" defer></script>
   <script src="assets/js/index-navigation.js" defer></script>
+  <link rel="stylesheet" href="assets/css/index-search.css">
+  <script src="assets/js/index-search.js" defer></script>
 </head>
 <body class="study-page study-hub">
   <nav class="study-nav" aria-label="Hauptnavigation">
@@ -23,6 +25,26 @@
       <div class="intro-copy"><p class="eyebrow">DEIN DEUTSCH. DEIN TEMPO.</p><h1>Ein bisschen üben.<br><span>Viel weiterkommen.</span></h1><p class="intro-text">Deine Kapitel, klare Erklärungen und neue Wörter.<br>Alles an einem Ort. Ein Schritt nach dem anderen.</p><div class="intro-actions"><a class="intro-primary" href="#a1">Kapitel entdecken</a><a class="intro-secondary" href="#grammar">Grammatik nachschlagen</a></div></div>
       <a class="intro-feature" href="chapters/A2/A2_KAPITEL_1.html"><span class="feature-eyebrow">NEU IN DEINEM LERNPLAN</span><span class="feature-level">A2<span>01</span></span><span class="feature-title">Deine erste<br>A2-Stunde.</span><span class="feature-topics">Familie · Beruf &amp; Uni · Wohnen · Freizeit</span><span class="feature-link">Kapitel 1 öffnen</span></a>
     </header>
+    <section class="hub-search" aria-label="Lerninhalte suchen">
+      <div class="hub-search-card" data-search-kind="topics">
+        <p class="eyebrow">IN ALLEN KAPITELN</p>
+        <h2>Themen finden</h2>
+        <p>Suche gleichzeitig in A1, A2 und allen weiteren Kapiteln.</p>
+        <label for="topic-search">Welches Thema möchtest du üben?</label>
+        <div class="hub-search-field"><input id="topic-search" type="search" placeholder="z. B. Schule, Familie, Präpositionen" autocomplete="off" aria-controls="topic-search-results"><button type="button" aria-label="Themensuche leeren">Löschen</button></div>
+        <p class="hub-search-status" role="status" aria-live="polite"></p>
+        <ul id="topic-search-results" class="hub-search-results" hidden></ul>
+      </div>
+      <div class="hub-search-card" data-search-kind="grammar">
+        <p class="eyebrow">ZUM NACHSCHLAGEN</p>
+        <h2>Grammatik finden</h2>
+        <p>Finde die passende Grammatik- oder Wortschatzreferenz.</p>
+        <label for="grammar-search">Welche Erklärung suchst du?</label>
+        <div class="hub-search-field"><input id="grammar-search" type="search" placeholder="z. B. Modalverben, Kasus, Adjektive" autocomplete="off" aria-controls="grammar-search-results"><button type="button" aria-label="Grammatiksuche leeren">Löschen</button></div>
+        <p class="hub-search-status" role="status" aria-live="polite"></p>
+        <ul id="grammar-search-results" class="hub-search-results" hidden></ul>
+      </div>
+    </section>
     <nav class="level-navigation" aria-label="Sprachniveau">
       <a class="level-link level-ready" href="#a1"><strong>A1</strong><span>12 Kapitel</span></a>
       <a class="level-link level-ready level-current" href="#a2"><strong>A2</strong><span>2 Kapitel · Neu</span></a>

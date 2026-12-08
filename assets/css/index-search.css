@@ -1,0 +1,21 @@
+.study-hub .hub-search{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:24px 0}
+.study-hub .hub-search-card{min-width:0;padding:26px;border:1px solid #d5dfce;border-radius:18px;background:#fff}
+.study-hub .hub-search-card .eyebrow{margin:0 0 10px;color:#557043;font-size:11px;letter-spacing:1.5px}
+.study-hub .hub-search-card h2{margin:0;color:#143f35;font-size:24px;letter-spacing:-.5px}
+.study-hub .hub-search-card>p:not(.eyebrow){color:#5b7066;font-size:14px;line-height:1.6}
+.study-hub .hub-search-card label{display:block;margin:20px 0 8px;font-size:14px;font-weight:600;color:#244c3d}
+.study-hub .hub-search-field{display:flex;gap:8px}
+.study-hub .hub-search-field input{min-width:0;width:100%;min-height:48px;padding:12px;border:1px solid #b9cbb0;border-radius:9px;background:#f7f9f4;font:inherit;font-size:14px;color:#183c32}
+.study-hub .hub-search-field button{padding:8px 12px;border:1px solid #d5dfce;border-radius:9px;background:#edf3e6;color:#244c3d;cursor:pointer;font:inherit;font-size:13px}
+.study-hub .hub-search-field button:disabled{opacity:.5;cursor:default}
+.study-hub .hub-search-card :is(a,input,button):focus-visible{outline:3px solid #6e9348;outline-offset:3px}
+.study-hub .hub-search-card .hub-search-status{margin:12px 0 0;min-height:22px;font-size:13px}
+.study-hub .hub-search-results{list-style:none;margin:14px 0 0;padding:0;max-height:380px;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+.study-hub .hub-search-results[hidden]{display:none}
+.study-hub .hub-search-results li+li{border-top:1px solid #e0e7da}
+.study-hub .hub-search-results a{display:grid;gap:5px;padding:14px 10px;text-decoration:none;border-radius:8px;color:#183c32;overflow-wrap:anywhere}
+.study-hub .hub-search-results a:hover{background:#edf3e6}
+.study-hub .hub-search-results strong{font-size:15px}
+.study-hub .hub-search-results span{font-size:13px;color:#526b5e}
+.study-hub .hub-search-results small{font-size:11px;color:#65785a}
+@media(max-width:760px){.study-hub .hub-search{grid-template-columns:1fr;gap:14px}.study-hub .hub-search-card{padding:20px}.study-hub .hub-search-results{max-height:320px}}
