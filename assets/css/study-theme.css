@@ -729,3 +729,10 @@ body.study-page.study-reference table .category-banner-row td {
 }
 
 .study-page mark.vocab-highlight { background: #ffeb3b !important; color: #171717 !important; padding: 0 .2em; border-radius: .15em; font-weight: 800; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.comparison-exercises { margin: 16px 0 22px; padding: 16px 18px; background: var(--bg-subtle, #f8fafc); border: 1px solid var(--border-card, #cbd5e1); border-radius: 10px; }
+.comparison-exercises h4 { margin: 14px 0 8px; color: var(--accent, #1e3a8a); font-size: 15px; }
+.comparison-exercises h4:first-child { margin-top: 0; }
+.comparison-exercises p { color: var(--text-secondary, #334155); }
+.comparison-exercises ol { padding-left: 24px; }
+.comparison-exercises li { margin: 8px 0; }
+.comparison-exercises strong { color: var(--opp-accent, #0f766e); }
