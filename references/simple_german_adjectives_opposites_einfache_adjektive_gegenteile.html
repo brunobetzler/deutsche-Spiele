@@ -360,6 +360,23 @@
         min-width: 0;
       }
     }
+
+    .comparison-card { padding: 22px 24px; }
+    .comparison-card h2 { margin: 0 0 6px; font-size: 19px; color: var(--text-primary); }
+    .comparison-card > p { margin: 0 0 18px; color: var(--text-secondary); }
+    .comparison-card h3 { margin: 22px 0 10px; font-size: 16px; color: var(--accent); }
+    .comparison-card h3:first-of-type { margin-top: 0; }
+    .comparison-table-wrap { width: 100%; overflow-x: auto; margin-bottom: 12px; }
+    .comparison-table { width: 100%; border-collapse: collapse; text-align: left; }
+    .comparison-table th, .comparison-table td { padding: 10px 12px; border: 1px solid var(--border-row); vertical-align: top; }
+    .comparison-table thead th { background: #e8eefc; color: #1e3a8a; }
+    .comparison-table tbody tr:nth-child(even) { background: var(--bg-subtle); }
+    .comparison-formula { font-weight: 700; color: var(--accent); white-space: nowrap; }
+    .comparison-note { margin: 10px 0 0; padding: 11px 13px; background: var(--bg-subtle); border-left: 4px solid var(--opp-accent); border-radius: 6px; color: var(--text-secondary); }
+    @media (max-width: 640px) {
+      .comparison-card { padding: 18px 14px; }
+      .comparison-table { min-width: 620px; }
+    }
   </style>
     <link rel="stylesheet" href="../assets/css/study-theme.css">
     <script src="../assets/js/study-theme.js" defer></script>
@@ -378,6 +395,45 @@
         Side-by-side reference of simple German adjectives and their opposites, combining the core adjective set with all worksheet items (1–20).
       </p>
     </header>
+
+
+    <section class="card comparison-card" aria-labelledby="comparison-title">
+      <h2 id="comparison-title">Adjektive vergleichen — Comparing adjectives</h2>
+      <p>Use <em>wie</em> to say two things are equal in a quality; use the comparative with <em>als</em> when they differ.</p>
+
+      <h3>Gleichheit — Equality</h3>
+      <div class="comparison-table-wrap">
+        <table class="comparison-table">
+          <thead><tr><th scope="col">Meaning / case</th><th scope="col">Pattern</th><th scope="col">Example</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Equal degree</th><td class="comparison-formula">so + adjective + wie</td><td><em>Ich bin so groß wie du.</em><br>I am as tall as you.</td></tr>
+            <tr><th scope="row">Exactly the same degree</th><td class="comparison-formula">genauso / genau so / ebenso + adjective + wie</td><td><em>Der Weg ist genauso lang wie der andere.</em><br>The route is exactly as long as the other one.</td></tr>
+            <tr><th scope="row">Almost equal</th><td class="comparison-formula">fast / beinahe + so + adjective + wie</td><td><em>Das Zimmer ist fast so groß wie unseres.</em><br>The room is almost as big as ours.</td></tr>
+            <tr><th scope="row">Not quite equal</th><td class="comparison-formula">nicht ganz so + adjective + wie</td><td><em>Der Film ist nicht ganz so spannend wie das Buch.</em><br>The film is not quite as exciting as the book.</td></tr>
+            <tr><th scope="row">Unequal: less</th><td class="comparison-formula">nicht so + adjective + wie</td><td><em>Ich bin nicht so groß wie du.</em><br>I am not as tall as you.</td></tr>
+            <tr><th scope="row">Double / half as much</th><td class="comparison-formula">doppelt / halb so + adjective + wie</td><td><em>Der Tisch ist doppelt so breit wie der Schreibtisch.</em><br>The table is twice as wide as the desk.<br><em>Die Strecke ist halb so lang wie gestern.</em><br>The distance is half as long as yesterday.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="comparison-note"><strong>Key point:</strong> Equality uses the adjective in its base form: <em>so groß wie</em>, not <em>größer wie</em>.</p>
+
+      <h3>Komparativ — Comparative</h3>
+      <div class="comparison-table-wrap">
+        <table class="comparison-table">
+          <thead><tr><th scope="col">Case / formation</th><th scope="col">Rule or form</th><th scope="col">Example</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Most adjectives</th><td class="comparison-formula">adjective + -er</td><td><em>schnell → schneller</em><br><em>Mein Zug ist schneller als deiner.</em><br>My train is faster than yours.</td></tr>
+            <tr><th scope="row">Some adjectives ending in unstressed -el / -er</th><td>Drop the unstressed <em>e</em> before <em>-er</em>.</td><td><em>dunkel → dunkler</em><br><em>teuer → teurer</em><br><em>komfortabel → komfortabler</em></td></tr>
+            <tr><th scope="row">Umlaut in some short adjectives</th><td>Add <em>-er</em>; some adjectives also change <em>a, o, u</em> to <em>ä, ö, ü</em>. This is not automatic for every adjective.</td><td><em>alt → älter</em>, <em>arm → ärmer</em>, <em>groß → größer</em>, <em>jung → jünger</em>, <em>lang → länger</em></td></tr>
+            <tr><th scope="row">Irregular forms</th><td>Learn these common forms individually.</td><td><em>gut → besser</em><br><em>hoch → höher</em><br><em>viel → mehr</em><br><em>gern → lieber</em><br><em>nah → näher</em><br><em>oft → öfter</em></td></tr>
+            <tr><th scope="row">Comparing two different things</th><td class="comparison-formula">comparative + als</td><td><em>Die pinkfarbene Tasche ist kleiner als die schwarze Tasche.</em><br>The pink bag is smaller than the black bag.</td></tr>
+            <tr><th scope="row">Before a noun</th><td>Add the normal adjective ending after the comparative.</td><td><em>ein kleinerer Tisch</em> — a smaller table<br><em>die ältere Schwester</em> — the older sister</td></tr>
+            <tr><th scope="row">Predicate adjective</th><td>No adjective ending after <em>sein, werden</em> or <em>bleiben</em>.</td><td><em>Der Rucksack ist schöner.</em><br>The backpack is nicer.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="comparison-note"><strong>Remember:</strong> Use <em>als</em> with a comparative (<em>schneller als</em>) and <em>wie</em> with equality (<em>so schnell wie</em>).</p>
+    </section>
 
     <!-- Filter Toolbar & Table -->
     <section class="card table-card" aria-label="Simple German Adjectives and Opposites Table">
