@@ -1,4 +1,4 @@
-// Keep the worksheet readable by default; allow learners to cover the answers.
+// Cover answers until the learner chooses to reveal them.
 (() => {
   document.querySelectorAll('.comparison-exercises').forEach((section, index) => {
     const button = document.createElement('button');
@@ -7,8 +7,9 @@
     const listId = `comparison-answers-${index}`;
     section.id = listId;
     button.setAttribute('aria-controls', listId);
-    button.setAttribute('aria-pressed', 'false');
-    button.textContent = 'Antworten verdecken · Hide answers';
+    section.classList.add('answers-hidden');
+    button.setAttribute('aria-pressed', 'true');
+    button.textContent = 'Antworten zeigen · Show answers';
     button.addEventListener('click', () => {
       const hidden = section.classList.toggle('answers-hidden');
       button.setAttribute('aria-pressed', String(hidden));
