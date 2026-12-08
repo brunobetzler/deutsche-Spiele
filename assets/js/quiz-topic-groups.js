@@ -66,7 +66,9 @@ window.QUIZ_TOPIC_GROUPS = {
       "questions": [
         "Sprechen Sie mit drei Personen. Stellen Sie die Fragen und machen Sie Notizen. Wechseln Sie nach jedem Gespräch Ihre Gesprächspartnerin oder Ihren Gesprächspartner.",
         "Setze das Modalverb im Präteritum ein!",
-        "Wählen Sie drei Tätigkeiten von Seite 1. Fragen Sie nach Wünschen und Gründen. Notieren Sie die Antworten."
+        "Wählen Sie drei Tätigkeiten von Seite 1. Fragen Sie nach Wünschen und Gründen. Notieren Sie die Antworten.",
+        "Sie bekommen eine Karte und erzählen Ihrem Partner / Ihrer Partnerin etwas über Ihr Leben.",
+        "Ihr Bekannter Cédric möchte als Au-pair bei einer Familie in Deutschland arbeiten und muss ein Formular ausfüllen. Er bittet Sie um Hilfe. Schreiben Sie die fünf fehlenden Informationen in das Formular."
       ]
     },
     {
