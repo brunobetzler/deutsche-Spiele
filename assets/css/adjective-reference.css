@@ -64,3 +64,12 @@ body.study-page.study-reference.adjective-page > .page-container { max-width: 11
  body.study-page.study-reference.adjective-page .comparison-table :is(th, td) { padding: 5px 0 !important; }
  body.study-page.study-reference.adjective-page table.adj-table tbody td { padding: 12px !important; }
 }
+.adjective-page details.comparison-exercises { padding: 0; overflow: hidden; }
+.adjective-page .comparison-exercises > summary { padding: 18px 20px; color: #104f47; font-size: 17px; font-weight: 700; cursor: pointer; }
+.adjective-page .comparison-exercises > summary:hover { background: #e8f2ec; }
+.adjective-page .comparison-exercises > summary:focus-visible { outline: 3px solid #b47623; outline-offset: -3px; }
+.adjective-page .comparison-exercises[open] > summary { border-bottom: 1px solid #d5e1dc; }
+.adjective-page .comparison-exercises > .exercise-content { padding: 18px 20px; }
+@media (max-width: 700px) {
+ .adjective-page .comparison-exercises > summary, .adjective-page .comparison-exercises > .exercise-content { padding: 14px; }
+}

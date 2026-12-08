@@ -14,7 +14,7 @@
       button.setAttribute('aria-pressed', String(hidden));
       button.textContent = hidden ? 'Antworten zeigen · Show answers' : 'Antworten verdecken · Hide answers';
     });
-    section.querySelector('h4').after(button);
+    section.querySelector('.exercise-content').prepend(button);
   });
   document.querySelectorAll('#adj-filters button').forEach(button => {
     button.setAttribute('aria-pressed', String(button.classList.contains('active')));
