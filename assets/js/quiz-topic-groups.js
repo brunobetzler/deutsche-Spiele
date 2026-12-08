@@ -2652,7 +2652,15 @@ window.QUIZ_TOPIC_GROUPS = {
         "Die Miete war zu hoch, deshalb haben wir weitergesucht.",
         "Wir leben zusammen und teilen uns die Haushaltskosten.",
         "Das Apartment liegt nicht zentral, aber die Nebenkosten sind hoch.",
-        "Wir haben jetzt ein Haus auf dem Land. Es ist sehr alt und wir müssen noch viel renovieren. Aber es ist schön ruhig dort."
+        "Wir haben jetzt ein Haus auf dem Land. Es ist sehr alt und wir müssen noch viel renovieren. Aber es ist schön ruhig dort.",
+        "Der Bus hält vor dem Rathaus.",
+        "Sie will über die Straße gehen.",
+        "Vor dem Dom wartet der Stadtführer auf die Besucher.",
+        "Wir gehen durch den Dom und danach in das Museum nebenan.",
+        "Das Auto steht in der Garage, aber das Fahrrad lehnt vor der Garage.",
+        "Stell die Werkzeugkiste bitte neben das Regal in der Garage.",
+        "Im Keller lagern die Nachbarn ihre Winterreifen.",
+        "Die Nachbarn tragen die Winterreifen in den Keller."
       ],
       "keywords": [
         "mieten",
@@ -2660,7 +2668,11 @@ window.QUIZ_TOPIC_GROUPS = {
         "das Stadtzentrum",
         "auf dem Land leben",
         "weitersuchen",
-        "zusammenleben"
+        "zusammenleben",
+        "der Dom",
+        "die Garage",
+        "der Keller",
+        "Wechselpräpositionen"
       ]
     },
     {
