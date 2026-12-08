@@ -19,9 +19,56 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Build the four-panel chapter explorer used by A2 Kapitel 1.
+  const initializeTopicTabs = (nav) => {
+    const tabs = [...nav.querySelectorAll('[role="tab"]')];
+    const panelFor = (tab) => document.getElementById(tab.getAttribute('aria-controls'));
+    const initiallySelected = tabs.find((tab) => tab.getAttribute('aria-selected') === 'true' || tab.classList.contains('is-active')) || tabs[0];
+    tabs.forEach((tab) => {
+      const selected = tab === initiallySelected;
+      tab.classList.toggle('is-active', selected);
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      const panel = panelFor(tab);
+      if (panel) panel.hidden = !selected;
+    });
+
+    const activate = (tab, focus = false) => {
+      tabs.forEach((item) => {
+        const selected = item === tab;
+        item.classList.toggle('is-active', selected);
+        item.setAttribute('aria-selected', String(selected));
+        item.tabIndex = selected ? 0 : -1;
+        const panel = panelFor(item);
+        if (panel) panel.hidden = !selected;
+      });
+      if (focus) tab.focus();
+    };
+    nav.addEventListener('click', (event) => {
+      const tab = event.target.closest('[role="tab"]');
+      if (tab && tabs.includes(tab)) { event.preventDefault(); activate(tab); }
+    });
+    nav.addEventListener('keydown', (event) => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      let next;
+      if (event.key === 'ArrowDown' || event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+      else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length - 1;
+      else return;
+      event.preventDefault();
+      activate(tabs[next], true);
+    });
+  };
+
+  // Build the four-panel chapter explorer when a page does not provide one.
   const chapter = document.querySelector('body.study-page.study-quiz > .container');
-  if (!chapter || chapter.querySelector('.topic-explorer')) return;
+  if (!chapter) return;
+  const existingNav = chapter.querySelector(':scope > .topic-explorer .topic-switcher[role="tablist"]');
+  if (existingNav) {
+    initializeTopicTabs(existingNav);
+    return;
+  }
   const chapterTitle = chapter.querySelector('.header .chapter-badge')?.textContent.trim();
   const mainHeading = chapter.querySelector('.header h1');
   if (chapterTitle && mainHeading) mainHeading.textContent = chapterTitle;
@@ -143,31 +190,5 @@ document.addEventListener('DOMContentLoaded', () => {
   chapter.insertBefore(referenceHeading, footer || null);
   chapter.insertBefore(explorer, footer || null);
 
-  const tabs = [...nav.querySelectorAll('[role="tab"]')];
-  const activate = (tab, focus = false) => {
-    tabs.forEach((item) => {
-      const selected = item === tab;
-      item.classList.toggle('is-active', selected);
-      item.setAttribute('aria-selected', String(selected));
-      item.tabIndex = selected ? 0 : -1;
-      document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
-    });
-    if (focus) tab.focus();
-  };
-  nav.addEventListener('click', (event) => {
-    const tab = event.target.closest('[role="tab"]');
-    if (tab) { event.preventDefault(); activate(tab); }
-  });
-  nav.addEventListener('keydown', (event) => {
-    const index = tabs.indexOf(document.activeElement);
-    if (index < 0) return;
-    let next;
-    if (event.key === 'ArrowDown' || event.key === 'ArrowRight') next = (index + 1) % tabs.length;
-    else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
-    else if (event.key === 'Home') next = 0;
-    else if (event.key === 'End') next = tabs.length - 1;
-    else return;
-    event.preventDefault();
-    activate(tabs[next], true);
-  });
+  initializeTopicTabs(nav);
 });
