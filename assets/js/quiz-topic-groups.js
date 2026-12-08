@@ -68,7 +68,9 @@ window.QUIZ_TOPIC_GROUPS = {
         "Setze das Modalverb im Präteritum ein!",
         "Wählen Sie drei Tätigkeiten von Seite 1. Fragen Sie nach Wünschen und Gründen. Notieren Sie die Antworten.",
         "Sie bekommen eine Karte und erzählen Ihrem Partner / Ihrer Partnerin etwas über Ihr Leben.",
-        "Ihr Bekannter Cédric möchte als Au-pair bei einer Familie in Deutschland arbeiten und muss ein Formular ausfüllen. Er bittet Sie um Hilfe. Schreiben Sie die fünf fehlenden Informationen in das Formular."
+        "Ihr Bekannter Cédric möchte als Au-pair bei einer Familie in Deutschland arbeiten und muss ein Formular ausfüllen. Er bittet Sie um Hilfe. Schreiben Sie die fünf fehlenden Informationen in das Formular.",
+        "Die Universität ist bekannt für die Bibliothek.",
+        "Man macht die Mechanikerlehre in einer Werkstatt."
       ]
     },
     {
