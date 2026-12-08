@@ -728,4 +728,4 @@ body.study-page.study-reference table .category-banner-row td {
   body.study-page.study-reference table thead th { font-size: 15px !important; }
 }
 
-.study-page mark.dative-answer { background: #ffe08a; color: #332400; padding: 0 .18em; border-radius: .2em; font-weight: 750; }
+.study-page mark.vocab-highlight, .study-page mark.dative-answer { background: #ffeb3b !important; color: #171717 !important; padding: 0 .2em; border-radius: .15em; font-weight: 800; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
