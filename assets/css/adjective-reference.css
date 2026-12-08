@@ -1,0 +1,66 @@
+/* Page-specific reading and practice layout. */
+body.adjective-page { --accent: #17685d; --opp-accent: #17685d; }
+body.adjective-page > .page-container { max-width: 1120px; gap: 24px; }
+.adjective-page .header-card { background: linear-gradient(120deg, #e7f1e9, #fafcf6); padding: clamp(24px, 4vw, 42px); }
+.adjective-page .page-subtitle { max-width: 650px; font-size: 16px; }
+.adjective-page .level-pill { background: #fff; border-color: #c6d9cc; color: #17685d; }
+.adjective-jump-nav { position: sticky; top: 8px; z-index: 10; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 7px; border: 1px solid #cdded4; border-radius: 16px; background: #fffffff5; box-shadow: 0 6px 24px #173f3210; }
+.adjective-jump-nav a { padding: 10px 14px; text-decoration: none; color: #203633; font-weight: 700; border-radius: 10px; }
+.adjective-jump-nav a span { display: block; font-size: 12px; font-weight: 400; color: #526963; }
+.adjective-jump-nav a:hover, .adjective-jump-nav a[aria-current] { background: #e8f2ec; color: #104f47; }
+.adjective-page :is(a, button, input):focus-visible { outline: 3px solid #b47623; outline-offset: 3px; }
+.adjective-page :is(section[id], h3[id]) { scroll-margin-top: 110px; }
+.adjective-page .toolbar-title { margin: 0; padding: 0; border: 0; }
+.adjective-page .toolbar { padding: 24px; background: #fff; }
+.adjective-page .search-wrap { flex-basis: 380px; }
+.adjective-page .search-input { min-height: 46px; }
+.adjective-page :is(.clear-btn, .filter-btn) { min-height: 44px; }
+.vocabulary-status { margin: 0; padding: 0 24px 14px; color: #526963; font-size: 13px; }
+.adjective-page .comparison-card { padding: clamp(18px, 3vw, 32px); border-radius: 18px; }
+.adjective-page .comparison-card h2 { margin-top: 0; }
+.adjective-page .comparison-card h3 { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding-top: 26px; border-top: 1px solid #d5e1dc; font-size: 23px; margin: 32px 0 18px; }
+.adjective-page .comparison-card h3 small { font-size: 14px; font-weight: 400; color: #526963; }
+.section-number { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 9px; background: #e8f2ec; color: #17685d; font-size: 13px; }
+.adjective-page .comparison-formula { white-space: normal; }
+.adjective-page .comparison-table-wrap { border-radius: 12px; border: 1px solid #d5e1dc; }
+.adjective-page .comparison-table thead th { background: #e8f2ec; color: #104f47; }
+.adjective-page .comparison-exercises { background: #f7faf8; border-radius: 14px; padding: 20px; }
+.adjective-page .comparison-exercises h4 { color: #104f47; font-size: 17px; }
+.adjective-page .comparison-exercises ol { list-style-position: outside; padding-left: 30px; }
+.adjective-page .comparison-exercises li { padding: 12px 14px; margin: 8px 0; background: #fff; border: 1px solid #e1e9e4; border-radius: 9px; line-height: 1.9; }
+.adjective-page .comparison-exercises li::marker { color: #526963; font-size: 13px; font-weight: 700; }
+.adjective-page .comparison-exercises strong { padding: 2px 5px; background: #e3f1e9; border-radius: 4px; color: #104f47; }
+.adjective-page mark { padding: 1px 4px; background: #fff0be; color: #624610; border-radius: 4px; }
+.adjective-page mark + span[lang=en] { color: #716044; font-size: .88em; }
+.answer-toggle { border: 1px solid #bfd4c7; border-radius: 8px; background: #fff; color: #17685d; padding: 8px 14px; cursor: pointer; margin-bottom: 8px; min-height: 44px; }
+.comparison-exercises.answers-hidden li strong { color: transparent; background: #dce6e0; user-select: none; }
+@media (max-width: 700px) {
+ body.adjective-page { padding-inline: 12px; }
+ .adjective-jump-nav { grid-template-columns: repeat(2, 1fr); top: 4px; }
+ .adjective-jump-nav a { padding: 7px 10px; font-size: 14px; }
+ .adjective-jump-nav a span { font-size: 11px; }
+ .adjective-page :is(section[id], h3[id]) { scroll-margin-top: 145px; }
+ .adjective-page .toolbar { padding: 18px; }
+ .adjective-page .filter-group { gap: 6px; }
+ .adjective-page .filter-btn { font-size: 12px; padding: 6px 10px; }
+ body.adjective-page table.adj-table { min-width: 0; }
+ body.adjective-page table.adj-table thead { display: none; }
+ body.adjective-page table.adj-table tbody tr:not(.is-hidden) { display: grid; grid-template-columns: 1fr 1fr; margin: 12px; border: 1px solid #d5e1dc; border-radius: 12px; overflow: hidden; }
+ body.adjective-page table.adj-table tbody td { padding: 12px; border: 0; }
+ body.adjective-page table.adj-table tbody td:nth-child(2) { background: #f0f6f2; }
+ body.adjective-page table.adj-table tbody td:nth-child(n+3) { grid-column: 1 / -1; padding-top: 4px; }
+ body.adjective-page .comparison-table { min-width: 0; }
+ body.adjective-page .comparison-table thead { display: none; }
+ body.adjective-page .comparison-table tr { display: block; padding: 14px; border-bottom: 1px solid #d5e1dc; }
+ body.adjective-page .comparison-table :is(th, td) { display: block; width: auto; padding: 5px 0; border: 0; }
+ body.adjective-page .comparison-table th { color: #104f47; }
+ .adjective-page .comparison-exercises { padding: 14px; }
+ .adjective-page .comparison-exercises li { padding: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { html:has(.adjective-page) { scroll-behavior: auto; } }
+/* Override the shared wide-table defaults only on this reference page. */
+body.study-page.study-reference.adjective-page > .page-container { max-width: 1120px !important; }
+@media (max-width: 700px) {
+ body.study-page.study-reference.adjective-page .comparison-table :is(th, td) { padding: 5px 0 !important; }
+ body.study-page.study-reference.adjective-page table.adj-table tbody td { padding: 12px !important; }
+}

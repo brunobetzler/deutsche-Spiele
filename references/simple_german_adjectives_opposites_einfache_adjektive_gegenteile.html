@@ -379,9 +379,11 @@
     }
   </style>
     <link rel="stylesheet" href="../assets/css/study-theme.css">
+    <link rel="stylesheet" href="../assets/css/adjective-reference.css">
     <script src="../assets/js/study-theme.js" defer></script>
+    <script src="../assets/js/adjective-reference.js" defer></script>
 </head>
-<body class="study-page study-reference">
+<body class="study-page study-reference adjective-page">
 <nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../index.html">All chapters</a></nav>
   <div class="page-container">
     <!-- Top Header -->
@@ -392,15 +394,21 @@
       </div>
       <h1 class="page-title">Adjektive &amp; Gegenteile</h1>
       <p class="page-subtitle">
-        Side-by-side reference of simple German adjectives and their opposites, combining the core adjective set with all worksheet items (1–20).
+        Find an adjective, compare its opposite, then practise the comparison rules below.
       </p>
     </header>
 
 
 
 
+    <nav class="adjective-jump-nav" aria-label="On this page">
+      <a href="#adjective-vocabulary">Wortschatz <span>Adjectives &amp; opposites</span></a>
+      <a href="#equality">Gleichheit <span>so … wie</span></a>
+      <a href="#comparative">Komparativ <span>…-er als</span></a>
+      <a href="#superlative">Superlativ <span>am …-sten</span></a>
+    </nav>
     <!-- Filter Toolbar & Table -->
-    <section class="card table-card" aria-label="Simple German Adjectives and Opposites Table">
+    <section id="adjective-vocabulary" class="card table-card" aria-label="Simple German Adjectives and Opposites Table">
       <div class="toolbar">
         <div class="toolbar-row">
           <h2 class="toolbar-title">Adjectives &amp; Opposites</h2>
@@ -425,6 +433,7 @@
         </div>
       </div>
 
+      <p class="vocabulary-status" id="adjective-count" role="status" aria-live="polite"></p>
       <div class="table-wrap">
         <table class="adj-table">
           <thead>
@@ -778,7 +787,7 @@
       <h2 id="comparison-title">Adjektive vergleichen — Comparing adjectives</h2>
       <p>Use <em>wie</em> to say two things are equal in a quality; use the comparative with <em>als</em> when they differ.</p>
 
-      <h3>Gleichheit — Equality</h3>
+      <h3 id="equality"><span class="section-number">01</span> Gleichheit <small>Equality · so … wie</small></h3>
       <div class="comparison-table-wrap">
         <table class="comparison-table">
           <thead><tr><th scope="col">Meaning / case</th><th scope="col">Pattern</th><th scope="col">Example</th></tr></thead>
@@ -808,7 +817,7 @@
         <p>Question 7 combines both patterns: <em lang="de">doppelt so teuer wie</em> and <em lang="de">besser als</em>.</p>
       </section>
 
-      <h3>Komparativ — Comparative</h3>
+      <h3 id="comparative"><span class="section-number">02</span> Komparativ <small>Comparative · …-er als</small></h3>
       <div class="comparison-table-wrap">
         <table class="comparison-table">
           <thead><tr><th scope="col">Case / formation</th><th scope="col">Rule or form</th><th scope="col">Example</th></tr></thead>
@@ -847,7 +856,7 @@
         <p><em lang="de">Lieb → lieber</em> means “dear / sweet → dearer / sweeter”; <em lang="de">gern → lieber</em> expresses a preference, as in question 10.</p>
       </section>
 
-      <h3>Superlativ — Superlative</h3>
+      <h3 id="superlative"><span class="section-number">03</span> Superlativ <small>Superlative · am …-sten</small></h3>
       <p>The superlative expresses the highest degree. German has one form used after verbs or as an adverb, and another used before a noun.</p>
       <div class="comparison-table-wrap">
         <table class="comparison-table">
@@ -897,6 +906,7 @@
             }
           }
 
+          document.getElementById("adjective-count").textContent = visibleCount + " / " + rows.length + " adjective pairs";
           if (emptyState) {
             if (visibleCount === 0) {
               emptyState.classList.remove("is-hidden");
@@ -906,13 +916,16 @@
           }
         }
 
+        updateRows();
         for (var b = 0; b < filterButtons.length; b++) {
           filterButtons[b].addEventListener("click", function () {
             activeGroup = this.getAttribute("data-group") || "all";
             for (var k = 0; k < filterButtons.length; k++) {
               filterButtons[k].classList.remove("active");
+              filterButtons[k].setAttribute("aria-pressed", "false");
             }
             this.classList.add("active");
+            this.setAttribute("aria-pressed", "true");
             updateRows();
           });
         }
@@ -931,6 +944,7 @@
             for (var k = 0; k < filterButtons.length; k++) {
               var isAll = filterButtons[k].getAttribute("data-group") === "all";
               filterButtons[k].classList.toggle("active", isAll);
+              filterButtons[k].setAttribute("aria-pressed", String(isAll));
             }
             updateRows();
           });
