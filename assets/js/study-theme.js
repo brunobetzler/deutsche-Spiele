@@ -158,7 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
   content.className = 'topic-content';
   const labels = [
     ['texte', 'Texte & Lesen', 'Texts & readings'],
-    ['wortschatz', 'Wortschatz & Themen', 'Vocabulary & topics'],
+    ['wortschatz', 'Wortschatz', 'Vocabulary'],
     ['grammatik', 'Grammatik & Hinweise', 'Grammar & notes'],
     ['themen', 'Themen', 'Topics'],
     ['uebungen', 'Übungen', 'Exercises']

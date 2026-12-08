@@ -29,7 +29,7 @@
     return groups;
   }
   function render(groups) {
-    return [['grammar', 'Grammatik & Hinweise'], ['reference', 'Wortschatz & Themen']].map(([key, label]) =>
+    return [['grammar', 'Grammatik & Hinweise'], ['reference', 'Wortschatz']].map(([key, label]) =>
       `<section class="topic-group topic-group-${key}"><h4>${escape(label)}</h4>${groups[key].length ? `<ul class="topic-list">${groups[key].map(n => `<li>${escape(n)}</li>`).join('')}</ul>` : '<p class="topics-placeholder">Themen folgen.</p>'}</section>`
     ).join('');
   }
