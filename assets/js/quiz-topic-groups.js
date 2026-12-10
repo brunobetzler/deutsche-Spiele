@@ -1,4 +1,168 @@
 window.QUIZ_TOPIC_GROUPS = {
+  "A2_KAPITEL_3.html": [
+  {
+    "id": "geraete",
+    "title": "Medien und Geräte",
+    "titleEn": "Media and devices",
+    "keywords": [
+      "das E-Book, die E-Books",
+      "der E-Book-Reader, die E-Book-Reader",
+      "der Laptop, die Laptops",
+      "das Radio, die Radios"
+    ],
+    "questions": [
+      "Ich lese das E-Book auf meinem E-Book-Reader.",
+      "Mein Laptop erkennt die Maus nicht.",
+      "Im Radio habe ich von der neuen Spielekonsole gehört.",
+      "Mein Smartphone lässt sich nicht einschalten.",
+      "Für das Tablet brauche ich eine Tastatur.",
+      "Auf dem Bildschirm steht eine Fehlermeldung.",
+      "Ohne dieses Kabel funktioniert der Lautsprecher nicht.",
+      "Der Link führt auf eine falsche Webseite.",
+      "Ich möchte den Kontakt nicht verlieren.",
+      "Wir bleiben auch nach dem Kurs in Kontakt."
+    ]
+  },
+  {
+    "id": "aktivitaeten",
+    "title": "Aktivitäten mit Medien",
+    "titleEn": "Using digital media",
+    "keywords": [
+      "an sein",
+      "anklicken",
+      "tippen",
+      "checken"
+    ],
+    "questions": [
+      "Mein Handy ist nachts nie an.",
+      "Klicken Sie den Link nur einmal an.",
+      "Ich habe die falsche Adresse getippt.",
+      "Ich checke meine Mails erst nach der Arbeit.",
+      "Kannst du die Datei downloaden?",
+      "Er hat die Datei schon heruntergeladen.",
+      "Lade bitte keine privaten Fotos hoch.",
+      "Kopiere den Text, bevor du ihn löschst.",
+      "Kannst du mir die Rechnung mailen?",
+      "Ich habe dir die Nachricht zweimal gesendet.",
+      "Leite diese Mail bitte nicht weiter.",
+      "Sie bloggt über ihren Alltag.",
+      "Ich habe deinen Blogbeitrag gelesen.",
+      "Wir chatten, statt zu telefonieren.",
+      "Poste das Foto nicht ohne meine Erlaubnis.",
+      "Mit wem teilst du diese Fotos?"
+    ]
+  },
+  {
+    "id": "vergleichen",
+    "title": "Dinge vergleichen",
+    "titleEn": "Comparing things",
+    "keywords": [
+      "der Vergleich, die Vergleiche",
+      "leicht",
+      "als",
+      "wie"
+    ],
+    "questions": [
+      "Beim Vergleich zählt nicht nur der Preis.",
+      "Das Tablet ist leichter als der Laptop.",
+      "Der Laptop ist nicht so leicht wie das Tablet.",
+      "Diese Tastatur ist genauso praktisch wie meine alte."
+    ]
+  },
+  {
+    "id": "arbeit",
+    "title": "Start-ups und Entwicklung",
+    "titleEn": "Start-ups and development",
+    "keywords": [
+      "das Start-up, die Start-ups",
+      "gründen",
+      "ein Start-up gründen",
+      "der/die Studierende, die Studierenden"
+    ],
+    "questions": [
+      "Zwei Studierende haben ein Start-up gegründet.",
+      "Die Studierende entwickelt eine App für ältere Menschen.",
+      "Er programmiert die App selbst."
+    ]
+  },
+  {
+    "id": "meinung",
+    "title": "Meinungen und Privatsphäre",
+    "titleEn": "Opinions and privacy",
+    "keywords": [
+      "die Umfrage, die Umfragen",
+      "kommentieren",
+      "meinen",
+      "mitteilen"
+    ],
+    "questions": [
+      "Hast du schon an der Umfrage teilgenommen?",
+      "Kommentiere bitte den Inhalt, nicht die Person.",
+      "Was meinst du mit diesem Kommentar?",
+      "Teilen Sie uns bitte Ihre Entscheidung mit.",
+      "Ich finde, dass man Werbung kritisch lesen sollte.",
+      "Ich finde es blöd, dass du ohne mich entschieden hast.",
+      "Es war mir peinlich, dass alle mitgelesen haben.",
+      "Diese Nachricht ist privat; leite sie nicht weiter."
+    ]
+  },
+  {
+    "id": "filme",
+    "title": "Kino und Filme",
+    "titleEn": "Cinema and films",
+    "keywords": [
+      "der Actionfilm, die Actionfilme",
+      "der Fantasy-Film, die Fantasy-Filme",
+      "die Komödie, die Komödien",
+      "der Krimi, die Krimis"
+    ],
+    "questions": [
+      "Ich sehe lieber einen Krimi als einen Actionfilm.",
+      "Der Fantasy-Film war spannender als der Trailer.",
+      "Die Komödie hat mir besser gefallen als der Liebesfilm.",
+      "Ohne die Filmmusik wäre der Thriller weniger spannend.",
+      "Die Handlung spielt in Berlin.",
+      "Worum geht es im Film?",
+      "Die Hauptperson hat Talent, aber keinen Humor.",
+      "Über diesen Witz konnte ich nicht lachen.",
+      "Der Film war einfach toll, aber das Ende war nicht logisch.",
+      "Die Geschichte ist erfunden, aber die Angst ist real."
+    ]
+  },
+  {
+    "id": "gefuehle",
+    "title": "Gefühle, Beziehungen und Alltag",
+    "titleEn": "Feelings, relationships and everyday life",
+    "keywords": [
+      "ausprobieren",
+      "gewinnen · er gewinnt · hat gewonnen",
+      "lachen",
+      "weinen"
+    ],
+    "questions": [
+      "Probier die Tastatur aus, bevor du sie kaufst.",
+      "Er gewinnt oft, aber gestern hat seine Enkelin gewonnen.",
+      "Wir mussten gleichzeitig lachen und weinen.",
+      "Flüstere bitte; mein Enkel schläft.",
+      "Der zweite Fehler war dümmer als der erste.",
+      "Am dümmsten wäre es, das Passwort zu teilen.",
+      "Sie wirkt fröhlich, aber sie hat viele Sorgen.",
+      "Welches Kino ist am nächsten?",
+      "Komm näher, ich höre dich kaum.",
+      "Es ist schwierig, dabei still zu bleiben.",
+      "Sei vorsichtig mit fremden Links.",
+      "Unsere Freundschaft begann in der Kindheit.",
+      "Der Film erzählt vom Schicksal einer Familie.",
+      "Das Tier ist gestern gestorben; jetzt ist es tot.",
+      "Manche Tiere brauchen mehr Ruhe als andere.",
+      "Mancher Kommentar ist einfach dumm.",
+      "Ich habe ihn mehrmals angerufen, aber plötzlich war sein Handy aus.",
+      "Das hat mir überhaupt nicht gefallen.",
+      "Diesen Film musst du unbedingt sehen.",
+      "Wann hast du sie zuletzt gesehen?"
+    ]
+  }
+],
   "A2_KAPITEL_2.html":   [
     {
       "id": "schule",
