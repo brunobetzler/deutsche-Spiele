@@ -649,20 +649,10 @@
 .preposition-reference .preposition-exercise-shortcuts strong{display:block;font-size:16px}
 .preposition-reference .preposition-exercise-shortcuts small{display:block;margin-top:4px;color:#526963;font-size:13px;line-height:1.5}
 .preposition-reference .exercise-shortcut-count{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:9px;background:#dfede4;font-weight:700}
-.preposition-reference .exercise-content u{text-underline-offset:3px;text-decoration-thickness:1.5px}
 
 /* One exercise component for both preposition practice sections. */
 .preposition-reference .preposition-exercises{margin-top:22px;padding:24px}
 .preposition-reference .preposition-exercises[hidden]{display:none!important}
 .preposition-reference .preposition-exercises>h2{margin:0 0 10px;color:#173f35}
 .preposition-reference .preposition-exercises>p{margin:0 0 18px;color:#526963;line-height:1.6}
-.preposition-reference .preposition-exercises .exercise-card{margin:12px 0 0;border:1px solid #d5e0e8;border-radius:12px;background:#fff;overflow:hidden}
-.preposition-reference .preposition-exercises .exercise-card>summary{padding:16px 18px;background:#f2f7fb;color:#173f35;font-size:16px;font-weight:700;cursor:pointer;border:0}
-.preposition-reference .preposition-exercises .exercise-card>summary:hover{background:#e8f1f6}
-.preposition-reference .preposition-exercises .exercise-card>summary:focus-visible{outline:3px solid #b47623;outline-offset:-3px}
-.preposition-reference .preposition-exercises .exercise-card[open]>summary{border-bottom:1px solid #d5e0e8}
-.preposition-reference .preposition-exercises .exercise-content{padding:18px 22px}
-.preposition-reference .preposition-exercises ol{padding-left:26px;line-height:1.85;margin:12px 0}
-.preposition-reference .preposition-exercises li{padding:5px 0 5px 4px}
-.preposition-reference .preposition-exercises .exercise-answer{font-weight:700;color:#17483d;text-underline-offset:3px;text-decoration-thickness:1.5px}
-@media(max-width:600px){.preposition-reference .preposition-exercises{padding:16px}.preposition-reference .preposition-exercises .exercise-content{padding:14px 16px}}
+@media(max-width:600px){.preposition-reference .preposition-exercises{padding:16px}}
