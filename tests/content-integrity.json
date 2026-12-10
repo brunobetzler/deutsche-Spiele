@@ -3,7 +3,7 @@
     "references/vokale_lang_oder_kurz.html": "031786792a76363c89d76ef1c96d98328a310c18eca9f647f062e4c3678af222",
     "references/verbkonjugation_perfekt.html": "90ba49630c340d65fe7f6e2ebdedff32c2d1ee8df1808f846888cfa7ca14f618",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "3fa28d7aa70333e071551882de8e9ef1c129efea5b9637e6d907b5373faf123c",
-    "references/simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html": "d1f277998553e32b77e4a165c110ea7ec3fdd0b2d0885a5964409c4b52137562",
+    "references/simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html": "ecde97a5d357a38d47fda2775f3f53b0e3cc9faf47c548848bdfa92a3b1b2e21",
     "references/praepositionen.html": "477ba86eb1798a82fa2f183f6e7fe437bff79d15014f3a40bdee273bf8606bb5",
     "references/passiv_werden_oder_sein.html": "fd37049e4df7d8eb1124891ca2d50f43f3d8a94dab94dcbeef5e656499641109",
     "references/nicht_oder_kein.html": "7083b8f49805dc60f9b8b1c8b80d3b10a8a0ad7c4deff216259dc670be741f89",
@@ -13,7 +13,7 @@
     "references/just_zu_infinitiv.html": "efb7d58687a09bbda51e245363c9f64dd2403989bebf1c841b9bbd6c914aea9e",
     "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
     "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3",
-    "index.html": "cc78f7c1be5dba68947eee035bb8c67c286ac14d8a5040b34745153f14c9af3e",
+    "index.html": "5a6a18e6e0fb96a837b1fdddaaab125928f0caa87dd6c0e1b96284fc0054b238",
     "chapters/A2/A2_KAPITEL_1.html": "5669ad5b118a6f37c7927af9f9debc7f1c98dfc0d4dbd2af751b86455d450f56",
     "chapters/A2/A2_KAPITEL_3.html": "4f09bc255ea676427b8ca418383a6db14bf24d27da83fb08172ba95c43973365",
     "chapters/A2/A2_KAPITEL_2.html": "6d43929534a0d45797cad5dc1f9cd52a0f6109be7e15f0d0ac8153e66a10afd7",
@@ -29,7 +29,8 @@
     "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "8fcc907c75a734f757601a8b5f539039e34123367484b11725b916d3f21239bc",
     "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "88a3cde5e3ff61cd44a7749173616cc9257a0156b3e60e256ff0ffa384d78246",
     "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "7647f2e63446bdcd8178f8cde711c32b7aaf358f85dc467b9dddc8b91af2766e",
-    "references/satzbau.html": "d0d9cdcc267972760a6ca643ff6f884977ad2164a65303a2ae0bd8d6b6fbddd1"
+    "references/satzbau.html": "d0d9cdcc267972760a6ca643ff6f884977ad2164a65303a2ae0bd8d6b6fbddd1",
+    "references/komparativ_superlativ.html": "c064b00b4a7e91a4b5938551385a272c5428d256b11e671fb046d0210c649387"
   },
   "quizzes": {
     "chapters/A2/A2_KAPITEL_1.html": {
@@ -112,7 +113,7 @@
     "references/vokale_lang_oder_kurz.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/verbkonjugation_perfekt.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html": "19160d46542156f0244244b9fb120e6212eccc259399813a85e356b305c310bd",
+    "references/simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/praepositionen.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/passiv_werden_oder_sein.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/nicht_oder_kein.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -138,6 +139,7 @@
     "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/satzbau.html": "21607129a1aa196a0d88a7f51ac20528b93fd34bbdcbd39f1711da707f89746d"
+    "references/satzbau.html": "21607129a1aa196a0d88a7f51ac20528b93fd34bbdcbd39f1711da707f89746d",
+    "references/komparativ_superlativ.html": "19160d46542156f0244244b9fb120e6212eccc259399813a85e356b305c310bd"
   }
 }

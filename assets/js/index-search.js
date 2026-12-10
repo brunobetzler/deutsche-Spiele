@@ -4,7 +4,8 @@
   const matches = (text, query) => normalize(query).trim().split(/\s+/).every(word => normalize(text).includes(word));
   const aliases = {
     'satzbau.html': 'word order sentence structure Satzstellung TeKaMoLo Mittelfeld Objekt Pronomen ganz allein füttern Bruder',
-    'simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html': 'Komparativ Superlativ Gleichheit Vergleich so wie als genauso ebenso comparison adjectives opposites',
+    'komparativ_superlativ.html': 'Komparativ Superlativ Gleichheit Vergleich so wie als genauso ebenso comparison',
+    'simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html': 'adjectives opposites Wortschatz',
     'german_verb_conjugation_reference.html': 'Verben conjugation present perfect',
     'kasus_adjektivendungen.html': 'Nominativ Akkusativ Dativ Genitiv cases adjective endings',
     'praepositionen.html': 'prepositions praepositionen',
