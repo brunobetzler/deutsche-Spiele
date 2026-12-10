@@ -736,3 +736,28 @@ body.study-page.study-reference table .category-banner-row td {
 .comparison-exercises ol { padding-left: 24px; }
 .comparison-exercises li { margin: 8px 0; }
 .comparison-exercises strong { color: var(--opp-accent, #0f766e); }
+/* Shared bilingual conversation cards, available to every chapter. */
+.conversation-lesson .conversation-intro{padding:20px;border:1px solid #d6e3eb;border-radius:14px;background:#eef4f8;margin-bottom:22px}
+.conversation-kicker{margin:0 0 8px!important;font-size:11px;font-weight:800;letter-spacing:.12em;color:#3d6484}
+.conversation-speakers,.conversation-shortcuts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.conversation-speakers span{padding:4px 10px;border-radius:20px;background:#fff;color:#234563;font-size:13px;font-weight:700}
+.conversation-shortcuts a{padding:7px 11px;border:1px solid #c4d4df;border-radius:8px;color:#234563;text-decoration:none;background:#fff;font-size:13px}
+.conversation-shortcuts a:hover{background:#dfeaf2}
+.conversation-lesson .conversation-turns{list-style:none!important;padding:0!important;margin:0!important;display:grid;gap:12px}
+.conversation-lesson .conversation-turn{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;margin:0;padding:18px;border:1px solid #dde5eb;border-radius:13px;background:#fff}
+.conversation-lesson .conversation-turn-b{background:#f0f6f4;border-color:#d5e4dd}
+.conversation-avatar{display:grid;place-items:center;align-self:start;width:32px;height:32px;border-radius:10px;background:#e8eef5;color:#284f74;font-weight:800}
+.conversation-turn-b .conversation-avatar{background:#dcece3;color:#286349}
+.conversation-words{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;min-width:0}
+.conversation-lesson .conversation-words p{margin:0;line-height:1.85;overflow-wrap:anywhere}
+.conversation-lesson .conversation-translation{padding-left:20px;border-left:1px solid #d9e3e8;color:#617282;font-size:.92em}
+.conversation-notes{margin-top:30px;scroll-margin-top:24px}
+.conversation-lesson :is(.conversation-shortcuts a,.conversation-notes a):focus-visible{outline:3px solid #b2842c;outline-offset:3px}
+.conversation-notes .table-wrap{border:1px solid #d8e2eb;border-radius:12px;overflow-x:auto}
+.conversation-notes table{width:100%;min-width:640px;border-collapse:collapse;text-align:left}
+.conversation-notes th,.conversation-notes td{padding:13px 15px;vertical-align:top;border-bottom:1px solid #dce5eb;line-height:1.7}
+.conversation-notes thead{background:#eaf0f5;color:#234563}
+.conversation-notes tbody th{width:22%;color:#284f74}
+.conversation-notes tbody tr:nth-child(even){background:#f6f9fa}
+.conversation-source{font-size:14px;color:#617282}
+@media(max-width:800px){.conversation-words{grid-template-columns:1fr;gap:10px}.conversation-lesson .conversation-translation{padding:10px 0 0;border-left:0;border-top:1px solid #d9e3e8}.conversation-lesson .conversation-turn{padding:14px;gap:9px;grid-template-columns:26px minmax(0,1fr)}.conversation-avatar{width:26px;height:28px}.conversation-lesson .conversation-intro{padding:16px}}
