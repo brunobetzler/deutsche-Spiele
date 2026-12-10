@@ -43,6 +43,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
   search.addEventListener('input', update);
+  document.querySelectorAll('[data-exercise-category]').forEach(link => {
+    link.addEventListener('click', () => {
+      category = link.dataset.exerciseCategory;
+      search.value = '';
+      update();
+    });
+  });
   root.querySelector('.clear-btn').addEventListener('click', () => { search.value = ''; update(); search.focus(); });
   window.addEventListener('hashchange', () => {
     if (buttons.some(b => b.dataset.filter === location.hash.slice(1))) { category = location.hash.slice(1); search.value = ''; update(); }
