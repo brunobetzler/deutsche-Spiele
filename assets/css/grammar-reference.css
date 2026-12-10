@@ -639,3 +639,14 @@
 .study-page .unified-reference-table td:nth-child(2) {width:33%;}
 .study-page .unified-reference-table td[colspan] {width:auto;}
 .study-page .unified-reference-table .is-hidden {display:none!important;}
+
+/* Exercise shortcuts on the preposition reference. */
+.preposition-reference .preposition-exercise-shortcuts{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.preposition-reference .preposition-exercise-shortcuts a{display:flex;align-items:center;gap:12px;flex:1 1 260px;padding:14px 16px;border:1px solid #cbded3;border-radius:12px;background:#f4f9f6;color:#164f43;text-decoration:none;transition:background .15s}
+.preposition-reference .preposition-exercise-shortcuts a:hover{background:#e6f2eb;border-color:#91b5a2}
+.preposition-reference .preposition-exercise-shortcuts a:focus-visible{outline:3px solid #b47623;outline-offset:3px}
+.preposition-reference .preposition-exercise-shortcuts a>span:nth-child(2){flex:1;min-width:0}
+.preposition-reference .preposition-exercise-shortcuts strong{display:block;font-size:16px}
+.preposition-reference .preposition-exercise-shortcuts small{display:block;margin-top:4px;color:#526963;font-size:13px;line-height:1.5}
+.preposition-reference .exercise-shortcut-count{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:9px;background:#dfede4;font-weight:700}
+.preposition-reference .exercise-content u{text-underline-offset:3px;text-decoration-thickness:1.5px}
