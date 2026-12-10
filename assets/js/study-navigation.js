@@ -6,6 +6,20 @@
   const initialized = new WeakSet();
   const bars = new Set();
   let resizeObserver;
+  function revealLink(nav, link) {
+    if (nav.scrollWidth <= nav.clientWidth) return;
+    const bar = nav.getBoundingClientRect();
+    const item = link.getBoundingClientRect();
+    const left = bar.left + nav.clientLeft;
+    const right = left + nav.clientWidth;
+    let delta = 0;
+    if (item.width > nav.clientWidth || item.left < left) delta = item.left - left;
+    else if (item.right > right) delta = item.right - right;
+    if (Math.abs(delta) < 1) return;
+    // Move only this bar: scrollIntoView can also move the document vertically.
+    nav.scrollTo({ left: Math.max(0, Math.min(nav.scrollWidth - nav.clientWidth, nav.scrollLeft + delta)),
+      behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  }
   function wheel(nav, event) {
     if (event.ctrlKey || nav.scrollWidth <= nav.clientWidth) return;
     const scale = event.deltaMode === 1 ? 20 : event.deltaMode === 2 ? nav.clientWidth : 1;
@@ -50,13 +64,23 @@
       // Scroll-position feedback is for anchor shortcuts, not controlled tablists.
       if (nav.dataset.studyNavigation === 'sticky' && 'IntersectionObserver' in window) {
         const links = [...nav.querySelectorAll('a[href^="#"]')];
+        const intersecting = new Set();
+        let current;
         const observer = new IntersectionObserver(entries => {
-          const visible = entries.filter(entry => entry.isIntersecting).sort((a,b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+          entries.forEach(entry => {
+            if (entry.isIntersecting) intersecting.add(entry.target);
+            else intersecting.delete(entry.target);
+          });
+          const visible = [...intersecting].sort((a,b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top)[0];
           if (!visible) return;
+          const active = links.find(link => link.hash === `#${visible.id}`);
+          if (!active || active === current) return;
+          current = active;
           links.forEach(link => {
-            if (link.hash === `#${visible.target.id}`) link.setAttribute('aria-current', 'location');
+            if (link === active) link.setAttribute('aria-current', 'location');
             else link.removeAttribute('aria-current');
           });
+          revealLink(nav, active);
         }, { rootMargin: '-15% 0px -65% 0px' });
         links.forEach(link => {
           const target = document.getElementById(decodeURIComponent(link.hash.slice(1)));

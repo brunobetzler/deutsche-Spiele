@@ -34,3 +34,29 @@ nav.scrollLeft=600;e=event(100);nav.events.wheel[0](e);assert.equal(e.prevented,
 nav.events.click[0]({target:{closest(){return {hash:'#example'};}}});assert.equal(target.open,true);assert.equal(outer.open,true);
 mobile=false;windowEvents.resize();assert.equal(nav.style.values['--navigation-top'],'12px');
 console.log('Shared navigation: wheel directions and units, boundary scrolling, zoom, nested disclosures, responsive offsets and idempotent initialization passed.');
+
+// The active shortcut must become visible without scrolling the document.
+const callbacks = [];
+const sections = [{id:'first',getBoundingClientRect:()=>({top:100})},{id:'last',getBoundingClientRect:()=>({top:200})}];
+const links = sections.map((s,i)=>({hash:'#'+s.id, attrs:{}, setAttribute(k,v){this.attrs[k]=v;},removeAttribute(k){delete this.attrs[k];},getBoundingClientRect(){return i ? {left:650,right:850,width:200} : {left:-100,right:100,width:200};}}));
+const bar = makeNav('sticky',60);
+bar.clientLeft=0;
+bar.getBoundingClientRect=()=>({left:0,height:60});
+bar.querySelectorAll=()=>links;
+const moves=[];bar.scrollTo=options=>{moves.push(options);bar.scrollLeft=options.left;};
+let reduced=false;
+const win={addEventListener(){},IntersectionObserver:true,matchMedia:()=>({matches:reduced})};
+const doc={querySelectorAll:()=>[bar],addEventListener(t,fn){fn();},getElementById:id=>sections.find(s=>s.id===id)};
+vm.runInNewContext(fs.readFileSync('assets/js/study-navigation.js','utf8'),{window:win,document:doc,getComputedStyle:()=>({display:'flex'}),IntersectionObserver:class{constructor(fn){callbacks.push(fn);}observe(){}}});
+callbacks[0]([{target:sections[1],isIntersecting:true}]);
+assert.equal(moves[0].left,450,'offscreen active item is revealed to the right');
+assert.equal(moves[0].behavior,'smooth');
+callbacks[0]([{target:sections[1],isIntersecting:true}]);
+assert.equal(moves.length,1,'unchanged active item must not fight manual bar scrolling');
+reduced=true;
+callbacks[0]([{target:sections[1],isIntersecting:false},{target:sections[0],isIntersecting:true}]);
+assert.equal(moves[1].left,350,'offscreen active item is revealed to the left');
+assert.equal(moves[1].behavior,'instant','respect reduced motion');
+assert.equal(links[0].attrs['aria-current'],'location');
+assert.equal(links[1].attrs['aria-current'],undefined);
+console.log('Active shortcuts: horizontal reveal in both directions, stable selection and reduced motion passed.');
