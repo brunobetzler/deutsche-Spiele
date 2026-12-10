@@ -761,3 +761,20 @@ body.study-page.study-reference table .category-banner-row td {
 .conversation-notes tbody tr:nth-child(even){background:#f6f9fa}
 .conversation-source{font-size:14px;color:#617282}
 @media(max-width:800px){.conversation-words{grid-template-columns:1fr;gap:10px}.conversation-lesson .conversation-translation{padding:10px 0 0;border-left:0;border-top:1px solid #d9e3e8}.conversation-lesson .conversation-turn{padding:14px;gap:9px;grid-template-columns:26px minmax(0,1fr)}.conversation-avatar{width:26px;height:28px}.conversation-lesson .conversation-intro{padding:16px}}
+/* Paired reading profiles and answers, shared by chapter reading activities. */
+.reading-interview .conversation-intro{padding:18px 20px;background:#eef4f8;border:1px solid #d7e3eb;border-radius:12px;margin-bottom:18px}
+.reading-questions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 32px;padding-left:26px;margin:20px 0 26px}
+.reading-questions li{padding:5px 0;line-height:1.65}
+.reading-profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.reading-profile{min-width:0;padding:22px;border:1px solid #d8e2eb;border-radius:14px;background:#fff}
+.reading-profile header{padding-bottom:12px;margin-bottom:16px;border-bottom:2px solid #dbe6ed}
+.reading-profile header h3{margin:0;color:#234563}
+.reading-profile header p{margin:5px 0 0;color:#657381;font-size:14px}
+.reading-profile>p{line-height:1.95}
+.reading-interview .reading-translation{margin-top:18px;padding:12px 14px;background:#f3f7f9;border:1px solid #dce5eb;border-radius:9px}
+.reading-interview .reading-translation summary,.reading-interview .reading-answers>summary{cursor:pointer;font-weight:700;color:#284f74}
+.reading-translation p{color:#5a6c7a;font-size:.94em;line-height:1.8}
+.reading-interview .reading-answers{margin-top:22px;padding:16px 20px;background:#f0f6f3;border:1px solid #cbded2;border-radius:12px}
+.reading-interview .reading-answers .conversation-notes{margin-top:16px}
+.reading-interview :is(.reading-translation,.reading-answers)>summary:focus-visible{outline:3px solid #b2842c;outline-offset:4px}
+@media(max-width:800px){.reading-profile-grid,.reading-questions{grid-template-columns:1fr}.reading-profile{padding:18px}.reading-questions{gap:6px}.reading-interview .reading-answers{padding:15px}}
