@@ -189,3 +189,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   initializeTopicTabs(nav);
 });
+
+// Reveal a workshop section before following its local shortcut.
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.topic-section-nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      const target = document.getElementById(link.hash.slice(1));
+      if (target?.matches('details.topic-section')) target.open = true;
+    });
+  });
+});
