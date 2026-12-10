@@ -222,3 +222,19 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('resize', updateOffsets);
   updateOffsets();
 });
+
+// A mouse wheel moves workshop shortcuts sideways while they can still scroll.
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.topic-section-nav').forEach(nav => {
+    nav.addEventListener('wheel', event => {
+      if (event.ctrlKey || nav.scrollWidth <= nav.clientWidth) return;
+      const scale = event.deltaMode === 1 ? 20 : event.deltaMode === 2 ? nav.clientWidth : 1;
+      const delta = (Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY) * scale;
+      const max = nav.scrollWidth - nav.clientWidth;
+      if ((delta > 0 && nav.scrollLeft < max - 1) || (delta < 0 && nav.scrollLeft > 1)) {
+        event.preventDefault();
+        nav.scrollLeft = Math.max(0, Math.min(max, nav.scrollLeft + delta));
+      }
+    }, { passive: false });
+  });
+});

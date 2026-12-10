@@ -804,3 +804,7 @@ body.study-page.study-reference table .category-banner-row td {
 .topic-nav-label small{display:block;margin-top:4px;color:#647b8e;font-size:11px;font-weight:400;line-height:1.4}
 .topic-workshop details.topic-section{scroll-margin-top:var(--workshop-scroll-offset,125px)}
 @media(max-width:720px){.topic-workshop>.topic-section-nav a{max-width:230px;min-height:58px}.topic-workshop>.topic-section-nav{padding:7px;gap:6px}}
+/* An overflow-hidden topic ancestor prevents sticky descendants from following the viewport. */
+body.study-page.study-quiz details.reference-details.workshop-topic{overflow:visible}
+.workshop-topic>.topic-workshop{overflow:visible}
+.topic-workshop>.topic-section-nav{overscroll-behavior-x:contain}
