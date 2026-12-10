@@ -4,11 +4,13 @@ const { extract, render, escape } = require('./assets/js/topic-groups.js');
 const root = __dirname;
 const chaptersDir = path.join(root, 'chapters');
 const topics = {};
+const chapterIndex = [];
 for (const level of ['A1', 'A2', 'B1', 'B2']) {
   const levelDir = path.join(chaptersDir, level);
   for (const file of fs.readdirSync(levelDir).filter(name => /^(?:(?:A[12]|B[12])_)?KAPITEL.*\.html$/i.test(name))) {
     let html = fs.readFileSync(path.join(levelDir, file), 'utf8');
     topics[file] = extract(html);
+    chapterIndex.push({ file, href: 'chapters/' + level + '/' + file, level, ...topics[file] });
     const names = topics[file].reference;
     if (!names.length) continue;
     const paragraph = `<p class="chapter-topics">${names.map(escape).join(' · ')}</p>`;
@@ -26,4 +28,5 @@ index = index.replace(/(<article class="chapter-tile"><a class="chapter-link" hr
   return `${link}<details class="tile-topics"><summary>Themen</summary>${render(groups)}</details>${end}`;
 });
 fs.writeFileSync(indexPath, index);
+fs.writeFileSync(path.join(root, 'assets/data/chapter-topics.js'), 'window.CHAPTER_TOPIC_INDEX=' + JSON.stringify(chapterIndex) + ';\n');
 console.log('Synchronized both topic categories for all chapters.');

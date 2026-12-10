@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="../../assets/css/study-theme.css">
     <script src="../../assets/js/study-theme.js" defer></script>
 <link rel="stylesheet" href="../../assets/css/topic-tests.css">
-<script src="../../assets/js/quiz-topic-groups.js"></script>
-<script src="../../assets/js/topic-tests.js"></script>
+
+
 <link rel="stylesheet" href="../../assets/css/study-navigation.css">
 <script src="../../assets/js/study-navigation.js" defer></script>
+<script src="../../assets/js/quiz-loader.js" data-question-count="60" data-quiz-src="../../assets/data/quizzes/a1-kapitel-1.js" defer></script>
 </head>
 <body class="study-page study-quiz">
 <nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
@@ -23,7 +24,7 @@
     </div>
 
     <!-- Progress Bar -->
-    <div class="progress-container">
+    <section hidden class="practice-stage" aria-label="Quiz practice"><div class="progress-container">
         <div class="progress-bar" id="progressBar"></div>
     </div>
 
@@ -48,7 +49,7 @@
     </div>
 
     <!-- Feedback Message -->
-    <div id="feedback" class="feedback-card"></div>
+    <div id="feedback" class="feedback-card"></div></section>
 
 
     <!-- Noticeable Pronouns Come Early Cheat Sheet -->
@@ -384,72 +385,9 @@
     </details>
 </div>
 
-<script>
-window.quizData = [
-        { de: "Wie ist deine Telefonnummer, und wie heißt du mit Nachnamen?", vi: "Số điện thoại của bạn là gì, và họ của bạn là gì?", en: "What is your phone number, and what is your last name?" },
-        { de: "Sehen Sie Szene 2. Was wissen Sie über die Personen?", vi: "Hãy xem cảnh 2. Bạn biết gì về những người này?", en: "Watch scene 2. What do you know about the people?" },
-        { de: "Was sagen die Personen? Ordnen Sie die Sprechblasen den Fotos zu. Sehen Sie dann noch einmal den ganzen Film und kontrollieren Sie.", vi: "Những người này nói gì? Hãy sắp xếp các bóng thoại khớp với các bức ảnh. Sau đó hãy xem lại toàn bộ bộ phim và kiểm tra.", en: "What do the people say? Match the speech bubbles to the photos. Then watch the whole film again and check." },
-        { de: "Kennen Sie deutsche Namen oder bekannte deutsche Personen? Sammeln Sie.", vi: "Bạn có biết tên tiếng Đức hoặc những nhân vật nổi tiếng người Đức nào không? Hãy sưu tầm nhé.", en: "Do you know German names or famous German people? Collect them." },
-        { de: "Machen Sie zwei Interviews wie in 4b und stellen Sie danach eine Person vor.", vi: "Hãy thực hiện hai cuộc phỏng vấn như ở phần 4b và sau đó giới thiệu một người.", en: "Do two interviews as in 4b and then introduce one person." },
-        { de: "Wer ist das? Stellen Sie einen Partner / eine Partnerin vor. Die anderen raten den Namen.", vi: "Đây là ai? Hãy giới thiệu một bạn cặp của mình. Những người khác sẽ đoán tên.", en: "Who is that? Introduce a partner. The others guess the name." },
-        { de: "Hören Sie. Notieren Sie die Handynummern.", vi: "Hãy nghe. Hãy ghi lại các số điện thoại di động.", en: "Listen. Note down the mobile numbers." },
-        { de: "Fragen Sie Ihren Partner / Ihre Partnerin nach der Telefonnummer. Notieren Sie.", vi: "Hãy hỏi bạn cặp của bạn về số điện thoại. Hãy ghi chép lại.", en: "Ask your partner for the phone number. Take notes." },
-        { de: "Kennen Sie andere deutsche Wörter? Sammeln Sie und machen Sie ein Kursplakat.", vi: "Bạn có biết các từ tiếng Đức nào khác không? Hãy sưu tầm và làm một áp phích lớp học.", en: "Do you know other German words? Collect them and make a course poster." },
-        { de: "Variieren Sie den Dialog und verwenden Sie andere Namen.", vi: "Hãy thay đổi đoạn hội thoại và sử dụng những tên khác.", en: "Vary the dialogue and use different names." },
-        { de: "Das deutsche Alphabet hat sechsundzwanzig Buchstaben plus die Umlaute.", vi: "Bảng chữ cái tiếng Đức có 26 chữ cái cộng với các nguyên âm umlaut.", en: "The German alphabet has twenty-six letters plus the umlauts." },
-        { de: "Hören Sie den Buchstaben-Rap und lesen Sie dann laut mit.", vi: "Hãy nghe rap bảng chữ cái và sau đó đọc to theo.", en: "Listen to the alphabet rap and then read along loudly." },
-        { de: "Schreiben Sie fünf Sätze. Es gibt mehrere Möglichkeiten.", vi: "Hãy viết năm câu. Có nhiều cách khác nhau.", en: "Write five sentences. There are multiple possibilities." },
-        { de: "Schreiben Sie kurze Texte zu den Personen in 8e.", vi: "Hãy viết các đoạn văn ngắn về những người ở phần 8e.", en: "Write short texts about the people in 8e." },
-        { de: "Schreiben Sie Dialoge und spielen Sie die Situationen. Arbeiten Sie zu zweit und stellen Sie Ihre Person vor.", vi: "Hãy viết các đoạn hội thoại và đóng vai các tình huống. Hãy làm việc theo cặp và giới thiệu nhân vật của bạn.", en: "Write dialogues and play out the situations. Work in pairs and introduce your person." },
-        { de: "Ordnen Sie die Dialoge und hören Sie zur Kontrolle. Lesen Sie dann laut.", vi: "Hãy sắp xếp các đoạn hội thoại và nghe để kiểm tra. Sau đó hãy đọc to lên.", en: "Order the dialogues and listen to check. Then read aloud." },
-        { de: "Hören Sie und ordnen Sie die Dialoge den Bildern zu.", vi: "Hãy nghe và sắp xếp các đoạn hội thoại khớp với các bức tranh.", en: "Listen and assign the dialogues to the pictures." },
-        { de: "Welche Form ist richtig? Kreuzen Sie an.", vi: "Hình thức/dạng nào là đúng? Hãy đánh dấu tích vào.", en: "Which form is correct? Check the box." },
-        { de: "Schreiben Sie die Fragen mit du zu den Antworten.", vi: "Hãy viết các câu hỏi với đại từ 'du' tương ứng với các câu trả lời.", en: "Write the questions with 'du' for the answers." },
-        { de: "Ich will kein Fleisch essen, also wähle ich etwas vegetarisches.", vi: "Tôi không muốn ăn thịt, vì vậy tôi chọn món gì đó chay.", en: "I don't want to eat meat, so I choose something vegetarian." },
-        { de: "Ergänzen Sie die Sätze mit den Verben unten. Achten Sie auf die richtige Form.", vi: "Hãy điền vào các câu bằng các động từ ở dưới. Chú ý dạng đúng của động từ.", en: "Complete the sentences with the verbs below. Pay attention to the correct form." },
-        { de: "Dieser Satz ist ein einfacher Aussagesatz.", vi: "Câu này là một câu trần thuật đơn giản.", en: "This sentence is a simple declarative sentence." },
-        { de: "Lesen Sie den Chat. Ergänzen Sie die Informationen.", vi: "Hãy đọc đoạn chat. Hãy hoàn thành các thông tin.", en: "Read the chat. Complete the information." },
-        { de: "Hören Sie die Zahlen und sprechen Sie dann laut mit.", vi: "Hãy nghe các con số và sau đó nói to theo.", en: "Listen to the numbers and then speak along loudly." },
-        { de: "Spielen Sie zu zweit. Fragen Sie und notieren Sie die Antwort.", vi: "Hãy chơi theo cặp hai người. Hãy hỏi và ghi lại câu trả lời.", en: "Play in pairs. Ask and note down the answer." },
-        { de: "Ich kann meine Telefonnummer und E-Mail-Adresse sagen.", vi: "Ngoài ra, tôi có thể nói số điện thoại và địa chỉ email của mình.", en: "Besides, I can say my phone number and e-mail address.", term: "außerdem" },
-        { de: "Außerdem kann ich nach dem Befinden fragen und darauf antworten.", vi: "Ngoài ra, tôi có thể hỏi về sức khỏe/tình hình và trả lời lại.", en: "Besides, I can ask how someone is doing and answer to it.", term: "außerdem" },
-        { de: "Außerdem kann ich einfache Informationen über Personen verstehen.", vi: "Ngoài ra, tôi có thể hiểu những thông tin đơn giản về mọi người.", en: "Besides, I can understand simple information about people.", term: "außerdem" },
-        { de: "Außerdem kann ich die Zahlen von 0-20 nennen und verstehen.", vi: "Ngoài ra, tôi có thể đọc và hiểu các số từ 0 đến 20.", en: "Besides, I can name and understand numbers from 0-20.", term: "außerdem" },
-        { de: "Außerdem kann ich meinen Nachnamen buchstabieren und meine Adresse sagen.", vi: "Ngoài ra, tôi có thể đánh vần họ của mình và nói địa chỉ của mình.", en: "Besides, I can spell my last name and say my address.", term: "außerdem" },
-        { de: "Außerdem kann ich Länder und Sprachen nennen und verstehen.", vi: "Ngoài ra, tôi có thể kể tên và hiểu các quốc gia và ngôn ngữ.", en: "Besides, I can name and understand countries and languages.", term: "außerdem" },
-        { de: "Außerdem kann ich einen kurzen Text über mich und andere schreiben.", vi: "Ngoài ra, tôi có thể viết một đoạn văn ngắn về bản thân và những người khác.", en: "Besides, I can write a short text about myself and others.", term: "außerdem" },
-        { de: "Darf ich mich kurz vorstellen und Ihnen etwas über meine Familie erzählen?", vi: "Tôi xin phép được tự giới thiệu ngắn gọn và kể cho ngài một chút về gia đình tôi được không?", en: "May I briefly introduce myself and tell you something about my family?", term: "sich vorstellen" },
-        { de: "Ich kann sich und andere vorstellen", vi: "Tôi có thể giới thiệu bản thân và người khác", en: "I can introduce myself and others", term: "sich vorstellen" },
-        { de: "Ich muss mich jetzt von euch verabschieden.", vi: "Tôi phải tạm biệt các bạn ngay bây giờ.", en: "I have to say goodbye to you all now.", term: "sich verabschieden" },
-        { de: "Ich habe mich gestern von meinen Kollegen verabschiedet.", vi: "Hôm qua tôi đã chào tạm biệt các đồng nghiệp của mình.", en: "I said goodbye to my colleagues yesterday.", term: "sich verabschieden" },
-        { de: "Er grüßt mich nie.", vi: "Anh ấy không bao giờ chào tôi.", en: "He never says hi to me.", term: "grüßen" },
-        { de: "Grüßt euren Vater von mir.", vi: "Hãy gửi lời chào bố của các bạn giúp tôi.", en: "Say hello to your father for me.", term: "grüßen" },
-        { de: "Können Sie Ihren Nachnamen buchstabieren und Ihre E-Mail-Adresse langsam vorlesen?", vi: "Ngài có thể đánh vần họ của mình và đọc chậm địa chỉ email của mình được không?", en: "Can you spell your last name and read your email address aloud slowly?", term: "buchstabieren" },
-        { de: "Wien liegt in Österreich, aber Bern liegt in der Schweiz.", vi: "Vienna nằm ở Áo, nhưng Bern nằm ở Thụy Sĩ.", en: "Vienna is in Austria, but Bern is in Switzerland.", term: "Österreich" },
-        { de: "Deutschland ist ein Land in Europa, und dort spricht man Deutsch.", vi: "Đức là một quốc gia ở châu Âu, và ở đó người ta nói tiếng Đức.", en: "Germany is a country in Europe, and people speak German there.", term: "das Land" },
-        { de: "Er kommt aus den USA und lernt jetzt Deutsch in der Schweiz.", vi: "Anh ấy đến từ Mỹ và hiện đang học tiếng Đức ở Thụy Sĩ.", en: "He comes from the USA and is now learning German in Switzerland.", term: "aus" },
-        { de: "Wir sind neun Personen und kommen aus drei Ländern.", vi: "Chúng tôi có chín người và đến từ ba quốc gia.", en: "We are nine people and come from three countries.", term: "neun" },
-        { de: "Ich frage den Lehrer, aber er versteht meine Frage nicht.", vi: "Tôi hỏi thầy giáo, nhưng thầy không hiểu câu hỏi của tôi.", en: "I ask the teacher, but he does not understand my question.", term: "fragen" },
-        { de: "Wir hören einen Dialog und schreiben die Namen auf.", vi: "Chúng tôi nghe một đoạn hội thoại và ghi lại các tên.", en: "We listen to a dialogue and write down the names.", term: "hören" },
-        { de: "Wir machen zusammen eine Übung und vergleichen die Antworten.", vi: "Chúng tôi cùng làm một bài tập và so sánh các câu trả lời.", en: "We do an exercise together and compare the answers.", term: "machen" },
-        { de: "Ich rate die Antwort, aber ich bin mir nicht sicher.", vi: "Tôi đoán câu trả lời, nhưng tôi không chắc.", en: "I guess the answer, but I am not sure.", term: "raten" },
-        { de: "Ich rate dir, vorsichtig zu sein.", vi: "Tôi khuyên bạn nên cẩn thận.", en: "I advise you to be careful.", term: "raten" },
-        { de: "Wie alt schätzt du ihn?", vi: "Bạn đoán anh ấy bao nhiêu tuổi?", en: "How old do you estimate him to be?", term: "schätzen" },
-        { de: "Ich schätze deine Hilfe sehr.", vi: "Tôi rất trân trọng sự giúp đỡ của bạn.", en: "I greatly appreciate your help.", term: "schätzen" },
-        { de: "Lernen Sie wichtige Fragen und Antworten auswendig.", vi: "Hãy học thuộc lòng các câu hỏi và câu trả lời quan trọng.", en: "Memorize important questions and answers.", term: "auswendig lernen" },
-        { de: "Sagen Sie bitte Ihren Namen und buchstabieren Sie ihn.", vi: "Xin vui lòng nói tên của ngài và đánh vần tên đó.", en: "Please say your name and spell it.", term: "sagen" },
-        { de: "Ich schreibe meinen Namen und meine Telefonnummer auf.", vi: "Tôi ghi lại tên và số điện thoại của mình.", en: "I write down my name and my phone number.", term: "schreiben" },
-        { de: "Ich spreche mit meiner Partnerin über unsere Herkunft und unsere Sprachen.", vi: "Tôi nói chuyện với bạn học nữ của mình về nguồn gốc và các ngôn ngữ của chúng tôi.", en: "I talk with my female partner about our origins and our languages.", term: "die Partnerin" },
-        { de: "Auf dem Foto sind drei Personen. Die Frau links ist meine Lehrerin.", vi: "Trong ảnh có ba người. Người phụ nữ bên trái là cô giáo của tôi.", en: "There are three people in the photo. The woman on the left is my teacher.", term: "die Person" },
-        { de: "Ich kenne das Wort nicht. Können Sie es bitte erklären?", vi: "Tôi không biết từ này. Ngài có thể giải thích từ đó được không?", en: "I do not know the word. Can you please explain it?", term: "das Wort" },
-        { de: "Der Lehrer antwortet mir und erklärt die Aufgabe noch einmal.", vi: "Thầy giáo trả lời tôi và giải thích lại bài tập một lần nữa.", en: "The teacher answers me and explains the task once more.", term: "antworten" },
-        { de: "Wir fahren auf der Autobahn von Berlin nach Hamburg.", vi: "Chúng tôi đi trên đường cao tốc từ Berlin đến Hamburg.", en: "We are driving on the highway from Berlin to Hamburg.", term: "die Autobahn" },
-        { de: "Das Kind ist heute im Kindergarten und spielt mit anderen Kindern.", vi: "Hôm nay đứa trẻ ở trường mẫu giáo và chơi với những đứa trẻ khác.", en: "The child is at kindergarten today and plays with other children.", term: "der Kindergarten" },
-        { de: "Entschuldigung, das verstehe ich nicht. Können Sie den letzten Satz bitte wiederholen?", vi: "Xin lỗi, tôi không hiểu điều đó. Ngài có thể nhắc lại câu cuối cùng được không?", en: "Sorry, I do not understand that. Can you please repeat the last sentence?", term: "verstehen" }
-    ];
-</script>
-<script src="../../assets/js/quiz-language-badges.js"></script>
-<script src="../../assets/js/quiz-engine.js"></script>
+
+
+
 
 </body>
 </html>

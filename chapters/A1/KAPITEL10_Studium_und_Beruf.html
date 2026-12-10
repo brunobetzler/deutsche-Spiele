@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="../../assets/css/study-theme.css">
     <script src="../../assets/js/study-theme.js" defer></script>
 <link rel="stylesheet" href="../../assets/css/topic-tests.css">
-<script src="../../assets/js/quiz-topic-groups.js"></script>
-<script src="../../assets/js/topic-tests.js"></script>
+
+
 <link rel="stylesheet" href="../../assets/css/study-navigation.css">
 <script src="../../assets/js/study-navigation.js" defer></script>
+<script src="../../assets/js/quiz-loader.js" data-question-count="91" data-quiz-src="../../assets/data/quizzes/a1-kapitel-10.js" defer></script>
 </head>
 <body class="study-page study-quiz">
 <nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
@@ -24,7 +25,7 @@
     </div>
 
     <!-- Progress Bar -->
-    <div class="progress-container">
+    <section hidden class="practice-stage" aria-label="Quiz practice"><div class="progress-container">
         <div class="progress-bar" id="progressBar"></div>
     </div>
 
@@ -44,12 +45,12 @@
     <div id="quizForm">
         <textarea id="userAnswer" placeholder="Tippen Sie hier Ihre deutsche Satzübersetzung ein..." autocomplete="off" spellcheck="false" oninput="hideWarning()"></textarea>
         <div id="warningMsg" class="warning-text">⚠️ Bitte geben Sie eine Antwort ein! Sie können keine leere Antwort absenden.</div>
-        <button id="submitBtn" class="btn-primary" onclick="handleButtonClick()">Antwort absenden</button>
+        <button id="submitBtn" class="btn-primary" onclick="checkAnswer()">Antwort absenden</button>
         <div class="keyboard-hint">Drücken Sie <kbd>Enter</kbd> zum Absenden oder Weiter</div>
     </div>
 
     <!-- Feedback Message -->
-    <div id="feedback" class="feedback-card"></div>
+    <div id="feedback" class="feedback-card"></div></section>
 
     <!-- Leitfaden-Sektion -->
     <div class="guide-section">
@@ -453,103 +454,9 @@
 
 </div>
 
-<script>
-window.quizData = [
-        {"de":"Seit der Kündigung ist mein Bruder arbeitslos.","vi":"Anh trai tôi thất nghiệp từ khi bị cho thôi việc.","en":"My brother has been unemployed since being dismissed.","term":"arbeitslos"},
-        {"de":"Mein Arbeitsplatz ist mit öffentlichen Verkehrsmitteln erreichbar.","vi":"Có thể đến chỗ làm của tôi bằng phương tiện công cộng.","en":"My workplace is accessible by public transport.","term":"der Arbeitsplatz"},
-        {"de":"Die ausgeschriebene Stelle ist bereits besetzt.","vi":"Vị trí được đăng tuyển đã có người đảm nhận.","en":"The advertised position has already been filled.","term":"die Stelle","achtung":"no article"},
-        {"de":"Für den Job sind gute Deutschkenntnisse erforderlich.","vi":"Công việc yêu cầu trình độ tiếng Đức tốt.","en":"Good German skills are required for the job.","term":"der Job"},
-        {"de":"Der Saisonjob ist auf drei Monate befristet.","vi":"Công việc thời vụ có thời hạn ba tháng.","en":"The seasonal job is limited to three months.","term":"der Saisonjob"},
-        {"de":"Sie möchte Karriere im Vertrieb machen.","vi":"Cô ấy muốn phát triển sự nghiệp trong lĩnh vực bán hàng.","en":"She wants to build a career in sales.","term":"die Karriere","achtung":"Dieses Nomen verwendet keinen Artikel (kein 'eine/die')!"},
-        {"de":"Wie viel verdient man hier als Berufseinsteiger?","vi":"Người mới vào nghề ở đây kiếm được bao nhiêu?","en":"How much does someone starting their career earn here?","term":"verdienen"},
-        {"de":"Wir schließen das Projekt fristgerecht ab.","vi":"Chúng tôi hoàn thành dự án đúng hạn.","en":"We complete the project on time.","term":"das Projekt"},
-        {"de":"Ich reiche meine Bewerbung online ein.","vi":"Tôi nộp hồ sơ ứng tuyển trực tuyến.","en":"I submit my application online.","term":"die Bewerbung"},
-        {"de":"Ich aktualisiere mein berufliches Profil.","vi":"Tôi cập nhật hồ sơ nghề nghiệp.","en":"I update my professional profile.","term":"das Profil"},
-        {"de":"Im Internet recherchiere ich nach Weiterbildungsmöglichkeiten.","vi":"Tôi tìm hiểu các cơ hội học nâng cao trên mạng.","en":"I research further training opportunities on the internet.","term":"das Internet","achtung":"Don't forget the preposition 'nach'!"},
-        {"de":"Durch eine Empfehlung bin ich auf die Stelle aufmerksam geworden.","vi":"Nhờ một lời giới thiệu, tôi biết đến vị trí này.","en":"A recommendation brought the position to my attention.","term":"durch"},
-        {"de":"Nach Feierabend bin ich dienstlich nicht erreichbar.","vi":"Sau giờ làm, không thể liên lạc với tôi về công việc.","en":"After work, I’m not available for work calls.","term":"der Feierabend"},
-        {"de":"Ich nehme den restlichen Urlaub am Stück.","vi":"Tôi nghỉ liền một đợt số ngày phép còn lại.","en":"I take my remaining holiday in one block.","term":"Urlaub nehmen"},
-        {"de":"Der Händler bezieht seine Ware aus der Region.","vi":"Người bán lấy hàng từ địa phương.","en":"The trader sources his goods locally.","term":"der Händler"},
-        {"de":"Die Händlerin handelt mit gebrauchten Möbeln.","vi":"Nữ thương nhân kinh doanh nội thất đã qua sử dụng.","en":"The trader deals in second-hand furniture.","term":"die Händlerin"},
-        {"de":"Ich verkaufe das Fahrrad gegen Barzahlung.","vi":"Tôi bán xe đạp và nhận tiền mặt.","en":"I sell the bicycle for cash.","term":"verkaufen"},
-        {"de":"Beschädigte Ware kann umgetauscht werden.","vi":"Hàng bị hư hỏng có thể được đổi.","en":"Damaged goods can be exchanged.","term":"die Ware","achtung":"Do not use 'Produkte' (use 'Ware' instead)."},
-        {"de":"Der Künstler stellt seine Werke im Rathaus aus.","vi":"Nam nghệ sĩ trưng bày tác phẩm tại tòa thị chính.","en":"The artist exhibits his works in the town hall.","term":"der Künstler"},
-        {"de":"Die Künstlerin lebt von ihren Aufträgen.","vi":"Nữ nghệ sĩ sống bằng các đơn đặt hàng.","en":"The artist earns her living from commissions.","term":"die Künstlerin"},
-        {"de":"Ich male die Wand mit einer Rolle.","vi":"Tôi dùng con lăn sơn tường.","en":"I paint the wall with a roller.","term":"malen"},
-        {"de":"Der Professor betreut meine Abschlussarbeit.","vi":"Nam giáo sư hướng dẫn luận văn tốt nghiệp của tôi.","en":"The professor supervises my dissertation.","term":"der Professor"},
-        {"de":"Die Professorin hält eine Vorlesung über Wirtschaft.","vi":"Nữ giáo sư giảng bài về kinh tế.","en":"The professor gives a lecture on economics.","term":"die Professorin"},
-        {"de":"Der Segellehrer erklärt uns die Sicherheitsregeln.","vi":"Nam huấn luyện viên thuyền buồm giải thích quy tắc an toàn.","en":"The sailing instructor explains the safety rules to us.","term":"der Segellehrer"},
-        {"de":"Die Segellehrerin bringt uns das Wenden bei.","vi":"Nữ huấn luyện viên dạy chúng tôi cách đổi hướng thuyền buồm.","en":"The sailing instructor teaches us how to tack.","term":"die Segellehrerin"},
-        {"de":"Bei starkem Wind segeln wir nicht hinaus.","vi":"Chúng tôi không ra khơi bằng thuyền buồm khi gió mạnh.","en":"We don’t sail out in strong winds.","term":"segeln"},
-        {"de":"Der Sekretär koordiniert die Termine der Abteilung.","vi":"Nam thư ký điều phối lịch hẹn của phòng ban.","en":"The secretary coordinates the department’s appointments.","term":"der Sekretär"},
-        {"de":"Die Sekretärin leitet die Anrufe weiter.","vi":"Nữ thư ký chuyển tiếp các cuộc gọi.","en":"The secretary forwards the calls.","term":"die Sekretärin"},
-        {"de":"Ich betreue das Projekt bis zum Abschluss.","vi":"Tôi phụ trách dự án đến khi hoàn thành.","en":"I oversee the project through to completion.","term":"betreuen"},
-        {"de":"Der Hotelchef stellt neue Mitarbeiter ein.","vi":"Nam quản lý khách sạn tuyển nhân viên mới.","en":"The hotel manager hires new staff.","term":"der Hotelchef"},
-        {"de":"Die Hotelchefin teilt die Schichten ein.","vi":"Nữ quản lý khách sạn phân ca làm việc.","en":"The hotel manager schedules the shifts.","term":"die Hotelchefin"},
-        {"de":"Auf der Baustelle ist ein Helm vorgeschrieben.","vi":"Bắt buộc đội mũ bảo hộ tại công trường.","en":"A helmet is compulsory on the building site.","term":"die Baustelle"},
-        {"de":"Die Computerfirma entwickelt maßgeschneiderte Software.","vi":"Công ty máy tính phát triển phần mềm theo yêu cầu.","en":"The computer company develops customised software.","term":"die Computerfirma"},
-        {"de":"Im Kaufhaus leite ich die Haushaltsabteilung.","vi":"Tôi quản lý quầy đồ gia dụng ở cửa hàng bách hóa.","en":"At the department store, I manage the household goods department.","term":"das Kaufhaus"},
-        {"de":"In der Werkstatt lasse ich die Bremsen prüfen.","vi":"Tôi mang xe đến xưởng kiểm tra phanh.","en":"I have the brakes checked at the workshop.","term":"die Werkstatt"},
-        {"de":"Ich finanziere mein Studium mit einem Nebenjob.","vi":"Tôi trang trải việc học đại học bằng công việc làm thêm.","en":"I finance my studies with a part-time job.","term":"das Studium"},
-        {"de":"Dieses Semester belege ich einen Sprachkurs.","vi":"Học kỳ này tôi đăng ký một khóa ngoại ngữ.","en":"This semester, I take a language course.","term":"das Semester"},
-        {"de":"Der Unterricht findet abwechselnd online und vor Ort statt.","vi":"Các buổi học luân phiên trực tuyến và trực tiếp.","en":"Classes alternate between online and in person.","term":"der Unterricht","achtung":"Don't use 'der Kurs' (use 'der Unterricht' instead)."},
-        {"de":"Ich melde mich rechtzeitig zur Prüfung an.","vi":"Tôi đăng ký thi kịp thời.","en":"I register for the exam in good time.","term":"die Prüfung"},
-        {"de":"Die Statistik zeigt einen deutlichen Anstieg.","vi":"Số liệu thống kê cho thấy mức tăng rõ rệt.","en":"The statistics show a clear increase.","term":"die Statistik"},
-        {"de":"Ich lasse meinen Namen auf die Warteliste setzen.","vi":"Tôi xin ghi tên vào danh sách chờ.","en":"I have my name put on the waiting list.","term":"die Liste"},
-        {"de":"Trotz fleißigen Lernens habe ich die Prüfung nicht bestanden.","vi":"Dù học chăm chỉ, tôi vẫn không đỗ kỳ thi.","en":"Despite studying hard, I didn’t pass the exam.","term":"fleißig"},
-        {"de":"Zum Glück ist die Prüfungszeit vorbei.","vi":"May là kỳ thi đã qua.","en":"Fortunately, the exam period is over.","term":"vorbei sein"},
-        {"de":"Ich erwarte einen Rückruf auf meinen Anruf.","vi":"Tôi đang chờ được gọi lại sau cuộc gọi của mình.","en":"I’m expecting a callback in response to my call.","term":"der Anruf"},
-        {"de":"Unter diesem Anschluss ist niemand erreichbar.","vi":"Không liên lạc được với ai qua số này.","en":"Nobody can be reached at this number.","term":"der Anschluss","achtung":"the person you are trying to call is already on another call (or their phone line is currently busy)."},
-        {"de":"Bleiben Sie dran, die Leitung ist noch besetzt.","vi":"Xin giữ máy, đường dây vẫn đang bận.","en":"Stay on the line; the line is still busy.","term":"besetzt","achtung":"the person you are trying to call is already on another call (or their phone line is currently busy)."},
-        {"de":"Ich melde mich wegen Ihrer Stellenanzeige.","vi":"Tôi liên hệ về tin tuyển dụng của quý vị.","en":"I’m contacting you about your job advert.","term":"melden"},
-        {"de":"Bei Unklarheiten frage ich gezielt nach.","vi":"Khi chưa rõ, tôi hỏi lại cụ thể.","en":"When something is unclear, I ask specific follow-up questions.","term":"nachfragen"},
-        {"de":"Ich verbinde Sie direkt mit der Personalabteilung.","vi":"Tôi sẽ nối máy trực tiếp đến phòng nhân sự.","en":"I’ll connect you directly to the HR department.","term":"verbinden"},
-        {"de":"Können Sie mich bitte mit der zuständigen Person verbinden?","vi":"Ông/bà có thể nối máy cho tôi với người phụ trách không?","en":"Could you connect me to the person responsible?","term":"Können Sie mich"},
-        {"de":"Unter welcher Durchwahl erreiche ich Sie direkt?","vi":"Tôi có thể liên hệ trực tiếp với ông/bà qua số máy lẻ nào?","en":"At which extension can I reach you directly?","term":"die Durchwahl"},
-        {"de":"Könnten Sie mir die Durchwahl von Frau Schmitz durchgeben?","vi":"Ông/bà có thể cho tôi số máy lẻ của bà Schmitz không?","en":"Could you give me Ms Schmitz’s extension?","term":"Durchwahl von"},
-        {"de":"Wie bitte? Die Verbindung ist gerade unterbrochen.","vi":"Xin lỗi, ông/bà nói gì? Kết nối vừa bị ngắt.","en":"Pardon? The connection has just cut out.","term":"Wie bitte"},
-        {"de":"Vielen Dank. Auf Wiederhören!","vi":"Cảm ơn rất nhiều. Tạm biệt!","en":"Thank you very much. Goodbye (on phone)!","term":"Auf Wiederhören"},
-        {"de":"Für die Veranstaltung ist eine Voranmeldung nötig.","vi":"Sự kiện yêu cầu đăng ký trước.","en":"Advance registration is required for the event.","term":"die Veranstaltung"},
-        {"de":"Für das Karussell brauchen wir Fahrchips.","vi":"Chúng tôi cần xu đi trò chơi để lên vòng quay ngựa gỗ.","en":"We need ride tokens for the carousel.","term":"das Karussell"},
-        {"de":"Auf dem Weihnachtsmarkt riecht es nach Zimt.","vi":"Chợ Giáng sinh có mùi quế.","en":"The Christmas market smells of cinnamon.","term":"der Weihnachtsmarkt"},
-        {"de":"Die Hauptattraktion ist wegen Wartung geschlossen.","vi":"Điểm tham quan chính đóng cửa để bảo trì.","en":"The main attraction is closed for maintenance.","term":"die Attraktion"},
-        {"de":"Die Sängerin tritt gleich auf die Bühne.","vi":"Nữ ca sĩ sắp bước lên sân khấu.","en":"The singer is about to step onto the stage.","term":"die Bühne"},
-        {"de":"Als Statist stehe ich im Hintergrund.","vi":"Là diễn viên quần chúng nam, tôi đứng ở phía sau.","en":"As an extra, I stand in the background.","term":"der Statist"},
-        {"de":"Die Statistin wartet auf ihren Einsatz.","vi":"Nữ diễn viên quần chúng chờ đến lượt diễn.","en":"The extra waits for her cue.","term":"die Statistin"},
-        {"de":"Die Zuschauer erheben sich zum Applaus.","vi":"Khán giả đứng dậy vỗ tay.","en":"The audience rises to applaud.","term":"der Zuschauer"},
-        {"de":"Die Zuschauerin bittet um eine Zugabe.","vi":"Nữ khán giả yêu cầu biểu diễn thêm.","en":"The spectator asks for an encore.","term":"die Zuschauerin"},
-        {"de":"Für die Oper ziehe ich Abendgarderobe an.","vi":"Tôi mặc trang phục dạ hội để đi xem opera.","en":"I put on evening dress for the opera.","term":"die Oper"},
-        {"de":"Bei schlechtem Wetter findet das Konzert drinnen statt.","vi":"Nếu thời tiết xấu, buổi hòa nhạc diễn ra trong nhà.","en":"In bad weather, the concert takes place indoors.","term":"stattfinden"},
-        {"de":"Am Anfang fiel mir das Deutschlernen schwer.","vi":"Ban đầu tôi thấy học tiếng Đức khó.","en":"At first, learning German was difficult for me.","term":"der Anfang"},
-        {"de":"Am Ende kommt es auf die Erfahrung an.","vi":"Cuối cùng, kinh nghiệm mới là điều quan trọng.","en":"In the end, it’s experience that matters.","term":"das Ende"},
-        {"de":"In meiner Heimat werden andere Feste gefeiert.","vi":"Ở quê hương tôi, mọi người tổ chức những lễ hội khác.","en":"Different festivals are celebrated in my home country.","term":"die Heimat"},
-        {"de":"Im Ausland sammle ich Berufserfahrung.","vi":"Tôi tích lũy kinh nghiệm nghề nghiệp ở nước ngoài.","en":"I gain work experience abroad.","term":"das Ausland"},
-        {"de":"Meine Ehefrau arbeitet in Teilzeit.","vi":"Vợ tôi làm việc bán thời gian.","en":"My wife works part-time.","term":"die Ehefrau"},
-        {"de":"Mein Ehemann übernimmt die Kinderbetreuung.","vi":"Chồng tôi đảm nhận việc chăm sóc con.","en":"My husband takes care of childcare.","term":"der Ehemann"},
-        {"de":"Beide Bewerber erfüllen die Voraussetzungen.","vi":"Cả hai ứng viên đều đáp ứng yêu cầu.","en":"Both applicants meet the requirements.","term":"beide"},
-        {"de":"Die Stadt ist für ihre Festspiele berühmt.","vi":"Thành phố nổi tiếng với lễ hội nghệ thuật.","en":"The town is famous for its arts festival.","term":"berühmt"},
-        {"de":"Ich habe es eilig, mein Anschlusszug wartet nicht.","vi":"Tôi đang vội, chuyến tàu nối tiếp không chờ đâu.","en":"I’m in a hurry; my connecting train won’t wait.","term":"eilig"},
-        {"de":"Trotz der Beschwerde bleibt sie freundlich.","vi":"Dù có lời phàn nàn, cô ấy vẫn thân thiện.","en":"Despite the complaint, she remains friendly.","term":"freundlich"},
-        {"de":"Bitte gib das Formular nicht leer ab.","vi":"Đừng nộp mẫu đơn để trống nhé.","en":"Please don’t submit the form blank.","term":"leer"},
-        {"de":"Am Anfang ist Unsicherheit ganz normal.","vi":"Ban đầu cảm thấy không chắc chắn là hoàn toàn bình thường.","en":"Feeling unsure at first is completely normal.","term":"normal"},
-        {"de":"Wegen des Streiks fliegen wir einen Tag später.","vi":"Do đình công, chúng tôi bay muộn hơn một ngày.","en":"Because of the strike, we fly a day later.","term":"fliegen"},
-        {"de":"Früher hätte ich mich das nicht getraut.","vi":"Trước đây tôi sẽ không dám làm điều đó.","en":"In the past, I wouldn’t have dared to do that.","term":"früher"},
-        {"de":"Insgesamt belaufen sich die Kosten auf hundert Euro.","vi":"Tổng chi phí lên đến một trăm euro.","en":"The costs total one hundred euros.","term":"insgesamt"},
-        {"de":"Ich habe kaum Gelegenheit, Deutsch zu sprechen.","vi":"Tôi hầu như không có cơ hội nói tiếng Đức.","en":"I hardly have any opportunity to speak German.","term":"kaum"},
-        {"de":"Das Programm läuft im Hintergrund weiter.","vi":"Chương trình tiếp tục chạy ngầm.","en":"The programme keeps running in the background.","term":"laufen"},
-        {"de":"Letzte Woche habe ich meine Bewerbung zurückgezogen.","vi":"Tuần trước tôi đã rút hồ sơ ứng tuyển.","en":"Last week, I withdrew my application.","term":"letzte"},
-        {"de":"Ist die Teilnahme wirklich verpflichtend?","vi":"Việc tham gia có thực sự bắt buộc không?","en":"Is participation really compulsory?","term":"wirklich"},
-        {"de":"Schau dir das mal genauer an!","vi":"Hãy xem kỹ cái đó một chút!","en":"Take a closer look at that!","term":"mal"},
-        {"de":"In den Nachrichten wurde darüber berichtet.","vi":"Tin tức đã đưa tin về việc đó.","en":"It was reported in the news.","term":"die Nachrichten"},
-        {"de":"Ich höre die Radiosendung zeitversetzt.","vi":"Tôi nghe chương trình phát thanh sau giờ phát sóng gốc.","en":"I listen to the radio programme after its original broadcast.","term":"die Radiosendung"},
-        {"de":"Das Museum bietet rund ums Jahr Führungen an.","vi":"Bảo tàng có các chuyến tham quan có hướng dẫn quanh năm.","en":"The museum offers guided tours all year round.","term":"rund ums Jahr"},
-        {"de":"Bei einem Spaziergang bekomme ich den Kopf frei.","vi":"Đi dạo giúp tôi thư giãn đầu óc.","en":"A walk helps me clear my head.","term":"der Spaziergang"},
-        {"de":"Den Tennisplatz muss man im Voraus buchen.","vi":"Phải đặt sân tennis trước.","en":"You have to book the tennis court in advance.","term":"der Tennisplatz"},
-        {"de":"Ich trainiere gezielt für den Wettkampf.","vi":"Tôi tập luyện có mục tiêu cho cuộc thi.","en":"I train specifically for the competition.","term":"trainieren"}
-    ];
-</script>
-<script src="../../assets/js/quiz-language-badges.js"></script>
-<script src="../../assets/js/quiz-engine.js"></script>
+
+
+
 
 </body>
 </html>

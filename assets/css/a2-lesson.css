@@ -1,6 +1,6 @@
 /* Shared A2 lesson layout, extracted from Kapitel 2 for new chapters. */
 
-.a2-lesson .chapter-badge{display:inline-block;margin:8px 0 0;padding:6px 11px;border-radius:7px;background:#e6efea;color:#175c53;font-weight:700}.a2-lesson h1{margin:0 0 8px}.a2-lesson .header{margin-bottom:25px}.a2-lesson .correct-answer-text{white-space:pre-line}
+.a2-lesson .chapter-badge{display:inline-block;border-radius:7px;}.a2-lesson h1{margin:0 0 8px}.a2-lesson .header{margin-bottom:25px}.a2-lesson .correct-answer-text{white-space:pre-line}
 /* Match Chapter 1's navy, gold and parchment visual system. */
 body.study-page.a2-lesson{--chapter-ink:#202e3c;--chapter-muted:#657381;--chapter-paper:#f3f2ed;--chapter-border:#dfe3e6;--chapter-navy:#172c45;padding:0 24px 72px;background:radial-gradient(ellipse at 8% 0%,#e4eaf0 0,transparent 38%),#f3f2ed;color:var(--chapter-ink)}
 .a2-lesson .study-nav{max-width:1240px;margin:0 auto 14px;padding:18px 4px;border-bottom:1px solid #dbe0e3}.a2-lesson .study-brand{color:#1c344e;letter-spacing:-.25px}.a2-lesson .study-brand span{background:#1b3857}.a2-lesson .study-home{padding:8px 14px;border-radius:999px;color:#2a5277}

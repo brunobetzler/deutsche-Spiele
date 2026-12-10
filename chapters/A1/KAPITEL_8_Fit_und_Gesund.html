@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="../../assets/css/study-theme.css">
     <script src="../../assets/js/study-theme.js" defer></script>
 <link rel="stylesheet" href="../../assets/css/topic-tests.css">
-<script src="../../assets/js/quiz-topic-groups.js"></script>
-<script src="../../assets/js/topic-tests.js"></script>
+
+
 <link rel="stylesheet" href="../../assets/css/study-navigation.css">
 <script src="../../assets/js/study-navigation.js" defer></script>
+<script src="../../assets/js/quiz-loader.js" data-question-count="111" data-quiz-src="../../assets/data/quizzes/a1-kapitel-8.js" defer></script>
 </head>
 <body class="study-page study-quiz">
 <nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
@@ -24,7 +25,7 @@
     </div>
 
     <!-- Progress Bar -->
-    <div class="progress-container">
+    <section hidden class="practice-stage" aria-label="Quiz practice"><div class="progress-container">
         <div class="progress-bar" id="progressBar"></div>
     </div>
 
@@ -44,12 +45,12 @@
     <div id="quizForm">
         <textarea id="userAnswer" placeholder="Tippen Sie hier Ihre deutsche Satzübersetzung ein..." autocomplete="off" spellcheck="false" oninput="hideWarning()"></textarea>
         <div id="warningMsg" class="warning-text">⚠️ Bitte geben Sie eine Antwort ein! Sie können keine leere Antwort absenden.</div>
-        <button id="submitBtn" class="btn-primary" onclick="handleButtonClick()">Antwort absenden</button>
+        <button id="submitBtn" class="btn-primary" onclick="checkAnswer()">Antwort absenden</button>
         <div class="keyboard-hint">Drücken Sie <kbd>Enter</kbd> zum Absenden oder Weiter</div>
     </div>
 
     <!-- Feedback Message -->
-    <div id="feedback" class="feedback-card"></div>
+    <div id="feedback" class="feedback-card"></div></section>
 
 
     <!-- Summary Cheat Sheet Accordion -->
@@ -269,123 +270,9 @@
 </details>
 </div>
 
-<script>
-window.quizData = [
-        {"de":"Ich halte mich mit Schwimmen fit.","vi":"Tôi giữ sức khỏe bằng cách bơi lội.","en":"I keep fit by swimming.","term":"fit"},
-        {"de":"Meine sportliche Schwester nimmt am Halbmarathon teil.","vi":"Chị gái năng động của tôi tham gia chạy bán marathon.","en":"My sporty sister takes part in the half marathon.","term":"sportlich"},
-        {"de":"Die Sportlerin wärmt sich vor dem Training auf.","vi":"Nữ vận động viên khởi động trước khi tập.","en":"The athlete warms up before training.","term":"die Sportlerin"},
-        {"de":"Um gesund zu leben, achte ich auf meinen Schlaf.","vi":"Để sống khỏe mạnh, tôi chú ý đến giấc ngủ.","en":"To live healthily, I pay attention to my sleep.","term":"gesund leben"},
-        {"de":"Zieh dir vor dem Training die Sportschuhe an.","vi":"Hãy mang giày thể thao trước khi tập.","en":"Put on your sports shoes before training.","term":"anziehen"},
-        {"de":"Trotz der Pause mache ich weiter.","vi":"Dù đã nghỉ một lúc, tôi vẫn tiếp tục.","en":"Despite the break, I keep going.","term":"weitermachen"},
-        {"de":"Ich schaffe es nicht rechtzeitig zum Training.","vi":"Tôi không kịp đến buổi tập đúng giờ.","en":"I won’t make it to training on time.","term":"schaffen"},
-        {"de":"Mir ist egal, wer gewinnt.","vi":"Tôi không quan tâm ai thắng.","en":"I don’t care who wins.","term":"egal"},
-        {"de":"Ich lasse meinen Blutdruck regelmäßig messen.","vi":"Tôi đi đo huyết áp định kỳ.","en":"I have my blood pressure checked regularly.","term":"regelmäßig"},
-        {"de":"Die Dosis soll täglich eingenommen werden.","vi":"Liều thuốc cần được uống hằng ngày.","en":"The dose is to be taken daily.","term":"täglich"},
-        {"de":"Zum Kochen bin ich heute zu faul.","vi":"Hôm nay tôi lười nấu ăn quá.","en":"I’m too lazy to cook today.","term":"faul"},
-        {"de":"Mein Opa bleibt auch im Ruhestand aktiv.","vi":"Ông tôi vẫn năng động sau khi nghỉ hưu.","en":"My grandpa stays active in retirement too.","term":"aktiv"},
-        {"de":"Gehen Sie nicht in der Nacht durch den Park. Das ist gefährlich.","vi":"Đừng đi qua công viên vào ban đêm. Điều đó rất nguy hiểm.","en":"Don't walk through the park at night. That is dangerous.","achtung":"use in der Nacht & durch","term":"gefährlich"},
-        {"de":"Ich bin müde, denn ich musste den ganzen Tag für die Prüfung lernen.","vi":"Tôi bị mệt, vì tôi đã phải ôn thi cả ngày.","en":"I am tired because I had to study all day for the exam.","achtung":"use denn","term":"müde"},
-        {"de":"Bei der Übung komme ich richtig ins Schwitzen.","vi":"Bài tập này khiến tôi đổ mồ hôi nhiều.","en":"This exercise really makes me sweat.","term":"richtig"},
-        {"de":"Ich habe vergessen, den Termin abzusagen.","vi":"Tôi quên hủy cuộc hẹn.","en":"I forgot to cancel the appointment.","term":"vergessen"},
-        {"de":"Seit dem Umzug vermisse ich meine Freunde.","vi":"Từ khi chuyển nhà, tôi nhớ bạn bè.","en":"Since moving, I miss my friends.","term":"vermissen"},
-        {"de":"Ich verzichte unter der Woche auf Süßigkeiten.","vi":"Tôi không ăn đồ ngọt vào các ngày trong tuần.","en":"I avoid sweets during the working week.","term":"die Süßigkeit"},
-        {"de":"Das Training dauert mindestens eine Stunde.","vi":"Buổi tập kéo dài ít nhất một giờ.","en":"The training lasts at least an hour.","term":"mindestens"},
-        {"de":"Mit zunehmendem Alter brauche ich mehr Erholung.","vi":"Càng lớn tuổi, tôi càng cần nghỉ ngơi nhiều hơn.","en":"As I get older, I need more recovery time.","term":"das Alter"},
-        {"de":"Die Größe der Portion macht einen Unterschied.","vi":"Khẩu phần lớn hay nhỏ tạo nên sự khác biệt.","en":"The size of the portion makes a difference.","term":"die Größe"},
-        {"de":"Mein Gewicht schwankt von Tag zu Tag.","vi":"Cân nặng của tôi thay đổi từng ngày.","en":"My weight fluctuates from day to day.","term":"das Gewicht"},
-        {"de":"Wie viel wiegt der Koffer ohne Inhalt?","vi":"Chiếc vali nặng bao nhiêu khi chưa đựng đồ?","en":"How much does the suitcase weigh when empty?","term":"wiegen"},
-        {"de":"Wie schwer darf das Handgepäck sein?","vi":"Hành lý xách tay được phép nặng bao nhiêu?","en":"How heavy may the hand luggage be?","term":"schwer"},
-        {"de":"Nach dem Training braucht mein Körper Erholung.","vi":"Sau khi tập, cơ thể tôi cần hồi phục.","en":"After training, my body needs recovery.","term":"der Körper"},
-        {"de":"Beim Aufstehen stoße ich mir den Kopf.","vi":"Tôi va đầu khi đứng dậy.","en":"I bump my head when standing up.","term":"der Kopf"},
-        {"de":"Mein Hals kratzt beim Schlucken.","vi":"Cổ họng tôi rát khi nuốt.","en":"My throat feels scratchy when I swallow.","term":"der Hals"},
-        {"de":"Mein Bauch fühlt sich aufgebläht an.","vi":"Tôi cảm thấy bụng bị đầy hơi.","en":"My stomach feels bloated.","term":"der Bauch"},
-        {"de":"Mein Rücken ist vom langen Sitzen verspannt.","vi":"Lưng tôi bị căng cơ do ngồi lâu.","en":"My back is tense from sitting for a long time.","term":"der Rücken"},
-        {"de":"Ich kann den Arm kaum heben.","vi":"Tôi gần như không nhấc tay lên được.","en":"I can hardly lift my arm.","term":"der Arm"},
-        {"de":"Ich habe mir die Hand verbrannt.","vi":"Tôi bị bỏng tay.","en":"I have burned my hand.","term":"die Hand"},
-        {"de":"Ich habe mir in den Finger geschnitten.","vi":"Tôi bị đứt ngón tay.","en":"I have cut my finger.","term":"der Finger"},
-        {"de":"Mein Bein ist nach dem Sturz geschwollen.","vi":"Chân tôi sưng lên sau cú ngã.","en":"My leg is swollen after the fall.","term":"das Bein"},
-        {"de":"Beim Treppensteigen schmerzt mein Knie.","vi":"Đầu gối tôi đau khi lên cầu thang.","en":"My knee hurts when climbing stairs.","term":"das Knie"},
-        {"de":"Ich bin mit dem Fuß umgeknickt.","vi":"Tôi bị trẹo cổ chân.","en":"I have twisted my ankle.","term":"der Fuß"},
-        {"de":"Ich habe mir die Zehe am Bett gestoßen.","vi":"Tôi va ngón chân vào giường.","en":"I stubbed my toe on the bed.","term":"die Zehe"},
-        {"de":"Meine Zehen fühlen sich taub an.","vi":"Các ngón chân tôi cảm thấy tê.","en":"My toes feel numb.","term":"die Zehen"},
-        {"de":"Mein Großzeh drückt gegen den Schuh.","vi":"Ngón chân cái của tôi bị ép vào giày.","en":"My big toe presses against the shoe.","term":"der Großzeh"},
-        {"de":"Ich creme mein Gesicht nach dem Waschen ein.","vi":"Tôi thoa kem lên mặt sau khi rửa.","en":"I put cream on my face after washing.","term":"das Gesicht"},
-        {"de":"Atmen Sie bitte durch den Mund aus.","vi":"Vui lòng thở ra bằng miệng.","en":"Please breathe out through your mouth.","term":"der Mund"},
-        {"de":"Der Zahn reagiert empfindlich auf Kälte.","vi":"Chiếc răng nhạy cảm với đồ lạnh.","en":"The tooth is sensitive to cold.","term":"der Zahn"},
-        {"de":"Meine Augen tränen seit heute Morgen.","vi":"Mắt tôi chảy nước từ sáng nay.","en":"My eyes have been watering since this morning.","term":"das Auge"},
-        {"de":"Auf dem linken Ohr höre ich schlechter.","vi":"Tai trái của tôi nghe kém hơn.","en":"I hear less well in my left ear.","term":"das Ohr"},
-        {"de":"Meine Nase ist völlig verstopft.","vi":"Mũi tôi bị nghẹt hoàn toàn.","en":"My nose is completely blocked.","term":"die Nase"},
-        {"de":"Die Milch riecht sauer.","vi":"Sữa có mùi chua.","en":"The milk smells sour.","term":"riechen"},
-        {"de":"Nach dem Duschen föhne ich meine Haare.","vi":"Tôi sấy tóc sau khi tắm.","en":"I blow-dry my hair after showering.","term":"das Haar"},
-        {"de":"Bei dem Unfall wurde niemand verletzt.","vi":"Không ai bị thương trong vụ tai nạn.","en":"Nobody was injured in the accident.","term":"der Unfall"},
-        {"de":"Die Helferin versorgt den Verletzten.","vi":"Nữ nhân viên cứu hộ chăm sóc người đàn ông bị thương.","en":"The helper attends to the injured man.","term":"der/die Verletzte"},
-        {"de":"Beim Sport habe ich mich am Arm verletzt.","vi":"Tôi bị thương ở tay khi tập thể thao.","en":"I injured my arm during sport.","term":"verletzt"},
-        {"de":"Die Schmerzen lassen langsam nach.","vi":"Cơn đau dần giảm đi.","en":"The pain is slowly easing.","term":"der Schmerz"},
-        {"de":"Die Wunde ist noch nicht verheilt.","vi":"Vết thương vẫn chưa lành.","en":"The wound has not healed yet.","term":"die Wunde"},
-        {"de":"Ich mache die verschmutzte Brille sauber.","vi":"Tôi lau sạch chiếc kính bị bẩn.","en":"I clean the dirty glasses.","term":"sauber machen"},
-        {"de":"Der Verband sitzt zu fest.","vi":"Băng quấn quá chặt.","en":"The bandage is too tight.","term":"der Verband"},
-        {"de":"Das Pflaster löst sich von der Haut.","vi":"Miếng băng cá nhân đang bong khỏi da.","en":"The plaster is coming off the skin.","term":"das Pflaster"},
-        {"de":"Ich trage die Salbe dünn auf.","vi":"Tôi bôi một lớp thuốc mỡ mỏng.","en":"I apply a thin layer of ointment.","term":"die Salbe"},
-        {"de":"Ich löse das Rezept in der Apotheke ein.","vi":"Tôi mang đơn đến lấy thuốc ở hiệu thuốc.","en":"I have the prescription filled at the pharmacy.","term":"das Rezept"},
-        {"de":"Nach dem Essen bekomme ich oft Bauchschmerzen.","vi":"Tôi thường bị đau bụng sau khi ăn.","en":"I often get stomach aches after eating.","term":"bekommen"},
-        {"de":"Die Apotheke hat heute Nachtdienst.","vi":"Hiệu thuốc trực đêm hôm nay.","en":"The pharmacy is on night duty today.","term":"die Apotheke"},
-        {"de":"Beim Sitzen soll ich mich regelmäßig bewegen.","vi":"Khi ngồi, tôi nên vận động thường xuyên.","en":"I’m supposed to move regularly while sitting.","term":"bewegen"},
-        {"de":"Ich soll mich nach der Untersuchung schonen.","vi":"Tôi nên nghỉ ngơi sau khi khám.","en":"I’m supposed to take it easy after the examination.","term":"sollen"},
-        {"de":"Gute Besserung!","vi":"Chúc bạn mau khỏe lại!","en":"Get well soon!","term":"Gute Besserung"},
-        {"de":"Der Doktor überweist mich an eine Fachärztin.","vi":"Bác sĩ chuyển tôi đến một bác sĩ chuyên khoa nữ.","en":"The doctor refers me to a female specialist.","term":"der Doktor"},
-        {"de":"Die Krankheit kann lange unbemerkt bleiben.","vi":"Bệnh có thể không được phát hiện trong thời gian dài.","en":"The illness can remain unnoticed for a long time.","term":"die Krankheit"},
-        {"de":"Wegen des Schnupfens schlafe ich schlecht.","vi":"Tôi ngủ không ngon vì sổ mũi.","en":"I sleep badly because of my runny nose.","term":"der Schnupfen"},
-        {"de":"Das Fieber ist über Nacht gestiegen.","vi":"Cơn sốt tăng lên trong đêm.","en":"The fever rose overnight.","term":"das Fieber"},
-        {"de":"Beim tiefen Einatmen muss ich husten.","vi":"Tôi phải ho khi hít sâu.","en":"I have to cough when I breathe in deeply.","term":"husten"},
-        {"de":"Nach dem Training bin ich total erschöpft.","vi":"Sau khi tập, tôi hoàn toàn kiệt sức.","en":"I’m totally exhausted after training.","term":"total"},
-        {"de":"Mir wird beim Autofahren schlecht.","vi":"Tôi buồn nôn khi đi ô tô.","en":"I feel sick when travelling by car.","term":"schlecht"},
-        {"de":"Die Schmerzen treten vor allem nachts auf.","vi":"Cơn đau chủ yếu xuất hiện vào ban đêm.","en":"The pain occurs mainly at night.","term":"die Schmerzen"},
-        {"de":"Darf ich das Medikament nüchtern nehmen?","vi":"Tôi có được uống thuốc khi đói không?","en":"May I take the medicine on an empty stomach?","term":"dürfen"},
-        {"de":"Ist Fotografieren in der Praxis erlaubt?","vi":"Có được chụp ảnh trong phòng khám không?","en":"Is taking photographs allowed in the practice?","term":"erlaubt"},
-        {"de":"Das Betreten des Labors ist verboten.","vi":"Cấm vào phòng thí nghiệm.","en":"Entering the laboratory is forbidden.","term":"verboten"},
-        {"de":"Ich habe vor einem Jahr aufgehört zu rauchen.","vi":"Tôi đã bỏ thuốc lá cách đây một năm.","en":"I stopped smoking a year ago.","term":"rauchen"},
-        {"de":"Ich nehme das Medikament nach Vorschrift.","vi":"Tôi uống thuốc theo hướng dẫn.","en":"I take the medicine as directed.","term":"ein Medikament nehmen"},
-        {"de":"Lassen Sie die Tablette im Mund zergehen.","vi":"Hãy để viên thuốc tan trong miệng.","en":"Let the tablet dissolve in your mouth.","term":"die Tablette"},
-        {"de":"Vor Gebrauch schüttle ich den Saft.","vi":"Tôi lắc siro trước khi dùng.","en":"I shake the syrup before use.","achtung":"use gegen den","term":"der Saft"},
-        {"de":"Gegen den Lärm trage ich Ohrstöpsel.","vi":"Tôi đeo nút tai để chống tiếng ồn.","en":"I wear earplugs against the noise.","achtung":"use gegen","term":"gegen"},
-        {"de":"Wie viele Tropfen soll ich verwenden?","vi":"Tôi nên dùng bao nhiêu giọt?","en":"How many drops should I use?","term":"der Tropfen"},
-        {"de":"Vor der Spritze habe ich Angst.","vi":"Tôi sợ mũi tiêm.","en":"I’m afraid of the injection.","term":"die Spritze"},
-        {"de":"Kennst du ein Hausmittel gegen Husten?","vi":"Bạn có biết cách trị ho tại nhà nào không?","en":"Do you know a home remedy for a cough?","term":"das Hausmittel"},
-        {"de":"Zur Kontrolle vereinbare ich einen Folgetermin.","vi":"Tôi đặt lịch hẹn tiếp theo để kiểm tra lại.","en":"I arrange a follow-up appointment for a check-up.","term":"die Kontrolle"},
-        {"de":"Die Helferin verständigt den Notarzt.","vi":"Nữ nhân viên cứu hộ gọi bác sĩ cấp cứu.","en":"The helper calls the emergency doctor.","term":"der Notarzt"},
-        {"de":"Die Physiotherapeutin zeigt mir Dehnübungen.","vi":"Nữ chuyên viên vật lý trị liệu hướng dẫn tôi bài tập giãn cơ.","en":"The physiotherapist shows me stretching exercises.","term":"die Physiotherapeutin"},
-        {"de":"Bei dieser Übung halte ich das Gleichgewicht.","vi":"Tôi giữ thăng bằng khi thực hiện bài tập này.","en":"I keep my balance during this exercise.","term":"die Übung"},
-        {"de":"Der Krankenpfleger misst meinen Blutdruck.","vi":"Nam điều dưỡng đo huyết áp cho tôi.","en":"The male nurse measures my blood pressure.","term":"der Krankenpfleger"},
-        {"de":"Die Laborantin beschriftet die Blutproben.","vi":"Nữ kỹ thuật viên dán nhãn các mẫu máu.","en":"The laboratory technician labels the blood samples.","term":"die Laborantin"},
-        {"de":"Die Ärztin untersucht mich auf Allergien.","vi":"Nữ bác sĩ kiểm tra dị ứng cho tôi.","en":"The doctor examines me for allergies.","term":"untersuchen"},
-        {"de":"Mir wird Blut abgenommen.","vi":"Tôi được lấy máu xét nghiệm.","en":"I have blood taken.","term":"das Blut"},
-        {"de":"Das Ergebnis liegt noch nicht vor.","vi":"Hiện vẫn chưa có kết quả.","en":"The result is not available yet.","term":"das Ergebnis"},
-        {"de":"Die Schicht war körperlich anstrengend.","vi":"Ca làm đòi hỏi nhiều sức lực.","en":"The shift was physically demanding.","term":"anstrengend"},
-        {"de":"Könnten Sie den letzten Satz wiederholen?","vi":"Ông/bà có thể nhắc lại câu cuối không?","en":"Could you repeat the last sentence?","term":"wiederholen"},
-        {"de":"Ich schreibe mir die Dosierung auf.","vi":"Tôi ghi lại liều dùng.","en":"I write down the dosage.","term":"aufschreiben"},
-        {"de":"Lies mir bitte die Packungsbeilage vor.","vi":"Hãy đọc tờ hướng dẫn sử dụng thuốc cho tôi nghe.","en":"Please read the patient leaflet aloud to me.","term":"vorlesen"},
-        {"de":"Mach bitte die Verpackung vorsichtig auf.","vi":"Hãy mở bao bì cẩn thận.","en":"Please open the packaging carefully.","term":"aufmachen"},
-        {"de":"Die Lehrerin wischt die Tafel ab.","vi":"Cô giáo lau bảng.","en":"The teacher wipes the board clean.","achtung":"use an die","term":"die Tafel"},
-        {"de":"Durch das offene Fenster zieht es.","vi":"Gió lùa qua cửa sổ đang mở.","en":"There’s a draught through the open window.","term":"das Fenster"},
-        {"de":"Sprich bitte leiser, der Patient schläft.","vi":"Hãy nói nhỏ hơn, bệnh nhân đang ngủ.","en":"Please speak more quietly; the patient is asleep.","term":"leise"},
-        {"de":"Bleib ruhig und atme gleichmäßig.","vi":"Hãy bình tĩnh và thở đều.","en":"Stay calm and breathe evenly.","term":"ruhig"},
-        {"de":"In meiner Freizeit engagiere ich mich ehrenamtlich.","vi":"Trong thời gian rảnh, tôi tham gia tình nguyện.","en":"In my free time, I do volunteer work.","achtung":"use In meiner","term":"die Freizeit"},
-        {"de":"Das Experiment führt zu überraschenden Ergebnissen.","vi":"Thí nghiệm dẫn đến những kết quả bất ngờ.","en":"The experiment leads to surprising results.","term":"das Experiment"},
-        {"de":"Hast du einen Tipp gegen Prüfungsangst?","vi":"Bạn có mẹo nào giúp vượt qua nỗi lo thi cử không?","en":"Do you have a tip for dealing with exam anxiety?","achtung":"use für dich","term":"der Tipp"},
-        {"de":"Hat sich jemand nach meinem Befinden erkundigt?","vi":"Có ai hỏi thăm tình trạng sức khỏe của tôi không?","en":"Has anyone asked how I’m feeling?","achtung":"use für mich","term":"jemand"},
-        {"de":"Beim Fernsehen schlafe ich oft ein.","vi":"Tôi thường ngủ thiếp đi khi xem tivi.","en":"I often fall asleep while watching TV.","term":"einschlafen"},
-        {"de":"Ich versuche, regelmäßiger Sport zu machen.","vi":"Tôi cố gắng tập thể thao đều đặn hơn.","en":"I try to exercise more regularly.","term":"versuchen"},
-        {"de":"Nach der Wanderung bade ich meine Füße.","vi":"Tôi ngâm chân sau chuyến đi bộ đường dài.","en":"I soak my feet after the hike.","achtung":"baden = take a bath (in a tub); duschen = shower","term":"baden"},
-        {"de":"Ich bin glücklich darüber, wieder laufen zu können.","vi":"Tôi vui vì có thể đi lại được.","en":"I’m happy to be able to walk again.","term":"glücklich"},
-        {"de":"Der Termin passt mir perfekt.","vi":"Thời gian hẹn hoàn toàn phù hợp với tôi.","en":"The appointment suits me perfectly.","achtung":"use Für mich","term":"perfekt"},
-        {"de":"Ich kümmere mich sofort darum.","vi":"Tôi sẽ xử lý ngay.","en":"I’ll take care of it immediately.","term":"sofort"},
-        {"de":"Hurra! Wir haben frei!","vi":"Hoan hô! Chúng ta được nghỉ rồi!","en":"Hurrah! We have time off!","term":"Hurra!"},
-        {"de":"Ich bin mir bei der Dosierung nicht sicher.","vi":"Tôi không chắc về liều dùng.","en":"I’m not sure about the dosage.","term":"sicher"},
-        {"de":"Die App erinnert mich an meine Termine.","vi":"Ứng dụng nhắc tôi về các cuộc hẹn.","en":"The app reminds me of my appointments.","achtung":"use zum","term":"die App"}
-    ];
-</script>
-<script src="../../assets/js/quiz-language-badges.js"></script>
-<script src="../../assets/js/quiz-engine.js"></script>
+
+
+
 
 </body>
 </html>

@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="../../assets/css/study-theme.css">
     <script src="../../assets/js/study-theme.js" defer></script>
 <link rel="stylesheet" href="../../assets/css/topic-tests.css">
-<script src="../../assets/js/quiz-topic-groups.js"></script>
-<script src="../../assets/js/topic-tests.js"></script>
+
+
 <link rel="stylesheet" href="../../assets/css/study-navigation.css">
 <script src="../../assets/js/study-navigation.js" defer></script>
+<script src="../../assets/js/quiz-loader.js" data-question-count="99" data-quiz-src="../../assets/data/quizzes/a1-kapitel-12.js" defer></script>
 </head>
 <body class="study-page study-quiz">
 <nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
@@ -24,7 +25,7 @@
     </div>
 
     <!-- Progress Bar -->
-    <div class="progress-container">
+    <section hidden class="practice-stage" aria-label="Quiz practice"><div class="progress-container">
         <div class="progress-bar" id="progressBar"></div>
     </div>
 
@@ -48,7 +49,7 @@
     </div>
 
     <!-- Feedback Message -->
-    <div id="feedback" class="feedback-card"></div>
+    <div id="feedback" class="feedback-card"></div></section>
 
     <!-- Guiding Notes Section (German) -->
     <div class="guide-section">
@@ -257,111 +258,9 @@
 
 </div>
 
-<script>
-window.quizData = [
-        {"de":"Für den Badeurlaub buche ich ein Hotel am Meer.","vi":"Tôi đặt khách sạn ven biển cho kỳ nghỉ tắm biển.","en":"For the beach holiday, I book a hotel by the sea.","achtung":"use no article (Badeurlaub)","term":"der Badeurlaub"},
-        {"de":"Beim Campingurlaub verzichten wir auf viel Komfort.","vi":"Khi đi nghỉ cắm trại, chúng tôi không có nhiều tiện nghi.","en":"On a camping holiday, we do without much comfort.","achtung":"use no article (Campingurlaub)","term":"der Campingurlaub"},
-        {"de":"Beim Städteurlaub erkunden wir die Stadt zu Fuß.","vi":"Trong chuyến du lịch thành phố, chúng tôi đi bộ khám phá.","en":"On our city break, we explore the city on foot.","term":"der Städteurlaub"},
-        {"de":"Die Schüssel eignet sich zum Anrühren des Teigs.","vi":"Cái tô thích hợp để trộn bột.","en":"The bowl is suitable for mixing the dough.","achtung":"use steht (location/position)","term":"die Schüssel"},
-        {"de":"Ich fülle die Soße in ein Schälchen um.","vi":"Tôi đổ nước xốt sang một chiếc chén nhỏ.","en":"I transfer the sauce into a small bowl.","achtung":"use ist (property/state)","term":"das Schälchen"},
-        {"de":"Auf dem Berg schlägt das Wetter schnell um.","vi":"Thời tiết trên núi thay đổi nhanh.","en":"The weather changes quickly on the mountain.","achtung":"use fahren (mit einem Verkehrsmittel)","term":"der Berg"},
-        {"de":"Die Insel ist nur mit der Fähre erreichbar.","vi":"Chỉ có thể đến đảo bằng phà.","en":"The island can only be reached by ferry.","term":"die Insel"},
-        {"de":"Welche Sehenswürdigkeiten liegen in Gehweite?","vi":"Những điểm tham quan nào có thể đi bộ đến?","en":"Which sights are within walking distance?","term":"die Sehenswürdigkeit"},
-        {"de":"An der Stadtführung darf man nur nach Anmeldung teilnehmen.","vi":"Chỉ được tham gia chuyến tham quan thành phố sau khi đăng ký.","en":"You may only join the guided city tour after registering.","term":"die Stadtführung"},
-        {"de":"Am Strand stellen wir einen Sonnenschirm auf.","vi":"Chúng tôi dựng dù che nắng trên bãi biển.","en":"We put up a parasol on the beach.","term":"der Strand"},
-        {"de":"Im Zoo darf man die Tiere nicht füttern.","vi":"Không được cho động vật ăn trong vườn thú.","en":"You must not feed the animals at the zoo.","term":"der Zoo"},
-        {"de":"Ich frankiere die Postkarte für den Versand ins Ausland.","vi":"Tôi dán tem lên bưu thiếp để gửi ra nước ngoài.","en":"I put postage on the postcard for sending abroad.","term":"die Postkarte"},
-        {"de":"Pack die Flüssigkeiten bitte auslaufsicher ein.","vi":"Hãy đóng gói chất lỏng sao cho không bị rò rỉ.","en":"Please pack liquids so they cannot leak.","term":"einpacken"},
-        {"de":"Mein Gepäck überschreitet das erlaubte Gewicht.","vi":"Hành lý của tôi vượt quá cân nặng cho phép.","en":"My luggage exceeds the permitted weight.","term":"das Gepäck"},
-        {"de":"Die Reisetasche passt ins Gepäckfach.","vi":"Túi du lịch vừa ngăn hành lý.","en":"The travel bag fits in the luggage compartment.","term":"die Reisetasche"},
-        {"de":"Ich lasse den Badeanzug in der Sonne trocknen.","vi":"Tôi phơi đồ bơi nữ dưới nắng.","en":"I let the swimsuit dry in the sun.","achtung":"für Frauen","term":"der Badeanzug"},
-        {"de":"Die Badehose trocknet besonders schnell.","vi":"Quần bơi khô rất nhanh.","en":"The swimming trunks dry particularly quickly.","term":"die Badehose"},
-        {"de":"Der Bikini hinterlässt helle Streifen auf der Haut.","vi":"Bikini để lại những vệt da sáng màu.","en":"The bikini leaves pale lines on the skin.","term":"der Bikini"},
-        {"de":"Die Regenjacke hält auch starken Regen ab.","vi":"Áo mưa chống được cả mưa lớn.","en":"The rain jacket keeps out even heavy rain.","term":"die Regenjacke"},
-        {"de":"Der Regenschirm klappt im Wind um.","vi":"Ô bị gió lật ngược.","en":"The umbrella turns inside out in the wind.","term":"der Regenschirm"},
-        {"de":"Im Reiseführer schlage ich die Öffnungszeiten nach.","vi":"Tôi tra giờ mở cửa trong sách hướng dẫn du lịch.","en":"I look up the opening hours in the guidebook.","term":"der Reiseführer"},
-        {"de":"Die Seife ist biologisch abbaubar.","vi":"Xà phòng có thể phân hủy sinh học.","en":"The soap is biodegradable.","term":"die Seife"},
-        {"de":"Meine Sonnenbrille schützt vor UV-Strahlung.","vi":"Kính râm của tôi chống tia UV.","en":"My sunglasses protect against UV radiation.","term":"die Sonnenbrille"},
-        {"de":"Ich trage wasserfeste Sonnencreme auf.","vi":"Tôi bôi kem chống nắng chống nước.","en":"I apply water-resistant sunscreen.","term":"die Sonnencreme"},
-        {"de":"Das Geschirr muss vor der Abreise gespült werden.","vi":"Bát đĩa phải được rửa trước khi khởi hành.","en":"The dishes must be washed before departure.","term":"das Geschirr"},
-        {"de":"Der Schlafsack eignet sich für niedrige Temperaturen.","vi":"Túi ngủ thích hợp với nhiệt độ thấp.","en":"The sleeping bag is suitable for low temperatures.","term":"der Schlafsack"},
-        {"de":"Wir bauen das Zelt vor Einbruch der Dunkelheit auf.","vi":"Chúng tôi dựng lều trước khi trời tối.","en":"We pitch the tent before nightfall.","term":"das Zelt"},
-        {"de":"Bei der Anmeldung müssen wir den Ausweis vorlegen.","vi":"Khi đăng ký, chúng tôi phải xuất trình giấy tờ tùy thân.","en":"At registration, we have to present our ID.","term":"die Anmeldung"},
-        {"de":"Mein Ausweis ist noch bis Dezember gültig.","vi":"Giấy tờ tùy thân của tôi còn hiệu lực đến tháng Mười Hai.","en":"My ID is valid until December.","term":"der Ausweis"},
-        {"de":"Ich bewahre meine Papiere im Hotelsafe auf.","vi":"Tôi cất giấy tờ trong két khách sạn.","en":"I keep my documents in the hotel safe.","term":"die Papiere"},
-        {"de":"Mein Pass läuft nächsten Monat ab.","vi":"Hộ chiếu của tôi hết hạn vào tháng sau.","en":"My passport expires next month.","term":"der Pass"},
-        {"de":"Ist beim Doppelzimmer das Frühstück inbegriffen?","vi":"Giá phòng đôi có bao gồm bữa sáng không?","en":"Is breakfast included with the double room?","term":"das Doppelzimmer"},
-        {"de":"Für das Einzelzimmer fällt ein Zuschlag an.","vi":"Phòng đơn có tính phụ phí.","en":"There is a supplement for the single room.","achtung":"use möchte","term":"das Einzelzimmer"},
-        {"de":"An der Rezeption hinterlege ich den Schlüssel.","vi":"Tôi gửi chìa khóa ở quầy lễ tân.","en":"I leave the key at reception.","term":"die Rezeption"},
-        {"de":"In der Jugendherberge teilen wir uns einen Schlafsaal.","vi":"Ở nhà trọ thanh niên, chúng tôi ở chung phòng tập thể.","en":"At the youth hostel, we share a dormitory.","term":"die Jugendherberge"},
-        {"de":"Die Pension wird von einer Familie geführt.","vi":"Nhà nghỉ do một gia đình điều hành.","en":"The guesthouse is family-run.","term":"die Pension"},
-        {"de":"Kann ich die Kaution mit Karte zahlen?","vi":"Tôi có thể trả tiền đặt cọc bằng thẻ không?","en":"Can I pay the deposit by card?","term":"die Karte"},
-        {"de":"Wir übernachten auf der Durchreise bei Freunden.","vi":"Chúng tôi ngủ lại nhà bạn trên đường đi.","en":"We stay overnight with friends while passing through.","term":"übernachten"},
-        {"de":"Die Reise musste kurzfristig storniert werden.","vi":"Chuyến đi đã phải hủy gấp.","en":"The trip had to be cancelled at short notice.","term":"die Reise"},
-        {"de":"Unser Flug wurde auf morgen umgebucht.","vi":"Chuyến bay của chúng tôi được đổi sang ngày mai.","en":"Our flight was rebooked for tomorrow.","achtung":"Nicht verwenden: fliegt","term":"der Flug"},
-        {"de":"Zum Flughafen nehmen wir den Shuttlebus.","vi":"Chúng tôi đi xe buýt đưa đón đến sân bay.","en":"We take the shuttle bus to the airport.","term":"der Flughafen"},
-        {"de":"Der Bahnsteig ist nur über die Treppe erreichbar.","vi":"Chỉ có thể đến sân ga bằng cầu thang.","en":"The platform can only be reached by stairs.","term":"der Bahnsteig"},
-        {"de":"Der Zug wird auf ein anderes Gleis umgeleitet.","vi":"Tàu được chuyển sang đường ray khác.","en":"The train is diverted to another track.","achtung":"use steht","term":"das Gleis"},
-        {"de":"An welcher Haltestelle müssen wir aussteigen?","vi":"Chúng ta phải xuống ở trạm nào?","en":"At which stop do we need to get off?","achtung":"use Haltestelle","term":"die Haltestelle"},
-        {"de":"Wir steigen in den falschen Bus ein.","vi":"Chúng tôi lên nhầm xe buýt.","en":"We get on the wrong bus.","term":"einsteigen"},
-        {"de":"Zum Umsteigen bleiben uns nur fünf Minuten.","vi":"Chúng tôi chỉ có năm phút để đổi tàu.","en":"We have only five minutes to change trains.","term":"umsteigen"},
-        {"de":"Am Bahnhof lasse ich mein Gepäck einschließen.","vi":"Tôi gửi hành lý để được cất khóa tại nhà ga.","en":"I have my luggage locked away at the station.","achtung":"use Bahnhof","term":"der Bahnhof"},
-        {"de":"Der Zug fährt ab, bevor wir einsteigen können.","vi":"Tàu khởi hành trước khi chúng tôi kịp lên.","en":"The train departs before we can get on.","term":"abfahren"},
-        {"de":"Wir fahren über eine andere Strecke zurück.","vi":"Chúng tôi quay về bằng tuyến đường khác.","en":"We return by a different route.","term":"zurückfahren"},
-        {"de":"Wenn wir trödeln, verpassen wir die Fähre.","vi":"Nếu chậm chạp, chúng ta sẽ lỡ phà.","en":"If we dawdle, we’ll miss the ferry.","term":"verpassen"},
-        {"de":"Die Abfahrt verzögert sich um zwanzig Minuten.","vi":"Giờ khởi hành bị chậm hai mươi phút.","en":"Departure is delayed by twenty minutes.","term":"die Abfahrt"},
-        {"de":"Nach der Ankunft holen wir unser Gepäck ab.","vi":"Sau khi đến nơi, chúng tôi lấy hành lý.","en":"After arrival, we collect our luggage.","term":"die Ankunft"},
-        {"de":"Unter welcher Nummer erreiche ich die Rezeption?","vi":"Tôi liên hệ quầy lễ tân qua số nào?","en":"At which number can I reach reception?","term":"die Nummer"},
-        {"de":"Zum Einchecken benutze ich den Automaten.","vi":"Tôi dùng máy tự động để làm thủ tục.","en":"I use the machine to check in.","term":"benutzen"},
-        {"de":"Alle Fahrgäste müssen hier umsteigen.","vi":"Tất cả hành khách phải đổi xe ở đây.","en":"All passengers must change here.","term":"alle"},
-        {"de":"Folgen Sie den Schildern zum Ausgang.","vi":"Hãy đi theo biển chỉ dẫn đến lối ra.","en":"Follow the signs to the exit.","term":"der Ausgang"},
-        {"de":"Ist dieser Platz reserviert oder noch frei?","vi":"Chỗ này đã được đặt hay vẫn còn trống?","en":"Is this seat reserved or still available?","term":"der Platz"},
-        {"de":"Um die Ecke gibt es eine Gepäckaufbewahrung.","vi":"Ở góc phố có chỗ giữ hành lý.","en":"There is a luggage storage facility around the corner.","term":"die Ecke"},
-        {"de":"Das Hotel liegt in unmittelbarer Strandnähe.","vi":"Khách sạn nằm ngay gần bãi biển.","en":"The hotel is located very close to the beach.","term":"liegen"},
-        {"de":"Außerhalb der Hauptsaison sind die Zimmer günstiger.","vi":"Ngoài mùa cao điểm, giá phòng rẻ hơn.","en":"Outside peak season, the rooms are cheaper.","term":"außerhalb"},
-        {"de":"Gegenüber dem Bahnhof befindet sich die Touristeninformation.","vi":"Văn phòng thông tin du lịch ở đối diện nhà ga.","en":"The tourist information office is opposite the station.","achtung":"use Bahnhof","term":"der Bahnhof"},
-        {"de":"Morgen bleibt es überwiegend sonnig.","vi":"Ngày mai phần lớn thời gian vẫn có nắng.","en":"Tomorrow will remain mostly sunny.","term":"sonnig"},
-        {"de":"Bei der Hitze suchen wir einen schattigen Platz.","vi":"Trời nóng thế này, chúng tôi tìm một chỗ có bóng râm.","en":"In this heat, we look for a shady spot.","term":"die Hitze"},
-        {"de":"Dunkle Wolken ziehen am Himmel auf.","vi":"Mây đen kéo đến trên bầu trời.","en":"Dark clouds gather in the sky.","term":"die Wolke"},
-        {"de":"Am Nachmittag wird es zunehmend bewölkt.","vi":"Buổi chiều trời ngày càng nhiều mây.","en":"It becomes increasingly cloudy in the afternoon.","term":"bewölkt"},
-        {"de":"Wegen des starken Regens fällt die Führung aus.","vi":"Chuyến tham quan bị hủy vì mưa lớn.","en":"The guided tour is cancelled because of the heavy rain.","term":"der Regen"},
-        {"de":"Es regnet in Strömen.","vi":"Trời mưa như trút nước.","en":"It’s pouring with rain.","term":"regnen"},
-        {"de":"Der Schnee taut in der Mittagssonne.","vi":"Tuyết tan dưới nắng trưa.","en":"The snow thaws in the midday sun.","term":"der Schnee"},
-        {"de":"Es hat die ganze Nacht geschneit.","vi":"Tuyết rơi suốt đêm.","en":"It snowed all night long.","term":"schneien"},
-        {"de":"Heute Nacht sinkt die Temperatur auf fünf Grad minus.","vi":"Đêm nay nhiệt độ xuống âm năm độ.","en":"Tonight, the temperature drops to minus five degrees.","term":"Grad minus"},
-        {"de":"Der Wind frischt am Nachmittag auf.","vi":"Gió mạnh lên vào buổi chiều.","en":"The wind picks up in the afternoon.","term":"der Wind"},
-        {"de":"Auf dem Gipfel ist es besonders windig.","vi":"Trên đỉnh núi gió đặc biệt mạnh.","en":"It is particularly windy at the summit.","term":"windig"},
-        {"de":"Laut Wetterbericht zieht ein Gewitter auf.","vi":"Theo dự báo thời tiết, một cơn dông đang kéo đến.","en":"According to the forecast, a thunderstorm is approaching.","term":"der Wetterbericht"},
-        {"de":"Mit dem Kompass bestimmen wir die Himmelsrichtung.","vi":"Chúng tôi dùng la bàn để xác định phương hướng.","en":"We use a compass to determine the direction.","term":"die Himmelsrichtung"},
-        {"de":"Die Straße führt weiter nach Norden.","vi":"Con đường tiếp tục hướng về phía bắc.","en":"The road continues northwards.","term":"der Norden"},
-        {"de":"Im Osten geht die Sonne auf.","vi":"Mặt trời mọc ở phía đông.","en":"The sun rises in the east.","term":"der Osten"},
-        {"de":"Unser Balkon ist nach Süden ausgerichtet.","vi":"Ban công của chúng tôi hướng về phía nam.","en":"Our balcony faces south.","term":"der Süden"},
-        {"de":"Von Westen nähert sich ein Tiefdruckgebiet.","vi":"Một vùng áp thấp đang đến từ phía tây.","en":"A low-pressure system is approaching from the west.","term":"der Westen"},
-        {"de":"Wir bleiben im Hotel, denn draußen gewittert es.","vi":"Chúng tôi ở lại khách sạn vì bên ngoài có dông.","en":"We stay at the hotel because there’s a thunderstorm outside.","term":"denn"},
-        {"de":"Wir dürfen erst nach der Passkontrolle weiter.","vi":"Chúng tôi chỉ được đi tiếp sau khi kiểm tra hộ chiếu.","en":"We may only proceed after passport control.","achtung":"Nicht verwenden: zuerst","term":"erst"},
-        {"de":"Zum Schluss überprüfen wir die Reisedokumente.","vi":"Cuối cùng, chúng tôi kiểm tra giấy tờ du lịch.","en":"Finally, we check the travel documents.","achtung":"use Zum Schluss","term":"zum Schluss"},
-        {"de":"Unten im Keller gibt es einen Trockenraum.","vi":"Dưới tầng hầm có phòng sấy đồ.","en":"Downstairs in the basement, there is a drying room.","term":"unten"},
-        {"de":"Bitte steigen Sie vorne beim Fahrer ein.","vi":"Vui lòng lên xe phía trước, cạnh tài xế.","en":"Please board at the front by the driver.","term":"vorne"},
-        {"de":"Zur Kultur gehören auch örtliche Bräuche.","vi":"Phong tục địa phương cũng là một phần văn hóa.","en":"Local customs are also part of culture.","term":"die Kultur"},
-        {"de":"Im Museum setzen wir uns mit moderner Kunst auseinander.","vi":"Ở bảo tàng, chúng tôi tìm hiểu và suy ngẫm về nghệ thuật hiện đại.","en":"At the museum, we engage with modern art.","term":"die Kunst"},
-        {"de":"Die Landschaft ist von Vulkanen geprägt.","vi":"Cảnh quan mang dấu ấn của núi lửa.","en":"The landscape is shaped by volcanoes.","achtung":"Nicht verwenden: schön (nutze ein Synonym)","term":"die Landschaft"},
-        {"de":"Im Dorf gibt es kaum öffentliche Verkehrsmittel.","vi":"Trong làng hầu như không có phương tiện công cộng.","en":"There is hardly any public transport in the village.","term":"das Dorf"},
-        {"de":"Beim Spazierengehen entdecken wir versteckte Gassen.","vi":"Khi đi dạo, chúng tôi khám phá những con ngõ khuất.","en":"While taking a walk, we discover hidden alleyways.","term":"spazieren gehen"},
-        {"de":"Wem gehört das herrenlose Gepäckstück?","vi":"Kiện hành lý không có người trông này của ai?","en":"Who does the unattended piece of luggage belong to?","term":"gehören"},
-        {"de":"Hinterlassen Sie den Campingplatz bitte sauber.","vi":"Vui lòng giữ khu cắm trại sạch sẽ khi rời đi.","en":"Please leave the campsite clean.","term":"sauber"},
-        {"de":"Ich bin froh, dass wir rechtzeitig angekommen sind.","vi":"Tôi mừng vì chúng ta đã đến đúng giờ.","en":"I’m glad we arrived on time.","term":"froh"},
-        {"de":"Der Balkon eignet sich wunderbar zum Frühstücken.","vi":"Ban công rất thích hợp để ăn sáng.","en":"The balcony is a wonderful place to have breakfast.","term":"wunderbar"},
-        {"de":"Mit dieser Reise geht mein Traum in Erfüllung.","vi":"Chuyến đi này biến ước mơ của tôi thành hiện thực.","en":"This trip makes my dream come true.","term":"der Traum"},
-        {"de":"Bei einer Bekannten können wir kostenlos übernachten.","vi":"Chúng tôi có thể ngủ nhờ miễn phí nhà một người quen nữ.","en":"We can stay overnight free of charge with an acquaintance.","achtung":"weiblich (female)","term":"der/die Bekannte"},
-        {"de":"Meine Tante nimmt uns am Bahnhof in Empfang.","vi":"Dì tôi đón chúng tôi ở nhà ga.","en":"My aunt meets us at the station.","term":"die Tante"},
-        {"de":"Können Sie mir Auskunft über die Abfahrtszeiten geben?","vi":"Ông/bà có thể cho tôi thông tin về giờ khởi hành không?","en":"Can you give me information about departure times?","term":"Auskunft geben"},
-        {"de":"Dein Vorschlag kommt für mich nicht infrage.","vi":"Với tôi, đề xuất của bạn không thể chấp nhận được.","en":"Your suggestion is out of the question for me.","term":"der Vorschlag"},
-        {"de":"Bitte wecken Sie mich rechtzeitig vor der Landung.","vi":"Hãy đánh thức tôi trước khi hạ cánh đủ sớm.","en":"Please wake me in good time before landing.","term":"wecken"},
-        {"de":"Ich wünsche dir eine erholsame Reise.","vi":"Chúc bạn một chuyến đi thư giãn.","en":"I wish you a relaxing trip.","term":"wünschen"}
-    ];
-</script>
-<script src="../../assets/js/quiz-language-badges.js"></script>
-<script src="../../assets/js/quiz-engine.js"></script>
+
+
+
 
 </body>
 </html>

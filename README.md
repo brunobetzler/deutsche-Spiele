@@ -44,3 +44,22 @@ Example:
 ```
 
 The shared module handles mouse-wheel scrolling, sticky offsets, opening target disclosures, and current-section markers. For dynamically inserted navigation, call `window.StudyNavigation.init(container)`; initialization is safe to repeat. Run `node tests/study-navigation.test.cjs` to check these behaviors.
+
+## Lightweight lesson content
+
+- Run `node sync-topics.cjs` after changing lesson topics. It updates homepage dropdowns and the generated `assets/data/chapter-topics.js` search index; the homepage does not fetch every chapter.
+- Chapter quiz questions and their topic groups live in `assets/data/quizzes/`, one file per chapter. `quiz-loader.js` loads the selected chapter's payload and the shared quiz runtime only after Start practice is clicked. Keep the existing fields, including `acceptedDe`, `achtung` and `term`.
+- All A2 chapters import `assets/css/a2-lesson.css`. Bilingual conversations, reading profiles and collapsible workshops use `assets/css/study-content.css`. Use these existing classes instead of copying inline style blocks. Page-specific tables may keep genuinely local styles.
+- Reusable content patterns: `conversation-lesson / conversation-turn / conversation-translation`; `reading-profile-grid / reading-profile / reading-translation`; `topic-workshop / topic-section / topic-section-body`. Use the shared navigation attributes described above for workshop shortcuts.
+
+Validation:
+
+```sh
+node tests/content-integrity.test.cjs
+node tests/study-navigation.test.cjs
+node tests/quiz-loader.test.cjs
+node tests/css-optimizer.test.cjs
+node tests/topic-index.test.cjs
+```
+
+The integrity baseline protects lesson wording and complete quiz data during refactors. For intentional content edits, review the edits first, then refresh it with `node scripts/update-content-baseline.cjs`. Do not refresh it just to silence an unexpected content mismatch.

@@ -10,16 +10,13 @@
     'nicht_oder_kein.html': 'Negation Verneinung',
     'vokale_lang_oder_kurz.html': 'pronunciation vowels'
   };
-  const chapterEntries = () => [...document.querySelectorAll('.chapter-tile')].flatMap(tile => {
-    const link = tile.querySelector('.chapter-link');
-    const level = link.getAttribute('href').match(/chapters\/([^/]+)\//)?.[1] || '';
-    const number = tile.querySelector('.chapter-number')?.textContent.trim() || '';
-    const chapterTitle = link.querySelector('h3').textContent.trim();
-    const context = `${level} · Kapitel ${Number(number)} · ${chapterTitle}`;
-    return [...tile.querySelectorAll('.topic-list li')].map(topic => ({
-      title: topic.textContent.trim(), context, href: link.getAttribute('href'),
-      category: topic.closest('.topic-group').querySelector('h4').textContent.trim()
-    }));
+  const chapterEntries = () => (window.CHAPTER_TOPIC_INDEX || []).flatMap(chapter => {
+    const tile = [...document.querySelectorAll('.chapter-link')].find(link => link.getAttribute('href') === chapter.href);
+    const number = Number(chapter.file.match(/KAPITEL_?(\d+)/i)?.[1] || 0);
+    const title = tile?.querySelector('h3')?.textContent.trim() || chapter.file;
+    const context = chapter.level + ' · Kapitel ' + number + ' · ' + title;
+    return [['grammar','Grammatik & Hinweise'],['reference','Wortschatz']].flatMap(([key,category]) =>
+      chapter[key].map(title => ({title,context,href:chapter.href,category})));
   });
   const grammarEntries = () => [...document.querySelectorAll('#grammar .reference-link')].map(link => ({
     title: link.querySelector('h3').textContent.trim(),
@@ -68,7 +65,4 @@
     updates.push(render);
     render();
   });
-  // index-topics refreshes chapter lists asynchronously; keep active searches current.
-  const observer = new MutationObserver(() => updates.forEach(render => render()));
-  document.querySelectorAll('.tile-topics').forEach(node => observer.observe(node, { childList: true, subtree: true }));
 })();

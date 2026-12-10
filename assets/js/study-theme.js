@@ -59,6 +59,20 @@ document.addEventListener('DOMContentLoaded', () => {
       event.preventDefault();
       activate(tabs[next], true);
     });
+    const openFromHash = () => {
+      let id;
+      try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+      if (!id) return;
+      const target = document.getElementById(id);
+      if (!target) return;
+      const tab = tabs.find(item => { const panel = panelFor(item); return panel && (panel === target || panel.contains(target)); });
+      if (!tab) return;
+      activate(tab);
+      for (let node = target; node; node = node.parentElement) if (node.tagName === 'DETAILS') node.open = true;
+      target.scrollIntoView({ block: 'start' });
+    };
+    window.addEventListener('hashchange', openFromHash);
+    openFromHash();
   };
 
   // Build the six-panel chapter explorer when a page does not provide one.

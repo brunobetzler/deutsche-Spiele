@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="../../assets/css/study-theme.css">
     <script src="../../assets/js/study-theme.js" defer></script>
 <link rel="stylesheet" href="../../assets/css/topic-tests.css">
-<script src="../../assets/js/quiz-topic-groups.js"></script>
-<script src="../../assets/js/topic-tests.js"></script>
+
+
 <link rel="stylesheet" href="../../assets/css/study-navigation.css">
 <script src="../../assets/js/study-navigation.js" defer></script>
+<script src="../../assets/js/quiz-loader.js" data-question-count="94" data-quiz-src="../../assets/data/quizzes/a1-kapitel-4.js" defer></script>
 </head>
 <body class="study-page study-quiz">
 <nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../../index.html">All chapters</a></nav>
@@ -24,7 +25,7 @@
     </div>
 
     <!-- Progress Bar -->
-    <div class="progress-container">
+    <section hidden class="practice-stage" aria-label="Quiz practice"><div class="progress-container">
         <div class="progress-bar" id="progressBar"></div>
     </div>
 
@@ -49,7 +50,7 @@
     </div>
 
     <!-- Feedback Message -->
-    <div id="feedback" class="feedback-card"></div>
+    <div id="feedback" class="feedback-card"></div></section>
 
 
     <details class="grammar-tip">
@@ -657,106 +658,9 @@
     </details>
 </div>
 
-<script>
-window.quizData = [
-        { de: "Ich träume davon, reich zu sein.", vi: "Tôi mơ ước được giàu có.", en: "I dream of being rich.", term: "davon träumen" },
-        { de: "Ich habe eine Vorliebe für Süßigkeiten.", vi: "Tôi đặc biệt thích đồ ngọt.", en: "I have a fondness for sweets.", term: "eine Vorliebe für" },
-        { de: "Außerdem kann ich Preise erfragen und verstehen.", vi: "Ngoài ra, tôi có thể hỏi và hiểu giá cả.", en: "In addition, I can ask about and understand prices.", term: "Preise erfragen" },
-        { de: "Schlechte Gewohnheiten abzulegen ist schwierig.", vi: "Từ bỏ những thói quen xấu là điều khó khăn.", en: "Getting rid of bad habits is hard.", term: "Gewohnheiten ablegen" },
-        { de: "Was mögen Sie wann? Beschreiben Sie Ihre Essgewohnheiten.", vi: "Bạn thích ăn gì vào lúc nào? Hãy mô tả thói quen ăn uống của bạn.", en: "What do you like to eat, and when? Describe your eating habits.", term: "die Essgewohnheiten" },
-        { de: "Notieren Sie die Antworten zu den Fragen in 11a in Stichpunkten.", vi: "Hãy ghi câu trả lời cho các câu hỏi ở phần 11a dưới dạng các ý ngắn gọn.", en: "Note down the answers to the questions in 11a in bullet points.", term: "in Stichpunkten" },
-        { de: "Die Situation ist aber schwierig. Viele Leute kaufen Obst und Gemüse im Supermarkt und nicht auf dem Markt. „Unsere Qualität ist doch so gut. Alles ist ganz frisch. Warum gehen die Leute in den Supermarkt?“", vi: "Nhưng tình hình lại khó khăn. Nhiều người mua trái cây và rau củ ở siêu thị chứ không mua ở chợ. Chất lượng của chúng tôi tốt như vậy mà. Mọi thứ đều rất tươi. Tại sao mọi người lại đi siêu thị?", en: "But the situation is difficult. Many people buy fruit and vegetables at the supermarket rather than at the market. Our quality is so good, after all. Everything is really fresh. Why do people go to the supermarket?", term: "die Qualität" },
-        { de: "Die Familie Küppers hat einen kleinen Bauernhof bei Aachen und produziert Obst und Gemüse.", vi: "Gia đình Küppers có một trang trại nhỏ gần Aachen và sản xuất trái cây cùng rau củ.", en: "The Küppers family has a small farm near Aachen and produces fruit and vegetables.", term: "der Bauernhof" },
-        { de: "Morgens 6:30 Uhr auf einem Markt in Aachen - Anna Küppers ist noch müde, aber sie baut ihren Stand auf.", vi: "Sáu giờ rưỡi sáng tại một khu chợ ở Aachen - Anna Küppers vẫn còn mệt, nhưng cô ấy đang dựng quầy hàng của mình.", en: "6:30 in the morning at a market in Aachen - Anna Küppers is still tired, but she is setting up her stall.", term: "den Stand aufbauen" },
-        { de: "Notieren Sie Lebensmittel im Singular und im Plural auf je zwei Kärtchen. Legen Sie alle Kärtchen auf den Tisch (Schrift nach unten). Spielen Sie dann zu viert. Wer findet die meisten Paare?", vi: "Hãy viết tên thực phẩm ở dạng số ít và số nhiều lên hai thẻ cho mỗi từ. Đặt tất cả các thẻ lên bàn (mặt có chữ úp xuống). Sau đó chơi theo nhóm bốn người. Ai tìm được nhiều cặp nhất?", en: "Write each food word in the singular and plural on two cards, one form per card. Put all the cards on the table with the writing facing down. Then play in groups of four. Who finds the most pairs?", term: "auf je zwei Kärtchen" },
-        { de: "Welches Wort passt nicht? Streichen Sie durch.", vi: "Từ nào không phù hợp? Hãy gạch bỏ.", en: "Which word does not fit? Cross it out.", term: "durchstreichen" },
-        { de: "Bevorzugst du ein herzhaftes Frühstück?", vi: "Bạn thích bữa sáng có món mặn hơn phải không?", en: "Do you prefer a savory breakfast?", term: "zum Frühstück" },
-        { de: "Was kommt in den Kühlschrank? Was nicht?", vi: "Những gì cần cho vào tủ lạnh? Những gì thì không?", en: "What goes in the fridge? What does not?", term: "der Kühlschrank" },
-        { de: "Sie möchten Ihren Lieblingskuchen backen. Was brauchen Sie?", vi: "Bạn muốn nướng món bánh ngọt yêu thích của mình. Bạn cần những gì?", en: "You would like to bake your favorite cake. What do you need?", term: "der Lieblingskuchen" },
-        { de: "Berufswahl leicht gemacht", vi: "Lựa chọn nghề nghiệp trở nên dễ dàng.", en: "Choosing a career made easy.", term: "die Berufswahl" },
-        { de: "Der Landwirt baut Kartoffeln an.", vi: "Người nông dân trồng khoai tây.", en: "The farmer grows potatoes.", term: "anbauen" },
-        { de: "Die Hotelfachfrau begrüßt die Gäste.", vi: "Nữ nhân viên nghiệp vụ khách sạn chào đón các vị khách.", en: "The hotel professional welcomes the guests.", term: "begrüßen" },
-        { de: "Meine Chefin plant den Einkauf.", vi: "Sếp nữ của tôi lên kế hoạch mua sắm.", en: "My boss plans the shopping.", term: "den Einkauf planen" },
-        { de: "Meine Arbeitszeiten ändern sich oft.", vi: "Giờ làm việc của tôi thường thay đổi.", en: "My working hours often change.", term: "sich ändern" },
-        { de: "Wörter lernen. Lernen Sie Wörter mit vielen Methoden: in thematischen Gruppen/Mindmaps; in Paaren. Sammeln Sie: Was fällt Ihnen zu einem Wort ein? (freie Assoziationen)", vi: "Học từ vựng. Hãy học từ bằng nhiều phương pháp: theo nhóm chủ đề/sơ đồ tư duy; theo cặp. Hãy tập hợp ý tưởng: Khi nghĩ đến một từ, bạn liên tưởng đến điều gì? (liên tưởng tự do)", en: "Learning vocabulary. Learn words using many methods: in thematic groups/mind maps; in pairs. Collect ideas: What comes to mind when you think of a word? (free associations)", term: "Wörter lernen" },
-        { de: "Was passt für Sie zusammen? Bilden Sie Wortgruppen.", vi: "Theo bạn, những gì phù hợp với nhau? Hãy tạo các nhóm từ.", en: "What goes together for you? Form word groups.", term: "Wortgruppen bilden" },
-        { de: "Wörter in Paaren lernen. Welche Wörter stehen oft zusammen? Finden Sie eigene Paare zum Thema Essen.", vi: "Học từ theo cặp. Những từ nào thường đi cùng nhau? Hãy tự tìm các cặp từ về chủ đề ăn uống.", en: "Learn words in pairs. Which words often go together? Find your own pairs on the topic of food.", term: "Wörter in Paaren lernen" },
-        { de: "Ich mag die Gewürze im asiatischen Essen.", vi: "Tôi thích các loại gia vị trong đồ ăn châu Á.", en: "I like the spices in Asian food.", term: "asiatisch" },
-        { de: "Am Wochenende frühstücke ich am Morgen nicht - ich schlafe lang.", vi: "Vào cuối tuần, tôi không ăn sáng vào buổi sáng - tôi ngủ đến muộn.", en: "At the weekend, I do not have breakfast in the morning - I sleep late.", term: "am Wochenende" },
-        { de: "Zum Frühstück mag ich sehr gerne Obst. Mittags essen wir meistens nichts.", vi: "Tôi rất thích trái cây vào bữa sáng. Buổi trưa, chúng tôi thường không ăn gì.", en: "I really like fruit for breakfast. At lunchtime, we usually eat nothing.", term: "meistens" },
-        { de: "Von Montag bis Freitag frühstücke ich nur schnell und allein: Ich bin schon um halb sechs wach. Vormittags esse ich dann oft noch einen Joghurt.", vi: "Từ thứ Hai đến thứ Sáu, tôi chỉ ăn sáng vội và một mình: tôi đã thức từ năm giờ rưỡi. Vào buổi sáng, tôi thường ăn thêm một hộp sữa chua.", en: "From Monday to Friday, I just have a quick breakfast on my own: I am already awake at half past five. Later in the morning, I often have a yogurt as well.", term: "vormittags" },
-        { de: "Die Ergebnisse der Umfrage liegen jetzt vor.", vi: "Kết quả của cuộc khảo sát hiện đã có.", en: "The results of the survey are now available.", term: "die Umfrage" },
-        { de: "Recherchieren Sie die Preise für drei bis fünf Lebensmittel in D-A-C-H und berichten Sie.", vi: "Hãy tìm hiểu giá của ba đến năm loại thực phẩm ở Đức, Áo và Thụy Sĩ rồi báo cáo kết quả.", en: "Research the prices of three to five food items in Germany, Austria and Switzerland and report your findings.", term: "recherchieren" },
-        { de: "Wer kommt dran? Ich, bitte.", vi: "Đến lượt ai? Tôi, làm ơn.", en: "Who's next? Me, please.", term: "drankommen" },
-        { de: "Mario räumt die Einkäufe ein.", vi: "Mario cất những món đồ vừa mua vào chỗ.", en: "Mario puts the groceries away.", term: "nach dem Einkauf" },
-        { de: "Mario und Elena planen eine Grillparty. Schreiben Sie die Einkaufszettel für Mario und Elena.", vi: "Mario và Elena đang lên kế hoạch tổ chức một bữa tiệc nướng. Hãy viết các danh sách mua sắm cho Mario và Elena.", en: "Mario and Elena are planning a barbecue party. Write the shopping lists for Mario and Elena.", term: "der Einkaufszettel" },
-        { de: "Ich schäle die Gurke.", vi: "Tôi gọt vỏ quả dưa chuột.", en: "I peel the cucumber.", term: "die Gurke" },
-        { de: "Den Salat bitte ohne Dressing.", vi: "Cho tôi món salad không có sốt trộn, làm ơn.", en: "The salad without dressing, please.", term: "der Salat" },
-        { de: "Ich mag Oliven.", vi: "Tôi thích quả ô liu.", en: "I like olives.", term: "die Olive" },
-        { de: "Zum Frühstück toaste ich das Brot.", vi: "Tôi nướng bánh mì bằng máy cho bữa sáng.", en: "I toast the bread for breakfast.", term: "das Brot" },
-        { de: "Ich hätte gern zwei Vollkornbrötchen.", vi: "Tôi muốn mua hai chiếc bánh mì nhỏ nguyên cám.", en: "I would like two wholegrain bread rolls.", term: "das Brötchen" },
-        { de: "Das Kind zerbröselt den Keks.", vi: "Đứa trẻ bóp vụn chiếc bánh quy.", en: "The child crumbles the cookie.", term: "der Keks" },
-        { de: "Der Kuchen ist saftig, nicht trocken.", vi: "Bánh ngọt mềm ẩm, không bị khô.", en: "The cake is moist, not dry.", term: "der Kuchen" },
-        { de: "Ich verzichte auf Fleisch.", vi: "Tôi kiêng ăn thịt.", en: "I choose not to eat meat.", term: "das Fleisch" },
-        { de: "Den Schinken bitte in dünnen Scheiben.", vi: "Cho tôi giăm bông thái lát mỏng, làm ơn.", en: "The ham in thin slices, please.", term: "der Schinken" },
-        { de: "Ich bestreiche das Brot mit Butter.", vi: "Tôi phết bơ lên bánh mì.", en: "I spread butter on the bread.", term: "die Butter" },
-        { de: "Ich rühre den Joghurt um.", vi: "Tôi khuấy đều sữa chua.", en: "I stir the yogurt.", term: "der Joghurt" },
-        { de: "Die Milch ist sauer geworden.", vi: "Sữa đã bị chua.", en: "The milk has gone sour.", term: "die Milch" },
-        { de: "Ich schlage die Sahne steif.", vi: "Tôi đánh kem tươi đến khi bông cứng.", en: "I whip the cream until stiff.", term: "die Sahne" },
-        { de: "Ich würze die Suppe mit Pfeffer.", vi: "Tôi nêm món súp bằng tiêu.", en: "I season the soup with pepper.", term: "der Pfeffer" },
-        { de: "Dem Essen fehlt noch Salz.", vi: "Món ăn vẫn còn thiếu muối.", en: "The food still needs salt.", term: "das Salz" },
-        { de: "Ich ersetze Zucker durch Honig.", vi: "Tôi thay đường bằng mật ong.", en: "I replace sugar with honey.", term: "der Zucker" },
-        { de: "Ich schmecke den Salat mit Essig ab.", vi: "Tôi nêm món salad bằng giấm cho vừa vị.", en: "I adjust the salad seasoning with vinegar.", term: "der Essig" },
-        { de: "Die Flasche Öl ist undicht.", vi: "Chai dầu bị rò rỉ.", en: "The bottle of oil is leaking.", term: "das Öl" },
-        { de: "Ich koche die Nudeln bissfest.", vi: "Tôi luộc mì vừa chín tới, còn độ dai.", en: "I cook the pasta al dente.", term: "die Nudel" },
-        { de: "Ich bevorzuge dunkle Schokolade.", vi: "Tôi thích sô-cô-la đen hơn.", en: "I prefer dark chocolate.", term: "die Schokolade" },
-        { de: "Die Marmelade enthält wenig Zucker.", vi: "Mứt chứa ít đường.", en: "The jam contains little sugar.", term: "die Marmelade" },
-        { de: "Ich mische Haferflocken ins Müsli.", vi: "Tôi trộn yến mạch cán vào Müsli.", en: "I mix rolled oats into the Müsli.", term: "das Müsli" },
-        { de: "Ein stilles Wasser, bitte.", vi: "Cho tôi một nước không có ga, làm ơn.", en: "A still water, please.", term: "das Wasser" },
-        { de: "Haben Sie zuckerfreie Cola?", vi: "Ngài có cola không đường không?", en: "Do you have sugar-free cola?", term: "die Cola" },
-        { de: "Die Bäckerei backt mehrmals täglich.", vi: "Tiệm bánh nướng bánh nhiều lần mỗi ngày.", en: "The bakery bakes several times a day.", term: "die Bäckerei" },
-        { de: "Auf dem Markt kaufe ich regionales Gemüse.", vi: "Tôi mua rau củ địa phương ở chợ.", en: "I buy locally grown vegetables at the market.", term: "der Markt" },
-        { de: "Ich kaufe im Supermarkt ein.", vi: "Tôi mua sắm ở siêu thị.", en: "I shop in the supermarket.", term: "der Supermarkt" },
-        { de: "Die Packung Reis ist aufgerissen.", vi: "Gói gạo bị rách toạc.", en: "The pack of rice is torn open.", term: "die Packung" },
-        { de: "Ein Becher Joghurt kostet einen Euro.", vi: "Một hộp sữa chua giá một euro.", en: "A cup of yogurt costs one euro.", term: "der Becher" },
-        { de: "Die Dose Cola ist eingedrückt.", vi: "Lon cola bị móp.", en: "The can of cola is dented.", term: "die Dose" },
-        { de: "Ich nehme zwei Stück Kuchen.", vi: "Tôi lấy hai miếng bánh ngọt.", en: "I'll take two pieces of cake.", term: "das Stück" },
-        { de: "Ist die Tüte kostenpflichtig?", vi: "Túi này có mất phí không?", en: "Is there a charge for the bag?", term: "die Tüte" },
-        { de: "Ich kaufe 200 Gramm Käse.", vi: "Tôi mua 200 gam phô mai.", en: "I buy 200 grams of cheese.", term: "das Gramm" },
-        { de: "Ich wiege ein Kilogramm Äpfel ab.", vi: "Tôi cân lấy đúng một ki-lô-gam táo.", en: "I weigh out one kilogram of apples.", term: "das Kilogramm" },
-        { de: "Ich messe einen Liter Milch ab.", vi: "Tôi đong lấy một lít sữa.", en: "I measure out one liter of milk.", term: "der Liter" },
-        { de: "Für den Einkaufswagen brauche ich eine Münze.", vi: "Tôi cần một đồng xu để lấy xe đẩy hàng.", en: "I need a coin for the shopping cart.", term: "der Einkaufswagen" },
-        { de: "Einen entkoffeinierten Kaffee, bitte.", vi: "Cho tôi một cà phê đã khử caffein, làm ơn.", en: "A decaffeinated coffee, please.", term: "möchten" },
-        { de: "Der Reis steht im untersten Regal.", vi: "Gạo nằm trên kệ dưới cùng.", en: "The rice is on the bottom shelf.", term: "finden" },
-        { de: "Entschuldigung, wo finde ich die Milch?", vi: "Xin lỗi, tôi tìm sữa ở đâu?", en: "Excuse me, where do I find the milk?", term: "wo finde ich" },
-        { de: "Ist das Brot von heute?", vi: "Bánh mì này được làm hôm nay phải không?", en: "Was this bread made today?", term: "Wo gibt es" },
-        { de: "Das Brot kostet zweieinhalb Euro.", vi: "Bánh mì có giá hai euro rưỡi.", en: "The bread costs two and a half euros.", term: "kosten" },
-        { de: "Das macht zehn Euro, bitte.", vi: "Tổng cộng là mười euro, xin vui lòng.", en: "That makes ten euros, please.", term: "Das macht ... Euro" },
-        { de: "Ich nehme den Kassenzettel.", vi: "Tôi lấy hóa đơn.", en: "I'll take the receipt.", term: "der Kassenzettel" },
-        { de: "Ich möchte Geld wechseln.", vi: "Tôi muốn đổi tiền.", en: "I would like to change money.", term: "wechseln" },
-        { de: "Können Sie wechseln, bitte?", vi: "Ngài có thể đổi tiền lẻ giúp tôi được không?", en: "Can you change money, please?", term: "Können Sie wechseln" },
-        { de: "Guten Appetit!", vi: "Chúc ngon miệng!", en: "Bon appetit!", term: "Guten Appetit" },
-        { de: "Danke, gleichfalls.", vi: "Cảm ơn, chúc bạn cũng vậy.", en: "Thank you, same to you.", term: "Danke, gleichfalls" },
-        { de: "Ich bin fertig.", vi: "Tôi đã xong rồi.", en: "I am finished.", term: "fertig" },
-        { de: "Ich lasse den Tee ziehen.", vi: "Tôi để trà ngấm.", en: "I let the tea steep.", term: "nehmen" },
-        { de: "Ich frühstücke ausnahmsweise unterwegs.", vi: "Hôm nay tôi phá lệ ăn sáng trên đường.", en: "For a change, I have breakfast on the go.", term: "frühstücken" },
-        { de: "Zum Abendessen wärmen wir Reste auf.", vi: "Chúng tôi hâm nóng đồ ăn còn lại cho bữa tối.", en: "We reheat leftovers for dinner.", term: "das Abendessen" },
-        { de: "Das Gericht ist sehr lecker.", vi: "Món ăn này rất ngon.", en: "The dish is very delicious.", term: "das Gericht" },
-        { de: "Ich bestelle eine Pizza zum Mitnehmen.", vi: "Tôi gọi một chiếc pizza mang đi.", en: "I order a pizza to take away.", term: "die Pizza" },
-        { de: "Die Pommes frites sind knusprig.", vi: "Khoai tây chiên giòn.", en: "The fries are crispy.", term: "die Pommes frites" },
-        { de: "Mittags esse ich in der Kantine.", vi: "Vào các buổi trưa tôi ăn ở căng tin.", en: "At lunchtime I eat in the canteen.", term: "mittags" },
-        { de: "Danke für die Einladung zum Abendessen.", vi: "Cảm ơn vì lời mời ăn tối.", en: "Thank you for the dinner invitation.", term: "die Einladung" },
-        { de: "Obst ist gesund.", vi: "Trái cây tốt cho sức khỏe.", en: "Fruit is healthy.", term: "gesund" },
-        { de: "Ich halbiere die Tomaten.", vi: "Tôi cắt đôi những quả cà chua.", en: "I cut the tomatoes in half.", term: "waschen" },
-        { de: "Ich schneide das Brot in Scheiben.", vi: "Tôi cắt bánh mì thành từng lát.", en: "I slice the bread.", term: "schneiden" },
-        { de: "Die Würstchen sind noch nicht durch.", vi: "Những chiếc xúc xích vẫn chưa chín hẳn.", en: "The sausages are not cooked through yet.", term: "grillen" },
-        { de: "Die Suppe schmeckt etwas versalzen.", vi: "Món súp có vị hơi quá mặn.", en: "The soup tastes a little too salty.", term: "probieren" },
-        { de: "Ich vertrage keinen starken Kaffee.", vi: "Tôi không uống được cà phê đậm.", en: "I cannot tolerate strong coffee.", term: "wenig" },
-        { de: "Ich achte auf ausgewogenes Essen.", vi: "Tôi chú ý ăn uống cân bằng.", en: "I pay attention to eating balanced meals.", term: "wichtig" }
-    ];
-</script>
-<script src="../../assets/js/quiz-language-badges.js"></script>
-<script src="../../assets/js/quiz-engine.js"></script>
+
+
+
 
 </body>
 </html>

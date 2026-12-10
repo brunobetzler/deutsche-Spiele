@@ -41,3 +41,7 @@
   .study-quiz .topic-test-title { font-size:17px; }
   .study-quiz .topic-test-keywords { font-size:15px; }
 }
+.quiz-launcher{margin:20px 0 28px;padding:22px;border:1px solid #d6e1dc;border-radius:14px;background:#f2f7f3}
+.quiz-launcher h2{margin-top:0}
+.quiz-launcher [data-quiz-status]:empty{display:none}
+.practice-stage[hidden]{display:none!important}
