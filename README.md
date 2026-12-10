@@ -63,3 +63,9 @@ node tests/topic-index.test.cjs
 ```
 
 The integrity baseline protects lesson wording and complete quiz data during refactors. For intentional content edits, review the edits first, then refresh it with `node scripts/update-content-baseline.cjs`. Do not refresh it just to silence an unexpected content mismatch.
+
+## Lightweight defaults
+
+Use the existing static stack and native controls; avoid adding a framework or large dependency for routine changes. Fonts come from the device, audio uses `preload="none"`, and quiz data loads only on request. `study-tables.js` prepares scrollable tables when their chapter panel or disclosure is opened.
+
+Run `node tests/performance-budget.test.cjs` and `node tests/study-tables.test.cjs` alongside the content/navigation checks. The budgets prevent external font requests, eager audio/quiz loading, chapter startup JavaScript above 40 KiB and a homepage topic index above 32 KiB.

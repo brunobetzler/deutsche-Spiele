@@ -1,24 +1,5 @@
 // Keep wide reference tables readable without changing their contents.
 document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('table').forEach((table) => {
-    let frame = table.parentElement;
-    if (!frame.classList.contains('table-wrap')) {
-      frame = document.createElement('div');
-      table.before(frame);
-      frame.append(table);
-    }
-    frame.classList.add('study-table-scroll');
-    frame.tabIndex = 0;
-    frame.setAttribute('role', 'region');
-    const heading = table.querySelector('caption, th');
-    frame.setAttribute('aria-label', `${heading?.textContent.trim() || 'Reference table'} — scroll to see more`);
-    // Older chapters use a header row without a thead element.
-    const firstRow = table.rows[0];
-    if (!table.tHead && firstRow && [...firstRow.cells].every(cell => cell.tagName === 'TH')) {
-      firstRow.classList.add('study-column-header');
-    }
-  });
-
   const initializeTopicTabs = (nav) => {
     const tabs = [...nav.querySelectorAll('[role="tab"]')];
     const panelFor = (tab) => document.getElementById(tab.getAttribute('aria-controls'));
@@ -41,6 +22,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const panel = panelFor(item);
         if (panel) panel.hidden = !selected;
       });
+      const activePanel=panelFor(tab);
+      if (activePanel) window.StudyTables?.prepare(activePanel);
       if (focus) tab.focus();
     };
     nav.addEventListener('click', (event) => {
