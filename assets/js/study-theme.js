@@ -104,22 +104,64 @@ document.addEventListener('DOMContentLoaded', () => {
     if (content) content.insertBefore(panel, exercisePanel || null);
   };
 
-  // Build the five-panel chapter explorer when a page does not provide one.
+  const ensureConversationsTab = (nav) => {
+    if (nav.querySelector('[role="tab"][aria-controls="themen-gespraeche"]')) return;
+    const tab = document.createElement('a');
+    tab.id = 'tab-themen-gespraeche';
+    tab.href = '#themen-gespraeche';
+    tab.setAttribute('role', 'tab');
+    tab.setAttribute('aria-controls', 'themen-gespraeche');
+    tab.setAttribute('aria-selected', 'false');
+    tab.tabIndex = -1;
+    tab.append(document.createTextNode('Gespräche'));
+    const count = document.createElement('span');
+    count.className = 'topic-count';
+    count.setAttribute('aria-hidden', 'true');
+    count.textContent = '0';
+    tab.append(count);
+    nav.append(tab);
+
+    const panel = document.createElement('section');
+    panel.id = 'themen-gespraeche';
+    panel.className = 'topic-group-page topic-group-gespraeche';
+    panel.setAttribute('role', 'tabpanel');
+    panel.setAttribute('aria-labelledby', 'titel-gespraeche');
+    panel.tabIndex = 0;
+    panel.hidden = true;
+    const heading = document.createElement('h3');
+    heading.id = 'titel-gespraeche';
+    heading.append(document.createTextNode('Gespräche'));
+    const translation = document.createElement('span');
+    translation.className = 'topic-title-en';
+    translation.lang = 'en';
+    translation.textContent = '— Conversations';
+    heading.append(translation);
+    panel.append(heading);
+    const placeholder = document.createElement('p');
+    placeholder.className = 'topics-placeholder';
+    placeholder.textContent = 'Für diesen Bereich gibt es in diesem Kapitel keine eigenen Abschnitte.';
+    panel.append(placeholder);
+    const content = nav.closest('.topic-explorer')?.querySelector('.topic-content');
+    if (content) content.append(panel);
+  };
+
+  // Build the six-panel chapter explorer when a page does not provide one.
   const chapter = document.querySelector('body.study-page.study-quiz > .container');
   if (!chapter) return;
   const existingNav = chapter.querySelector(':scope > .topic-explorer .topic-switcher[role="tablist"]');
   if (existingNav) {
     ensureTopicsTab(existingNav);
+    ensureConversationsTab(existingNav);
     initializeTopicTabs(existingNav);
     return;
   }
   const chapterTitle = chapter.querySelector('.header .chapter-badge')?.textContent.trim();
   const mainHeading = chapter.querySelector('.header h1');
   if (chapterTitle && mainHeading) mainHeading.textContent = chapterTitle;
-  const panels = { texte: [], wortschatz: [], grammatik: [], themen: [], uebungen: [] };
+  const panels = { texte: [], wortschatz: [], grammatik: [], themen: [], uebungen: [], gespraeche: [] };
   const chapterTopics = [...chapter.querySelectorAll(':scope > .header .chapter-topics')]
     .flatMap((paragraph) => paragraph.textContent.split('·').map((topic) => topic.trim()).filter(Boolean));
-  const topicLinks = { texte: [], wortschatz: [], grammatik: [], themen: [], uebungen: [] };
+  const topicLinks = { texte: [], wortschatz: [], grammatik: [], themen: [], uebungen: [], gespraeche: [] };
   const candidates = [...chapter.querySelectorAll(':scope > details.grammar-tip, :scope > details.noticeable-tip, :scope > details.guide-details, :scope > details.reference-details')];
   const detailTopics = [];
   candidates.forEach((details) => {
@@ -161,7 +203,8 @@ document.addEventListener('DOMContentLoaded', () => {
     ['wortschatz', 'Wortschatz', 'Vocabulary'],
     ['grammatik', 'Grammatik & Hinweise', 'Grammar & notes'],
     ['themen', 'Themen', 'Topics'],
-    ['uebungen', 'Übungen', 'Exercises']
+    ['uebungen', 'Übungen', 'Exercises'],
+    ['gespraeche', 'Gespräche', 'Conversations']
   ];
   const firstPopulatedIndex = Math.max(0, labels.findIndex(([key]) => panels[key].length || topicLinks[key].length));
   labels.forEach(([key, german, english], index) => {
