@@ -18,3 +18,21 @@
 .exam-topic>summary small{display:block;margin:5px 0 0;font-weight:400;color:#526963}
 .exam-topic-body{padding:16px}.exam-topic .topic-title-en{font-weight:400;color:#526963}
 @media(max-width:650px){.exam-level-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.exam-hub-entry{padding:16px}.exam-topic-body{padding:10px}}
+
+/* Skill areas share the same tab controller as homepage areas and levels. */
+.exam-navigation a.is-selected{background:#e0eee7;border-radius:9px;color:#104f47}
+.exam-area>h2{margin:0 0 16px;color:#164b40;font-size:25px}
+.exam-area>h2 span{font-size:16px;font-weight:400;color:#526963}
+.exam-area[role="tabpanel"]{margin-top:20px}
+.exam-resource-links a:focus-visible,.exam-level-grid a:focus-visible{outline:3px solid #ad762b;outline-offset:3px}
+@media(max-width:650px){
+ body.study-page .exam-topic .table-wrap table{display:block;min-width:0!important;width:100%}
+ body.study-page .exam-topic thead{display:none}
+ body.study-page .exam-topic tbody{display:block}
+ body.study-page .exam-topic tbody tr{display:block;padding:14px;margin-bottom:12px;border:1px solid #d5e0e8;border-radius:10px;background:#fff}
+ body.study-page .exam-topic tbody :is(th,td){display:block;width:100%;padding:6px 0!important;border:0!important;background:transparent!important}
+ body.study-page .exam-topic tbody th{color:#164f43;font-size:15px}
+ body.study-page .exam-topic tbody td:nth-child(2){font-weight:650}
+ body.study-page .exam-topic tbody td:nth-child(3){padding-top:10px!important;color:#526963}
+ body.study-page .exam-topic .table-wrap{border:0;overflow:visible}
+}

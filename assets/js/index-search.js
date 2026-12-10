@@ -24,7 +24,7 @@
     title: link.querySelector('h3').textContent.trim(),
     context: link.querySelector('p')?.textContent.trim() || '',
     href: link.getAttribute('href'),
-    category: link.closest('.reference-group').querySelector('.reference-group-heading h3').textContent.trim(),
+    category: [...link.closest('.reference-group').querySelector('.reference-group-heading h3').childNodes].map(node => node.textContent.trim()).filter(Boolean).join(' · '),
     aliases: aliases[link.getAttribute('href').split('/').pop()] || ''
   }));
   const updates = [];
