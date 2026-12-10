@@ -103,6 +103,7 @@ document.addEventListener('DOMContentLoaded', () => {
   explorer.className = 'topic-explorer';
   const nav = document.createElement('nav');
   nav.className = 'topic-switcher';
+  nav.dataset.studyNavigation = 'sidebar';
   nav.setAttribute('role', 'tablist');
   nav.setAttribute('aria-label', 'Themenbereiche');
   const content = document.createElement('div');
@@ -188,53 +189,4 @@ document.addEventListener('DOMContentLoaded', () => {
   chapter.insertBefore(explorer, footer || null);
 
   initializeTopicTabs(nav);
-});
-
-// Reveal a workshop section before following its local shortcut.
-document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('.topic-section-nav a').forEach(link => {
-    link.addEventListener('click', () => {
-      const target = document.getElementById(link.hash.slice(1));
-      if (target?.matches('details.topic-section')) target.open = true;
-    });
-  });
-});
-
-// Size sticky workshop navigation around the shared mobile chapter menu.
-document.addEventListener('DOMContentLoaded', () => {
-  const workshops = [...document.querySelectorAll('.topic-workshop')];
-  if (!workshops.length) return;
-  const menu = document.querySelector('.topic-switcher');
-  const updateOffsets = () => {
-    const menuHeight = menu && getComputedStyle(menu).display === 'flex' ? menu.getBoundingClientRect().height : 0;
-    const top = menuHeight ? menuHeight + 14 : 12;
-    workshops.forEach(workshop => {
-      const nav = workshop.querySelector(':scope > .topic-section-nav');
-      workshop.style.setProperty('--workshop-sticky-top', `${top}px`);
-      workshop.style.setProperty('--workshop-scroll-offset', `${top + (nav?.getBoundingClientRect().height || 90) + 16}px`);
-    });
-  };
-  if ('ResizeObserver' in window) {
-    const observer = new ResizeObserver(updateOffsets);
-    if (menu) observer.observe(menu);
-    workshops.forEach(workshop => observer.observe(workshop.querySelector(':scope > .topic-section-nav')));
-  }
-  window.addEventListener('resize', updateOffsets);
-  updateOffsets();
-});
-
-// A mouse wheel moves workshop shortcuts sideways while they can still scroll.
-document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('.topic-section-nav').forEach(nav => {
-    nav.addEventListener('wheel', event => {
-      if (event.ctrlKey || nav.scrollWidth <= nav.clientWidth) return;
-      const scale = event.deltaMode === 1 ? 20 : event.deltaMode === 2 ? nav.clientWidth : 1;
-      const delta = (Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY) * scale;
-      const max = nav.scrollWidth - nav.clientWidth;
-      if ((delta > 0 && nav.scrollLeft < max - 1) || (delta < 0 && nav.scrollLeft > 1)) {
-        event.preventDefault();
-        nav.scrollLeft = Math.max(0, Math.min(max, nav.scrollLeft + delta));
-      }
-    }, { passive: false });
-  });
 });

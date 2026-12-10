@@ -1,0 +1,23 @@
+/* Shared navigation behavior; colors and link typography stay with each page. */
+body.study-page .study-navigation[data-study-navigation="sticky"] {
+  position: sticky; top: var(--navigation-top, 8px); z-index: 15;
+  display: flex; gap: 8px; overflow-x: auto; max-width: 100%;
+  padding: 9px; border: 1px solid #c7d7e2; border-radius: 12px;
+  background: #f8fbfefa; box-shadow: 0 5px 18px #233f5814;
+  scrollbar-width: thin; overscroll-behavior-x: contain;
+}
+.study-navigation[data-study-navigation="sticky"] > :is(a, button) { flex: 0 0 auto; }
+.study-navigation[data-study-navigation="sticky"] > a { max-width: 270px; }
+body.study-page .study-navigation[data-study-navigation="sidebar"] { position: sticky; top: 18px; }
+.study-navigation[data-study-navigation="scroll"] { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: thin; overscroll-behavior-x: contain; }
+.study-navigation[data-study-navigation="scroll"] > :is(a, button) { flex-shrink: 0; }
+[data-navigation-scope] :is(.topic-section, h3[id], section[id]) { scroll-margin-top: var(--navigation-scroll-offset, 125px); }
+body.study-page details.reference-details:has(> [data-navigation-scope]) { overflow: visible; }
+[data-navigation-scope] { overflow: visible; }
+.study-navigation a[aria-current="location"] { background: #e3edf4; border-color: #9bb5c8; }
+.study-navigation :is(a,button):focus-visible { outline: 3px solid #b2842c; outline-offset: 3px; }
+@media(max-width:820px) { body.study-page .study-navigation[data-study-navigation="sidebar"] { top: 4px; } }
+@media(max-width:720px) {
+  body.study-page .study-navigation[data-study-navigation="sticky"] { padding: 7px; gap: 6px; }
+  .study-navigation[data-study-navigation="sticky"] > a { max-width: 230px; }
+}

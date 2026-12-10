@@ -4,7 +4,7 @@ body.adjective-page > .page-container { max-width: 1120px; gap: 24px; }
 .adjective-page .header-card { background: linear-gradient(120deg, #e7f1e9, #fafcf6); padding: clamp(24px, 4vw, 42px); }
 .adjective-page .page-subtitle { max-width: 650px; font-size: 16px; }
 .adjective-page .level-pill { background: #fff; border-color: #c6d9cc; color: #17685d; }
-.adjective-jump-nav { position: sticky; top: 8px; z-index: 10; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 7px; border: 1px solid #cdded4; border-radius: 16px; background: #fffffff5; box-shadow: 0 6px 24px #173f3210; }
+.adjective-jump-nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 7px; border: 1px solid #cdded4; border-radius: 16px; background: #fffffff5; box-shadow: 0 6px 24px #173f3210; }
 .adjective-jump-nav a { padding: 10px 14px; text-decoration: none; color: #203633; font-weight: 700; border-radius: 10px; }
 .adjective-jump-nav a span { display: block; font-size: 12px; font-weight: 400; color: #526963; }
 .adjective-jump-nav a:hover, .adjective-jump-nav a[aria-current] { background: #e8f2ec; color: #104f47; }
@@ -36,7 +36,7 @@ body.adjective-page > .page-container { max-width: 1120px; gap: 24px; }
 .comparison-exercises.answers-hidden li strong { color: transparent; background: #dce6e0; user-select: none; }
 @media (max-width: 700px) {
  body.adjective-page { padding-inline: 12px; }
- .adjective-jump-nav { grid-template-columns: repeat(2, 1fr); top: 4px; }
+ .adjective-jump-nav { grid-template-columns: repeat(2, 1fr); }
  .adjective-jump-nav a { padding: 7px 10px; font-size: 14px; }
  .adjective-jump-nav a span { font-size: 11px; }
  .adjective-page :is(section[id], h3[id]) { scroll-margin-top: 145px; }

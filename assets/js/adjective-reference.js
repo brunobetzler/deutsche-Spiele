@@ -20,17 +20,4 @@
   document.querySelectorAll('#adj-filters button').forEach(button => {
     button.setAttribute('aria-pressed', String(button.classList.contains('active')));
   });
-  const links = [...document.querySelectorAll('.adjective-jump-nav a')];
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        links.forEach(link => {
-          if (link.hash === `#${entry.target.id}`) link.setAttribute('aria-current', 'location');
-          else link.removeAttribute('aria-current');
-        });
-      });
-    }, { rootMargin: '-15% 0px -65% 0px' });
-    links.forEach(link => observer.observe(document.querySelector(link.hash)));
-  }
 })();

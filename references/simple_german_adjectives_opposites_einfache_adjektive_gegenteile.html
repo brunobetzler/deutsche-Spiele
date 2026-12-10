@@ -382,10 +382,12 @@
     <link rel="stylesheet" href="../assets/css/adjective-reference.css">
     <script src="../assets/js/study-theme.js" defer></script>
     <script src="../assets/js/adjective-reference.js" defer></script>
+<link rel="stylesheet" href="../assets/css/study-navigation.css">
+<script src="../assets/js/study-navigation.js" defer></script>
 </head>
 <body class="study-page study-reference adjective-page">
 <nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../index.html">All chapters</a></nav>
-  <div class="page-container">
+  <div class="page-container" data-navigation-scope>
     <!-- Top Header -->
     <header class="card header-card">
       <div class="header-top">
@@ -401,7 +403,7 @@
 
 
 
-    <nav class="adjective-jump-nav" aria-label="On this page">
+    <nav data-study-navigation="sticky" class="adjective-jump-nav" aria-label="On this page">
       <a href="#adjective-vocabulary">Wortschatz <span>Adjectives &amp; opposites</span></a>
       <a href="#equality">Gleichheit <span>so … wie</span></a>
       <a href="#comparative">Komparativ <span>…-er als</span></a>
