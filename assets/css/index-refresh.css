@@ -186,7 +186,7 @@ body.study-hub {
 .study-hub .grammar-library { position: static; margin-top: 48px; padding: 30px; background: #eaf0e3; border-color: #ccd9c1; }
 .study-hub .grammar-library > .section-heading { align-items: center; margin-bottom: 8px; }
 .study-hub .grammar-library .grammar-intro { margin: 0 0 25px; font-size: 15px; }
-.study-hub .grammar-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.study-hub .grammar-groups { display: grid; grid-template-columns: 1fr; gap: 12px; align-items: start; }
 .study-hub .reference-group { min-width: 0; padding: 23px; background: #fff; border: 1px solid #d7e1ce; border-radius: 16px; }
 .study-hub .reference-group-heading { display: flex; align-items: start; gap: 13px; padding-bottom: 19px; border-bottom: 1px solid #e3eadc; }
 .study-hub .group-number { display: grid; place-items: center; flex: 0 0 34px; height: 34px; border-radius: 10px; background: #e7efd9; color: #456138; font-size: 12px; font-weight: 700; }
@@ -451,3 +451,27 @@ body.study-hub {
   .study-hub .feature-topics,
   .study-hub .level-link span { font-size:15px; }
 }
+
+/* Compact grammar library: native disclosures, with consistent full-width rows. */
+.study-hub details.reference-group { padding: 0; overflow: hidden; }
+.study-hub details.reference-group > summary { display: flex; align-items: center; gap: 14px; padding: 20px 22px; border: 0; cursor: pointer; list-style: none; }
+.study-hub details.reference-group > summary::-webkit-details-marker { display: none; }
+.study-hub details.reference-group > summary > div { flex: 1; min-width: 0; }
+.study-hub details.reference-group > summary h3 { margin: 0 0 4px; }
+.study-hub details.reference-group > summary:hover { background: #f5f8f0; }
+.study-hub details.reference-group > summary:focus-visible { outline: 3px solid #b47623; outline-offset: -3px; }
+.study-hub .reference-group-count { flex-shrink: 0; font-size: 12px; color: #62735b; }
+.study-hub .reference-group-chevron { color: #456138; font-size: 21px; transition: transform .15s; }
+.study-hub details.reference-group[open] .reference-group-chevron { transform: rotate(180deg); }
+.study-hub details.reference-group > .reference-list { margin: 0 22px 18px; border-top: 1px solid #e3eadc; }
+.study-hub details.reference-group .reference-link { border-top: 0; padding: 16px 8px; }
+.study-hub details.reference-group .reference-link:last-child { padding-bottom: 16px; }
+@media(max-width:560px) {
+ .study-hub details.reference-group > summary { padding: 16px 14px; gap: 10px; flex-wrap: wrap; }
+ .study-hub details.reference-group > summary p { display: none; }
+ .study-hub details.reference-group > summary h3 { font-size: 16px; }
+ .study-hub details.reference-group > .reference-list { margin: 0 14px 12px; }
+ .study-hub .reference-group-count { font-size: 11px; }
+}
+@media(prefers-reduced-motion:reduce) { .study-hub .reference-group-chevron { transition: none; } }
+.study-hub details.reference-group > summary p { font-size: 14px; font-weight: 400; }
