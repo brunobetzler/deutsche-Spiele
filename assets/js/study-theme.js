@@ -199,3 +199,26 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+
+// Size sticky workshop navigation around the shared mobile chapter menu.
+document.addEventListener('DOMContentLoaded', () => {
+  const workshops = [...document.querySelectorAll('.topic-workshop')];
+  if (!workshops.length) return;
+  const menu = document.querySelector('.topic-switcher');
+  const updateOffsets = () => {
+    const menuHeight = menu && getComputedStyle(menu).display === 'flex' ? menu.getBoundingClientRect().height : 0;
+    const top = menuHeight ? menuHeight + 14 : 12;
+    workshops.forEach(workshop => {
+      const nav = workshop.querySelector(':scope > .topic-section-nav');
+      workshop.style.setProperty('--workshop-sticky-top', `${top}px`);
+      workshop.style.setProperty('--workshop-scroll-offset', `${top + (nav?.getBoundingClientRect().height || 90) + 16}px`);
+    });
+  };
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(updateOffsets);
+    if (menu) observer.observe(menu);
+    workshops.forEach(workshop => observer.observe(workshop.querySelector(':scope > .topic-section-nav')));
+  }
+  window.addEventListener('resize', updateOffsets);
+  updateOffsets();
+});
