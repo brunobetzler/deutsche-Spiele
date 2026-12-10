@@ -475,3 +475,5 @@ body.study-hub {
 }
 @media(prefers-reduced-motion:reduce) { .study-hub .reference-group-chevron { transition: none; } }
 .study-hub details.reference-group > summary p { font-size: 14px; font-weight: 400; }
+.study-hub .grammar-group-en { display: block; margin-top: 3px; color: #62735b; font-size: 13px; font-weight: 400; }
+.study-hub .grammar-group-description-en { display: block; margin-top: 2px; color: #62735b; font-size: 13px; }
