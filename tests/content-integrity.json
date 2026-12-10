@@ -13,7 +13,7 @@
     "references/just_zu_infinitiv.html": "efb7d58687a09bbda51e245363c9f64dd2403989bebf1c841b9bbd6c914aea9e",
     "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
     "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3",
-    "index.html": "b6ca9e7118763384cf1fa555fd11c03963b3859dac4fe916461ae1b7b38994cb",
+    "index.html": "f10f5466fe613980a8fb0b03a134df8494987cc03add4fa10148d557bb8cf2e7",
     "chapters/A2/A2_KAPITEL_1.html": "5669ad5b118a6f37c7927af9f9debc7f1c98dfc0d4dbd2af751b86455d450f56",
     "chapters/A2/A2_KAPITEL_3.html": "4f09bc255ea676427b8ca418383a6db14bf24d27da83fb08172ba95c43973365",
     "chapters/A2/A2_KAPITEL_2.html": "6d43929534a0d45797cad5dc1f9cd52a0f6109be7e15f0d0ac8153e66a10afd7",
@@ -28,7 +28,8 @@
     "chapters/A1/KAPITEL_1_Guten_Tag.html": "a59fd660daa3844f37224708e54544abb2ea2dfe78b26ebc226647daac95af53",
     "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "8fcc907c75a734f757601a8b5f539039e34123367484b11725b916d3f21239bc",
     "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "88a3cde5e3ff61cd44a7749173616cc9257a0156b3e60e256ff0ffa384d78246",
-    "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "7647f2e63446bdcd8178f8cde711c32b7aaf358f85dc467b9dddc8b91af2766e"
+    "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "7647f2e63446bdcd8178f8cde711c32b7aaf358f85dc467b9dddc8b91af2766e",
+    "references/satzbau.html": "2680e5d3a73a7711893b8068af4058f54fef3ae5d9839414aadb0c348cc3c723"
   },
   "quizzes": {
     "chapters/A2/A2_KAPITEL_1.html": {
@@ -136,6 +137,7 @@
     "chapters/A1/KAPITEL_1_Guten_Tag.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/satzbau.html": "21607129a1aa196a0d88a7f51ac20528b93fd34bbdcbd39f1711da707f89746d"
   }
 }

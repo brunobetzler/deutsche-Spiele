@@ -3,6 +3,7 @@
   const normalize = value => value.toLocaleLowerCase('de').replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const matches = (text, query) => normalize(query).trim().split(/\s+/).every(word => normalize(text).includes(word));
   const aliases = {
+    'satzbau.html': 'word order sentence structure Satzstellung TeKaMoLo Mittelfeld Objekt Pronomen ganz allein füttern Bruder',
     'simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html': 'Komparativ Superlativ Gleichheit Vergleich comparison adjectives opposites',
     'german_verb_conjugation_reference.html': 'Verben conjugation present perfect',
     'kasus_adjektivendungen.html': 'Nominativ Akkusativ Dativ Genitiv cases adjective endings',
