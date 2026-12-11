@@ -1260,7 +1260,12 @@
           "rows": [
             68
           ],
-          "examples": [],
+          "examples": [
+            {
+              "de": "Der Film hat mir überhaupt nicht gefallen.",
+              "en": "I did not like the film at all."
+            }
+          ],
           "pos": "adverbien"
         },
         {
