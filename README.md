@@ -1,6 +1,6 @@
 # Deutsche Spiele
 
-German vocabulary and sentence-practice games with A1 chapters, A2 lessons, and grammar references.
+German vocabulary, grouped bilingual example tables, A1/A2 lessons, exam preparation and grammar references.
 
 ## Project layout
 
@@ -48,7 +48,7 @@ The shared module handles mouse-wheel scrolling, sticky offsets, opening target 
 ## Lightweight lesson content
 
 - Run `node sync-topics.cjs` after changing lesson topics. It updates homepage dropdowns and the generated `assets/data/chapter-topics.js` search index; the homepage does not fetch every chapter.
-- Chapter quiz questions and their topic groups live in `assets/data/quizzes/`, one file per chapter. `quiz-loader.js` loads the selected chapter's payload and the shared quiz runtime only after Start practice is clicked. Keep the existing fields, including `acceptedDe`, `achtung` and `term`.
+- Chapter examples and groups live in assets/data/study/, one JSON file per chapter. Run node scripts/build-study-tables.cjs after editing them, then node sync-topics.cjs. Tables are static: no quiz engine, scoring or extra data requests. Preserve de, en, term, achtung and acceptedDe.
 - All A2 chapters import `assets/css/a2-lesson.css`. Bilingual conversations, reading profiles and collapsible workshops use `assets/css/study-content.css`. Use these existing classes instead of copying inline style blocks. Page-specific tables may keep genuinely local styles.
 - Reusable content patterns: `conversation-lesson / conversation-turn / conversation-translation`; `reading-profile-grid / reading-profile / reading-translation`; `topic-workshop / topic-section / topic-section-body`. Use the shared navigation attributes described above for workshop shortcuts.
 
@@ -57,15 +57,15 @@ Validation:
 ```sh
 node tests/content-integrity.test.cjs
 node tests/study-navigation.test.cjs
-node tests/quiz-loader.test.cjs
+node tests/study-data.test.cjs
 node tests/css-optimizer.test.cjs
 node tests/topic-index.test.cjs
 ```
 
-The integrity baseline protects lesson wording and complete quiz data during refactors. For intentional content edits, review the edits first, then refresh it with `node scripts/update-content-baseline.cjs`. Do not refresh it just to silence an unexpected content mismatch.
+The integrity baseline protects lesson wording and complete example data during refactors. For intentional content edits, review the edits first, then refresh it with `node scripts/update-content-baseline.cjs`. Do not refresh it just to silence an unexpected content mismatch.
 
 ## Lightweight defaults
 
-Use the existing static stack and native controls; avoid adding a framework or large dependency for routine changes. Fonts come from the device, audio uses `preload="none"`, and quiz data loads only on request. `study-tables.js` prepares scrollable tables when their chapter panel or disclosure is opened.
+Use the existing static stack and native controls; avoid adding a framework or large dependency for routine changes. Fonts come from the device, audio uses `preload="none"`, and vocabulary examples are static HTML. `study-tables.js` prepares scrollable tables when their chapter panel or disclosure is opened.
 
 Run `node tests/performance-budget.test.cjs` and `node tests/study-tables.test.cjs` alongside the content/navigation checks. The budgets prevent external font requests, eager audio/quiz loading, chapter startup JavaScript above 40 KiB and a homepage topic index above 32 KiB.

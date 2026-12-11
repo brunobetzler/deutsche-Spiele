@@ -1,0 +1,635 @@
+{
+  "chapter": "chapters/A2/A2_KAPITEL_3.html",
+  "groups": [
+    {
+      "id": "geraete",
+      "title": "Medien und Geräte",
+      "titleEn": "Media and devices",
+      "keywords": [
+        "das E-Book, die E-Books",
+        "der E-Book-Reader, die E-Book-Reader",
+        "der Laptop, die Laptops",
+        "das Radio, die Radios"
+      ],
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "aktivitaeten",
+      "title": "Aktivitäten mit Medien",
+      "titleEn": "Using digital media",
+      "keywords": [
+        "an sein",
+        "anklicken",
+        "tippen",
+        "checken"
+      ],
+      "rows": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "id": "vergleichen",
+      "title": "Dinge vergleichen",
+      "titleEn": "Comparing things",
+      "keywords": [
+        "der Vergleich, die Vergleiche",
+        "leicht",
+        "als",
+        "wie"
+      ],
+      "rows": [
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "arbeit",
+      "title": "Start-ups und Entwicklung",
+      "titleEn": "Start-ups and development",
+      "keywords": [
+        "das Start-up, die Start-ups",
+        "gründen",
+        "ein Start-up gründen",
+        "der/die Studierende, die Studierenden"
+      ],
+      "rows": [
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "id": "meinung",
+      "title": "Meinungen und Privatsphäre",
+      "titleEn": "Opinions and privacy",
+      "keywords": [
+        "die Umfrage, die Umfragen",
+        "kommentieren",
+        "meinen",
+        "mitteilen"
+      ],
+      "rows": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "id": "filme",
+      "title": "Kino und Filme",
+      "titleEn": "Cinema and films",
+      "keywords": [
+        "der Actionfilm, die Actionfilme",
+        "der Fantasy-Film, die Fantasy-Filme",
+        "die Komödie, die Komödien",
+        "der Krimi, die Krimis"
+      ],
+      "rows": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "gefuehle",
+      "title": "Gefühle, Beziehungen und Alltag",
+      "titleEn": "Feelings, relationships and everyday life",
+      "keywords": [
+        "ausprobieren",
+        "gewinnen · er gewinnt · hat gewonnen",
+        "lachen",
+        "weinen"
+      ],
+      "rows": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Ich lese das E-Book auf meinem E-Book-Reader.",
+      "en": "I read the e-book on my e-reader.",
+      "term": "das E-Book, die E-Books · der E-Book-Reader, die E-Book-Reader",
+      "achtung": "Zielwörter: das E-Book, die E-Books · der E-Book-Reader, die E-Book-Reader"
+    },
+    {
+      "de": "Mein Laptop erkennt die Maus nicht.",
+      "en": "My laptop does not recognize the mouse.",
+      "term": "der Laptop, die Laptops · die Maus, die Mäuse",
+      "achtung": "Zielwörter: der Laptop, die Laptops · die Maus, die Mäuse"
+    },
+    {
+      "de": "Im Radio habe ich von der neuen Spielekonsole gehört.",
+      "en": "I heard about the new games console on the radio.",
+      "term": "das Radio, die Radios · die Spielekonsole, die Spielekonsolen",
+      "achtung": "Zielwörter: das Radio, die Radios · die Spielekonsole, die Spielekonsolen"
+    },
+    {
+      "de": "Mein Smartphone lässt sich nicht einschalten.",
+      "en": "My smartphone cannot be switched on.",
+      "term": "das Smartphone, die Smartphones",
+      "achtung": "Zielwörter: das Smartphone, die Smartphones"
+    },
+    {
+      "de": "Für das Tablet brauche ich eine Tastatur.",
+      "en": "I need a keyboard for the tablet.",
+      "term": "das Tablet, die Tablets · die Tastatur, die Tastaturen",
+      "achtung": "Zielwörter: das Tablet, die Tablets · die Tastatur, die Tastaturen"
+    },
+    {
+      "de": "Auf dem Bildschirm steht eine Fehlermeldung.",
+      "en": "There is an error message on the screen.",
+      "term": "der Bildschirm, die Bildschirme",
+      "achtung": "Zielwörter: der Bildschirm, die Bildschirme"
+    },
+    {
+      "de": "Ohne dieses Kabel funktioniert der Lautsprecher nicht.",
+      "en": "The speaker does not work without this cable.",
+      "term": "das Kabel, die Kabel · der Lautsprecher, die Lautsprecher",
+      "achtung": "Zielwörter: das Kabel, die Kabel · der Lautsprecher, die Lautsprecher"
+    },
+    {
+      "de": "Der Link führt auf eine falsche Webseite.",
+      "en": "The link leads to an incorrect web page.",
+      "term": "die Webseite, die Webseiten · der Link, die Links",
+      "acceptedDe": [
+        "Der Link führt zu einer falschen Webseite."
+      ],
+      "achtung": "Zielwörter: die Webseite, die Webseiten · der Link, die Links"
+    },
+    {
+      "de": "Ich möchte den Kontakt nicht verlieren.",
+      "en": "I do not want to lose contact.",
+      "term": "der Kontakt, die Kontakte",
+      "achtung": "Zielwörter: der Kontakt, die Kontakte"
+    },
+    {
+      "de": "Wir bleiben auch nach dem Kurs in Kontakt.",
+      "en": "We stay in touch even after the course.",
+      "term": "in Kontakt bleiben",
+      "acceptedDe": [
+        "Auch nach dem Kurs bleiben wir in Kontakt."
+      ],
+      "achtung": "Zielwörter: in Kontakt bleiben"
+    },
+    {
+      "de": "Mein Handy ist nachts nie an.",
+      "en": "My phone is never on at night.",
+      "term": "an sein",
+      "acceptedDe": [
+        "Nachts ist mein Handy nie an."
+      ],
+      "achtung": "Zielwörter: an sein"
+    },
+    {
+      "de": "Klicken Sie den Link nur einmal an.",
+      "en": "Please click on the link only once.",
+      "term": "anklicken",
+      "acceptedDe": [
+        "Klicken Sie nur einmal auf den Link."
+      ],
+      "achtung": "Zielwörter: anklicken"
+    },
+    {
+      "de": "Ich habe die falsche Adresse getippt.",
+      "en": "I typed the wrong address.",
+      "term": "tippen",
+      "achtung": "Zielwörter: tippen"
+    },
+    {
+      "de": "Ich checke meine Mails erst nach der Arbeit.",
+      "en": "I only check my emails after work.",
+      "term": "checken",
+      "achtung": "Zielwörter: checken"
+    },
+    {
+      "de": "Kannst du die Datei downloaden?",
+      "en": "Can you download the file? Use downloaden.",
+      "term": "downloaden",
+      "acceptedDe": [
+        "Kannst du die Datei herunterladen?"
+      ],
+      "achtung": "Zielwörter: downloaden"
+    },
+    {
+      "de": "Er hat die Datei schon heruntergeladen.",
+      "en": "He has already downloaded the file. Use herunterladen.",
+      "term": "herunterladen · er lädt herunter · hat heruntergeladen",
+      "achtung": "Zielwörter: herunterladen · er lädt herunter · hat heruntergeladen"
+    },
+    {
+      "de": "Lade bitte keine privaten Fotos hoch.",
+      "en": "Please do not upload any private photos.",
+      "term": "hochladen · er lädt hoch · hat hochgeladen",
+      "acceptedDe": [
+        "Bitte lade keine privaten Fotos hoch."
+      ],
+      "achtung": "Zielwörter: hochladen · er lädt hoch · hat hochgeladen"
+    },
+    {
+      "de": "Kopiere den Text, bevor du ihn löschst.",
+      "en": "Copy the text before you delete it.",
+      "term": "kopieren · löschen",
+      "achtung": "Zielwörter: kopieren · löschen"
+    },
+    {
+      "de": "Kannst du mir die Rechnung mailen?",
+      "en": "Can you email me the invoice? Use mailen.",
+      "term": "mailen",
+      "acceptedDe": [
+        "Kannst du mir die Rechnung per Mail schicken?"
+      ],
+      "achtung": "Zielwörter: mailen"
+    },
+    {
+      "de": "Ich habe dir die Nachricht zweimal gesendet.",
+      "en": "I sent you the message twice. Use senden.",
+      "term": "senden",
+      "acceptedDe": [
+        "Ich habe dir die Nachricht zweimal geschickt.",
+        "Ich habe dir die Nachricht zweimal gesandt."
+      ],
+      "achtung": "Zielwörter: senden"
+    },
+    {
+      "de": "Leite diese Mail bitte nicht weiter.",
+      "en": "Please do not forward this email.",
+      "term": "weiterleiten",
+      "acceptedDe": [
+        "Bitte leite diese Mail nicht weiter."
+      ],
+      "achtung": "Zielwörter: weiterleiten"
+    },
+    {
+      "de": "Sie bloggt über ihren Alltag.",
+      "en": "She blogs about her everyday life.",
+      "term": "bloggen",
+      "achtung": "Zielwörter: bloggen"
+    },
+    {
+      "de": "Ich habe deinen Blogbeitrag gelesen.",
+      "en": "I have read your blog post.",
+      "term": "der Blogbeitrag, die Blogbeiträge",
+      "achtung": "Zielwörter: der Blogbeitrag, die Blogbeiträge"
+    },
+    {
+      "de": "Wir chatten, statt zu telefonieren.",
+      "en": "We chat online instead of phoning.",
+      "term": "chatten",
+      "acceptedDe": [
+        "Statt zu telefonieren, chatten wir."
+      ],
+      "achtung": "Zielwörter: chatten"
+    },
+    {
+      "de": "Poste das Foto nicht ohne meine Erlaubnis.",
+      "en": "Do not post the photo without my permission.",
+      "term": "posten",
+      "achtung": "Zielwörter: posten"
+    },
+    {
+      "de": "Mit wem teilst du diese Fotos?",
+      "en": "Who do you share these photos with?",
+      "term": "teilen · Fotos teilen",
+      "achtung": "Zielwörter: teilen · Fotos teilen"
+    },
+    {
+      "de": "Beim Vergleich zählt nicht nur der Preis.",
+      "en": "When comparing, price is not the only thing that matters.",
+      "term": "der Vergleich, die Vergleiche",
+      "achtung": "Zielwörter: der Vergleich, die Vergleiche"
+    },
+    {
+      "de": "Das Tablet ist leichter als der Laptop.",
+      "en": "The tablet is lighter than the laptop.",
+      "term": "leicht · als",
+      "achtung": "Zielwörter: leicht · als"
+    },
+    {
+      "de": "Der Laptop ist nicht so leicht wie das Tablet.",
+      "en": "The laptop is not as light as the tablet.",
+      "term": "leicht · wie",
+      "achtung": "Zielwörter: leicht · wie"
+    },
+    {
+      "de": "Diese Tastatur ist genauso praktisch wie meine alte.",
+      "en": "This keyboard is just as practical as my old one.",
+      "term": "genauso",
+      "achtung": "Zielwörter: genauso"
+    },
+    {
+      "de": "Zwei Studierende haben ein Start-up gegründet.",
+      "en": "Two students have founded a start-up.",
+      "term": "das Start-up, die Start-ups · gründen · ein Start-up gründen · der/die Studierende, die Studierenden",
+      "achtung": "Zielwörter: das Start-up, die Start-ups · gründen · ein Start-up gründen · der/die Studierende, die Studierenden"
+    },
+    {
+      "de": "Die Studierende entwickelt eine App für ältere Menschen.",
+      "en": "The female student is developing an app for older people.",
+      "term": "der/die Studierende, die Studierenden · entwickeln (eine App entwickeln)",
+      "achtung": "Zielwörter: der/die Studierende, die Studierenden · entwickeln (eine App entwickeln)"
+    },
+    {
+      "de": "Er programmiert die App selbst.",
+      "en": "He programs the app himself.",
+      "term": "programmieren",
+      "achtung": "Zielwörter: programmieren"
+    },
+    {
+      "de": "Hast du schon an der Umfrage teilgenommen?",
+      "en": "Have you taken part in the survey yet?",
+      "term": "die Umfrage, die Umfragen",
+      "achtung": "Zielwörter: die Umfrage, die Umfragen"
+    },
+    {
+      "de": "Kommentiere bitte den Inhalt, nicht die Person.",
+      "en": "Please comment on the content, not the person.",
+      "term": "kommentieren",
+      "achtung": "Zielwörter: kommentieren"
+    },
+    {
+      "de": "Was meinst du mit diesem Kommentar?",
+      "en": "What do you mean by this comment?",
+      "term": "meinen",
+      "achtung": "Zielwörter: meinen"
+    },
+    {
+      "de": "Teilen Sie uns bitte Ihre Entscheidung mit.",
+      "en": "Please inform us of your decision.",
+      "term": "mitteilen",
+      "acceptedDe": [
+        "Bitte teilen Sie uns Ihre Entscheidung mit."
+      ],
+      "achtung": "Zielwörter: mitteilen"
+    },
+    {
+      "de": "Ich finde, dass man Werbung kritisch lesen sollte.",
+      "en": "I think that people should read advertisements critically.",
+      "term": "kritisch · dass",
+      "achtung": "Zielwörter: kritisch · dass"
+    },
+    {
+      "de": "Ich finde es blöd, dass du ohne mich entschieden hast.",
+      "en": "I find it annoying that you decided without me.",
+      "term": "blöd · dass",
+      "achtung": "Zielwörter: blöd · dass"
+    },
+    {
+      "de": "Es war mir peinlich, dass alle mitgelesen haben.",
+      "en": "I was embarrassed that everyone read along.",
+      "term": "peinlich · dass",
+      "achtung": "Zielwörter: peinlich · dass"
+    },
+    {
+      "de": "Diese Nachricht ist privat; leite sie nicht weiter.",
+      "en": "This message is private; do not forward it.",
+      "term": "privat",
+      "achtung": "Zielwörter: privat"
+    },
+    {
+      "de": "Ich sehe lieber einen Krimi als einen Actionfilm.",
+      "en": "I prefer watching a crime film to an action film.",
+      "term": "der Actionfilm, die Actionfilme · der Krimi, die Krimis",
+      "achtung": "Zielwörter: der Actionfilm, die Actionfilme · der Krimi, die Krimis"
+    },
+    {
+      "de": "Der Fantasy-Film war spannender als der Trailer.",
+      "en": "The fantasy film was more exciting than the trailer.",
+      "term": "der Fantasy-Film, die Fantasy-Filme · der Trailer, die Trailer",
+      "achtung": "Zielwörter: der Fantasy-Film, die Fantasy-Filme · der Trailer, die Trailer"
+    },
+    {
+      "de": "Die Komödie hat mir besser gefallen als der Liebesfilm.",
+      "en": "I liked the comedy better than the romantic film.",
+      "term": "die Komödie, die Komödien · der Liebesfilm, die Liebesfilme",
+      "achtung": "Zielwörter: die Komödie, die Komödien · der Liebesfilm, die Liebesfilme"
+    },
+    {
+      "de": "Ohne die Filmmusik wäre der Thriller weniger spannend.",
+      "en": "Without the film score, the thriller would be less exciting.",
+      "term": "der Thriller, die Thriller · die Filmmusik (Singular)",
+      "achtung": "Zielwörter: der Thriller, die Thriller · die Filmmusik (Singular)"
+    },
+    {
+      "de": "Die Handlung spielt in Berlin.",
+      "en": "The plot is set in Berlin.",
+      "term": "die Handlung, die Handlungen · spielen (Der Film spielt in Berlin.)",
+      "achtung": "Zielwörter: die Handlung, die Handlungen · spielen (Der Film spielt in Berlin.)"
+    },
+    {
+      "de": "Worum geht es im Film?",
+      "en": "What is the film about?",
+      "term": "Worum geht es im Film?",
+      "achtung": "Zielwörter: Worum geht es im Film?"
+    },
+    {
+      "de": "Die Hauptperson hat Talent, aber keinen Humor.",
+      "en": "The main character has talent but no sense of humour.",
+      "term": "die Hauptperson, die Hauptpersonen · das Talent, die Talente · der Humor (Singular)",
+      "achtung": "Zielwörter: die Hauptperson, die Hauptpersonen · das Talent, die Talente · der Humor (Singular)"
+    },
+    {
+      "de": "Über diesen Witz konnte ich nicht lachen.",
+      "en": "I could not laugh at this joke.",
+      "term": "der Witz, die Witze",
+      "achtung": "Zielwörter: der Witz, die Witze"
+    },
+    {
+      "de": "Der Film war einfach toll, aber das Ende war nicht logisch.",
+      "en": "The film was simply great, but the ending was not logical.",
+      "term": "einfach (Der Film war einfach toll.) · logisch",
+      "achtung": "Zielwörter: einfach (Der Film war einfach toll.) · logisch"
+    },
+    {
+      "de": "Die Geschichte ist erfunden, aber die Angst ist real.",
+      "en": "The story is invented, but the fear is real.",
+      "term": "real",
+      "achtung": "Zielwörter: real"
+    },
+    {
+      "de": "Probier die Tastatur aus, bevor du sie kaufst.",
+      "en": "Try out the keyboard before you buy it.",
+      "term": "ausprobieren",
+      "acceptedDe": [
+        "Probiere die Tastatur aus, bevor du sie kaufst."
+      ],
+      "achtung": "Zielwörter: ausprobieren"
+    },
+    {
+      "de": "Er gewinnt oft, aber gestern hat seine Enkelin gewonnen.",
+      "en": "He often wins, but yesterday his granddaughter won.",
+      "term": "gewinnen · er gewinnt · hat gewonnen · die Enkelin, die Enkelinnen",
+      "achtung": "Zielwörter: gewinnen · er gewinnt · hat gewonnen · die Enkelin, die Enkelinnen"
+    },
+    {
+      "de": "Wir mussten gleichzeitig lachen und weinen.",
+      "en": "We had to laugh and cry at the same time.",
+      "term": "lachen · weinen",
+      "achtung": "Zielwörter: lachen · weinen"
+    },
+    {
+      "de": "Flüstere bitte; mein Enkel schläft.",
+      "en": "Please whisper; my grandson is sleeping.",
+      "term": "flüstern · der Enkel, die Enkel",
+      "achtung": "Zielwörter: flüstern · der Enkel, die Enkel"
+    },
+    {
+      "de": "Der zweite Fehler war dümmer als der erste.",
+      "en": "The second mistake was more stupid than the first.",
+      "term": "dumm · dümmer · am dümmsten",
+      "achtung": "Zielwörter: dumm · dümmer · am dümmsten"
+    },
+    {
+      "de": "Am dümmsten wäre es, das Passwort zu teilen.",
+      "en": "The most stupid thing would be to share the password.",
+      "term": "dumm · dümmer · am dümmsten",
+      "achtung": "Zielwörter: dumm · dümmer · am dümmsten"
+    },
+    {
+      "de": "Sie wirkt fröhlich, aber sie hat viele Sorgen.",
+      "en": "She seems cheerful, but she has many worries.",
+      "term": "fröhlich · die Sorge, die Sorgen · Sorgen haben",
+      "achtung": "Zielwörter: fröhlich · die Sorge, die Sorgen · Sorgen haben"
+    },
+    {
+      "de": "Welches Kino ist am nächsten?",
+      "en": "Which cinema is nearest?",
+      "term": "nah · näher · am nächsten",
+      "achtung": "Zielwörter: nah · näher · am nächsten"
+    },
+    {
+      "de": "Komm näher, ich höre dich kaum.",
+      "en": "Come closer; I can barely hear you.",
+      "term": "nah · näher · am nächsten",
+      "achtung": "Zielwörter: nah · näher · am nächsten"
+    },
+    {
+      "de": "Es ist schwierig, dabei still zu bleiben.",
+      "en": "It is difficult to remain quiet while doing that.",
+      "term": "schwierig · still",
+      "achtung": "Zielwörter: schwierig · still"
+    },
+    {
+      "de": "Sei vorsichtig mit fremden Links.",
+      "en": "Be careful with unfamiliar links.",
+      "term": "vorsichtig",
+      "achtung": "Zielwörter: vorsichtig"
+    },
+    {
+      "de": "Unsere Freundschaft begann in der Kindheit.",
+      "en": "Our friendship began in childhood.",
+      "term": "die Freundschaft, die Freundschaften · die Kindheit (Singular)",
+      "achtung": "Zielwörter: die Freundschaft, die Freundschaften · die Kindheit (Singular)"
+    },
+    {
+      "de": "Der Film erzählt vom Schicksal einer Familie.",
+      "en": "The film tells of the fate of a family.",
+      "term": "das Schicksal, die Schicksale",
+      "achtung": "Zielwörter: das Schicksal, die Schicksale"
+    },
+    {
+      "de": "Das Tier ist gestern gestorben; jetzt ist es tot.",
+      "en": "The animal died yesterday; now it is dead.",
+      "term": "sterben · er stirbt · ist gestorben · tot · das Tier, die Tiere",
+      "achtung": "Zielwörter: sterben · er stirbt · ist gestorben · tot · das Tier, die Tiere"
+    },
+    {
+      "de": "Manche Tiere brauchen mehr Ruhe als andere.",
+      "en": "Some animals need more peace and quiet than others.",
+      "term": "das Tier, die Tiere · manche, mancher",
+      "achtung": "Zielwörter: das Tier, die Tiere · manche, mancher"
+    },
+    {
+      "de": "Mancher Kommentar ist einfach dumm.",
+      "en": "Some comments are simply stupid. Use mancher with a singular noun.",
+      "term": "dumm · dümmer · am dümmsten · manche, mancher",
+      "achtung": "Zielwörter: dumm · dümmer · am dümmsten · manche, mancher"
+    },
+    {
+      "de": "Ich habe ihn mehrmals angerufen, aber plötzlich war sein Handy aus.",
+      "en": "I called him several times, but suddenly his phone was off.",
+      "term": "mehrmals · plötzlich",
+      "achtung": "Zielwörter: mehrmals · plötzlich"
+    },
+    {
+      "de": "Das hat mir überhaupt nicht gefallen.",
+      "en": "I did not like that at all.",
+      "term": "überhaupt (überhaupt nicht)",
+      "achtung": "Zielwörter: überhaupt (überhaupt nicht)"
+    },
+    {
+      "de": "Diesen Film musst du unbedingt sehen.",
+      "en": "You absolutely must see this film.",
+      "term": "unbedingt",
+      "acceptedDe": [
+        "Du musst diesen Film unbedingt sehen."
+      ],
+      "achtung": "Zielwörter: unbedingt"
+    },
+    {
+      "de": "Wann hast du sie zuletzt gesehen?",
+      "en": "When did you last see her?",
+      "term": "zuletzt",
+      "achtung": "Zielwörter: zuletzt"
+    }
+  ]
+}

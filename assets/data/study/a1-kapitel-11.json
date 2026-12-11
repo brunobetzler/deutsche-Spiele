@@ -1,0 +1,736 @@
+{
+  "chapter": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html",
+  "groups": [
+    {
+      "id": "kleidung",
+      "title": "Kleidung & Accessoires",
+      "titleEn": "Clothing & accessories",
+      "keywords": [
+        "die Klamotten",
+        "die Hose",
+        "die Jeans",
+        "das T-Shirt",
+        "das Hemd",
+        "der Pullover"
+      ],
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "beratung",
+      "title": "Passform, Beratung & Umtausch",
+      "titleEn": "Fit, advice & exchanges",
+      "keywords": [
+        "bequem",
+        "eng",
+        "weit",
+        "viel zu",
+        "besser",
+        "kaputt"
+      ],
+      "rows": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        56
+      ]
+    },
+    {
+      "id": "geschaefte",
+      "title": "Geschäfte & Öffnungszeiten",
+      "titleEn": "Shops & opening hours",
+      "keywords": [
+        "das Kleidergeschäft",
+        "das Kaufhaus",
+        "der Laden",
+        "der Buchladen",
+        "der Secondhand-Laden",
+        "der Shop"
+      ],
+      "rows": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ]
+    },
+    {
+      "id": "online",
+      "title": "Online bestellen & Lieferung",
+      "titleEn": "Online orders & delivery",
+      "keywords": [
+        "online",
+        "entdecken",
+        "im Internet bestellen",
+        "kriegen",
+        "ankommen",
+        "zurückschicken"
+      ],
+      "rows": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        57
+      ]
+    },
+    {
+      "id": "waren",
+      "title": "Waren & Abteilungen",
+      "titleEn": "Goods & departments",
+      "keywords": [
+        "das Produkt",
+        "das Papier",
+        "der Kugelschreiber",
+        "der Bleistift",
+        "die Zeitschrift",
+        "die Kosmetik"
+      ],
+      "rows": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Mode, Design & Stadt",
+      "titleEn": "Fashion, design & the city",
+      "keywords": [
+        "die Mode",
+        "die Hauptstadt",
+        "das Design",
+        "topaktuell",
+        "kreativ",
+        "originell"
+      ],
+      "rows": [
+        31,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Meinungen & Redemittel",
+      "titleEn": "Opinions & useful phrases",
+      "keywords": [
+        "also",
+        "der/die Jugendliche",
+        "ausgehen",
+        "fernsehen",
+        "einfach",
+        "auf jeden Fall"
+      ],
+      "rows": [
+        39,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Ich sortiere meine alten Klamotten aus.",
+      "en": "I sort out my old clothes.",
+      "achtung": "Umgangssprachlich: Alltag, Freunde, Einkaufen mit Bekannten",
+      "term": "die Klamotten"
+    },
+    {
+      "de": "Die Hose muss gekürzt werden.",
+      "en": "The trousers need to be shortened.",
+      "term": "die Hose"
+    },
+    {
+      "de": "Die Jeans läuft beim Waschen ein.",
+      "en": "The jeans shrink in the wash.",
+      "term": "die Jeans"
+    },
+    {
+      "de": "Das T-Shirt färbt auf die Wäsche ab.",
+      "en": "The T-shirt’s colour bleeds onto the laundry.",
+      "term": "das T-Shirt"
+    },
+    {
+      "de": "Ich bügle das Hemd vor dem Vorstellungsgespräch.",
+      "en": "I iron the shirt before the job interview.",
+      "term": "das Hemd"
+    },
+    {
+      "de": "Der Pullover kratzt auf der Haut.",
+      "en": "The jumper feels scratchy against the skin.",
+      "term": "der Pullover"
+    },
+    {
+      "de": "Das Sweatshirt hat eine Kapuze.",
+      "en": "The sweatshirt has a hood.",
+      "term": "das Sweatshirt"
+    },
+    {
+      "de": "Der Rock lässt sich in der Weite verstellen.",
+      "en": "The skirt’s width can be adjusted.",
+      "term": "der Rock"
+    },
+    {
+      "de": "Die Bluse muss in die Reinigung.",
+      "en": "The blouse needs dry-cleaning.",
+      "term": "die Bluse"
+    },
+    {
+      "de": "Für den Anzug nehme ich Maß.",
+      "en": "I take measurements for the suit.",
+      "term": "der Anzug"
+    },
+    {
+      "de": "Die Krawatte passt farblich zum Hemd.",
+      "en": "The tie matches the shirt in colour.",
+      "term": "die Krawatte"
+    },
+    {
+      "de": "Ich wickle mir den Schal um den Hals.",
+      "en": "I wrap the scarf around my neck.",
+      "achtung": "Lang und rechteckig",
+      "term": "der Schal"
+    },
+    {
+      "de": "Am Mantel fehlt ein Knopf.",
+      "en": "A button is missing from the coat.",
+      "term": "der Mantel"
+    },
+    {
+      "de": "Der Mantel reicht mir bis zu den Knien.",
+      "en": "The coat reaches down to my knees.",
+      "term": "der Mantel"
+    },
+    {
+      "de": "Der Reißverschluss meiner Jacke klemmt.",
+      "en": "My jacket’s zip is stuck.",
+      "term": "die Jacke"
+    },
+    {
+      "de": "Die Schuhe drücken an der Ferse.",
+      "en": "The shoes pinch at the heel.",
+      "term": "der Schuh"
+    },
+    {
+      "de": "Die Stiefel sind mit Fell gefüttert.",
+      "en": "The boots are lined with fur.",
+      "term": "die Stiefel"
+    },
+    {
+      "de": "Die Mütze schützt meine Ohren vor Kälte.",
+      "en": "The hat protects my ears from the cold.",
+      "term": "die Mütze"
+    },
+    {
+      "de": "Der Hut sitzt zu locker.",
+      "en": "The hat fits too loosely.",
+      "term": "der Hut"
+    },
+    {
+      "de": "Das Tuch lässt sich vielseitig kombinieren.",
+      "en": "The scarf can be combined in many ways.",
+      "achtung": "Oft quadratisch",
+      "term": "das Tuch"
+    },
+    {
+      "de": "Die Tasche hat ein separates Innenfach.",
+      "en": "The bag has a separate inner compartment.",
+      "term": "die Tasche"
+    },
+    {
+      "de": "Ich lasse die Batterie meiner Uhr wechseln.",
+      "en": "I have my watch battery replaced.",
+      "term": "die Uhr"
+    },
+    {
+      "de": "Zum Sport lege ich meinen Schmuck ab.",
+      "en": "I take off my jewellery for sport.",
+      "achtung": "„jewelry“ ist ein Sammelbegriff (wie Geld, Wasser, Musik oder Brot).",
+      "term": "der Schmuck"
+    },
+    {
+      "de": "Das Kleidergeschäft bietet eine Änderungsschneiderei an.",
+      "en": "The clothing shop offers an alterations service.",
+      "term": "das Kleidergeschäft"
+    },
+    {
+      "de": "Im Kaufhaus lasse ich mich beraten.",
+      "en": "I get advice at the department store.",
+      "term": "das Kaufhaus"
+    },
+    {
+      "de": "Der Laden führt auch Übergrößen.",
+      "en": "The shop also stocks larger sizes.",
+      "achtung": "Verwende die informelle Variante für 'Geschäft/Shop' — Nicht verwenden: auf sein",
+      "term": "der Laden"
+    },
+    {
+      "de": "Der Buchladen bestellt das Buch für mich nach.",
+      "en": "The bookshop orders the book in for me.",
+      "term": "der Buchladen"
+    },
+    {
+      "de": "Im Secondhand-Laden finde ich gut erhaltene Kleidung.",
+      "en": "I find clothes in good condition at the second-hand shop.",
+      "term": "der Secondhand-Laden"
+    },
+    {
+      "de": "Der Shop bietet kostenlosen Rückversand an.",
+      "en": "The shop offers free return shipping.",
+      "achtung": "Nicht verwenden: Geschäft oder Laden",
+      "term": "der Shop"
+    },
+    {
+      "de": "Beim Shoppen achte ich auf die Verarbeitung.",
+      "en": "When shopping, I pay attention to workmanship.",
+      "achtung": "Nicht verwenden: einkaufen gehen",
+      "term": "shoppen"
+    },
+    {
+      "de": "An der Kasse löse ich meinen Gutschein ein.",
+      "en": "I redeem my voucher at the checkout.",
+      "term": "die Kasse"
+    },
+    {
+      "de": "Nachhaltige Mode ist mir den Aufpreis wert.",
+      "en": "Sustainable fashion is worth the extra cost to me.",
+      "term": "die Mode"
+    },
+    {
+      "de": "Die bequemen Schuhe bieten guten Halt.",
+      "en": "The comfortable shoes provide good support.",
+      "term": "bequem"
+    },
+    {
+      "de": "Die Hose sitzt an der Taille zu eng.",
+      "en": "The trousers are too tight at the waist.",
+      "term": "eng"
+    },
+    {
+      "de": "Können Sie die Jacke etwas enger machen? Sie ist zu weit.",
+      "en": "Can you take the jacket in a little? It’s too loose.",
+      "term": "weit"
+    },
+    {
+      "de": "Die Ärmel sind viel zu lang.",
+      "en": "The sleeves are much too long.",
+      "term": "viel zu"
+    },
+    {
+      "de": "Die dunklere Farbe steht dir besser.",
+      "en": "The darker colour suits you better.",
+      "term": "besser"
+    },
+    {
+      "de": "Der Verschluss ist kaputt und muss ersetzt werden.",
+      "en": "The fastening is broken and must be replaced.",
+      "term": "kaputt"
+    },
+    {
+      "de": "Ich finde es doof, ständig neue Kleidung zu kaufen.",
+      "en": "I think it’s silly to keep buying new clothes.",
+      "achtung": "Verwende das Verb für persönliche Meinung (nicht denken/meinen)",
+      "term": "doof"
+    },
+    {
+      "de": "Die Jacke ist reduziert, also nehme ich sie.",
+      "en": "The jacket is reduced, so I’ll take it.",
+      "term": "also"
+    },
+    {
+      "de": "Kann man dieses Hemd auch offen tragen?",
+      "en": "Can this shirt also be worn unbuttoned?",
+      "term": "tragen"
+    },
+    {
+      "de": "Steht mir der gemusterte Stoff oder der einfarbige besser?",
+      "en": "Does the patterned fabric or the plain one suit me better?",
+      "term": "stehen"
+    },
+    {
+      "de": "An der Jacke gefällt mir der Schnitt.",
+      "en": "What I like about the jacket is the cut.",
+      "achtung": "Nicht verwenden: mögen",
+      "term": "gefallen"
+    },
+    {
+      "de": "Die Hose passt mir an der Hüfte nicht.",
+      "en": "The trousers don’t fit me at the hips.",
+      "term": "passen"
+    },
+    {
+      "de": "Mit „weit“ meine ich den Schnitt, nicht die Größe.",
+      "en": "By “loose”, I mean the cut, not the size.",
+      "term": "meinen"
+    },
+    {
+      "de": "Was meinst du mit „sportlich“?",
+      "en": "What do you mean by “sporty”?",
+      "achtung": "Nicht verwenden: denken",
+      "term": "Was meinst du?"
+    },
+    {
+      "de": "Ich ziehe mich für die Feier schick an.",
+      "en": "I dress smartly for the celebration.",
+      "term": "anziehen"
+    },
+    {
+      "de": "Zieh bitte die nassen Schuhe aus.",
+      "en": "Please take off your wet shoes.",
+      "term": "ausziehen"
+    },
+    {
+      "de": "Darf ich die Hose in einer Nummer kleiner anprobieren?",
+      "en": "May I try the trousers on one size smaller?",
+      "term": "anprobieren"
+    },
+    {
+      "de": "Welche Größe würden Sie mir empfehlen?",
+      "en": "Which size would you recommend for me?",
+      "term": "empfehlen"
+    },
+    {
+      "de": "Online vergleiche ich die Preise verschiedener Anbieter.",
+      "en": "Online, I compare prices from different suppliers.",
+      "achtung": "Standard / Formell: Geschäfte, Formulare, Arbeit, Schilder",
+      "term": "online"
+    },
+    {
+      "de": "Beim Stöbern entdecke ich ein Sonderangebot.",
+      "en": "While browsing, I discover a special offer.",
+      "term": "entdecken"
+    },
+    {
+      "de": "Beim Bestellen im Internet prüfe ich die Rückgabefrist.",
+      "en": "When ordering online, I check the return period.",
+      "term": "im Internet bestellen"
+    },
+    {
+      "de": "Wo kriege ich einen Rücksendeschein her?",
+      "en": "Where can I get a return label?",
+      "achtung": "Nicht verwenden: bekommen",
+      "term": "kriegen"
+    },
+    {
+      "de": "Das Paket ist beschädigt angekommen.",
+      "en": "The parcel arrived damaged.",
+      "term": "ankommen"
+    },
+    {
+      "de": "Ich schicke die Hose auf eigene Kosten zurück.",
+      "en": "I send the trousers back at my own expense.",
+      "term": "zurückschicken"
+    },
+    {
+      "de": "Kann ich die Jacke gegen eine größere umtauschen?",
+      "en": "Can I exchange the jacket for a larger one?",
+      "term": "umtauschen"
+    },
+    {
+      "de": "Mich nervt, dass der Reißverschluss ständig klemmt.",
+      "en": "It annoys me that the zip keeps sticking.",
+      "term": "nerven"
+    },
+    {
+      "de": "Das Produkt weist einen Materialfehler auf.",
+      "en": "The product has a material defect.",
+      "term": "das Produkt"
+    },
+    {
+      "de": "Ich drucke den Beleg auf recyceltem Papier.",
+      "en": "I print the receipt on recycled paper.",
+      "term": "das Papier"
+    },
+    {
+      "de": "Der Kugelschreiber schreibt nicht mehr.",
+      "en": "The ballpoint pen no longer writes.",
+      "term": "der Kugelschreiber"
+    },
+    {
+      "de": "Ich spitze den Bleistift an.",
+      "en": "I sharpen the pencil.",
+      "term": "der Bleistift"
+    },
+    {
+      "de": "Ich abonniere die Zeitschrift für ein Jahr.",
+      "en": "I subscribe to the magazine for a year.",
+      "term": "die Zeitschrift"
+    },
+    {
+      "de": "Diese Kosmetik ist für empfindliche Haut geeignet.",
+      "en": "These cosmetics are suitable for sensitive skin.",
+      "term": "die Kosmetik"
+    },
+    {
+      "de": "Das Parfüm ist mir zu aufdringlich.",
+      "en": "The perfume is too overpowering for me.",
+      "term": "das Parfüm"
+    },
+    {
+      "de": "Das Duschgel ist frei von Duftstoffen.",
+      "en": "The shower gel is fragrance-free.",
+      "term": "das Duschgel"
+    },
+    {
+      "de": "Bei der Kamera ist das Objektiv austauschbar.",
+      "en": "The camera has an interchangeable lens.",
+      "term": "die Kamera"
+    },
+    {
+      "de": "Ich sichere die Datei auf einem USB-Stick.",
+      "en": "I back up the file on a USB drive.",
+      "term": "der USB-Stick"
+    },
+    {
+      "de": "Für den Haushalt brauchen wir einen sparsamen Staubsauger.",
+      "en": "We need an energy-efficient vacuum cleaner for the household.",
+      "term": "der Haushalt"
+    },
+    {
+      "de": "Die abnehmbaren Träger sind besonders praktisch.",
+      "en": "The detachable straps are especially practical.",
+      "term": "praktisch"
+    },
+    {
+      "de": "Die Rolltreppe führt ins Untergeschoss.",
+      "en": "The escalator leads to the basement level.",
+      "term": "das Untergeschoss"
+    },
+    {
+      "de": "Die Öffnungszeiten weichen an Feiertagen ab.",
+      "en": "The opening hours differ on public holidays.",
+      "term": "die Öffnungszeiten"
+    },
+    {
+      "de": "Der Laden öffnet erst nach der Mittagspause.",
+      "en": "The shop only opens after the lunch break.",
+      "achtung": "Verwende die informelle Variante für 'Geschäft/Shop'",
+      "term": "öffnen"
+    },
+    {
+      "de": "Bitte schließen Sie das Fach nach Gebrauch.",
+      "en": "Please close the compartment after use.",
+      "achtung": "Verwende die informelle Variante für 'Geschäft/Shop' & 20 Uhr",
+      "term": "schließen"
+    },
+    {
+      "de": "Trotz Umbau ist das Geschäft täglich von neun bis achtzehn Uhr geöffnet.",
+      "en": "Despite renovation work, the shop is open daily from nine to six.",
+      "term": "täglich geöffnet von"
+    },
+    {
+      "de": "Das Angebot gilt von Montag bis Freitag.",
+      "en": "The offer is valid from Monday to Friday.",
+      "term": "von ... bis ..."
+    },
+    {
+      "de": "Hat die Änderungsschneiderei noch auf?",
+      "en": "Is the alterations shop still open?",
+      "achtung": "Verwende die informelle Variante für 'Geschäft/Shop' & auf sein",
+      "term": "auf sein"
+    },
+    {
+      "de": "Um diese Uhrzeit ist die Kasse schon zu.",
+      "en": "At this time, the checkout is already closed.",
+      "achtung": "Verwende die informelle Variante für 'Geschäft/Shop' & zu sein",
+      "term": "zu sein"
+    },
+    {
+      "de": "Der Laden hat wegen Inventur zu.",
+      "en": "The shop is closed for stocktaking.",
+      "achtung": "Verwende die formelle Variante für 'Geschäft/Shop' & zuhaben",
+      "term": "zuhaben"
+    },
+    {
+      "de": "Auf dem Schild steht „Nur Barzahlung“.",
+      "en": "The sign says “Cash only”.",
+      "term": "das Schild"
+    },
+    {
+      "de": "In der Hauptstadt finden zahlreiche Modemessen statt.",
+      "en": "Numerous fashion fairs take place in the capital.",
+      "term": "die Hauptstadt"
+    },
+    {
+      "de": "Das moderne Design verbindet Funktion und Komfort.",
+      "en": "The modern design combines function and comfort.",
+      "term": "das Design"
+    },
+    {
+      "de": "Im Schaufenster sieht man topaktuelle Trends.",
+      "en": "The display window shows the latest trends.",
+      "term": "topaktuell"
+    },
+    {
+      "de": "Beim Kombinieren wird sie besonders kreativ.",
+      "en": "She becomes particularly creative when combining outfits.",
+      "term": "kreativ"
+    },
+    {
+      "de": "Die originelle Verpackung fällt sofort auf.",
+      "en": "The original packaging immediately catches the eye.",
+      "term": "originell"
+    },
+    {
+      "de": "Der Preisnachlass macht das Angebot attraktiv.",
+      "en": "The discount makes the offer attractive.",
+      "term": "attraktiv"
+    },
+    {
+      "de": "Die Architektur verbindet Altbau und Neubau.",
+      "en": "The architecture combines old and new buildings.",
+      "term": "die Architektur"
+    },
+    {
+      "de": "Als Souvenir nehme ich etwas Handgemachtes mit.",
+      "en": "I take something handmade as a souvenir.",
+      "term": "das Souvenir"
+    },
+    {
+      "de": "Diese Erfindung erleichtert den Alltag.",
+      "en": "This invention makes everyday life easier.",
+      "term": "die Erfindung"
+    },
+    {
+      "de": "Meine Sachen lasse ich in der Umkleidekabine.",
+      "en": "I leave my things in the changing cubicle.",
+      "term": "die Sache"
+    },
+    {
+      "de": "Die Lieferung wird im Hof abgestellt.",
+      "en": "The delivery is left in the courtyard.",
+      "term": "der Hof"
+    },
+    {
+      "de": "Für Jugendliche gilt ein ermäßigter Eintrittspreis.",
+      "en": "A reduced admission price applies to young people.",
+      "term": "der/die Jugendliche"
+    },
+    {
+      "de": "Zum Ausgehen leihe ich mir ein Kleid.",
+      "en": "I borrow a dress to go out in.",
+      "term": "ausgehen"
+    },
+    {
+      "de": "Beim Fernsehen sehe ich ständig Werbung.",
+      "en": "When watching TV, I constantly see adverts.",
+      "term": "fernsehen"
+    },
+    {
+      "de": "Das lässt sich ganz einfach reparieren.",
+      "en": "That is very easy to repair.",
+      "term": "einfach"
+    },
+    {
+      "de": "Bewahre den Kassenbon auf jeden Fall auf.",
+      "en": "Be sure to keep the receipt.",
+      "term": "auf jeden Fall"
+    },
+    {
+      "de": "So ein Quatsch, der Rabatt gilt erst morgen!",
+      "en": "What nonsense, the discount only starts tomorrow!",
+      "term": "Quatsch"
+    },
+    {
+      "de": "Bist du mir wegen der Absage böse?",
+      "en": "Are you angry with me about the cancellation?",
+      "term": "böse"
+    },
+    {
+      "de": "Die Jacken kosten gleich viel.",
+      "en": "The jackets cost the same amount.",
+      "achtung": "Nicht verwenden: dasselbe",
+      "term": "gleich"
+    },
+    {
+      "de": "Seit vorgestern warte ich auf die Erstattung.",
+      "en": "I’ve been waiting for the refund since the day before yesterday.",
+      "term": "vorgestern"
+    },
+    {
+      "de": "Ohne Kassenbon ist ein Umtausch schwierig.",
+      "en": "Exchanging an item without a receipt is difficult.",
+      "term": "ohne"
+    }
+  ]
+}

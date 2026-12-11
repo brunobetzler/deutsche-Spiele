@@ -1,134 +1,121 @@
 {
   "pages": {
+    "index.html": "cdf9913d8a02e46a042c8c95636d652e4dad92a3a233c53298f9c67e6f4bf3a6",
+    "chapters/A2/A2_KAPITEL_3.html": "bba3c57999249cc4a040f801ae81a76f6102c1fef41bfa110af88546f34e1bc5",
+    "chapters/A2/A2_KAPITEL_2.html": "f0e8b277d9149cf7ebc1a1b2d9c52d94890dbe00c4ece8a519f412600d158545",
+    "chapters/A2/A2_KAPITEL_1.html": "80015711d0dda7de9e071e858ac4a120c9a7af8e98b63e05b665a38adca275ac",
+    "chapters/A1/KAPITEL_9_Meine_Wohnung.html": "6adf57318d5684f1ba4c23407c40d58b05b5e768ac24b1ab96fbb9e43aa614be",
+    "chapters/A1/KAPITEL_8_Fit_und_Gesund.html": "f1b9cddadafdd7e16a0c973fd40bb61c94d25896bed03f7057e3b7f26b7ec5fa",
+    "chapters/A1/KAPITEL_7_Arbeitsalltag.html": "1763f7b6ce95d2933cdbb14f089fd98c04bfd9fe202d815fb53a2eed5d0d7fcb",
+    "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html": "ae7e9f855b135d4c59b5a08196bd469a3e0551d217149166dbde5a0e60bd811b",
+    "chapters/A1/KAPITEL_5_Alltag_und_Familie.html": "16fa77430f8a759b219d4eb9bcecaffbaee057ce803c33262688c3b18bc97678",
+    "chapters/A1/KAPITEL_4_Guten_Appetit.html": "82d745c3e72c968311de08605f84fe05bfab311e879d84ecc3b5ce48792f66c7",
+    "chapters/A1/KAPITEL_3_In_Hamburg.html": "70b328277f802078fb798731965e7f1673db6d771c6000e40ae14d08e59a7b9c",
+    "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html": "d2b86c42bbe10943ac5d7a6c094049f4a00729845668d3a871e730d580f0741f",
+    "chapters/A1/KAPITEL_1_Guten_Tag.html": "daadfebc78875e73b42a685a775e539889587dd7fc0c7643da4164bfbd15202f",
+    "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "8945ab11e224571d45eee5a4ea810a1d71862b5ec97ebab1ed14d7648cf6bf06",
+    "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "d1317f0300930bf3d30e4943aeed9fef136d18483aeb1f999c9b88ad292f6e61",
+    "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "fca693066126d8c62ff3dd51f0d359c448d8ea481246e8ab890cadba7f18f4fc",
+    "pruefung/index.html": "e2023468a39ca91ef1ac136684ff5f2f79936f971e6b05a5cf715ff0c76ccbe0",
+    "pruefung/a2.html": "d271f91b35a7db712245ef3a425f842f807f3a785709994a1381984fd64d5925",
+    "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
+    "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3",
+    "references/kasus_adjektivendungen.html": "40ae02b2b9a17bd5805d223988c44f625fade69b1da865d94d8357e8713cf125",
+    "references/just_zu_infinitiv.html": "efb7d58687a09bbda51e245363c9f64dd2403989bebf1c841b9bbd6c914aea9e",
+    "references/komparativ_superlativ.html": "033f2162a857f74cb9b92d5626ad781cd897ae0a56dd320ed103b82b25754f42",
     "references/vokale_lang_oder_kurz.html": "031786792a76363c89d76ef1c96d98328a310c18eca9f647f062e4c3678af222",
     "references/verbkonjugation_perfekt.html": "90ba49630c340d65fe7f6e2ebdedff32c2d1ee8df1808f846888cfa7ca14f618",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "3fa28d7aa70333e071551882de8e9ef1c129efea5b9637e6d907b5373faf123c",
-    "references/simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html": "ecde97a5d357a38d47fda2775f3f53b0e3cc9faf47c548848bdfa92a3b1b2e21",
-    "references/praepositionen.html": "7f2688d9ce3f6d675dfe53e193341536d37b053c12e52d00bcb92ab6b021ba04",
+    "references/simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html": "36b1ebb75b4bef1dd88edf1da493fb9f6e94e2e5db6adda81e975e59ac0d1ce2",
+    "references/satzbau.html": "d0d9cdcc267972760a6ca643ff6f884977ad2164a65303a2ae0bd8d6b6fbddd1",
+    "references/praepositionen.html": "47685b0133086767edd8b528c9ba74ce1113748b6811fc5dfabcc7f1e3c9c5d7",
     "references/passiv_werden_oder_sein.html": "fd37049e4df7d8eb1124891ca2d50f43f3d8a94dab94dcbeef5e656499641109",
     "references/nicht_oder_kein.html": "7083b8f49805dc60f9b8b1c8b80d3b10a8a0ad7c4deff216259dc670be741f89",
     "references/modalverben.html": "91c5f422cf9a7083ce63427fbb69244f04ebf07e401eadefa86973cb71c97f50",
-    "references/modalpartikeln.html": "a2ffc2d427647f560b4586f1865828b07b306e6fb76b396363f31fa6c499fba3",
-    "references/kasus_adjektivendungen.html": "40ae02b2b9a17bd5805d223988c44f625fade69b1da865d94d8357e8713cf125",
-    "references/just_zu_infinitiv.html": "efb7d58687a09bbda51e245363c9f64dd2403989bebf1c841b9bbd6c914aea9e",
-    "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
-    "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3",
-    "index.html": "6abf25242d474554d10247206fc06f8070b02f8dd737edd8b6ce25e2456db29a",
-    "chapters/A2/A2_KAPITEL_1.html": "5669ad5b118a6f37c7927af9f9debc7f1c98dfc0d4dbd2af751b86455d450f56",
-    "chapters/A2/A2_KAPITEL_3.html": "4f09bc255ea676427b8ca418383a6db14bf24d27da83fb08172ba95c43973365",
-    "chapters/A2/A2_KAPITEL_2.html": "72ef718de60610e7b3fb45b63390a5273ff8f247f1de53318b089b02e1fc2ed7",
-    "chapters/A1/KAPITEL_9_Meine_Wohnung.html": "84646c06db1e06c4007f75fefb1b154ea4a9beddd6b938269e0d327b97fb876f",
-    "chapters/A1/KAPITEL_8_Fit_und_Gesund.html": "19a20fa28788e637a452f0aa5db744e39507a95db8b72584d777046884c61924",
-    "chapters/A1/KAPITEL_7_Arbeitsalltag.html": "d5528e6ee0320478e10bba4b6032b2804bedd7754327d75c63b60e66c7fc6241",
-    "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html": "cd5d49c7fd9eee4194b660983d1718d7590a090176760643b4c72b06f81a5312",
-    "chapters/A1/KAPITEL_5_Alltag_und_Familie.html": "51682dfc25b1aaf8a1f397a71f9045ecb4464ce1d4db3d8196d101c92aca0f21",
-    "chapters/A1/KAPITEL_4_Guten_Appetit.html": "a930782d3e2b21dfb1513dfb8d78ceab8988766793b81867465055d776fec8f5",
-    "chapters/A1/KAPITEL_3_In_Hamburg.html": "f7f264becb167d235cc4fcdebb7b228aac851fb7dccc2760cc32e45c7a96ad70",
-    "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html": "1398850db4738274e268b645431f3ad6eae3e1b00e967188ecdeeaff98592504",
-    "chapters/A1/KAPITEL_1_Guten_Tag.html": "a59fd660daa3844f37224708e54544abb2ea2dfe78b26ebc226647daac95af53",
-    "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "8fcc907c75a734f757601a8b5f539039e34123367484b11725b916d3f21239bc",
-    "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "88a3cde5e3ff61cd44a7749173616cc9257a0156b3e60e256ff0ffa384d78246",
-    "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "7647f2e63446bdcd8178f8cde711c32b7aaf358f85dc467b9dddc8b91af2766e",
-    "references/satzbau.html": "d0d9cdcc267972760a6ca643ff6f884977ad2164a65303a2ae0bd8d6b6fbddd1",
-    "references/komparativ_superlativ.html": "865716dee919cc87e68905b188fc602447498350342b9e139b2ba39432b09b7a",
-    "pruefung/index.html": "e2023468a39ca91ef1ac136684ff5f2f79936f971e6b05a5cf715ff0c76ccbe0",
-    "pruefung/a2.html": "d271f91b35a7db712245ef3a425f842f807f3a785709994a1381984fd64d5925"
+    "references/modalpartikeln.html": "a2ffc2d427647f560b4586f1865828b07b306e6fb76b396363f31fa6c499fba3"
   },
-  "quizzes": {
-    "chapters/A2/A2_KAPITEL_1.html": {
-      "count": 107,
-      "hash": "ae0fc7fcd334a1d19bf043214b15f5ab27eb8c12521b4f5c9dc21f1bc5c4662f",
-      "groupsHash": "e2112dd89fd900f23d4fd028042164fc980e85092a8a5fabeb140491c1f7d72e"
-    },
-    "chapters/A2/A2_KAPITEL_3.html": {
-      "count": 71,
-      "hash": "1a13f1a01e3cfdbb5277e14bfbbbb6821464449cf0c5ce86026640b499145f20",
-      "groupsHash": "b62ca12a52592d74f928d6fb504aa3363f0f00fe48ad21009e129c8d4103676f"
-    },
-    "chapters/A2/A2_KAPITEL_2.html": {
-      "count": 165,
-      "hash": "0b7f44ceb878979c45a14c0ddad406ec9200c546f1361b82aa6909983410b4c3",
-      "groupsHash": "0f08ba2de6c12923991191b4373eb853f630017557c36b30c840b1d4ccac0f76"
-    },
-    "chapters/A1/KAPITEL_9_Meine_Wohnung.html": {
-      "count": 104,
-      "hash": "26936b8b0bd423159dc9d01c2889d81ea92f0235b9ef90c1a9c4b292a8d347d9",
-      "groupsHash": "473396047d7426a7ad51557f8eee27f6790b9a2a895e5950b08c7168a06bf1d0"
-    },
-    "chapters/A1/KAPITEL_8_Fit_und_Gesund.html": {
-      "count": 111,
-      "hash": "54188fc53bdf31faa73c7120b5c529a3aaa88f0d811c7fad086468c0f1c54f4d",
-      "groupsHash": "f97362fa14b0465342fa253082f7bd29fc616251fbcc2f973ac1a53ef1670796"
-    },
-    "chapters/A1/KAPITEL_7_Arbeitsalltag.html": {
-      "count": 94,
-      "hash": "76f44cea560bb6fad459dbeddd5c9da0e32aa4bb4a4f91f7fe63a9aaf9e928e7",
-      "groupsHash": "a526f991666d0b1c87ecaa11085680f1679a6533e5ed42d20efe7df6e7ad6964"
-    },
-    "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html": {
-      "count": 97,
-      "hash": "a1f8f26a97ea0f5dced713adacbe87620e0ee298ba723a5e4596ef16b6d5c049",
-      "groupsHash": "7002079c47e2a8ecb9a732f1e52a62916f736ed206fddae3a127c236fbc59af7"
-    },
-    "chapters/A1/KAPITEL_5_Alltag_und_Familie.html": {
-      "count": 93,
-      "hash": "29fa46b61830335b519b95cc4e85db437499f45fb85c0acc8d4e0405bb9a9ea8",
-      "groupsHash": "4e7144411073606dd1144302cca32e268db4030a6bac8fbcde9c6c5cda0944e3"
-    },
-    "chapters/A1/KAPITEL_4_Guten_Appetit.html": {
-      "count": 94,
-      "hash": "4e4d33003e5762887eb57a2567ed624a0acaaad18baa1af6172aa572a163bae9",
-      "groupsHash": "b1b031aa33db63830ffffb77619eb8b9f44386e0e76bd7f9971924c0c9d875b0"
-    },
-    "chapters/A1/KAPITEL_3_In_Hamburg.html": {
-      "count": 154,
-      "hash": "e73cbd52193e57877f00cff7cfc67a4640bfc16127943f7bb3e1918c6f2afd5a",
-      "groupsHash": "407ec533218133834582f4308976996228c696b73d6eec25f8b4bb9285e00962"
-    },
-    "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html": {
-      "count": 135,
-      "hash": "477a26b0fa7dddefe738a542581029b699a6c6398a3f8bc349741e9672ee2fe3",
-      "groupsHash": "02b423ea9dc4e93f621d947a241cc7539fff6312573705bec76e3afdff03577f"
-    },
+  "studyTables": {
     "chapters/A1/KAPITEL_1_Guten_Tag.html": {
+      "source": "a1-kapitel-1.json",
       "count": 60,
-      "hash": "9d44f4d3ae0a7ec71691f322b7b0dedbb309fe71b3358ffe404f7d5624072372",
-      "groupsHash": "824c897678d7c35f6bf53d9d5352fa83c5bc5a32eb56f1328792b52fcc557260"
-    },
-    "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": {
-      "count": 101,
-      "hash": "678bcdd5a25c3431a42117835133e168abd244119a4b03c41b17a3bd3519a72b",
-      "groupsHash": "7e04ffb1b750c783a406499e52132fd6aa2b33b752d1a2763a2a1718eead76fa"
-    },
-    "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": {
-      "count": 99,
-      "hash": "2187634b597fc9ca08cb72ff760af3e6a2eda02f00cd4098d239a8cb4b647847",
-      "groupsHash": "530110de3d3fb55965247b16bc2ef9a6bb4c7319e40100276be26482ff85410d"
+      "hash": "f7b6f49dae9c49ac2ceb1bab7f76126c4f9504b7c81396754c2020970d0c1eba"
     },
     "chapters/A1/KAPITEL10_Studium_und_Beruf.html": {
+      "source": "a1-kapitel-10.json",
       "count": 91,
-      "hash": "f0e45c631c37f869c7c769b84dc7206a378ae99c98124ac9566bd3c1b6716dd2",
-      "groupsHash": "4e0dd5497e98e110d5cb9e38c1e451e4ba3c8ab82956aab92bbe2c8ee2f8f87f"
+      "hash": "c39e388fbd58d1dcd7f4e39e01bc2d3cdc2c6b02feaea76c532e61c979cd7f5f"
+    },
+    "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": {
+      "source": "a1-kapitel-11.json",
+      "count": 101,
+      "hash": "f4578e64046b49aca54e4fe370e0bf4d476a60f1eca189b4a0e163fa02e69c89"
+    },
+    "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": {
+      "source": "a1-kapitel-12.json",
+      "count": 99,
+      "hash": "fc8560a2727c8ac4b9e8cddc4f685fc41a53afe76a124cf78b76cc5571e41c9e"
+    },
+    "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html": {
+      "source": "a1-kapitel-2.json",
+      "count": 135,
+      "hash": "12b5bc8e3674fff7fda53dcc3c55faac45049bd126881508d20cd7fb6312bd5e"
+    },
+    "chapters/A1/KAPITEL_3_In_Hamburg.html": {
+      "source": "a1-kapitel-3.json",
+      "count": 154,
+      "hash": "4da6eac947cf4dd27e53817e4256cc3a154f5f8c410e0b6485195dff174c75a5"
+    },
+    "chapters/A1/KAPITEL_4_Guten_Appetit.html": {
+      "source": "a1-kapitel-4.json",
+      "count": 94,
+      "hash": "a6cf2dda809a43ed6d85343ebcd03bf47fa6cd9ade26a9880493bba1b42bdefb"
+    },
+    "chapters/A1/KAPITEL_5_Alltag_und_Familie.html": {
+      "source": "a1-kapitel-5.json",
+      "count": 93,
+      "hash": "cb37eb13bdaa41da7d3e48c9f7368f53585bfdfd0ad02c9dc2802b4e7714ebfb"
+    },
+    "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html": {
+      "source": "a1-kapitel-6.json",
+      "count": 97,
+      "hash": "05e8cdeacf70dd24bc74c69e550e03a073d631408f2cd3c43b582a1508a7a38e"
+    },
+    "chapters/A1/KAPITEL_7_Arbeitsalltag.html": {
+      "source": "a1-kapitel-7.json",
+      "count": 94,
+      "hash": "b15a23affd27b9bdff08e8b127b59267efa4306ade2791f9ed7726fbc6105c29"
+    },
+    "chapters/A1/KAPITEL_8_Fit_und_Gesund.html": {
+      "source": "a1-kapitel-8.json",
+      "count": 111,
+      "hash": "5622a6a049372604451674572e5d305e6947092f6bcab1ad05516958b61a71fc"
+    },
+    "chapters/A1/KAPITEL_9_Meine_Wohnung.html": {
+      "source": "a1-kapitel-9.json",
+      "count": 104,
+      "hash": "e9f013ae57802a47801f31592cb305fa1b3504cf9ac3aa9a4cbeffab38175b39"
+    },
+    "chapters/A2/A2_KAPITEL_1.html": {
+      "source": "a2-kapitel-1.json",
+      "count": 107,
+      "hash": "ec42da3155faf527052b40c8e0557effe1f81614534b15888294ca748f45531b"
+    },
+    "chapters/A2/A2_KAPITEL_2.html": {
+      "source": "a2-kapitel-2.json",
+      "count": 165,
+      "hash": "e754dd208567563f15a69a9bd250bcde4236e07e19157c54040e6c13341d6f04"
+    },
+    "chapters/A2/A2_KAPITEL_3.html": {
+      "source": "a2-kapitel-3.json",
+      "count": 71,
+      "hash": "d10aca37670bb10c7f48026c1d6f9d6dc69514e71b032c58bbc6230b6945acab"
     }
   },
   "annotations": {
-    "references/vokale_lang_oder_kurz.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/verbkonjugation_perfekt.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/spickzettel_ausrufe_reaktionsw_rter.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/praepositionen.html": "7f31f304f912f5a08aa502773444e0382c6aa599a596b07b0e248e33dea6ff52",
-    "references/passiv_werden_oder_sein.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/nicht_oder_kein.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/modalverben.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/modalpartikeln.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/kasus_adjektivendungen.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/just_zu_infinitiv.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/imperativ.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/german_verb_conjugation_reference.html": "b5d51cbfb1edb744b750a256be3f655d60e707efa790413f46d5ff3c6891746c",
     "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "chapters/A2/A2_KAPITEL_1.html": "62bfd8626d5b5f40176bf7d6b94d1b3cd431e2270dcec564538c50496c9c793e",
     "chapters/A2/A2_KAPITEL_3.html": "df66117b022ce1fe670b452a83f9688e2a2ed312d37d95227cde1b4f3aa84af3",
     "chapters/A2/A2_KAPITEL_2.html": "edfe93a791f40b5bd19c666b0a9ffeae3713455ad3a167b7299dce7553a96f62",
+    "chapters/A2/A2_KAPITEL_1.html": "62bfd8626d5b5f40176bf7d6b94d1b3cd431e2270dcec564538c50496c9c793e",
     "chapters/A1/KAPITEL_9_Meine_Wohnung.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL_8_Fit_und_Gesund.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL_7_Arbeitsalltag.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -141,9 +128,22 @@
     "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/satzbau.html": "21607129a1aa196a0d88a7f51ac20528b93fd34bbdcbd39f1711da707f89746d",
-    "references/komparativ_superlativ.html": "19160d46542156f0244244b9fb120e6212eccc259399813a85e356b305c310bd",
     "pruefung/index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/imperativ.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/german_verb_conjugation_reference.html": "b5d51cbfb1edb744b750a256be3f655d60e707efa790413f46d5ff3c6891746c",
+    "references/kasus_adjektivendungen.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/just_zu_infinitiv.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/komparativ_superlativ.html": "19160d46542156f0244244b9fb120e6212eccc259399813a85e356b305c310bd",
+    "references/vokale_lang_oder_kurz.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/verbkonjugation_perfekt.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/spickzettel_ausrufe_reaktionsw_rter.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/satzbau.html": "21607129a1aa196a0d88a7f51ac20528b93fd34bbdcbd39f1711da707f89746d",
+    "references/praepositionen.html": "7f31f304f912f5a08aa502773444e0382c6aa599a596b07b0e248e33dea6ff52",
+    "references/passiv_werden_oder_sein.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/nicht_oder_kein.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/modalverben.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/modalpartikeln.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
   }
 }

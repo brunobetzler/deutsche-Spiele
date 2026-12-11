@@ -1,0 +1,740 @@
+{
+  "chapter": "chapters/A1/KAPITEL_9_Meine_Wohnung.html",
+  "groups": [
+    {
+      "id": "wohnen",
+      "title": "Wohnformen, Räume & Haus",
+      "titleEn": "Types of housing, rooms & home",
+      "keywords": [
+        "die Wohnung",
+        "das Hochhaus",
+        "die WG",
+        "die Wohngemeinschaft",
+        "das Apartment",
+        "das Reihenhaus"
+      ],
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "beschreiben",
+      "title": "Lage & Wohnung beschreiben",
+      "titleEn": "Location & describing a home",
+      "keywords": [
+        "die Lage",
+        "zentral",
+        "die Nähe",
+        "das Zentrum",
+        "direkt",
+        "weit"
+      ],
+      "rows": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        89,
+        91,
+        93,
+        94
+      ]
+    },
+    {
+      "id": "moebel",
+      "title": "Möbel & Geräte",
+      "titleEn": "Furniture & appliances",
+      "keywords": [
+        "die Möbel",
+        "das Gerät",
+        "die Lampe",
+        "das Licht",
+        "die Pflanze",
+        "das Regal"
+      ],
+      "rows": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        96,
+        97,
+        98
+      ]
+    },
+    {
+      "id": "mieten",
+      "title": "Wohnungssuche, Miete & Umzug",
+      "titleEn": "Finding a home, rent & moving",
+      "keywords": [
+        "die Anzeige",
+        "besichtigen",
+        "unterschreiben",
+        "der Vertrag",
+        "vermieten",
+        "mieten"
+      ],
+      "rows": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "id": "position",
+      "title": "Ortsangaben & Positionen",
+      "titleEn": "Locations & positions",
+      "keywords": [
+        "stellen",
+        "hinter",
+        "neben",
+        "über",
+        "unter",
+        "zwischen"
+      ],
+      "rows": [
+        67,
+        69,
+        70,
+        71,
+        72,
+        73,
+        95
+      ]
+    },
+    {
+      "id": "farben",
+      "title": "Farben",
+      "titleEn": "Colours",
+      "keywords": [
+        "blau",
+        "braun",
+        "gelb",
+        "grau",
+        "grün",
+        "lila"
+      ],
+      "rows": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Nachbarn & Alltag",
+      "titleEn": "Neighbours & everyday life",
+      "keywords": [
+        "die Feier",
+        "schließen",
+        "bald",
+        "nie",
+        "ein paar",
+        "genau"
+      ],
+      "rows": [
+        68,
+        84,
+        85,
+        86,
+        87,
+        88,
+        90,
+        92,
+        99,
+        100,
+        101,
+        102,
+        103
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Meine Wohnung verfügt über einen Balkon.",
+      "en": "My flat has a balcony.",
+      "term": "die Wohnung"
+    },
+    {
+      "de": "Im Hochhaus fällt der Aufzug häufig aus.",
+      "en": "The lift in the high-rise often breaks down.",
+      "term": "das Hochhaus"
+    },
+    {
+      "de": "In unserer WG teilen wir uns die Nebenkosten.",
+      "en": "In our shared flat, we split the additional housing costs.",
+      "term": "die WG"
+    },
+    {
+      "de": "Unsere Wohngemeinschaft sucht einen neuen Mitbewohner.",
+      "en": "Our shared flat is looking for a new flatmate.",
+      "term": "die Wohngemeinschaft"
+    },
+    {
+      "de": "Das Apartment ist vollständig möbliert.",
+      "en": "The apartment is fully furnished.",
+      "term": "das Apartment"
+    },
+    {
+      "de": "Das Reihenhaus grenzt direkt an das Nachbarhaus.",
+      "en": "The terraced house adjoins the neighbouring house directly.",
+      "term": "das Reihenhaus"
+    },
+    {
+      "de": "Wir nutzen den Raum als Arbeitszimmer.",
+      "en": "We use the room as a study.",
+      "achtung": "Don't use this specific German word here (use 'Raum' instead).",
+      "term": "der Raum"
+    },
+    {
+      "de": "Im Bad ist eine Fliese gesprungen.",
+      "en": "A tile in the bathroom has cracked.",
+      "term": "das Bad"
+    },
+    {
+      "de": "Der Abfluss in der Dusche ist verstopft.",
+      "en": "The shower drain is blocked.",
+      "term": "die Dusche"
+    },
+    {
+      "de": "Bitte stell keine Schuhe in den Flur.",
+      "en": "Please don’t put shoes in the hallway.",
+      "term": "der Flur"
+    },
+    {
+      "de": "Die Küche ist im Mietpreis enthalten.",
+      "en": "The fitted kitchen is included in the rent.",
+      "term": "die Küche"
+    },
+    {
+      "de": "Mein Schlafzimmer geht zum Innenhof.",
+      "en": "My bedroom faces the courtyard.",
+      "term": "das Schlafzimmer"
+    },
+    {
+      "de": "Das Wohnzimmer dient auch als Gästezimmer.",
+      "en": "The living room also serves as a guest room.",
+      "term": "das Wohnzimmer"
+    },
+    {
+      "de": "Wir richten das Kinderzimmer neu ein.",
+      "en": "We refurnish the children’s room.",
+      "term": "das Kinderzimmer"
+    },
+    {
+      "de": "Bei der Wohnung fehlen noch die Vorhänge.",
+      "en": "The flat still needs curtains.",
+      "achtung": "Don't use this specific English word here (use 'Wohnung' instead).",
+      "term": "die Wohnung"
+    },
+    {
+      "de": "Auf der Terrasse steht ein Sonnenschirm.",
+      "en": "There is a parasol on the terrace.",
+      "term": "die Terrasse"
+    },
+    {
+      "de": "Im Garten bauen wir Gemüse an.",
+      "en": "We grow vegetables in the garden.",
+      "term": "der Garten"
+    },
+    {
+      "de": "Die Treppe führt ins Dachgeschoss.",
+      "en": "The stairs lead to the attic floor.",
+      "term": "die Treppe"
+    },
+    {
+      "de": "Die Tür lässt sich nicht abschließen.",
+      "en": "The door cannot be locked.",
+      "term": "die Tür"
+    },
+    {
+      "de": "Von der Decke tropft Wasser.",
+      "en": "Water drips from the ceiling.",
+      "term": "die Decke"
+    },
+    {
+      "de": "Im Erdgeschoss befindet sich ein Fahrradraum.",
+      "en": "There is a bicycle room on the ground floor.",
+      "term": "das Erdgeschoss"
+    },
+    {
+      "de": "In welchem Stock liegt die Wohnung?",
+      "en": "On which floor is the flat?",
+      "achtung": "Don't use this specific German word here (use 'Stock' instead).",
+      "term": "der Stock"
+    },
+    {
+      "de": "Die ruhige Lage ist mir den Aufpreis wert.",
+      "en": "The quiet location is worth the extra cost to me.",
+      "term": "die Lage"
+    },
+    {
+      "de": "Die Wohnung ist zentral und trotzdem ruhig gelegen.",
+      "en": "The flat is centrally located yet quiet.",
+      "term": "zentral"
+    },
+    {
+      "de": "In unmittelbarer Nähe gibt es Einkaufsmöglichkeiten.",
+      "en": "There are shopping facilities in the immediate vicinity.",
+      "term": "die Nähe"
+    },
+    {
+      "de": "Vom Zentrum aus ist alles zu Fuß erreichbar.",
+      "en": "Everything is within walking distance of the centre.",
+      "term": "das Zentrum"
+    },
+    {
+      "de": "Der Bus hält direkt vor unserer Haustür.",
+      "en": "The bus stops right outside our front door.",
+      "term": "direkt"
+    },
+    {
+      "de": "Wie weit ist es von hier zur Haltestelle?",
+      "en": "How far is it from here to the stop?",
+      "term": "weit"
+    },
+    {
+      "de": "Die Wohnung ist billig, aber renovierungsbedürftig.",
+      "en": "The flat is cheap but needs renovation.",
+      "term": "billig"
+    },
+    {
+      "de": "Die günstigere Miete gleicht die Fahrtkosten aus.",
+      "en": "The cheaper rent offsets the travel costs.",
+      "term": "günstig"
+    },
+    {
+      "de": "Zum Schlafen mache ich das Zimmer ganz dunkel.",
+      "en": "I make the room completely dark for sleeping.",
+      "term": "dunkel"
+    },
+    {
+      "de": "Durch die großen Fenster bleibt es lange hell.",
+      "en": "The large windows keep it light for a long time.",
+      "term": "hell"
+    },
+    {
+      "de": "Mit Teppichen wirkt die Wohnung gemütlicher.",
+      "en": "Rugs make the flat feel cosier.",
+      "term": "gemütlich"
+    },
+    {
+      "de": "Die schlichten Möbel wirken elegant.",
+      "en": "The simple furniture looks elegant.",
+      "term": "elegant"
+    },
+    {
+      "de": "Vom Balkon habe ich einen freien Blick ins Grüne.",
+      "en": "From the balcony, I have an unobstructed view of greenery.",
+      "term": "der Blick"
+    },
+    {
+      "de": "Die Wohnung sieht größer aus, als sie ist.",
+      "en": "The flat looks bigger than it is.",
+      "term": "aussehen"
+    },
+    {
+      "de": "Wir bauen die Möbel selbst auf.",
+      "en": "We assemble the furniture ourselves.",
+      "term": "die Möbel"
+    },
+    {
+      "de": "Das Gerät verbraucht wenig Strom.",
+      "en": "The appliance uses little electricity.",
+      "term": "das Gerät"
+    },
+    {
+      "de": "Die Lampe lässt sich dimmen.",
+      "en": "The lamp can be dimmed.",
+      "term": "die Lampe"
+    },
+    {
+      "de": "Mach bitte das Licht im Flur aus.",
+      "en": "Please switch off the light in the hallway.",
+      "term": "das Licht"
+    },
+    {
+      "de": "Die Pflanze braucht einen schattigen Standort.",
+      "en": "The plant needs a shady position.",
+      "term": "die Pflanze"
+    },
+    {
+      "de": "Das Regal muss an der Wand befestigt werden.",
+      "en": "The shelving unit must be fixed to the wall.",
+      "term": "das Regal"
+    },
+    {
+      "de": "Ich räume meine Kleidung in den Schrank ein.",
+      "en": "I put my clothes away in the wardrobe.",
+      "term": "der Schrank"
+    },
+    {
+      "de": "Der Schreibtisch ist höhenverstellbar.",
+      "en": "The desk is height-adjustable.",
+      "term": "der Schreibtisch"
+    },
+    {
+      "de": "Der Sessel lässt sich zurücklehnen.",
+      "en": "The armchair reclines.",
+      "term": "der Sessel"
+    },
+    {
+      "de": "Das Sofa lässt sich zum Bett ausziehen.",
+      "en": "The sofa pulls out into a bed.",
+      "term": "das Sofa"
+    },
+    {
+      "de": "Der Stuhl wackelt auf dem unebenen Boden.",
+      "en": "The chair wobbles on the uneven floor.",
+      "term": "der Stuhl"
+    },
+    {
+      "de": "Der Tisch bietet Platz für sechs Personen.",
+      "en": "The table seats six people.",
+      "term": "der Tisch"
+    },
+    {
+      "de": "Der Teppich rutscht auf den Fliesen.",
+      "en": "The rug slips on the tiles.",
+      "term": "der Teppich"
+    },
+    {
+      "de": "Unter dem Bett ist zusätzlicher Stauraum.",
+      "en": "There is extra storage space under the bed.",
+      "term": "das Bett"
+    },
+    {
+      "de": "Der Fernseher hängt an einer Wandhalterung.",
+      "en": "The television is mounted on a wall bracket.",
+      "term": "der Fernseher"
+    },
+    {
+      "de": "Vergiss nicht, den Herd auszuschalten.",
+      "en": "Don’t forget to turn off the cooker.",
+      "term": "der Herd"
+    },
+    {
+      "de": "Ich entkalke die Kaffeemaschine regelmäßig.",
+      "en": "I descale the coffee machine regularly.",
+      "term": "die Kaffeemaschine"
+    },
+    {
+      "de": "Die Kühlschranktür schließt nicht richtig.",
+      "en": "The fridge door doesn’t close properly.",
+      "term": "der Kühlschrank"
+    },
+    {
+      "de": "Ich räume die Spülmaschine aus.",
+      "en": "I unload the dishwasher.",
+      "term": "die Spülmaschine"
+    },
+    {
+      "de": "Die Waschmaschine schleudert sehr laut.",
+      "en": "The washing machine spins very loudly.",
+      "term": "die Waschmaschine"
+    },
+    {
+      "de": "In der Anzeige steht die Warmmiete.",
+      "en": "The advert lists the rent including heating and service charges.",
+      "term": "die Anzeige"
+    },
+    {
+      "de": "Wann können wir die Wohnung besichtigen?",
+      "en": "When can we view the flat?",
+      "term": "besichtigen",
+      "achtung": "Don't use this specific English word here (use 'Wohnung' instead)."
+    },
+    {
+      "de": "Vor dem Unterschreiben prüfe ich die Kündigungsfrist.",
+      "en": "Before signing, I check the notice period.",
+      "term": "unterschreiben"
+    },
+    {
+      "de": "Im Vertrag sind die Nebenkosten aufgeführt.",
+      "en": "The additional costs are listed in the contract.",
+      "term": "der Vertrag"
+    },
+    {
+      "de": "Herr Müller vermietet die Wohnung unbefristet.",
+      "en": "Mr Müller lets the flat for an indefinite period.",
+      "term": "vermieten"
+    },
+    {
+      "de": "Wir mieten die Wohnung zunächst für ein Jahr.",
+      "en": "We rent the flat initially for one year.",
+      "term": "mieten"
+    },
+    {
+      "de": "Die Miete ist bis zum Monatsanfang fällig.",
+      "en": "The rent is due by the beginning of the month.",
+      "term": "die Miete"
+    },
+    {
+      "de": "Ich melde dem Vermieter den Wasserschaden.",
+      "en": "I report the water damage to the landlord.",
+      "term": "der Vermieter"
+    },
+    {
+      "de": "Ich packe zerbrechliche Sachen besonders sorgfältig.",
+      "en": "I pack fragile things especially carefully.",
+      "term": "packen"
+    },
+    {
+      "de": "Nach dem Umziehen müssen wir uns ummelden.",
+      "en": "After moving, we need to update our registered address.",
+      "term": "umziehen"
+    },
+    {
+      "de": "Für den Umzug mieten wir einen Transporter.",
+      "en": "We rent a van for the move.",
+      "term": "der Umzug"
+    },
+    {
+      "de": "Stell den Schrank bitte nicht direkt an die Wand.",
+      "en": "Please don’t put the wardrobe right against the wall.",
+      "term": "stellen"
+    },
+    {
+      "de": "Zur Einweihung veranstalten wir eine kleine Feier.",
+      "en": "We hold a small celebration for the housewarming.",
+      "term": "die Feier"
+    },
+    {
+      "de": "Hinter dem Haus führt ein Weg zum Garten.",
+      "en": "Behind the house, a path leads to the garden.",
+      "term": "hinter"
+    },
+    {
+      "de": "Neben der Miete fallen weitere Kosten an.",
+      "en": "There are other costs in addition to the rent.",
+      "term": "neben"
+    },
+    {
+      "de": "Über dem Herd hängt eine Dunstabzugshaube.",
+      "en": "There is an extractor hood above the cooker.",
+      "term": "über"
+    },
+    {
+      "de": "Unter der Spüle tropft ein Rohr.",
+      "en": "A pipe is dripping under the sink.",
+      "term": "unter"
+    },
+    {
+      "de": "Zwischen den Häusern bleibt kaum Platz.",
+      "en": "There is hardly any space between the houses.",
+      "term": "zwischen"
+    },
+    {
+      "de": "Wir streichen die Wand hellblau.",
+      "en": "We paint the wall light blue.",
+      "term": "blau"
+    },
+    {
+      "de": "Braune Möbel passen gut zu einem hellen Boden.",
+      "en": "Brown furniture goes well with a light floor.",
+      "term": "braun"
+    },
+    {
+      "de": "Das gelbe Licht wirkt warm und gemütlich.",
+      "en": "The yellow light feels warm and cosy.",
+      "term": "gelb"
+    },
+    {
+      "de": "Der graue Teppich ist unempfindlich gegen Flecken.",
+      "en": "The grey rug doesn’t show stains easily.",
+      "term": "grau"
+    },
+    {
+      "de": "Wir entscheiden uns für grüne Vorhänge.",
+      "en": "We choose green curtains.",
+      "term": "grün"
+    },
+    {
+      "de": "Die lila Kissen setzen einen Farbakzent.",
+      "en": "The purple cushions add a splash of colour.",
+      "term": "lila"
+    },
+    {
+      "de": "Orange passt nicht zu dieser Wandfarbe.",
+      "en": "Orange doesn’t go with this wall colour.",
+      "term": "orange"
+    },
+    {
+      "de": "Der rote Bezug lässt sich abnehmen.",
+      "en": "The red cover is removable.",
+      "term": "rot"
+    },
+    {
+      "de": "Auf schwarzen Möbeln sieht man den Staub.",
+      "en": "Dust shows on black furniture.",
+      "term": "schwarz"
+    },
+    {
+      "de": "Weiße Wände lassen den Raum größer wirken.",
+      "en": "White walls make the room look bigger.",
+      "term": "weiß"
+    },
+    {
+      "de": "Bitte schließen Sie die Tür hinter sich.",
+      "en": "Please close the door behind you.",
+      "term": "schließen"
+    },
+    {
+      "de": "Bis bald!",
+      "en": "See you soon!",
+      "term": "bald"
+    },
+    {
+      "de": "Ich hätte nie mit so hohen Kosten gerechnet.",
+      "en": "I would never have expected such high costs.",
+      "term": "nie"
+    },
+    {
+      "de": "Ein paar Schrauben fehlen noch.",
+      "en": "A few screws are still missing.",
+      "term": "ein paar"
+    },
+    {
+      "de": "Ja, genau.",
+      "en": "Yes, exactly.",
+      "term": "genau"
+    },
+    {
+      "de": "Den alten Bezug finde ich ziemlich hässlich.",
+      "en": "I find the old cover rather ugly.",
+      "term": "hässlich"
+    },
+    {
+      "de": "Als ich jung war, wohnte ich auf dem Land.",
+      "en": "When I was young, I lived in the countryside.",
+      "term": "jung"
+    },
+    {
+      "de": "Mit der neuen Raumaufteilung bin ich zufrieden.",
+      "en": "I’m happy with the new room layout.",
+      "term": "zufrieden"
+    },
+    {
+      "de": "Besonders wichtig ist mir eine ruhige Nachbarschaft.",
+      "en": "A quiet neighbourhood is particularly important to me.",
+      "term": "besonders"
+    },
+    {
+      "de": "Die Renovierung wirkt sich positiv auf den Wert aus.",
+      "en": "The renovation has a positive effect on the value.",
+      "term": "positiv"
+    },
+    {
+      "de": "Der Lärm beeinflusst meinen Schlaf negativ.",
+      "en": "The noise has a negative effect on my sleep.",
+      "term": "negativ"
+    },
+    {
+      "de": "Von oben hört man jeden Schritt.",
+      "en": "You can hear every footstep from upstairs.",
+      "term": "oben"
+    },
+    {
+      "de": "Die Blume lässt die Blätter hängen.",
+      "en": "The flower’s leaves are drooping.",
+      "term": "die Blume"
+    },
+    {
+      "de": "Der Baum wirft Schatten auf die Terrasse.",
+      "en": "The tree casts shade on the terrace.",
+      "term": "der Baum"
+    },
+    {
+      "de": "Das Holz muss vor Feuchtigkeit geschützt werden.",
+      "en": "The wood must be protected from moisture.",
+      "term": "das Holz"
+    },
+    {
+      "de": "Ich notiere die Maße in meinem Heft.",
+      "en": "I note the measurements in my exercise book.",
+      "term": "das Heft"
+    },
+    {
+      "de": "Ich möchte mir den Wunsch nach einem Eigenheim erfüllen.",
+      "en": "I want to fulfil my wish of owning a home.",
+      "term": "der Wunsch"
+    },
+    {
+      "de": "Herzlichen Glückwunsch zum Geburtstag!",
+      "en": "Happy birthday!",
+      "term": "der Glückwunsch"
+    },
+    {
+      "de": "Die alte Heizung funktioniert nicht mehr.",
+      "en": "The old heating no longer works.",
+      "term": "nicht mehr"
+    },
+    {
+      "de": "Zurzeit wird das Dach repariert.",
+      "en": "The roof is currently being repaired.",
+      "term": "zurzeit"
+    }
+  ]
+}

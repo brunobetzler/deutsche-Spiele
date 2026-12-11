@@ -1,0 +1,661 @@
+{
+  "chapter": "chapters/A1/KAPITEL_7_Arbeitsalltag.html",
+  "groups": [
+    {
+      "id": "arbeit",
+      "title": "Berufe & Arbeitsalltag",
+      "titleEn": "Professions & working life",
+      "keywords": [
+        "der Arbeitsalltag",
+        "der Bäcker",
+        "der Zahnarzt",
+        "der Hausmeister",
+        "der Mitarbeiter",
+        "die Mitarbeiterin"
+      ],
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        57
+      ]
+    },
+    {
+      "id": "medien",
+      "title": "Computer, Internet & Medien",
+      "titleEn": "Computers, internet & media",
+      "keywords": [
+        "die Medien",
+        "hochfahren",
+        "anmachen",
+        "ausmachen",
+        "die Datei",
+        "öffnen"
+      ],
+      "rows": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        59
+      ]
+    },
+    {
+      "id": "bank",
+      "title": "Bei der Bank",
+      "titleEn": "At the bank",
+      "keywords": [
+        "die Bank",
+        "der Automat",
+        "holen",
+        "das Konto",
+        "überweisen",
+        "die Kontonummer"
+      ],
+      "rows": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "id": "post",
+      "title": "Post & Briefe",
+      "titleEn": "Postal services & letters",
+      "keywords": [
+        "die Post",
+        "der Absender",
+        "der Empfänger",
+        "an",
+        "Sehr geehrte Damen und Herren",
+        "Mit freundlichen Grüßen"
+      ],
+      "rows": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        74,
+        75
+      ]
+    },
+    {
+      "id": "kontakte",
+      "title": "Kontakte, Nachbarn & Small Talk",
+      "titleEn": "Contacts, neighbours & small talk",
+      "keywords": [
+        "das Mitglied",
+        "kennenlernen",
+        "der Kontakt",
+        "das Lied",
+        "die Musikgruppe",
+        "die Spezialität"
+      ],
+      "rows": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        58,
+        60,
+        70,
+        72,
+        73,
+        76
+      ]
+    },
+    {
+      "id": "reden",
+      "title": "Alltag, Meinungen & Redemittel",
+      "titleEn": "Everyday life, opinions & useful phrases",
+      "keywords": [
+        "die meisten",
+        "langweilig",
+        "heiß",
+        "schrecklich",
+        "oder",
+        "Alles klar"
+      ],
+      "rows": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        71,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Mein Arbeitsalltag besteht aus vielen Besprechungen.",
+      "en": "My working day consists of many meetings.",
+      "term": "der Arbeitsalltag"
+    },
+    {
+      "de": "Der Bäcker knetet den Teig von Hand.",
+      "en": "The baker kneads the dough by hand.",
+      "term": "der Bäcker"
+    },
+    {
+      "de": "Der Zahnarzt behandelt einen entzündeten Zahn.",
+      "en": "The dentist treats an inflamed tooth.",
+      "term": "der Zahnarzt"
+    },
+    {
+      "de": "Der Hausmeister kümmert sich um Reparaturen.",
+      "en": "The caretaker takes care of repairs.",
+      "term": "der Hausmeister"
+    },
+    {
+      "de": "Der Mitarbeiter vertritt heute seine Kollegin.",
+      "en": "The employee covers for his colleague today.",
+      "term": "der Mitarbeiter"
+    },
+    {
+      "de": "Die Mitarbeiterin bearbeitet die Kundenanfragen.",
+      "en": "The employee processes customer enquiries.",
+      "term": "die Mitarbeiterin"
+    },
+    {
+      "de": "Nach dem Praktikum bewerbe ich mich dort.",
+      "en": "After the internship, I apply there.",
+      "term": "das Praktikum"
+    },
+    {
+      "de": "Im Bericht fasse ich die Ergebnisse zusammen.",
+      "en": "In the report, I summarise the results.",
+      "term": "der Bericht"
+    },
+    {
+      "de": "Ich bereite die Präsentation für morgen vor.",
+      "en": "I prepare the presentation for tomorrow.",
+      "term": "die Präsentation"
+    },
+    {
+      "de": "Können Sie mir den Ablauf erklären?",
+      "en": "Can you explain the procedure to me?",
+      "term": "erklären"
+    },
+    {
+      "de": "Mir ist ein Fehler unterlaufen.",
+      "en": "I made a mistake.",
+      "term": "der Fehler"
+    },
+    {
+      "de": "Ich korrigiere die Angaben im Formular.",
+      "en": "I correct the details on the form.",
+      "term": "korrigieren"
+    },
+    {
+      "de": "Interessierst du dich für diese Stelle?",
+      "en": "Are you interested in this position?",
+      "term": "interessieren"
+    },
+    {
+      "de": "Wir diskutieren über die Aufgabenverteilung.",
+      "en": "We discuss how to divide up the tasks.",
+      "term": "diskutieren"
+    },
+    {
+      "de": "Ich gönne mir eine kurze Pause.",
+      "en": "I allow myself a short break.",
+      "term": "die Pause"
+    },
+    {
+      "de": "Mein Urlaub muss noch genehmigt werden.",
+      "en": "My leave still needs to be approved.",
+      "term": "der Urlaub"
+    },
+    {
+      "de": "Soziale Medien lenken mich bei der Arbeit ab.",
+      "en": "Social media distracts me at work.",
+      "term": "die Medien"
+    },
+    {
+      "de": "Nach dem Update fährt der Computer langsam hoch.",
+      "en": "After the update, the computer boots slowly.",
+      "term": "hochfahren"
+    },
+    {
+      "de": "Mach bitte das Mikrofon an.",
+      "en": "Please turn on the microphone.",
+      "term": "anmachen"
+    },
+    {
+      "de": "Mach den Bildschirm vor dem Reinigen aus.",
+      "en": "Turn off the screen before cleaning it.",
+      "term": "ausmachen"
+    },
+    {
+      "de": "Ich hänge die Datei an die Mail an.",
+      "en": "I attach the file to the email.",
+      "term": "die Datei"
+    },
+    {
+      "de": "Die Datei lässt sich nicht öffnen.",
+      "en": "The file won’t open.",
+      "term": "öffnen"
+    },
+    {
+      "de": "Ich speichere eine Sicherungskopie auf dem USB-Stick.",
+      "en": "I save a backup copy on the USB drive.",
+      "term": "speichern"
+    },
+    {
+      "de": "Ich drucke den Bericht beidseitig.",
+      "en": "I print the report double-sided.",
+      "term": "drucken"
+    },
+    {
+      "de": "Im Drucker steckt Papier fest.",
+      "en": "Paper is stuck in the printer.",
+      "term": "der Drucker"
+    },
+    {
+      "de": "Ich habe mein Passwort zurückgesetzt.",
+      "en": "I reset my password.",
+      "term": "das Passwort"
+    },
+    {
+      "de": "Geben Sie bitte Ihren Benutzernamen ein.",
+      "en": "Please enter your username.",
+      "term": "eingeben"
+    },
+    {
+      "de": "Im Blog berichte ich über mein Praktikum.",
+      "en": "In the blog, I write about my internship.",
+      "term": "der Blog"
+    },
+    {
+      "de": "Mein Akku ist fast leer, ich muss ihn aufladen.",
+      "en": "My battery is almost empty; I need to charge it.",
+      "term": "leer"
+    },
+    {
+      "de": "Ich verbinde meinen Laptop mit dem WLAN.",
+      "en": "I connect my laptop to the Wi-Fi.",
+      "term": "das WLAN"
+    },
+    {
+      "de": "Hier habe ich keinen Empfang im Mobilfunknetz.",
+      "en": "I have no mobile network reception here.",
+      "term": "das Netz"
+    },
+    {
+      "de": "Kann ich das Dokument auch offline bearbeiten?",
+      "en": "Can I also edit the document offline?",
+      "term": "offline"
+    },
+    {
+      "de": "Bei der Bank eröffne ich ein Girokonto.",
+      "en": "I open a current account at the bank.",
+      "term": "die Bank"
+    },
+    {
+      "de": "Der Automat hat meine Karte eingezogen.",
+      "en": "The machine has retained my card.",
+      "term": "der Automat"
+    },
+    {
+      "de": "Ich hole mir am Automaten einen Kontoauszug.",
+      "en": "I get an account statement from the machine.",
+      "term": "holen"
+    },
+    {
+      "de": "Von meinem Konto wird die Miete abgebucht.",
+      "en": "The rent is debited from my account.",
+      "term": "das Konto"
+    },
+    {
+      "de": "Ich überweise den Betrag bis Freitag.",
+      "en": "I transfer the amount by Friday.",
+      "term": "überweisen"
+    },
+    {
+      "de": "Bitte überprüfen Sie die Kontonummer des Empfängers.",
+      "en": "Please check the recipient’s account number.",
+      "term": "die Kontonummer"
+    },
+    {
+      "de": "Meine Kreditkarte wird nicht akzeptiert.",
+      "en": "My credit card is not accepted.",
+      "term": "die Kreditkarte"
+    },
+    {
+      "de": "Bei der Post gebe ich ein Einschreiben auf.",
+      "en": "I send a registered letter at the post office.",
+      "term": "die Post"
+    },
+    {
+      "de": "Auf dem Umschlag fehlt der Absender.",
+      "en": "The sender’s details are missing from the envelope.",
+      "term": "der Absender"
+    },
+    {
+      "de": "Der Empfänger muss den Erhalt bestätigen.",
+      "en": "The recipient must confirm receipt.",
+      "term": "der Empfänger"
+    },
+    {
+      "de": "Ich wende mich mit einer Frage an Sie.",
+      "en": "I am contacting you with a question.",
+      "term": "an"
+    },
+    {
+      "de": "Sehr geehrte Damen und Herren, anbei erhalten Sie meine Bewerbung.",
+      "en": "Dear Sir or Madam, please find my application attached.",
+      "term": "Sehr geehrte Damen und Herren"
+    },
+    {
+      "de": "Vielen Dank für Ihre Rückmeldung. Mit freundlichen Grüßen",
+      "en": "Thank you for your reply. Kind regards",
+      "term": "Mit freundlichen Grüßen"
+    },
+    {
+      "de": "Ohne Ihre Unterschrift ist der Vertrag ungültig.",
+      "en": "Without your signature, the contract is invalid.",
+      "term": "die Unterschrift"
+    },
+    {
+      "de": "Als Mitglied zahle ich einen monatlichen Beitrag.",
+      "en": "As a member, I pay a monthly fee.",
+      "term": "das Mitglied"
+    },
+    {
+      "de": "Bei der Schulung lerne ich das Team kennen.",
+      "en": "I get to know the team during the training.",
+      "term": "kennenlernen"
+    },
+    {
+      "de": "Wir bleiben auch nach dem Praktikum in Kontakt.",
+      "en": "We stay in touch after the internship too.",
+      "term": "der Kontakt"
+    },
+    {
+      "de": "Das Lied geht mir nicht aus dem Kopf.",
+      "en": "I can’t get the song out of my head.",
+      "term": "das Lied"
+    },
+    {
+      "de": "Die Musikgruppe tritt am Stadtfest auf.",
+      "en": "The band performs at the town festival.",
+      "term": "die Musikgruppe"
+    },
+    {
+      "de": "Welche Spezialität können Sie mir empfehlen?",
+      "en": "Which speciality can you recommend to me?",
+      "term": "die Spezialität"
+    },
+    {
+      "de": "Beim Small Talk meide ich persönliche Fragen.",
+      "en": "I avoid personal questions during small talk.",
+      "term": "der Small Talk"
+    },
+    {
+      "de": "Wir reden aneinander vorbei.",
+      "en": "We are talking at cross purposes.",
+      "term": "reden"
+    },
+    {
+      "de": "Ich gewöhne mich an das Leben in Berlin.",
+      "en": "I get used to life in Berlin.",
+      "term": "das Leben"
+    },
+    {
+      "de": "Ist diese Preisliste noch aktuell?",
+      "en": "Is this price list still up to date?",
+      "term": "aktuell"
+    },
+    {
+      "de": "Bei diesem Streit bleibe ich neutral.",
+      "en": "I remain neutral in this dispute.",
+      "term": "neutral"
+    },
+    {
+      "de": "Der Aufzug ist außer Betrieb.",
+      "en": "The lift is out of service.",
+      "term": "der Aufzug"
+    },
+    {
+      "de": "Über Politik gehen die Meinungen auseinander.",
+      "en": "Opinions on politics differ.",
+      "term": "die Politik"
+    },
+    {
+      "de": "Ich habe eine Folge der Serie verpasst.",
+      "en": "I missed an episode of the series.",
+      "term": "die Serie"
+    },
+    {
+      "de": "Religion gehört für mich zur Privatsache.",
+      "en": "For me, religion is a private matter.",
+      "term": "die Religion"
+    },
+    {
+      "de": "Die meisten nehmen an der Besprechung teil.",
+      "en": "Most people attend the meeting.",
+      "term": "die meisten"
+    },
+    {
+      "de": "Mir wird bei dieser Aufgabe langweilig.",
+      "en": "I get bored doing this task.",
+      "term": "langweilig"
+    },
+    {
+      "de": "Vorsicht, der Drucker wird heiß!",
+      "en": "Careful, the printer gets hot!",
+      "term": "heiß"
+    },
+    {
+      "de": "Die Verbindung ist heute schrecklich langsam.",
+      "en": "The connection is terribly slow today.",
+      "term": "schrecklich"
+    },
+    {
+      "de": "Soll ich Sie anrufen oder eine Mail schreiben?",
+      "en": "Should I call you or write an email?",
+      "term": "oder"
+    },
+    {
+      "de": "Alles klar. Bis morgen!",
+      "en": "All clear. See you tomorrow!",
+      "term": "Alles klar"
+    },
+    {
+      "de": "Du bist auch hier? So ein Zufall!",
+      "en": "You're here too? What a coincidence!",
+      "term": "So ein Zufall"
+    },
+    {
+      "de": "Bis dann! Tschüs!",
+      "en": "See you then! Bye!",
+      "term": "Bis dann"
+    },
+    {
+      "de": "Doch!",
+      "en": "Yes, indeed! (replying to negative)",
+      "term": "doch"
+    },
+    {
+      "de": "Die Erwachsenen übernehmen die Verantwortung.",
+      "en": "The adults take responsibility.",
+      "term": "der/die Erwachsene"
+    },
+    {
+      "de": "Auf dem Weg nach Hause kaufe ich ein.",
+      "en": "I go shopping on the way home.",
+      "term": "nach Hause"
+    },
+    {
+      "de": "Mein Nachbar beschwert sich über den Lärm.",
+      "en": "My neighbour complains about the noise.",
+      "term": "der Nachbar"
+    },
+    {
+      "de": "Ich bitte meine Nachbarin um einen Gefallen.",
+      "en": "I ask my neighbour for a favour.",
+      "term": "die Nachbarin"
+    },
+    {
+      "de": "Ich verfolge mein Paket mit der Sendungsnummer.",
+      "en": "I track my parcel using the tracking number.",
+      "term": "das Paket"
+    },
+    {
+      "de": "Mein Nachbar hat das Paket für mich angenommen.",
+      "en": "My neighbour has accepted the parcel for me.",
+      "term": "annehmen"
+    },
+    {
+      "de": "Das Sprachinstitut bietet Abendkurse an.",
+      "en": "The language institute offers evening courses.",
+      "term": "das Sprachinstitut"
+    },
+    {
+      "de": "Was bedeutet diese Abkürzung?",
+      "en": "What does this abbreviation mean?",
+      "term": "bedeuten"
+    },
+    {
+      "de": "Der Zug fällt aus, darum nehme ich den Bus.",
+      "en": "The train is cancelled, so I take the bus.",
+      "term": "darum"
+    },
+    {
+      "de": "Bitte bleiben Sie kurz in der Leitung.",
+      "en": "Please stay on the line for a moment.",
+      "term": "bleiben"
+    },
+    {
+      "de": "Denk bitte daran, die Unterlagen mitzunehmen.",
+      "en": "Please remember to take the documents with you.",
+      "term": "denken"
+    },
+    {
+      "de": "Nimm bitte deinen Ausweis zur Anmeldung mit.",
+      "en": "Please take your ID with you to register.",
+      "term": "mitnehmen"
+    },
+    {
+      "de": "Darf ich diese Angaben für den Bericht verwenden?",
+      "en": "May I use these details for the report?",
+      "term": "verwenden"
+    },
+    {
+      "de": "Ich habe mir den Arbeitsalltag anders vorgestellt.",
+      "en": "I imagined everyday working life differently.",
+      "term": "anders"
+    },
+    {
+      "de": "Flexible Arbeitszeiten sind bei uns sehr beliebt.",
+      "en": "Flexible working hours are very popular here.",
+      "term": "beliebt"
+    },
+    {
+      "de": "Das lässt sich leicht vermeiden.",
+      "en": "That can easily be avoided.",
+      "term": "leicht"
+    },
+    {
+      "de": "Mir fällt es schwer, Nein zu sagen.",
+      "en": "I find it hard to say no.",
+      "term": "schwer"
+    },
+    {
+      "de": "Das kommt gar nicht infrage.",
+      "en": "That is completely out of the question.",
+      "term": "gar"
+    },
+    {
+      "de": "Worum geht es hier eigentlich?",
+      "en": "What is this actually about?",
+      "term": "eigentlich"
+    },
+    {
+      "de": "Endlich ist die Aufgabe erledigt!",
+      "en": "At last, the task is done!",
+      "term": "endlich"
+    },
+    {
+      "de": "Seit gestern funktioniert mein Drucker nicht.",
+      "en": "My printer hasn’t worked since yesterday.",
+      "term": "gestern"
+    },
+    {
+      "de": "Können wir die Besprechung auf später verschieben?",
+      "en": "Can we move the meeting to later?",
+      "term": "später"
+    },
+    {
+      "de": "Wohin soll ich den Antrag schicken?",
+      "en": "Where should I send the application form?",
+      "term": "wohin"
+    },
+    {
+      "de": "Meine Chefin nimmt mich zu einem Kunden mit.",
+      "en": "My boss takes me along to a client.",
+      "term": "zu"
+    }
+  ]
+}

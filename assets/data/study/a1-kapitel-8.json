@@ -1,0 +1,773 @@
+{
+  "chapter": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html",
+  "groups": [
+    {
+      "id": "fitness",
+      "title": "Fit bleiben & Gewohnheiten",
+      "titleEn": "Staying fit & habits",
+      "keywords": [
+        "fit",
+        "sportlich",
+        "die Sportlerin",
+        "gesund leben",
+        "anziehen",
+        "weitermachen"
+      ],
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        98,
+        102,
+        103,
+        104,
+        110
+      ]
+    },
+    {
+      "id": "angaben",
+      "title": "Alter, Größe & Gewicht",
+      "titleEn": "Age, height & weight",
+      "keywords": [
+        "das Alter",
+        "die Größe",
+        "das Gewicht",
+        "wiegen",
+        "schwer"
+      ],
+      "rows": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "koerper",
+      "title": "Körperteile & Sinne",
+      "titleEn": "Body parts & senses",
+      "keywords": [
+        "der Körper",
+        "der Kopf",
+        "der Hals",
+        "der Bauch",
+        "der Rücken",
+        "der Arm"
+      ],
+      "rows": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "id": "unfall",
+      "title": "Unfall & Erste Hilfe",
+      "titleEn": "Accidents & first aid",
+      "keywords": [
+        "der Unfall",
+        "der/die Verletzte",
+        "verletzt",
+        "der Schmerz",
+        "die Wunde",
+        "sauber machen"
+      ],
+      "rows": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        68,
+        81,
+        107
+      ]
+    },
+    {
+      "id": "arzt",
+      "title": "Beim Arzt, Medikamente & Krankenhaus",
+      "titleEn": "At the doctor, medicines & hospital",
+      "keywords": [
+        "das Rezept",
+        "bekommen",
+        "die Apotheke",
+        "bewegen",
+        "sollen",
+        "Gute Besserung"
+      ],
+      "rows": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        99
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Anweisungen & Reaktionen",
+      "titleEn": "Instructions & reactions",
+      "keywords": [
+        "wiederholen",
+        "aufschreiben",
+        "vorlesen",
+        "aufmachen",
+        "die Tafel",
+        "das Fenster"
+      ],
+      "rows": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        100,
+        101,
+        105,
+        106,
+        108,
+        109
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Ich halte mich mit Schwimmen fit.",
+      "en": "I keep fit by swimming.",
+      "term": "fit"
+    },
+    {
+      "de": "Meine sportliche Schwester nimmt am Halbmarathon teil.",
+      "en": "My sporty sister takes part in the half marathon.",
+      "term": "sportlich"
+    },
+    {
+      "de": "Die Sportlerin wärmt sich vor dem Training auf.",
+      "en": "The athlete warms up before training.",
+      "term": "die Sportlerin"
+    },
+    {
+      "de": "Um gesund zu leben, achte ich auf meinen Schlaf.",
+      "en": "To live healthily, I pay attention to my sleep.",
+      "term": "gesund leben"
+    },
+    {
+      "de": "Zieh dir vor dem Training die Sportschuhe an.",
+      "en": "Put on your sports shoes before training.",
+      "term": "anziehen"
+    },
+    {
+      "de": "Trotz der Pause mache ich weiter.",
+      "en": "Despite the break, I keep going.",
+      "term": "weitermachen"
+    },
+    {
+      "de": "Ich schaffe es nicht rechtzeitig zum Training.",
+      "en": "I won’t make it to training on time.",
+      "term": "schaffen"
+    },
+    {
+      "de": "Mir ist egal, wer gewinnt.",
+      "en": "I don’t care who wins.",
+      "term": "egal"
+    },
+    {
+      "de": "Ich lasse meinen Blutdruck regelmäßig messen.",
+      "en": "I have my blood pressure checked regularly.",
+      "term": "regelmäßig"
+    },
+    {
+      "de": "Die Dosis soll täglich eingenommen werden.",
+      "en": "The dose is to be taken daily.",
+      "term": "täglich"
+    },
+    {
+      "de": "Zum Kochen bin ich heute zu faul.",
+      "en": "I’m too lazy to cook today.",
+      "term": "faul"
+    },
+    {
+      "de": "Mein Opa bleibt auch im Ruhestand aktiv.",
+      "en": "My grandpa stays active in retirement too.",
+      "term": "aktiv"
+    },
+    {
+      "de": "Gehen Sie nicht in der Nacht durch den Park. Das ist gefährlich.",
+      "en": "Don't walk through the park at night. That is dangerous.",
+      "achtung": "use in der Nacht & durch",
+      "term": "gefährlich"
+    },
+    {
+      "de": "Ich bin müde, denn ich musste den ganzen Tag für die Prüfung lernen.",
+      "en": "I am tired because I had to study all day for the exam.",
+      "achtung": "use denn",
+      "term": "müde"
+    },
+    {
+      "de": "Bei der Übung komme ich richtig ins Schwitzen.",
+      "en": "This exercise really makes me sweat.",
+      "term": "richtig"
+    },
+    {
+      "de": "Ich habe vergessen, den Termin abzusagen.",
+      "en": "I forgot to cancel the appointment.",
+      "term": "vergessen"
+    },
+    {
+      "de": "Seit dem Umzug vermisse ich meine Freunde.",
+      "en": "Since moving, I miss my friends.",
+      "term": "vermissen"
+    },
+    {
+      "de": "Ich verzichte unter der Woche auf Süßigkeiten.",
+      "en": "I avoid sweets during the working week.",
+      "term": "die Süßigkeit"
+    },
+    {
+      "de": "Das Training dauert mindestens eine Stunde.",
+      "en": "The training lasts at least an hour.",
+      "term": "mindestens"
+    },
+    {
+      "de": "Mit zunehmendem Alter brauche ich mehr Erholung.",
+      "en": "As I get older, I need more recovery time.",
+      "term": "das Alter"
+    },
+    {
+      "de": "Die Größe der Portion macht einen Unterschied.",
+      "en": "The size of the portion makes a difference.",
+      "term": "die Größe"
+    },
+    {
+      "de": "Mein Gewicht schwankt von Tag zu Tag.",
+      "en": "My weight fluctuates from day to day.",
+      "term": "das Gewicht"
+    },
+    {
+      "de": "Wie viel wiegt der Koffer ohne Inhalt?",
+      "en": "How much does the suitcase weigh when empty?",
+      "term": "wiegen"
+    },
+    {
+      "de": "Wie schwer darf das Handgepäck sein?",
+      "en": "How heavy may the hand luggage be?",
+      "term": "schwer"
+    },
+    {
+      "de": "Nach dem Training braucht mein Körper Erholung.",
+      "en": "After training, my body needs recovery.",
+      "term": "der Körper"
+    },
+    {
+      "de": "Beim Aufstehen stoße ich mir den Kopf.",
+      "en": "I bump my head when standing up.",
+      "term": "der Kopf"
+    },
+    {
+      "de": "Mein Hals kratzt beim Schlucken.",
+      "en": "My throat feels scratchy when I swallow.",
+      "term": "der Hals"
+    },
+    {
+      "de": "Mein Bauch fühlt sich aufgebläht an.",
+      "en": "My stomach feels bloated.",
+      "term": "der Bauch"
+    },
+    {
+      "de": "Mein Rücken ist vom langen Sitzen verspannt.",
+      "en": "My back is tense from sitting for a long time.",
+      "term": "der Rücken"
+    },
+    {
+      "de": "Ich kann den Arm kaum heben.",
+      "en": "I can hardly lift my arm.",
+      "term": "der Arm"
+    },
+    {
+      "de": "Ich habe mir die Hand verbrannt.",
+      "en": "I have burned my hand.",
+      "term": "die Hand"
+    },
+    {
+      "de": "Ich habe mir in den Finger geschnitten.",
+      "en": "I have cut my finger.",
+      "term": "der Finger"
+    },
+    {
+      "de": "Mein Bein ist nach dem Sturz geschwollen.",
+      "en": "My leg is swollen after the fall.",
+      "term": "das Bein"
+    },
+    {
+      "de": "Beim Treppensteigen schmerzt mein Knie.",
+      "en": "My knee hurts when climbing stairs.",
+      "term": "das Knie"
+    },
+    {
+      "de": "Ich bin mit dem Fuß umgeknickt.",
+      "en": "I have twisted my ankle.",
+      "term": "der Fuß"
+    },
+    {
+      "de": "Ich habe mir die Zehe am Bett gestoßen.",
+      "en": "I stubbed my toe on the bed.",
+      "term": "die Zehe"
+    },
+    {
+      "de": "Meine Zehen fühlen sich taub an.",
+      "en": "My toes feel numb.",
+      "term": "die Zehen"
+    },
+    {
+      "de": "Mein Großzeh drückt gegen den Schuh.",
+      "en": "My big toe presses against the shoe.",
+      "term": "der Großzeh"
+    },
+    {
+      "de": "Ich creme mein Gesicht nach dem Waschen ein.",
+      "en": "I put cream on my face after washing.",
+      "term": "das Gesicht"
+    },
+    {
+      "de": "Atmen Sie bitte durch den Mund aus.",
+      "en": "Please breathe out through your mouth.",
+      "term": "der Mund"
+    },
+    {
+      "de": "Der Zahn reagiert empfindlich auf Kälte.",
+      "en": "The tooth is sensitive to cold.",
+      "term": "der Zahn"
+    },
+    {
+      "de": "Meine Augen tränen seit heute Morgen.",
+      "en": "My eyes have been watering since this morning.",
+      "term": "das Auge"
+    },
+    {
+      "de": "Auf dem linken Ohr höre ich schlechter.",
+      "en": "I hear less well in my left ear.",
+      "term": "das Ohr"
+    },
+    {
+      "de": "Meine Nase ist völlig verstopft.",
+      "en": "My nose is completely blocked.",
+      "term": "die Nase"
+    },
+    {
+      "de": "Die Milch riecht sauer.",
+      "en": "The milk smells sour.",
+      "term": "riechen"
+    },
+    {
+      "de": "Nach dem Duschen föhne ich meine Haare.",
+      "en": "I blow-dry my hair after showering.",
+      "term": "das Haar"
+    },
+    {
+      "de": "Bei dem Unfall wurde niemand verletzt.",
+      "en": "Nobody was injured in the accident.",
+      "term": "der Unfall"
+    },
+    {
+      "de": "Die Helferin versorgt den Verletzten.",
+      "en": "The helper attends to the injured man.",
+      "term": "der/die Verletzte"
+    },
+    {
+      "de": "Beim Sport habe ich mich am Arm verletzt.",
+      "en": "I injured my arm during sport.",
+      "term": "verletzt"
+    },
+    {
+      "de": "Die Schmerzen lassen langsam nach.",
+      "en": "The pain is slowly easing.",
+      "term": "der Schmerz"
+    },
+    {
+      "de": "Die Wunde ist noch nicht verheilt.",
+      "en": "The wound has not healed yet.",
+      "term": "die Wunde"
+    },
+    {
+      "de": "Ich mache die verschmutzte Brille sauber.",
+      "en": "I clean the dirty glasses.",
+      "term": "sauber machen"
+    },
+    {
+      "de": "Der Verband sitzt zu fest.",
+      "en": "The bandage is too tight.",
+      "term": "der Verband"
+    },
+    {
+      "de": "Das Pflaster löst sich von der Haut.",
+      "en": "The plaster is coming off the skin.",
+      "term": "das Pflaster"
+    },
+    {
+      "de": "Ich trage die Salbe dünn auf.",
+      "en": "I apply a thin layer of ointment.",
+      "term": "die Salbe"
+    },
+    {
+      "de": "Ich löse das Rezept in der Apotheke ein.",
+      "en": "I have the prescription filled at the pharmacy.",
+      "term": "das Rezept"
+    },
+    {
+      "de": "Nach dem Essen bekomme ich oft Bauchschmerzen.",
+      "en": "I often get stomach aches after eating.",
+      "term": "bekommen"
+    },
+    {
+      "de": "Die Apotheke hat heute Nachtdienst.",
+      "en": "The pharmacy is on night duty today.",
+      "term": "die Apotheke"
+    },
+    {
+      "de": "Beim Sitzen soll ich mich regelmäßig bewegen.",
+      "en": "I’m supposed to move regularly while sitting.",
+      "term": "bewegen"
+    },
+    {
+      "de": "Ich soll mich nach der Untersuchung schonen.",
+      "en": "I’m supposed to take it easy after the examination.",
+      "term": "sollen"
+    },
+    {
+      "de": "Gute Besserung!",
+      "en": "Get well soon!",
+      "term": "Gute Besserung"
+    },
+    {
+      "de": "Der Doktor überweist mich an eine Fachärztin.",
+      "en": "The doctor refers me to a female specialist.",
+      "term": "der Doktor"
+    },
+    {
+      "de": "Die Krankheit kann lange unbemerkt bleiben.",
+      "en": "The illness can remain unnoticed for a long time.",
+      "term": "die Krankheit"
+    },
+    {
+      "de": "Wegen des Schnupfens schlafe ich schlecht.",
+      "en": "I sleep badly because of my runny nose.",
+      "term": "der Schnupfen"
+    },
+    {
+      "de": "Das Fieber ist über Nacht gestiegen.",
+      "en": "The fever rose overnight.",
+      "term": "das Fieber"
+    },
+    {
+      "de": "Beim tiefen Einatmen muss ich husten.",
+      "en": "I have to cough when I breathe in deeply.",
+      "term": "husten"
+    },
+    {
+      "de": "Nach dem Training bin ich total erschöpft.",
+      "en": "I’m totally exhausted after training.",
+      "term": "total"
+    },
+    {
+      "de": "Mir wird beim Autofahren schlecht.",
+      "en": "I feel sick when travelling by car.",
+      "term": "schlecht"
+    },
+    {
+      "de": "Die Schmerzen treten vor allem nachts auf.",
+      "en": "The pain occurs mainly at night.",
+      "term": "die Schmerzen"
+    },
+    {
+      "de": "Darf ich das Medikament nüchtern nehmen?",
+      "en": "May I take the medicine on an empty stomach?",
+      "term": "dürfen"
+    },
+    {
+      "de": "Ist Fotografieren in der Praxis erlaubt?",
+      "en": "Is taking photographs allowed in the practice?",
+      "term": "erlaubt"
+    },
+    {
+      "de": "Das Betreten des Labors ist verboten.",
+      "en": "Entering the laboratory is forbidden.",
+      "term": "verboten"
+    },
+    {
+      "de": "Ich habe vor einem Jahr aufgehört zu rauchen.",
+      "en": "I stopped smoking a year ago.",
+      "term": "rauchen"
+    },
+    {
+      "de": "Ich nehme das Medikament nach Vorschrift.",
+      "en": "I take the medicine as directed.",
+      "term": "ein Medikament nehmen"
+    },
+    {
+      "de": "Lassen Sie die Tablette im Mund zergehen.",
+      "en": "Let the tablet dissolve in your mouth.",
+      "term": "die Tablette"
+    },
+    {
+      "de": "Vor Gebrauch schüttle ich den Saft.",
+      "en": "I shake the syrup before use.",
+      "achtung": "use gegen den",
+      "term": "der Saft"
+    },
+    {
+      "de": "Gegen den Lärm trage ich Ohrstöpsel.",
+      "en": "I wear earplugs against the noise.",
+      "achtung": "use gegen",
+      "term": "gegen"
+    },
+    {
+      "de": "Wie viele Tropfen soll ich verwenden?",
+      "en": "How many drops should I use?",
+      "term": "der Tropfen"
+    },
+    {
+      "de": "Vor der Spritze habe ich Angst.",
+      "en": "I’m afraid of the injection.",
+      "term": "die Spritze"
+    },
+    {
+      "de": "Kennst du ein Hausmittel gegen Husten?",
+      "en": "Do you know a home remedy for a cough?",
+      "term": "das Hausmittel"
+    },
+    {
+      "de": "Zur Kontrolle vereinbare ich einen Folgetermin.",
+      "en": "I arrange a follow-up appointment for a check-up.",
+      "term": "die Kontrolle"
+    },
+    {
+      "de": "Die Helferin verständigt den Notarzt.",
+      "en": "The helper calls the emergency doctor.",
+      "term": "der Notarzt"
+    },
+    {
+      "de": "Die Physiotherapeutin zeigt mir Dehnübungen.",
+      "en": "The physiotherapist shows me stretching exercises.",
+      "term": "die Physiotherapeutin"
+    },
+    {
+      "de": "Bei dieser Übung halte ich das Gleichgewicht.",
+      "en": "I keep my balance during this exercise.",
+      "term": "die Übung"
+    },
+    {
+      "de": "Der Krankenpfleger misst meinen Blutdruck.",
+      "en": "The male nurse measures my blood pressure.",
+      "term": "der Krankenpfleger"
+    },
+    {
+      "de": "Die Laborantin beschriftet die Blutproben.",
+      "en": "The laboratory technician labels the blood samples.",
+      "term": "die Laborantin"
+    },
+    {
+      "de": "Die Ärztin untersucht mich auf Allergien.",
+      "en": "The doctor examines me for allergies.",
+      "term": "untersuchen"
+    },
+    {
+      "de": "Mir wird Blut abgenommen.",
+      "en": "I have blood taken.",
+      "term": "das Blut"
+    },
+    {
+      "de": "Das Ergebnis liegt noch nicht vor.",
+      "en": "The result is not available yet.",
+      "term": "das Ergebnis"
+    },
+    {
+      "de": "Die Schicht war körperlich anstrengend.",
+      "en": "The shift was physically demanding.",
+      "term": "anstrengend"
+    },
+    {
+      "de": "Könnten Sie den letzten Satz wiederholen?",
+      "en": "Could you repeat the last sentence?",
+      "term": "wiederholen"
+    },
+    {
+      "de": "Ich schreibe mir die Dosierung auf.",
+      "en": "I write down the dosage.",
+      "term": "aufschreiben"
+    },
+    {
+      "de": "Lies mir bitte die Packungsbeilage vor.",
+      "en": "Please read the patient leaflet aloud to me.",
+      "term": "vorlesen"
+    },
+    {
+      "de": "Mach bitte die Verpackung vorsichtig auf.",
+      "en": "Please open the packaging carefully.",
+      "term": "aufmachen"
+    },
+    {
+      "de": "Die Lehrerin wischt die Tafel ab.",
+      "en": "The teacher wipes the board clean.",
+      "achtung": "use an die",
+      "term": "die Tafel"
+    },
+    {
+      "de": "Durch das offene Fenster zieht es.",
+      "en": "There’s a draught through the open window.",
+      "term": "das Fenster"
+    },
+    {
+      "de": "Sprich bitte leiser, der Patient schläft.",
+      "en": "Please speak more quietly; the patient is asleep.",
+      "term": "leise"
+    },
+    {
+      "de": "Bleib ruhig und atme gleichmäßig.",
+      "en": "Stay calm and breathe evenly.",
+      "term": "ruhig"
+    },
+    {
+      "de": "In meiner Freizeit engagiere ich mich ehrenamtlich.",
+      "en": "In my free time, I do volunteer work.",
+      "achtung": "use In meiner",
+      "term": "die Freizeit"
+    },
+    {
+      "de": "Das Experiment führt zu überraschenden Ergebnissen.",
+      "en": "The experiment leads to surprising results.",
+      "term": "das Experiment"
+    },
+    {
+      "de": "Hast du einen Tipp gegen Prüfungsangst?",
+      "en": "Do you have a tip for dealing with exam anxiety?",
+      "achtung": "use für dich",
+      "term": "der Tipp"
+    },
+    {
+      "de": "Hat sich jemand nach meinem Befinden erkundigt?",
+      "en": "Has anyone asked how I’m feeling?",
+      "achtung": "use für mich",
+      "term": "jemand"
+    },
+    {
+      "de": "Beim Fernsehen schlafe ich oft ein.",
+      "en": "I often fall asleep while watching TV.",
+      "term": "einschlafen"
+    },
+    {
+      "de": "Ich versuche, regelmäßiger Sport zu machen.",
+      "en": "I try to exercise more regularly.",
+      "term": "versuchen"
+    },
+    {
+      "de": "Nach der Wanderung bade ich meine Füße.",
+      "en": "I soak my feet after the hike.",
+      "achtung": "baden = take a bath (in a tub); duschen = shower",
+      "term": "baden"
+    },
+    {
+      "de": "Ich bin glücklich darüber, wieder laufen zu können.",
+      "en": "I’m happy to be able to walk again.",
+      "term": "glücklich"
+    },
+    {
+      "de": "Der Termin passt mir perfekt.",
+      "en": "The appointment suits me perfectly.",
+      "achtung": "use Für mich",
+      "term": "perfekt"
+    },
+    {
+      "de": "Ich kümmere mich sofort darum.",
+      "en": "I’ll take care of it immediately.",
+      "term": "sofort"
+    },
+    {
+      "de": "Hurra! Wir haben frei!",
+      "en": "Hurrah! We have time off!",
+      "term": "Hurra!"
+    },
+    {
+      "de": "Ich bin mir bei der Dosierung nicht sicher.",
+      "en": "I’m not sure about the dosage.",
+      "term": "sicher"
+    },
+    {
+      "de": "Die App erinnert mich an meine Termine.",
+      "en": "The app reminds me of my appointments.",
+      "achtung": "use zum",
+      "term": "die App"
+    }
+  ]
+}

@@ -1,0 +1,1133 @@
+{
+  "chapter": "chapters/A2/A2_KAPITEL_2.html",
+  "groups": [
+    {
+      "id": "schule",
+      "title": "Schule & Schulsystem",
+      "titleEn": "School & school system",
+      "keywords": [
+        "die Schule",
+        "der Abschluss",
+        "das Fach",
+        "der Stundenplan"
+      ],
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        110,
+        118,
+        119,
+        124,
+        138
+      ]
+    },
+    {
+      "id": "anweisungen",
+      "title": "Anweisungen verstehen",
+      "titleEn": "Understanding instructions",
+      "keywords": [
+        "die Frage",
+        "Notizen machen",
+        "Gesprächspartner wechseln"
+      ],
+      "rows": [
+        139,
+        140,
+        141,
+        161,
+        162,
+        163,
+        164
+      ]
+    },
+    {
+      "id": "berufe",
+      "title": "Berufe & Arbeitswelt",
+      "titleEn": "Professions & working life",
+      "keywords": [
+        "der Beruf",
+        "die Ausbildung",
+        "die Arbeitswelt",
+        "das Praktikum"
+      ],
+      "rows": [
+        10,
+        19,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        62,
+        63,
+        64,
+        65,
+        66,
+        91,
+        92,
+        108,
+        109,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        120,
+        121,
+        122,
+        123,
+        127,
+        128,
+        129,
+        132,
+        133,
+        134,
+        135,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ]
+    },
+    {
+      "id": "studium",
+      "title": "Studium & Weiterbildung",
+      "titleEn": "Studies & further education",
+      "keywords": [
+        "das Studium",
+        "die Vorlesung",
+        "das Seminar",
+        "die Meinung"
+      ],
+      "rows": [
+        61,
+        67,
+        68,
+        69,
+        70,
+        71,
+        117,
+        125,
+        126,
+        130,
+        131
+      ]
+    },
+    {
+      "id": "kommunikation",
+      "title": "Meinungen & Redemittel",
+      "titleEn": "Opinions & useful phrases",
+      "keywords": [
+        "zustimmen",
+        "ablehnen",
+        "anders sehen",
+        "zum Beispiel"
+      ],
+      "rows": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        93,
+        101,
+        102,
+        107
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Alltag, Freizeit & Zeitangaben",
+      "titleEn": "Everyday life, free time & time expressions",
+      "keywords": [
+        "die Erholung",
+        "die Weltreise",
+        "der Kontakt",
+        "erst mal"
+      ],
+      "rows": [
+        90,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        103,
+        104,
+        105,
+        106
+      ]
+    },
+    {
+      "id": "modalverben",
+      "title": "Modalverben",
+      "titleEn": "Modal verbs",
+      "keywords": [
+        "das Modalverb",
+        "die Modalverben",
+        "das Präteritum",
+        "müssen",
+        "können",
+        "dürfen",
+        "wollen"
+      ],
+      "rows": [
+        136,
+        137,
+        142,
+        143
+      ]
+    },
+    {
+      "id": "beruf-reisen-anspruchsvoll",
+      "title": "Beruf & Reisen – anspruchsvoll",
+      "titleEn": "Work & travel — challenge set",
+      "keywords": [
+        "Informatik studieren",
+        "Krankenschwester",
+        "Grafikerin bei einer Zeitschrift",
+        "als Verkäufer arbeiten",
+        "Altenpfleger",
+        "Hotelkaufmann",
+        "Au-pair in England",
+        "Praktikum bei einer Werbeagentur",
+        "Grafik studieren",
+        "durch Südamerika reisen",
+        "auf Messen jobben"
+      ],
+      "rows": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Nach dem Abschluss bewarb er sich direkt um eine Ausbildungsstelle.",
+      "en": "After graduating, he applied directly for a vocational training position.",
+      "term": "der Abschluss, Abschlüsse"
+    },
+    {
+      "de": "Für diesen Beruf ist ein mittlerer Schulabschluss erforderlich.",
+      "en": "This profession requires an intermediate school-leaving certificate.",
+      "term": "der Schulabschluss, Schulabschlüsse"
+    },
+    {
+      "de": "Mit dem Abitur kann sie sich an mehreren Universitäten bewerben.",
+      "en": "With the Abitur, she can apply to several universities.",
+      "term": "das Abitur (Sg.)"
+    },
+    {
+      "de": "Im Zeugnis stehen neben den Noten auch kurze Bewertungen.",
+      "en": "The report card includes short comments as well as grades.",
+      "term": "das Zeugnis, Zeugnisse"
+    },
+    {
+      "de": "Der Direktor verschob die Prüfung, weil mehrere Klassen krank waren.",
+      "en": "The principal postponed the exam because several classes were ill.",
+      "term": "der Direktor, Direktoren"
+    },
+    {
+      "de": "Die Direktorin bat die Eltern um ein Gespräch über die Fehlzeiten.",
+      "en": "The principal asked the parents to discuss the absences.",
+      "term": "die Direktorin, Direktorinnen"
+    },
+    {
+      "de": "Jeder Schüler muss die ausgeliehenen Bücher bis Freitag zurückgeben.",
+      "en": "Every male student must return the borrowed books by Friday.",
+      "term": "der Schüler, -"
+    },
+    {
+      "de": "Die Schülerin erklärte, warum sie den Unterricht früher verlassen musste.",
+      "en": "The student explained why she had to leave class early.",
+      "term": "die Schülerin, -nen"
+    },
+    {
+      "de": "Unsere Klasse sammelt Geld, damit alle an der Fahrt teilnehmen können.",
+      "en": "Our class is raising money so everyone can join the trip.",
+      "term": "die Klasse, -n"
+    },
+    {
+      "de": "Im Klassenzimmer hängen die Ergebnisse des letzten Projekts.",
+      "en": "The results of the latest project are displayed in the classroom.",
+      "term": "das Klassenzimmer, -"
+    },
+    {
+      "de": "Die Dauer des Praktikums beträgt drei Monate.",
+      "en": "The internship lasts three months.",
+      "term": "die Dauer (Sg.)"
+    },
+    {
+      "de": "Während der Unterrichtszeit bleiben private Handys ausgeschaltet.",
+      "en": "Private phones must stay switched off during class time.",
+      "term": "die Unterrichtszeit, -en"
+    },
+    {
+      "de": "Laut Stundenplan fällt der Chemieunterricht heute aus.",
+      "en": "According to the timetable, chemistry class is cancelled today.",
+      "term": "der Stundenplan, Stundenpläne"
+    },
+    {
+      "de": "Wer eine Fremdsprache regelmäßig spricht, behält neue Wörter leichter.",
+      "en": "People who speak a foreign language regularly remember new words more easily.",
+      "term": "die Fremdsprache, -n"
+    },
+    {
+      "de": "In der Cafeteria gibt es auch ein günstiges vegetarisches Mittagessen.",
+      "en": "The cafeteria also serves an affordable vegetarian lunch.",
+      "term": "die Cafeteria, Cafeterien"
+    },
+    {
+      "de": "Wegen der Baustelle dauert mein Schulweg diese Woche länger.",
+      "en": "Because of the construction, my journey to school takes longer this week.",
+      "term": "der Schulweg, -e"
+    },
+    {
+      "de": "Für die Klassenfahrt brauchen wir bis morgen die unterschriebenen Formulare.",
+      "en": "We need the signed forms for the class trip by tomorrow.",
+      "term": "die Klassenfahrt, -en"
+    },
+    {
+      "de": "Während der Ferien arbeitet sie freiwillig in einem Tierheim.",
+      "en": "During the school holidays, she volunteers at an animal shelter.",
+      "term": "die Ferien (Pl.)"
+    },
+    {
+      "de": "An unserer Schule ist die Schuluniform Pflicht, aber Sportkleidung nicht.",
+      "en": "At our school, uniforms are required, but sports clothes are not.",
+      "term": "die Schuluniform, -en"
+    },
+    {
+      "de": "Unser strenger Lehrer gibt trotzdem hilfreiche Rückmeldungen.",
+      "en": "Our strict teacher still gives helpful feedback.",
+      "term": "streng"
+    },
+    {
+      "de": "Eine gute Vorbereitung nimmt mir vor der Prüfung die größte Sorge.",
+      "en": "Good preparation takes away most of my worry before the exam.",
+      "term": "die Vorbereitung, -en"
+    },
+    {
+      "de": "Wenn du täglich kurz übst, brauchst du vor dem Test keine Angst zu haben.",
+      "en": "If you practise briefly each day, you do not need to fear the test.",
+      "term": "üben"
+    },
+    {
+      "de": "Im Vokabeltest kamen mehrere Wörter aus dem letzten Kapitel vor.",
+      "en": "The vocabulary test included several words from the previous chapter.",
+      "term": "der Vokabeltest, -s"
+    },
+    {
+      "de": "Welches Fach fällt dir leicht, obwohl du dafür kaum lernst?",
+      "en": "Which subject comes easily to you even though you hardly study for it?",
+      "term": "das Fach, Fächer"
+    },
+    {
+      "de": "Mein Lieblingsfach war Geschichte, weil wir Quellen miteinander verglichen.",
+      "en": "My favourite subject was history because we compared sources.",
+      "term": "das Lieblingsfach, -fächer"
+    },
+    {
+      "de": "In Chemie mussten wir die Ergebnisse des Versuchs genau dokumentieren.",
+      "en": "In chemistry, we had to document the experiment’s results precisely.",
+      "term": "Chemie"
+    },
+    {
+      "de": "Für die Karte in Geografie markierten wir Flüsse und Landesgrenzen.",
+      "en": "For the geography map, we marked rivers and national borders.",
+      "term": "Geografie"
+    },
+    {
+      "de": "Im Geschichtsunterricht untersuchen wir, wie sich die Grenze verändert hat.",
+      "en": "In history class, we are examining how the border changed.",
+      "term": "Geschichte"
+    },
+    {
+      "de": "In Informatik lernte sie, Daten sicher zu speichern.",
+      "en": "In computer science, she learned how to store data securely.",
+      "term": "Informatik"
+    },
+    {
+      "de": "Für Latein muss man oft die Satzstruktur genau analysieren.",
+      "en": "In Latin, you often have to analyse sentence structure carefully.",
+      "term": "Latein"
+    },
+    {
+      "de": "In Kunst begründeten wir, warum die Bildgestaltung überzeugend wirkt.",
+      "en": "In art class, we explained why the composition is effective.",
+      "term": "Kunsterziehung / Kunst"
+    },
+    {
+      "de": "In Mathe prüften wir zuerst, ob das Ergebnis überhaupt stimmen kann.",
+      "en": "In maths, we first checked whether the result could be correct.",
+      "term": "Mathematik / Mathe"
+    },
+    {
+      "de": "In Physik lässt sich der Versuch nur mit einer genauen Messung auswerten.",
+      "en": "In physics, the experiment can only be evaluated with a precise measurement.",
+      "term": "Physik"
+    },
+    {
+      "de": "In Sozialkunde diskutierten wir, wie Jugendliche politisch mitbestimmen können.",
+      "en": "In social studies, we discussed how young people can participate in politics.",
+      "term": "Sozialkunde"
+    },
+    {
+      "de": "Die AG trifft sich nach dem Unterricht, damit niemand eine Stunde verpasst.",
+      "en": "The after-school club meets after class so nobody misses a lesson.",
+      "term": "die AG, -s"
+    },
+    {
+      "de": "In der Grundschule lernen Kinder, selbstständig zu lesen und zu rechnen.",
+      "en": "At primary school, children learn to read and calculate independently.",
+      "term": "die Grundschule, -n"
+    },
+    {
+      "de": "Nach der Hauptschule begann er eine praktische Ausbildung im Handwerk.",
+      "en": "After leaving Hauptschule, he began practical vocational training.",
+      "term": "die Hauptschule, -n"
+    },
+    {
+      "de": "An der Realschule legt die Berufsorientierung einen Schwerpunkt auf Praxis.",
+      "en": "At Realschule, career guidance places an emphasis on practical experience.",
+      "term": "die Realschule, -n"
+    },
+    {
+      "de": "Am Gymnasium bereitet sie sich auf das Abitur und ein Studium vor.",
+      "en": "At Gymnasium, she is preparing for the Abitur and university.",
+      "term": "das Gymnasium, Gymnasien"
+    },
+    {
+      "de": "Die Gesamtschule bietet unterschiedliche Abschlüsse unter einem Dach an.",
+      "en": "The comprehensive school offers different qualifications under one roof.",
+      "term": "die Gesamtschule, -n"
+    },
+    {
+      "de": "An der Berufsschule verbindet er Fachunterricht mit seiner Ausbildung.",
+      "en": "At vocational school, he combines specialist classes with his training.",
+      "term": "die Berufsschule, -n"
+    },
+    {
+      "de": "Das Schulsystem unterscheidet sich je nach Bundesland.",
+      "en": "The school system varies from one federal state to another.",
+      "term": "das Schulsystem, -e"
+    },
+    {
+      "de": "In ihrem Bundesland beginnt die Schule nach den Sommerferien.",
+      "en": "In her federal state, school starts after the summer holidays.",
+      "term": "das Bundesland, Bundesländer"
+    },
+    {
+      "de": "Der Altenpfleger unterstützt die Bewohner dabei, möglichst selbstständig zu bleiben.",
+      "en": "The elderly-care nurse helps residents remain as independent as possible.",
+      "term": "der Altenpfleger, -"
+    },
+    {
+      "de": "Die Ärztin erklärte die Behandlung, bevor sie ein Rezept ausstellte.",
+      "en": "The doctor explained the treatment before issuing a prescription.",
+      "term": "die Ärztin, -nen"
+    },
+    {
+      "de": "Als Au-pair wohnte sie bei einer Familie und betreute nachmittags die Kinder.",
+      "en": "As an au pair, she lived with a family and looked after the children in the afternoons.",
+      "term": "das Au-pair, -s"
+    },
+    {
+      "de": "Der Englischlehrer passte die Aufgabe an das Sprachniveau der Gruppe an.",
+      "en": "The English teacher adapted the task to the group’s language level.",
+      "term": "der Englischlehrer, -"
+    },
+    {
+      "de": "Die Gärtnerin pflanzte robuste Stauden, die wenig Wasser brauchen.",
+      "en": "The gardener planted hardy perennials that need little water.",
+      "term": "die Gärtnerin, -nen"
+    },
+    {
+      "de": "Der Grafiker überarbeitete das Layout, damit die wichtigsten Informationen sofort auffallen.",
+      "en": "The graphic designer revised the layout so the key information stands out immediately.",
+      "term": "der Grafiker, -"
+    },
+    {
+      "de": "Der Hotelkaufmann kalkuliert die Kosten, bevor neue Angebote veröffentlicht werden.",
+      "en": "The hotel business administrator calculates the costs before new offers are published.",
+      "term": "der Hotelkaufmann, Hotelkaufleute"
+    },
+    {
+      "de": "Die Hotelkauffrau prüft, ob sich die geplante Veranstaltung finanziell lohnt.",
+      "en": "The hotel business administrator checks whether the planned event is financially worthwhile.",
+      "term": "die Hotelkauffrau, -en"
+    },
+    {
+      "de": "Die Krankenschwester kontrollierte die Werte und informierte anschließend den Arzt.",
+      "en": "The nurse checked the readings and then informed the doctor.",
+      "term": "die Krankenschwester, -n"
+    },
+    {
+      "de": "Der Krankenpfleger erklärte dem Patienten, wie er die Übungen sicher ausführt.",
+      "en": "The nurse explained to the patient how to do the exercises safely.",
+      "term": "der Krankenpfleger, -"
+    },
+    {
+      "de": "In der Arbeitswelt zählen neben Fachwissen auch Zuverlässigkeit und Teamfähigkeit.",
+      "en": "In working life, reliability and teamwork matter alongside specialist knowledge.",
+      "term": "die Arbeitswelt (Sg.)"
+    },
+    {
+      "de": "Die Auszubildende dokumentiert ihre Aufgaben, damit sie den Fortschritt besprechen kann.",
+      "en": "The trainee documents her tasks so she can discuss her progress.",
+      "term": "der/die Auszubildende, -n"
+    },
+    {
+      "de": "Als Azubi lernst du den Beruf nicht nur im Betrieb, sondern auch in der Schule.",
+      "en": "As an apprentice, you learn the profession at work and at school.",
+      "term": "der Azubi, -s"
+    },
+    {
+      "de": "Während der Lehre sammelt er praktische Erfahrung unter fachlicher Anleitung.",
+      "en": "During his apprenticeship, he gains practical experience under professional guidance.",
+      "term": "die Lehre, -n"
+    },
+    {
+      "de": "Für diese Stelle wird Berufserfahrung verlangt, obwohl die Aufgaben einfach wirken.",
+      "en": "This position requires work experience even though the tasks seem simple.",
+      "term": "die Berufserfahrung (Sg.)"
+    },
+    {
+      "de": "Die Erfahrung aus dem Praktikum half ihr, im Vorstellungsgespräch konkrete Beispiele zu nennen.",
+      "en": "Her internship experience helped her give specific examples in the interview.",
+      "term": "die Erfahrung, -en"
+    },
+    {
+      "de": "Im Berufsleben muss man oft lernen, konstruktiv mit Kritik umzugehen.",
+      "en": "In working life, you often have to learn to handle criticism constructively.",
+      "term": "das Berufsleben (Sg.)"
+    },
+    {
+      "de": "Im Handwerk ist sorgfältiges Arbeiten genauso wichtig wie handwerkliches Geschick.",
+      "en": "In the skilled trades, careful work is just as important as manual skill.",
+      "term": "das Handwerk (Sg.)"
+    },
+    {
+      "de": "Während des Studiums jobbte er am Wochenende, um seine Miete selbst zu bezahlen.",
+      "en": "While studying, he worked weekends to pay his rent himself.",
+      "term": "jobben"
+    },
+    {
+      "de": "Auf der Messe stellte das Unternehmen seine nachhaltigsten Produkte vor.",
+      "en": "At the trade fair, the company presented its most sustainable products.",
+      "term": "die Messe, -n"
+    },
+    {
+      "de": "Die Arztpraxis bleibt geschlossen, solange die Ärztin im Urlaub ist.",
+      "en": "The medical practice remains closed while the doctor is on holiday.",
+      "term": "die Arztpraxis, Arztpraxen"
+    },
+    {
+      "de": "Im Reisebüro ließ sie sich beraten, bevor sie die Rundreise buchte.",
+      "en": "At the travel agency, she asked for advice before booking the tour.",
+      "term": "das Reisebüro, -s"
+    },
+    {
+      "de": "Glaubwürdige Werbung informiert, ohne unrealistische Versprechen zu machen.",
+      "en": "Credible advertising informs customers without making unrealistic promises.",
+      "term": "die Werbung (Sg.)"
+    },
+    {
+      "de": "Die Werbeagentur entwickelte eine Kampagne, die auch Menschen mit Sehbehinderung erreicht.",
+      "en": "The advertising agency developed a campaign that also reaches people with visual impairments.",
+      "term": "die Werbeagentur, -en"
+    },
+    {
+      "de": "Sie studiert Jura, weil sie sich für Verbraucherrechte interessiert.",
+      "en": "She studies law because she is interested in consumer rights.",
+      "term": "Jura"
+    },
+    {
+      "de": "Er studiert Medizin, obwohl ihn besonders die Forschung interessiert.",
+      "en": "He studies medicine, although research interests him most.",
+      "term": "Medizin"
+    },
+    {
+      "de": "In der Vorlesung stellte die Professorin eine Frage, die niemand erwartet hatte.",
+      "en": "During the lecture, the professor asked a question nobody expected.",
+      "term": "die Vorlesung, -en"
+    },
+    {
+      "de": "Für das Seminar müssen wir eine Vorlesung besuchen und anschließend zwei Thesen vergleichen.",
+      "en": "For the seminar, we have to attend a lecture and then compare two arguments.",
+      "term": "eine Vorlesung besuchen"
+    },
+    {
+      "de": "Bevor du deine Meinung äußerst, solltest du dir alle Argumente anhören.",
+      "en": "Before expressing your opinion, you should listen to all the arguments.",
+      "term": "die Meinung, -en"
+    },
+    {
+      "de": "Sie lehnte das Angebot höflich ab, weil die Arbeitszeiten nicht passten.",
+      "en": "She politely turned down the offer because the hours did not suit her.",
+      "term": "ablehnen"
+    },
+    {
+      "de": "Ich stimme deinem Vorschlag zu, sofern wir die Kosten vorher klären.",
+      "en": "I agree with your suggestion, provided that we clarify the costs first.",
+      "term": "zustimmen"
+    },
+    {
+      "de": "Die Checkliste ist nützlich, wenn man unter Zeitdruck nichts vergessen will.",
+      "en": "The checklist is useful when you do not want to forget anything under time pressure.",
+      "term": "nützlich"
+    },
+    {
+      "de": "Seine witzige Bemerkung lockerte die Stimmung, ohne jemanden bloßzustellen.",
+      "en": "His witty remark lightened the mood without embarrassing anyone.",
+      "term": "witzig"
+    },
+    {
+      "de": "Der Vorschlag klingt furchtbar, solange niemand erklärt, wie er umgesetzt werden soll.",
+      "en": "The proposal sounds awful unless someone explains how it is meant to work.",
+      "term": "furchtbar"
+    },
+    {
+      "de": "Die Prüfung war nicht schlecht, aber für eine bessere Note fehlte mir die Zeit.",
+      "en": "The exam was not bad, but I lacked time for a better grade.",
+      "term": "schlecht"
+    },
+    {
+      "de": "Er wurde wütend, als man seine Entscheidung kritisierte, ohne zuzuhören.",
+      "en": "He got angry when people criticised his decision without listening.",
+      "term": "wütend"
+    },
+    {
+      "de": "Das sehe ich anders, denn die Zahlen sprechen für eine andere Lösung.",
+      "en": "I see it differently because the figures support another solution.",
+      "term": "Das sehe ich anders."
+    },
+    {
+      "de": "Das war bei mir auch so, als ich zum ersten Mal allein umgezogen bin.",
+      "en": "It was the same for me when I moved by myself for the first time.",
+      "term": "Das war bei mir auch so."
+    },
+    {
+      "de": "Hauptsache, wir finden eine Lösung, mit der alle leben können.",
+      "en": "The main thing is that we find a solution everyone can live with.",
+      "term": "die Hauptsache, -n"
+    },
+    {
+      "de": "Die unerwartete Nachricht überraschte selbst die erfahrensten Mitarbeiter.",
+      "en": "The unexpected news surprised even the most experienced employees.",
+      "term": "überraschen"
+    },
+    {
+      "de": "Sie war überrascht, dass die kleine Änderung so viel bewirkte.",
+      "en": "She was surprised that the small change had such a big effect.",
+      "term": "überrascht sein"
+    },
+    {
+      "de": "Eine Gemeinsamkeit ist, dass beide Schulen kostenlose Lernberatung anbieten.",
+      "en": "One similarity is that both schools offer free learning advice.",
+      "term": "die Gemeinsamkeit, -en"
+    },
+    {
+      "de": "Der wichtigste Unterschied liegt nicht im Preis, sondern im Umfang der Beratung.",
+      "en": "The main difference is not the price but the scope of the advice.",
+      "term": "der Unterschied, -e"
+    },
+    {
+      "de": "Wahrscheinlich kommt der Bus später, weil auf der Strecke gebaut wird.",
+      "en": "The bus will probably be late because roadwork is underway.",
+      "term": "wahrscheinlich"
+    },
+    {
+      "de": "Nimm wenigstens eine Jacke mit, falls es abends kühler wird.",
+      "en": "Take at least a jacket in case it gets cooler in the evening.",
+      "term": "wenigstens"
+    },
+    {
+      "de": "Die Aufgabe war ziemlich anspruchsvoll, obwohl sie kurz aussah.",
+      "en": "The task was quite challenging even though it looked short.",
+      "term": "ziemlich"
+    },
+    {
+      "de": "Zum Beispiel könntest du zuerst die wichtigsten Begriffe markieren.",
+      "en": "For example, you could highlight the key terms first.",
+      "term": "zum Beispiel"
+    },
+    {
+      "de": "Nach der Nachtschicht konnte sie endlich ausschlafen.",
+      "en": "After the night shift, she could finally sleep in.",
+      "term": "ausschlafen, er schläft aus, hat ausgeschlafen"
+    },
+    {
+      "de": "Die Behinderung darf nicht darüber entscheiden, ob jemand teilnehmen kann.",
+      "en": "A disability should not determine whether someone can participate.",
+      "term": "die Behinderung, -en"
+    },
+    {
+      "de": "Der Rollstuhl passt durch die breite Tür und bis an den Tisch.",
+      "en": "The wheelchair fits through the wide doorway and up to the table.",
+      "term": "der Rollstuhl, Rollstühle"
+    },
+    {
+      "de": "Ehrlich, ich hatte mit so viel Unterstützung nicht gerechnet.",
+      "en": "Honestly, I did not expect so much support.",
+      "term": "ehrlich"
+    },
+    {
+      "de": "Die Erholung beginnt erst, wenn ich nach der Arbeit wirklich abschalten kann.",
+      "en": "Rest only begins when I can truly switch off after work.",
+      "term": "die Erholung (Sg.)"
+    },
+    {
+      "de": "Die Erinnerung an die Reise half ihr, die schwierige Woche durchzustehen.",
+      "en": "The memory of the trip helped her get through the difficult week.",
+      "term": "die Erinnerung, -en"
+    },
+    {
+      "de": "Auf ihrer Weltreise blieb sie länger in Ländern, deren Sprache sie lernte.",
+      "en": "On her trip around the world, she stayed longer in countries whose language she was learning.",
+      "term": "die Weltreise, -n"
+    },
+    {
+      "de": "Als Erwachsene musste er seine Termine selbst organisieren.",
+      "en": "As an adult, he had to organise his own appointments.",
+      "term": "erwachsen"
+    },
+    {
+      "de": "Nach dem Studium wollte sie finanziell unabhängig sein.",
+      "en": "After graduating, she wanted to be financially independent.",
+      "term": "unabhängig"
+    },
+    {
+      "de": "Sie engagiert sich freiwillig, obwohl sie nebenbei noch studiert.",
+      "en": "She volunteers even though she is still studying.",
+      "term": "freiwillig"
+    },
+    {
+      "de": "Das soziale Projekt bringt Jugendliche und ältere Menschen zusammen.",
+      "en": "The social project brings young people and older adults together.",
+      "term": "sozial"
+    },
+    {
+      "de": "Sehen Sie sich die Grafik an, bevor Sie die Ergebnisse zusammenfassen.",
+      "en": "Look at the chart before summarising the results.",
+      "term": "die Grafik, -en"
+    },
+    {
+      "de": "Heute kläre ich die offenen Fragen, bevor ich eine Entscheidung treffe.",
+      "en": "Today I am clarifying the open questions before making a decision.",
+      "term": "heute"
+    },
+    {
+      "de": "Lass uns erst mal die wichtigsten Aufgaben erledigen.",
+      "en": "Let us take care of the most important tasks first.",
+      "term": "erst mal"
+    },
+    {
+      "de": "Alle paar Wochen prüft das Team, ob der Zeitplan noch realistisch ist.",
+      "en": "Every few weeks, the team checks whether the schedule is still realistic.",
+      "term": "paar"
+    },
+    {
+      "de": "Seit dem Umzug habe ich wieder regelmäßig Kontakt zu meinen alten Freunden.",
+      "en": "Since moving, I have been in regular contact with my old friends again.",
+      "term": "der Kontakt, -e"
+    },
+    {
+      "de": "Wer den Überblick verliert, vergisst oft wichtige Fristen.",
+      "en": "People who lose track often forget important deadlines.",
+      "term": "verlieren, er verliert, hat verloren"
+    },
+    {
+      "de": "Notieren Sie je zwei Beispiele, damit der Unterschied klar wird.",
+      "en": "Write down two examples each so the difference becomes clear.",
+      "term": "je (je zwei)"
+    },
+    {
+      "de": "Für diese Stelle brauche ich eine abgeschlossene Ausbildung.",
+      "en": "For this position, I need to have completed vocational training.",
+      "term": "die Ausbildung, -en",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>abgeschlossene</em></strong><span>Partizip II used as an adjective: “completed”; it describes <em>Ausbildung</em>.</span></div>"
+    },
+    {
+      "de": "Ich habe meine Ausbildung erfolgreich abgeschlossen.",
+      "en": "I successfully completed my vocational training.",
+      "term": "abschließen",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>haben ... abgeschlossen</em></strong><span>Perfekt of <em>abschließen</em> (“to complete”): <em>haben</em> + Partizip II <em>abgeschlossen</em>, placed at the end.</span></div>"
+    },
+    {
+      "de": "Bitte beenden Sie das Gespräch vor der Prüfung.",
+      "en": "Please end the conversation before the exam.",
+      "term": "beenden",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>beenden</em> (+ Akkusativ)</strong><span>To actively finish or end something: <em>das Gespräch beenden</em>.</span><strong><em>enden</em> (no object)</strong><span>To end / come to an end on its own: <em>Das Gespräch endet</em>.</span></div>"
+    },
+    {
+      "de": "Die Vorbereitung auf die Hochzeit war viel Arbeit.",
+      "en": "Preparing for the wedding was a lot of work.",
+      "term": "die Arbeit (Singular)",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>sich vorbereiten auf</em> + Akkusativ</strong><span>Verb: “to prepare for” — <em>Wir bereiten uns auf die Hochzeit vor.</em></span><strong><em>die Vorbereitung auf</em> + Akkusativ</strong><span>Noun: “preparation for.” The noun keeps the verb’s preposition and case: <em>die Vorbereitung auf die Hochzeit</em>.</span></div>"
+    },
+    {
+      "de": "Wegen des Personalmangels muss ich Überstunden machen.",
+      "en": "Because of the staff shortage, I have to work overtime.",
+      "term": "die Überstunde, -n",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>Überstunden machen</em></strong><span>Fixed expression meaning “to work overtime.”</span></div>"
+    },
+    {
+      "de": "Der Augenoptiker hat meine Brille kostenlos repariert.",
+      "en": "The optician repaired my glasses free of charge.",
+      "term": "der Augenoptiker, -"
+    },
+    {
+      "de": "Die Augenoptikerin empfiehlt mir leichtere Brillengläser.",
+      "en": "The female optician recommends lighter lenses for me.",
+      "term": "die Augenoptikerin, -nen"
+    },
+    {
+      "de": "Der Bankkaufmann erklärt mir die Gebühren für das Konto.",
+      "en": "The male bank clerk explains the account fees to me.",
+      "term": "der Bankkaufmann, Bankkaufleute",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>die Gebühren</em> (singular: <em>die Gebühr</em>)</strong><span>“Fees” or “service charges” (<em>lệ phí / phí dịch vụ</em>).</span></div>"
+    },
+    {
+      "de": "Die Bankkauffrau hat die falsche Überweisung geprüft.",
+      "en": "The female bank clerk checked the incorrect bank transfer.",
+      "term": "die Bankkauffrau, Bankkauffrauen",
+      "achtung": "<div class=\"study-table-scroll\"><table><thead><tr><th scope=\"col\">Word</th><th scope=\"col\">Who / Where</th><th scope=\"col\">When to Use It</th><th scope=\"col\">Vietnamese</th></tr></thead><tbody><tr><th scope=\"row\">Bankkaufmann / Bankkauffrau</th><td>Trained bank employee; formal occupation title</td><td>CVs, qualifications and job applications</td><td>Nhân viên ngân hàng được đào tạo nghề</td></tr><tr><th scope=\"row\">Bankangestellter / Bankangestellte</th><td>Employee of a bank (general term)</td><td>Neutral description; does not specify the role</td><td>Nhân viên ngân hàng</td></tr><tr><th scope=\"row\">Bankmitarbeiter / Bankmitarbeiterin</th><td>Member of bank staff (broad term)</td><td>Everyday or workplace talk about bank staff</td><td>Nhân viên ngân hàng (nói chung)</td></tr><tr><th scope=\"row\">Bankberater / Bankberaterin</th><td>Bank adviser</td><td>When the person advises customers; not every bank employee is an adviser</td><td>Nhân viên tư vấn ngân hàng</td></tr></tbody></table></div>"
+    },
+    {
+      "de": "Ich studiere Biologie und untersuche Pflanzen im Labor.",
+      "en": "I study biology and examine plants in the laboratory.",
+      "term": "Biologie (ohne Artikel)"
+    },
+    {
+      "de": "In Mathematik muss ich meine Lösungen genau begründen.",
+      "en": "In mathematics, I have to justify my answers precisely.",
+      "term": "Mathematik (ohne Artikel)"
+    },
+    {
+      "de": "Trotz meiner Prüfungsangst habe ich gute Noten bekommen.",
+      "en": "Despite my exam anxiety, I got good grades.",
+      "term": "die Note, -n",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>trotz</em> + Genitiv</strong><span>In standard German, <em>trotz</em> takes the genitive: <em>die Prüfungsangst</em> → <em>trotz meiner Prüfungsangst</em>.</span></div>"
+    },
+    {
+      "de": "Meine Kollegen haben mir bei der Einarbeitung geholfen.",
+      "en": "My colleagues helped me while I was learning the job.",
+      "term": "der Kollege, -n",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>die Einarbeitung</em></strong><span>Onboarding / job orientation / initial training (<em>quá trình hướng dẫn làm quen công việc / đào tạo hội nhập khi mới vào làm</em>).</span></div>"
+    },
+    {
+      "de": "Jannik hat letztes Jahr eine Ausbildung zum Augenoptiker angefangen.",
+      "en": "Jannik started training as an optician last year.",
+      "term": "eine Ausbildung anfangen"
+    },
+    {
+      "de": "Jetzt arbeite ich seit einem Jahr als Grafikerin bei einer Zeitschrift.",
+      "en": "I have now been working as a graphic designer for a magazine for a year.",
+      "term": "Grafikerin · Zeitschrift"
+    },
+    {
+      "de": "Hast du gleich eine Ausbildung angefangen?",
+      "en": "Did you start vocational training straight away?",
+      "term": "eine Ausbildung anfangen"
+    },
+    {
+      "de": "Jetzt sind es schon fünf Jahre, dass wir unser Abitur gemacht haben.",
+      "en": "It has already been five years since we did our Abitur.",
+      "term": "Abitur machen"
+    },
+    {
+      "de": "Deshalb habe ich dann in Augsburg Grafik studiert.",
+      "en": "That is why I then studied graphic design in Augsburg.",
+      "term": "Grafik studieren"
+    },
+    {
+      "de": "Mein Studium beginnt im Oktober.",
+      "en": "My university studies begin in October.",
+      "term": "das Studium"
+    },
+    {
+      "de": "Zuerst habe ich ein Praktikum bei einer Werbeagentur gemacht.",
+      "en": "First, I did an internship at an advertising agency.",
+      "term": "Praktikum · Werbeagentur",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>Praktikum</em></strong><span>A short work placement to gain experience or try a field; it is not a full vocational qualification.<br><span lang=\"vi\">Đợt thực tập ngắn để tích lũy kinh nghiệm hoặc thử một lĩnh vực; không phải chương trình đào tạo nghề chính quy.</span></span><strong><em>Ausbildung</em></strong><span>Structured vocational training for a profession, usually leading to a recognized qualification.<br><span lang=\"vi\">Chương trình đào tạo nghề bài bản, thường dẫn đến bằng cấp nghề được công nhận.</span></span></div>"
+    },
+    {
+      "de": "Ich möchte also in der Grafik-Abteilung arbeiten.",
+      "en": "So I would like to work in the graphic design department.",
+      "term": "die Grafik-Abteilung"
+    },
+    {
+      "de": "Ich mache jetzt eine Ausbildung zum Hotelkaufmann.",
+      "en": "I am now training as a hotel business administrator.",
+      "term": "der Hotelkaufmann",
+      "achtung": "<div class=\"study-table-scroll\"><table><thead><tr><th scope=\"col\">Feature</th><th scope=\"col\">Hotelkaufmann/-frau</th><th scope=\"col\">Hotelfachmann/-frau</th></tr></thead><tbody><tr><th scope=\"row\">Main focus</th><td>Hotel business: purchasing, accounting, staff and revenue planning</td><td>Hotel operations: guest service, reception, housekeeping, restaurant and events</td></tr><tr><th scope=\"row\">Typical work</th><td>More commercial planning and administration</td><td>Practical work across hotel departments</td></tr><tr><th scope=\"row\">Training</th><td>3 years</td><td>3 years</td></tr><tr><th scope=\"row\">Vietnamese</th><td>Nhân viên quản trị kinh doanh khách sạn</td><td>Nhân viên nghiệp vụ khách sạn (lễ tân, nhà hàng, buồng phòng)</td></tr></tbody></table></div><p class=\"study-note\"><strong>Status:</strong> Different specializations, not a boss–subordinate pair. The current official title for the commercial path is <em>Kaufmann/-frau für Hotelmanagement</em>.</p>"
+    },
+    {
+      "de": "Wolltest du nicht Medizin studieren?",
+      "en": "Didn’t you want to study medicine?",
+      "term": "Medizin studieren"
+    },
+    {
+      "de": "Ich habe ja keinen Studienplatz bekommen.",
+      "en": "I didn’t get a university place, you see.",
+      "term": "der Studienplatz",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>der Studienplatz</em></strong><span>“A spot / admission slot at a university” (<em>suất học đại học / được nhận vào học</em>). It is <strong>not</strong> a scholarship!</span><strong><em>einen Studienplatz bekommen</em></strong><span>Fixed expression: “to get a university place / be admitted” (được nhận vào đại học).</span></div>"
+    },
+    {
+      "de": "Ich habe einfach erst mal eine Ausbildung zur Krankenschwester gemacht.",
+      "en": "I just trained as a nurse first, to start with.",
+      "term": "erst mal · eine Ausbildung machen",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>erst mal</em></strong><span>“For now / to start with” (trước mắt, trước đã): this training is a first step; later plans are still open.</span><strong><em>einfach</em></strong><span>“Just” here; it gives the sentence a casual tone.</span><strong><em>erst einmal</em></strong><span>The fuller form of <em>erst mal</em>, with the same meaning.</span></div>",
+      "acceptedDe": [
+        "Ich habe einfach erst einmal eine Ausbildung zur Krankenschwester gemacht."
+      ]
+    },
+    {
+      "de": "Ich habe erst noch zwei Jahre auf Messen gejobbt.",
+      "en": "First, I spent another two years doing temporary work at trade fairs.",
+      "term": "erst noch · auf Messen jobben",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>erst noch</em> + time</strong><span><em>noch</em> means “another”; <em>erst</em> marks an earlier step. Here: another two years before the Ausbildung.</span><strong><em>zuerst</em></strong><span>Means “first” in a sequence. It sounds natural without <em>noch</em>: <em>Zuerst habe ich zwei Jahre auf Messen gejobbt.</em></span><strong>Best fit here</strong><span><em>Erst noch</em> is more natural in this sentence; <em>zuerst noch</em> is possible but less common.</span><strong><em>arbeiten</em></strong><span>Neutral, general verb for “to work.”</span><strong><em>jobben</em></strong><span>Informal, often temporary or casual work. It fits <em>auf Messen jobben</em>.</span></div>"
+    },
+    {
+      "de": "Und jetzt mache ich eine Ausbildung zum Altenpfleger.",
+      "en": "And now I am training as an elderly care nurse.",
+      "term": "der Altenpfleger"
+    },
+    {
+      "de": "Na ja, ich wollte schnell Geld verdienen.",
+      "en": "Well, I wanted to earn money quickly.",
+      "term": "Geld verdienen"
+    },
+    {
+      "de": "Musstest du eine Schuluniform tragen? Ja, du auch?",
+      "en": "Did you have to wear a school uniform? Yes, did you too?",
+      "term": "die Schuluniform · müssen (Präteritum)"
+    },
+    {
+      "de": "Konntet ihr in der Schule viel am Computer lernen? Wir haben oft mit dem Tablet gearbeitet. Da konnte man viele Übungen machen.",
+      "en": "Could you learn a lot on computers at school? We often worked on tablets. You could do lots of exercises there.",
+      "term": "der Computer · das Tablet · können (Präteritum)"
+    },
+    {
+      "de": "Bevor du deine Fächer wählst, solltest du den Stundenplan vergleichen, denn manche Kombinationen bedeuten mehr Arbeit.",
+      "en": "Before choosing your subjects, you should compare the timetable, because some combinations mean more work.",
+      "term": "Fächer wählen · den Stundenplan vergleichen"
+    },
+    {
+      "de": "Sprechen Sie mit drei Personen. Stellen Sie die Fragen und machen Sie Notizen. Wechseln Sie nach jedem Gespräch Ihre Gesprächspartnerin oder Ihren Gesprächspartner.",
+      "en": "Speak with three people. Ask the questions and take notes. Change partners after each conversation.",
+      "term": "Anweisungen im Gespräch",
+      "acceptedDe": [
+        "Sprechen Sie mit drei Personen. Stellen Sie die Fragen und machen Sie Notizen. Wechseln Sie nach jedem Gespräch die Person."
+      ]
+    },
+    {
+      "de": "Setze das Modalverb im Präteritum ein!",
+      "en": "Insert the modal verb in the simple past.",
+      "term": "Anweisungen im Gespräch"
+    },
+    {
+      "de": "Wählen Sie drei Tätigkeiten von Seite 1. Fragen Sie nach Wünschen und Gründen. Notieren Sie die Antworten.",
+      "en": "Choose three activities on page 1. Ask what people would like to do and why. Note down their answers.",
+      "term": "Anweisungen verstehen · Wünsche und Gründe erfragen"
+    },
+    {
+      "de": "Ich sollte jeden Tag den Stall sauber machen.",
+      "en": "I should clean the stable every day.",
+      "term": "sollen (Präteritum) · den Stall sauber machen"
+    },
+    {
+      "de": "Mein Bruder konnte ganz allein den Hund füttern.",
+      "en": "My brother was able to feed the dog all by himself.",
+      "term": "können (Präteritum) · ganz allein",
+      "acceptedDe": [
+        "Mein Bruder konnte den Hund selbst füttern."
+      ]
+    },
+    {
+      "de": "Obwohl sie erst im zweiten Semester Informatik studiert, hilft sie ihren Kommilitonen oft dabei, technische Probleme zu lösen.",
+      "en": "Although she is only in her second semester of computer science, she often helps her fellow students solve technical problems.",
+      "term": "Informatik studieren · obwohl · dabei, … zu lösen"
+    },
+    {
+      "de": "Seit sie als Krankenschwester in einer Klinik arbeitet, muss sie auch nachts und am Wochenende Schichten übernehmen.",
+      "en": "Since she started working as a nurse in a clinic, she has also had to work shifts at night and on weekends.",
+      "term": "die Krankenschwester · seit · Schichten übernehmen"
+    },
+    {
+      "de": "Die Grafikerin arbeitet bei einer Zeitschrift, für die sie regelmäßig Titelbilder und Infografiken gestaltet.",
+      "en": "The graphic designer works for a magazine, for which she regularly designs covers and infographics.",
+      "term": "die Grafikerin · bei einer Zeitschrift · für die"
+    },
+    {
+      "de": "Seit er als Verkäufer arbeitet, kann er Kundinnen und Kunden beraten, statt nur die Waren einzuräumen.",
+      "en": "Since he started working as a salesperson, he has been able to advise customers instead of only stocking the shelves.",
+      "term": "als Verkäufer arbeiten · statt … zu"
+    },
+    {
+      "de": "Obwohl der Altenpfleger im Schichtdienst arbeitet, nimmt er sich am Wochenende Zeit für seine Familie.",
+      "en": "Although the elderly-care nurse works shifts, he makes time for his family at the weekend.",
+      "term": "der Altenpfleger · obwohl · sich Zeit nehmen"
+    },
+    {
+      "de": "Bevor der Hotelkaufmann ein Angebot bestätigt, prüft er sorgfältig die Kosten, die Verfügbarkeit und die Wünsche der Gäste.",
+      "en": "Before the hotel business administrator confirms an offer, he carefully checks the costs, availability, and guests’ wishes.",
+      "term": "der Hotelkaufmann · bevor · die Verfügbarkeit"
+    },
+    {
+      "de": "Sie arbeitet als Au-pair in England, obwohl sie vorher noch nie so lange von ihrer Familie getrennt war.",
+      "en": "She is working as an au pair in England, although she has never been away from her family for so long before.",
+      "term": "Au-pair in England · obwohl · getrennt sein"
+    },
+    {
+      "de": "Während ihres Praktikums bei einer Werbeagentur entwickelte sie eine Kampagne, die mehr junge Kundinnen erreichte als erwartet.",
+      "en": "During her internship at an advertising agency, she developed a campaign that reached more young female customers than expected.",
+      "term": "das Praktikum bei einer Werbeagentur · während · als erwartet"
+    },
+    {
+      "de": "Obwohl er Grafik studiert, arbeitet er nebenbei in einem Designstudio, um praktische Erfahrung zu sammeln.",
+      "en": "Although he studies graphic design, he also works part-time at a design studio to gain practical experience.",
+      "term": "Grafik studieren · obwohl · um … zu"
+    },
+    {
+      "de": "Nachdem sie drei Monate durch Südamerika gereist war, kehrte sie nach Deutschland zurück, um ihr Studium fortzusetzen.",
+      "en": "After travelling through South America for three months, she returned to Germany to continue her studies.",
+      "term": "durch Südamerika reisen · nachdem · um … zu"
+    },
+    {
+      "de": "Während er auf Messen jobbt, knüpft er Kontakte, die ihm später bei der Jobsuche helfen könnten.",
+      "en": "While he works temporary jobs at trade fairs, he makes contacts that could help him with his job search later.",
+      "term": "auf Messen jobben · während · die Jobsuche"
+    },
+    {
+      "de": "Als Au-pair möchte ich die Kinder einer Familie betreuen.",
+      "en": "As an au pair, I would like to look after the children in a host family.",
+      "term": "als Au-pair · betreuen"
+    },
+    {
+      "de": "Am Wochenende möchte ich auf Messen jobben.",
+      "en": "At weekends, I would like to work part-time at trade fairs.",
+      "term": "auf Messen jobben"
+    },
+    {
+      "de": "Sie gestaltet Seiten für eine Zeitschrift und achtet darauf, dass Texte und Bilder gut zusammenpassen.",
+      "en": "She designs pages for a magazine and makes sure the text and images work well together.",
+      "term": "Seiten für eine Zeitschrift gestalten · zusammenpassen"
+    },
+    {
+      "de": "Er kümmert sich um ältere Menschen im Pflegeheim und unterstützt sie im Alltag.",
+      "en": "He cares for older people in a nursing home and supports them in their daily lives.",
+      "term": "sich um ältere Menschen kümmern · das Pflegeheim"
+    },
+    {
+      "de": "Sie betreut Gäste und organisiert Zimmerreservierungen, damit der Aufenthalt reibungslos beginnt.",
+      "en": "She looks after guests and organizes room reservations so their stay gets off to a smooth start.",
+      "term": "Gäste betreuen · Zimmerreservierungen organisieren"
+    },
+    {
+      "de": "Sie versorgt kranke Menschen im Krankenhaus und erklärt ihnen, welche Schritte als Nächstes folgen.",
+      "en": "She cares for patients in the hospital and explains the next steps to them.",
+      "term": "kranke Menschen versorgen · die nächsten Schritte"
+    },
+    {
+      "de": "Ihr Bekannter Cédric möchte als Au-pair bei einer Familie in Deutschland arbeiten und muss ein Formular ausfüllen. Er bittet Sie um Hilfe. Schreiben Sie die fünf fehlenden Informationen in das Formular.",
+      "en": "Your acquaintance Cédric wants to work as an au pair with a family in Germany and has to fill in a form. He asks you for help. Write the five missing pieces of information in the form.",
+      "term": "Anweisungen verstehen · Formular ausfüllen"
+    },
+    {
+      "de": "Sie bekommen eine Karte und erzählen Ihrem Partner / Ihrer Partnerin etwas über Ihr Leben.",
+      "en": "You receive a card and tell your partner something about your life.",
+      "term": "Anweisungen verstehen · Über das eigene Leben sprechen"
+    },
+    {
+      "de": "Man macht die Mechanikerlehre in einer Werkstatt.",
+      "en": "One does a mechanic’s apprenticeship in a workshop.",
+      "term": "die Mechanikerlehre · in einer Werkstatt"
+    },
+    {
+      "de": "Die Universität ist bekannt für die Bibliothek.",
+      "en": "The university is known for the library.",
+      "term": "bekannt für · die Bibliothek"
+    }
+  ]
+}

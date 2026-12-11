@@ -1,0 +1,646 @@
+{
+  "chapter": "chapters/A1/KAPITEL_4_Guten_Appetit.html",
+  "groups": [
+    {
+      "id": "lebensmittel",
+      "title": "Lebensmittel & Getränke",
+      "titleEn": "Food & drinks",
+      "keywords": [
+        "der Lieblingskuchen",
+        "die Gurke",
+        "der Salat",
+        "die Olive",
+        "das Brot",
+        "das Brötchen"
+      ],
+      "rows": [
+        13,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        83,
+        84
+      ]
+    },
+    {
+      "id": "einkauf",
+      "title": "Einkaufen, Mengen & Preise",
+      "titleEn": "Shopping, quantities & prices",
+      "keywords": [
+        "Preise erfragen",
+        "zum Frühstück",
+        "den Einkauf planen",
+        "recherchieren",
+        "drankommen",
+        "nach dem Einkauf"
+      ],
+      "rows": [
+        2,
+        11,
+        17,
+        27,
+        28,
+        29,
+        30,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        79,
+        80
+      ]
+    },
+    {
+      "id": "mahlzeiten",
+      "title": "Mahlzeiten & Essgewohnheiten",
+      "titleEn": "Meals & eating habits",
+      "keywords": [
+        "davon träumen",
+        "eine Vorliebe für",
+        "Gewohnheiten ablegen",
+        "die Essgewohnheiten",
+        "asiatisch",
+        "am Wochenende"
+      ],
+      "rows": [
+        0,
+        1,
+        3,
+        4,
+        22,
+        23,
+        24,
+        25,
+        26,
+        76,
+        77,
+        78,
+        81,
+        82,
+        85,
+        86,
+        87,
+        92
+      ]
+    },
+    {
+      "id": "zubereiten",
+      "title": "Kochen & Berufe rund ums Essen",
+      "titleEn": "Cooking & food-related professions",
+      "keywords": [
+        "die Qualität",
+        "der Bauernhof",
+        "den Stand aufbauen",
+        "der Kühlschrank",
+        "die Berufswahl",
+        "anbauen"
+      ],
+      "rows": [
+        6,
+        7,
+        8,
+        12,
+        14,
+        15,
+        16,
+        18,
+        88,
+        89,
+        90,
+        91
+      ]
+    },
+    {
+      "id": "lernen",
+      "title": "Wörter lernen & Aufgaben verstehen",
+      "titleEn": "Learning words & understanding tasks",
+      "keywords": [
+        "in Stichpunkten",
+        "auf je zwei Kärtchen",
+        "durchstreichen",
+        "Wörter lernen",
+        "Wortgruppen bilden",
+        "Wörter in Paaren lernen"
+      ],
+      "rows": [
+        5,
+        9,
+        10,
+        19,
+        20,
+        21,
+        93
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Ich träume davon, reich zu sein.",
+      "en": "I dream of being rich.",
+      "term": "davon träumen"
+    },
+    {
+      "de": "Ich habe eine Vorliebe für Süßigkeiten.",
+      "en": "I have a fondness for sweets.",
+      "term": "eine Vorliebe für"
+    },
+    {
+      "de": "Außerdem kann ich Preise erfragen und verstehen.",
+      "en": "In addition, I can ask about and understand prices.",
+      "term": "Preise erfragen"
+    },
+    {
+      "de": "Schlechte Gewohnheiten abzulegen ist schwierig.",
+      "en": "Getting rid of bad habits is hard.",
+      "term": "Gewohnheiten ablegen"
+    },
+    {
+      "de": "Was mögen Sie wann? Beschreiben Sie Ihre Essgewohnheiten.",
+      "en": "What do you like to eat, and when? Describe your eating habits.",
+      "term": "die Essgewohnheiten"
+    },
+    {
+      "de": "Notieren Sie die Antworten zu den Fragen in 11a in Stichpunkten.",
+      "en": "Note down the answers to the questions in 11a in bullet points.",
+      "term": "in Stichpunkten"
+    },
+    {
+      "de": "Die Situation ist aber schwierig. Viele Leute kaufen Obst und Gemüse im Supermarkt und nicht auf dem Markt. „Unsere Qualität ist doch so gut. Alles ist ganz frisch. Warum gehen die Leute in den Supermarkt?“",
+      "en": "But the situation is difficult. Many people buy fruit and vegetables at the supermarket rather than at the market. Our quality is so good, after all. Everything is really fresh. Why do people go to the supermarket?",
+      "term": "die Qualität"
+    },
+    {
+      "de": "Die Familie Küppers hat einen kleinen Bauernhof bei Aachen und produziert Obst und Gemüse.",
+      "en": "The Küppers family has a small farm near Aachen and produces fruit and vegetables.",
+      "term": "der Bauernhof"
+    },
+    {
+      "de": "Morgens 6:30 Uhr auf einem Markt in Aachen - Anna Küppers ist noch müde, aber sie baut ihren Stand auf.",
+      "en": "6:30 in the morning at a market in Aachen - Anna Küppers is still tired, but she is setting up her stall.",
+      "term": "den Stand aufbauen"
+    },
+    {
+      "de": "Notieren Sie Lebensmittel im Singular und im Plural auf je zwei Kärtchen. Legen Sie alle Kärtchen auf den Tisch (Schrift nach unten). Spielen Sie dann zu viert. Wer findet die meisten Paare?",
+      "en": "Write each food word in the singular and plural on two cards, one form per card. Put all the cards on the table with the writing facing down. Then play in groups of four. Who finds the most pairs?",
+      "term": "auf je zwei Kärtchen"
+    },
+    {
+      "de": "Welches Wort passt nicht? Streichen Sie durch.",
+      "en": "Which word does not fit? Cross it out.",
+      "term": "durchstreichen"
+    },
+    {
+      "de": "Bevorzugst du ein herzhaftes Frühstück?",
+      "en": "Do you prefer a savory breakfast?",
+      "term": "zum Frühstück"
+    },
+    {
+      "de": "Was kommt in den Kühlschrank? Was nicht?",
+      "en": "What goes in the fridge? What does not?",
+      "term": "der Kühlschrank"
+    },
+    {
+      "de": "Sie möchten Ihren Lieblingskuchen backen. Was brauchen Sie?",
+      "en": "You would like to bake your favorite cake. What do you need?",
+      "term": "der Lieblingskuchen"
+    },
+    {
+      "de": "Berufswahl leicht gemacht",
+      "en": "Choosing a career made easy.",
+      "term": "die Berufswahl"
+    },
+    {
+      "de": "Der Landwirt baut Kartoffeln an.",
+      "en": "The farmer grows potatoes.",
+      "term": "anbauen"
+    },
+    {
+      "de": "Die Hotelfachfrau begrüßt die Gäste.",
+      "en": "The hotel professional welcomes the guests.",
+      "term": "begrüßen"
+    },
+    {
+      "de": "Meine Chefin plant den Einkauf.",
+      "en": "My boss plans the shopping.",
+      "term": "den Einkauf planen"
+    },
+    {
+      "de": "Meine Arbeitszeiten ändern sich oft.",
+      "en": "My working hours often change.",
+      "term": "sich ändern"
+    },
+    {
+      "de": "Wörter lernen. Lernen Sie Wörter mit vielen Methoden: in thematischen Gruppen/Mindmaps; in Paaren. Sammeln Sie: Was fällt Ihnen zu einem Wort ein? (freie Assoziationen)",
+      "en": "Learning vocabulary. Learn words using many methods: in thematic groups/mind maps; in pairs. Collect ideas: What comes to mind when you think of a word? (free associations)",
+      "term": "Wörter lernen"
+    },
+    {
+      "de": "Was passt für Sie zusammen? Bilden Sie Wortgruppen.",
+      "en": "What goes together for you? Form word groups.",
+      "term": "Wortgruppen bilden"
+    },
+    {
+      "de": "Wörter in Paaren lernen. Welche Wörter stehen oft zusammen? Finden Sie eigene Paare zum Thema Essen.",
+      "en": "Learn words in pairs. Which words often go together? Find your own pairs on the topic of food.",
+      "term": "Wörter in Paaren lernen"
+    },
+    {
+      "de": "Ich mag die Gewürze im asiatischen Essen.",
+      "en": "I like the spices in Asian food.",
+      "term": "asiatisch"
+    },
+    {
+      "de": "Am Wochenende frühstücke ich am Morgen nicht - ich schlafe lang.",
+      "en": "At the weekend, I do not have breakfast in the morning - I sleep late.",
+      "term": "am Wochenende"
+    },
+    {
+      "de": "Zum Frühstück mag ich sehr gerne Obst. Mittags essen wir meistens nichts.",
+      "en": "I really like fruit for breakfast. At lunchtime, we usually eat nothing.",
+      "term": "meistens"
+    },
+    {
+      "de": "Von Montag bis Freitag frühstücke ich nur schnell und allein: Ich bin schon um halb sechs wach. Vormittags esse ich dann oft noch einen Joghurt.",
+      "en": "From Monday to Friday, I just have a quick breakfast on my own: I am already awake at half past five. Later in the morning, I often have a yogurt as well.",
+      "term": "vormittags"
+    },
+    {
+      "de": "Die Ergebnisse der Umfrage liegen jetzt vor.",
+      "en": "The results of the survey are now available.",
+      "term": "die Umfrage"
+    },
+    {
+      "de": "Recherchieren Sie die Preise für drei bis fünf Lebensmittel in D-A-C-H und berichten Sie.",
+      "en": "Research the prices of three to five food items in Germany, Austria and Switzerland and report your findings.",
+      "term": "recherchieren"
+    },
+    {
+      "de": "Wer kommt dran? Ich, bitte.",
+      "en": "Who's next? Me, please.",
+      "term": "drankommen"
+    },
+    {
+      "de": "Mario räumt die Einkäufe ein.",
+      "en": "Mario puts the groceries away.",
+      "term": "nach dem Einkauf"
+    },
+    {
+      "de": "Mario und Elena planen eine Grillparty. Schreiben Sie die Einkaufszettel für Mario und Elena.",
+      "en": "Mario and Elena are planning a barbecue party. Write the shopping lists for Mario and Elena.",
+      "term": "der Einkaufszettel"
+    },
+    {
+      "de": "Ich schäle die Gurke.",
+      "en": "I peel the cucumber.",
+      "term": "die Gurke"
+    },
+    {
+      "de": "Den Salat bitte ohne Dressing.",
+      "en": "The salad without dressing, please.",
+      "term": "der Salat"
+    },
+    {
+      "de": "Ich mag Oliven.",
+      "en": "I like olives.",
+      "term": "die Olive"
+    },
+    {
+      "de": "Zum Frühstück toaste ich das Brot.",
+      "en": "I toast the bread for breakfast.",
+      "term": "das Brot"
+    },
+    {
+      "de": "Ich hätte gern zwei Vollkornbrötchen.",
+      "en": "I would like two wholegrain bread rolls.",
+      "term": "das Brötchen"
+    },
+    {
+      "de": "Das Kind zerbröselt den Keks.",
+      "en": "The child crumbles the cookie.",
+      "term": "der Keks"
+    },
+    {
+      "de": "Der Kuchen ist saftig, nicht trocken.",
+      "en": "The cake is moist, not dry.",
+      "term": "der Kuchen"
+    },
+    {
+      "de": "Ich verzichte auf Fleisch.",
+      "en": "I choose not to eat meat.",
+      "term": "das Fleisch"
+    },
+    {
+      "de": "Den Schinken bitte in dünnen Scheiben.",
+      "en": "The ham in thin slices, please.",
+      "term": "der Schinken"
+    },
+    {
+      "de": "Ich bestreiche das Brot mit Butter.",
+      "en": "I spread butter on the bread.",
+      "term": "die Butter"
+    },
+    {
+      "de": "Ich rühre den Joghurt um.",
+      "en": "I stir the yogurt.",
+      "term": "der Joghurt"
+    },
+    {
+      "de": "Die Milch ist sauer geworden.",
+      "en": "The milk has gone sour.",
+      "term": "die Milch"
+    },
+    {
+      "de": "Ich schlage die Sahne steif.",
+      "en": "I whip the cream until stiff.",
+      "term": "die Sahne"
+    },
+    {
+      "de": "Ich würze die Suppe mit Pfeffer.",
+      "en": "I season the soup with pepper.",
+      "term": "der Pfeffer"
+    },
+    {
+      "de": "Dem Essen fehlt noch Salz.",
+      "en": "The food still needs salt.",
+      "term": "das Salz"
+    },
+    {
+      "de": "Ich ersetze Zucker durch Honig.",
+      "en": "I replace sugar with honey.",
+      "term": "der Zucker"
+    },
+    {
+      "de": "Ich schmecke den Salat mit Essig ab.",
+      "en": "I adjust the salad seasoning with vinegar.",
+      "term": "der Essig"
+    },
+    {
+      "de": "Die Flasche Öl ist undicht.",
+      "en": "The bottle of oil is leaking.",
+      "term": "das Öl"
+    },
+    {
+      "de": "Ich koche die Nudeln bissfest.",
+      "en": "I cook the pasta al dente.",
+      "term": "die Nudel"
+    },
+    {
+      "de": "Ich bevorzuge dunkle Schokolade.",
+      "en": "I prefer dark chocolate.",
+      "term": "die Schokolade"
+    },
+    {
+      "de": "Die Marmelade enthält wenig Zucker.",
+      "en": "The jam contains little sugar.",
+      "term": "die Marmelade"
+    },
+    {
+      "de": "Ich mische Haferflocken ins Müsli.",
+      "en": "I mix rolled oats into the Müsli.",
+      "term": "das Müsli"
+    },
+    {
+      "de": "Ein stilles Wasser, bitte.",
+      "en": "A still water, please.",
+      "term": "das Wasser"
+    },
+    {
+      "de": "Haben Sie zuckerfreie Cola?",
+      "en": "Do you have sugar-free cola?",
+      "term": "die Cola"
+    },
+    {
+      "de": "Die Bäckerei backt mehrmals täglich.",
+      "en": "The bakery bakes several times a day.",
+      "term": "die Bäckerei"
+    },
+    {
+      "de": "Auf dem Markt kaufe ich regionales Gemüse.",
+      "en": "I buy locally grown vegetables at the market.",
+      "term": "der Markt"
+    },
+    {
+      "de": "Ich kaufe im Supermarkt ein.",
+      "en": "I shop in the supermarket.",
+      "term": "der Supermarkt"
+    },
+    {
+      "de": "Die Packung Reis ist aufgerissen.",
+      "en": "The pack of rice is torn open.",
+      "term": "die Packung"
+    },
+    {
+      "de": "Ein Becher Joghurt kostet einen Euro.",
+      "en": "A cup of yogurt costs one euro.",
+      "term": "der Becher"
+    },
+    {
+      "de": "Die Dose Cola ist eingedrückt.",
+      "en": "The can of cola is dented.",
+      "term": "die Dose"
+    },
+    {
+      "de": "Ich nehme zwei Stück Kuchen.",
+      "en": "I'll take two pieces of cake.",
+      "term": "das Stück"
+    },
+    {
+      "de": "Ist die Tüte kostenpflichtig?",
+      "en": "Is there a charge for the bag?",
+      "term": "die Tüte"
+    },
+    {
+      "de": "Ich kaufe 200 Gramm Käse.",
+      "en": "I buy 200 grams of cheese.",
+      "term": "das Gramm"
+    },
+    {
+      "de": "Ich wiege ein Kilogramm Äpfel ab.",
+      "en": "I weigh out one kilogram of apples.",
+      "term": "das Kilogramm"
+    },
+    {
+      "de": "Ich messe einen Liter Milch ab.",
+      "en": "I measure out one liter of milk.",
+      "term": "der Liter"
+    },
+    {
+      "de": "Für den Einkaufswagen brauche ich eine Münze.",
+      "en": "I need a coin for the shopping cart.",
+      "term": "der Einkaufswagen"
+    },
+    {
+      "de": "Einen entkoffeinierten Kaffee, bitte.",
+      "en": "A decaffeinated coffee, please.",
+      "term": "möchten"
+    },
+    {
+      "de": "Der Reis steht im untersten Regal.",
+      "en": "The rice is on the bottom shelf.",
+      "term": "finden"
+    },
+    {
+      "de": "Entschuldigung, wo finde ich die Milch?",
+      "en": "Excuse me, where do I find the milk?",
+      "term": "wo finde ich"
+    },
+    {
+      "de": "Ist das Brot von heute?",
+      "en": "Was this bread made today?",
+      "term": "Wo gibt es"
+    },
+    {
+      "de": "Das Brot kostet zweieinhalb Euro.",
+      "en": "The bread costs two and a half euros.",
+      "term": "kosten"
+    },
+    {
+      "de": "Das macht zehn Euro, bitte.",
+      "en": "That makes ten euros, please.",
+      "term": "Das macht ... Euro"
+    },
+    {
+      "de": "Ich nehme den Kassenzettel.",
+      "en": "I'll take the receipt.",
+      "term": "der Kassenzettel"
+    },
+    {
+      "de": "Ich möchte Geld wechseln.",
+      "en": "I would like to change money.",
+      "term": "wechseln"
+    },
+    {
+      "de": "Können Sie wechseln, bitte?",
+      "en": "Can you change money, please?",
+      "term": "Können Sie wechseln"
+    },
+    {
+      "de": "Guten Appetit!",
+      "en": "Bon appetit!",
+      "term": "Guten Appetit"
+    },
+    {
+      "de": "Danke, gleichfalls.",
+      "en": "Thank you, same to you.",
+      "term": "Danke, gleichfalls"
+    },
+    {
+      "de": "Ich bin fertig.",
+      "en": "I am finished.",
+      "term": "fertig"
+    },
+    {
+      "de": "Ich lasse den Tee ziehen.",
+      "en": "I let the tea steep.",
+      "term": "nehmen"
+    },
+    {
+      "de": "Ich frühstücke ausnahmsweise unterwegs.",
+      "en": "For a change, I have breakfast on the go.",
+      "term": "frühstücken"
+    },
+    {
+      "de": "Zum Abendessen wärmen wir Reste auf.",
+      "en": "We reheat leftovers for dinner.",
+      "term": "das Abendessen"
+    },
+    {
+      "de": "Das Gericht ist sehr lecker.",
+      "en": "The dish is very delicious.",
+      "term": "das Gericht"
+    },
+    {
+      "de": "Ich bestelle eine Pizza zum Mitnehmen.",
+      "en": "I order a pizza to take away.",
+      "term": "die Pizza"
+    },
+    {
+      "de": "Die Pommes frites sind knusprig.",
+      "en": "The fries are crispy.",
+      "term": "die Pommes frites"
+    },
+    {
+      "de": "Mittags esse ich in der Kantine.",
+      "en": "At lunchtime I eat in the canteen.",
+      "term": "mittags"
+    },
+    {
+      "de": "Danke für die Einladung zum Abendessen.",
+      "en": "Thank you for the dinner invitation.",
+      "term": "die Einladung"
+    },
+    {
+      "de": "Obst ist gesund.",
+      "en": "Fruit is healthy.",
+      "term": "gesund"
+    },
+    {
+      "de": "Ich halbiere die Tomaten.",
+      "en": "I cut the tomatoes in half.",
+      "term": "waschen"
+    },
+    {
+      "de": "Ich schneide das Brot in Scheiben.",
+      "en": "I slice the bread.",
+      "term": "schneiden"
+    },
+    {
+      "de": "Die Würstchen sind noch nicht durch.",
+      "en": "The sausages are not cooked through yet.",
+      "term": "grillen"
+    },
+    {
+      "de": "Die Suppe schmeckt etwas versalzen.",
+      "en": "The soup tastes a little too salty.",
+      "term": "probieren"
+    },
+    {
+      "de": "Ich vertrage keinen starken Kaffee.",
+      "en": "I cannot tolerate strong coffee.",
+      "term": "wenig"
+    },
+    {
+      "de": "Ich achte auf ausgewogenes Essen.",
+      "en": "I pay attention to eating balanced meals.",
+      "term": "wichtig"
+    }
+  ]
+}

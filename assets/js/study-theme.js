@@ -58,8 +58,8 @@ document.addEventListener('DOMContentLoaded', () => {
     openFromHash();
   };
 
-  // Build the six-panel chapter explorer when a page does not provide one.
-  const chapter = document.querySelector('body.study-page.study-quiz > .container');
+  // Build a study-first chapter explorer, without a quiz or test stage.
+  const chapter = document.querySelector('body.study-page.study-chapter > .container');
   if (!chapter) return;
   const chapterTitle = chapter.querySelector('.header .chapter-badge')?.textContent.trim();
   const mainHeading = chapter.querySelector('.header h1');
@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const copy = summary.cloneNode(true);
     copy.querySelectorAll('.topic-title-en').forEach((span) => span.remove());
     const title = copy.textContent.replace(/^[^\p{L}\p{N}]+/u, '').trim();
-    const explicitGroup = details.dataset.topicGroup;
+    const explicitGroup = details.dataset.topicGroup === 'uebungen' ? 'grammatik' : details.dataset.topicGroup;
     const isReference = explicitGroup ? explicitGroup === 'wortschatz' : details.classList.contains('reference-details');
     const isReading = explicitGroup ? explicitGroup === 'texte' : /Transkription|Brief|E-Mail|Nachrichten|Lesen/i.test(title) && !isReference;
     const group = explicitGroup || (isReference ? 'wortschatz' : isReading ? 'texte' : 'grammatik');
@@ -89,7 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
   chapterTopics.forEach((title) => {
     const normalized = title.toLocaleLowerCase('de').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
     const match = detailTopics.find((item) => item.normalizedTitle === normalized);
-    const group = match?.group || (/\b(?:übung|aufgabe|training)\b/i.test(title) ? 'uebungen' : 'wortschatz');
+    const group = match?.group || 'wortschatz';
     topicLinks[group].push({ title, href: '#' + (match?.details.id || '') });
   });
   chapter.querySelectorAll(':scope > .header .chapter-topics').forEach((paragraph) => paragraph.remove());
@@ -106,15 +106,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const content = document.createElement('div');
   content.className = 'topic-content';
   const labels = [
+    ['wortschatz', 'Wortschatz & Beispiele', 'Vocabulary & examples'],
     ['texte', 'Texte & Lesen', 'Texts & readings'],
-    ['wortschatz', 'Wortschatz', 'Vocabulary'],
     ['grammatik', 'Grammatik & Hinweise', 'Grammar & notes'],
     ['themen', 'Themen', 'Topics'],
-    ['uebungen', 'Übungen', 'Exercises'],
     ['gespraeche', 'Gespräche', 'Conversations']
   ];
   const firstPopulatedIndex = Math.max(0, labels.findIndex(([key]) => panels[key].length || topicLinks[key].length));
-  labels.forEach(([key, german, english], index) => {
+  labels.filter(([key]) => panels[key].length || topicLinks[key].length).forEach(([key, german, english], index) => {
     const isInitial = index === firstPopulatedIndex;
     const id = 'themen-' + key;
     const tab = document.createElement('a');

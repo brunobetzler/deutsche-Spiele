@@ -1,0 +1,672 @@
+{
+  "chapter": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html",
+  "groups": [
+    {
+      "id": "familie",
+      "title": "Familie & Beziehungen",
+      "titleEn": "Family & relationships",
+      "keywords": [
+        "die Familie",
+        "der/die Verwandte",
+        "das Baby",
+        "das Kind",
+        "der Junge",
+        "das Mädchen"
+      ],
+      "rows": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        79,
+        80
+      ]
+    },
+    {
+      "id": "uhrzeit",
+      "title": "Uhrzeit & Pünktlichkeit",
+      "titleEn": "Time & punctuality",
+      "keywords": [
+        "die Uhr",
+        "Wie viel Uhr ist es?",
+        "vier Uhr",
+        "Es ist Viertel vor vier.",
+        "Es ist Viertel nach vier.",
+        "Es ist halb fünf."
+      ],
+      "rows": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        55,
+        56
+      ]
+    },
+    {
+      "id": "termine",
+      "title": "Termine & Verabredungen",
+      "titleEn": "Appointments & making plans",
+      "keywords": [
+        "besuchen",
+        "treffen",
+        "die Nachricht",
+        "die Zeit",
+        "Hast du morgen Zeit?",
+        "telefonieren"
+      ],
+      "rows": [
+        2,
+        3,
+        4,
+        51,
+        52,
+        53,
+        54,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        88
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Tagesablauf, Schule & Arbeit",
+      "titleEn": "Daily routine, school & work",
+      "keywords": [
+        "schlafen",
+        "duschen",
+        "die Uni",
+        "in die Schule fahren",
+        "die Mensa",
+        "die Bibliothek"
+      ],
+      "rows": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "id": "freizeit",
+      "title": "Freizeit, Feiern & Musikinstrumente",
+      "titleEn": "Free time, celebrations & musical instruments",
+      "keywords": [
+        "die Musikschule",
+        "die Party",
+        "eine Party machen",
+        "die Bar",
+        "sitzen",
+        "der Sport"
+      ],
+      "rows": [
+        9,
+        60,
+        61,
+        62,
+        63,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "id": "reden",
+      "title": "Reaktionen & Redemittel",
+      "titleEn": "Reactions & useful phrases",
+      "keywords": [
+        "die Idee",
+        "Gute Idee!",
+        "liebe Grüße",
+        "willkommen",
+        "cool",
+        "falsch"
+      ],
+      "rows": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        89,
+        90,
+        91,
+        92
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Ich schlafe am Wochenende aus.",
+      "en": "I sleep in at the weekend.",
+      "term": "schlafen",
+      "acceptedDe": [
+        "Ich schlafe am Wochenende lange.",
+        "Am Wochenende bleibe ich lange im Bett."
+      ]
+    },
+    {
+      "de": "Ich dusche abwechselnd warm und kalt.",
+      "en": "I alternate between warm and cold water when I shower.",
+      "term": "duschen"
+    },
+    {
+      "de": "Ich besuche meine Oma im Pflegeheim.",
+      "en": "I visit my grandma in the care home.",
+      "term": "besuchen"
+    },
+    {
+      "de": "Ich treffe meine Freunde am vereinbarten Treffpunkt.",
+      "en": "I meet my friends at the agreed meeting point.",
+      "term": "treffen"
+    },
+    {
+      "de": "Ich leite dir die Nachricht weiter.",
+      "en": "I forward the message to you.",
+      "term": "die Nachricht"
+    },
+    {
+      "de": "Meine Schwester schreibt sich an der Uni ein.",
+      "en": "My sister enrols at university.",
+      "term": "die Uni"
+    },
+    {
+      "de": "Ich fahre mit dem Schulbus in die Schule.",
+      "en": "I go to school on the school bus.",
+      "term": "in die Schule fahren"
+    },
+    {
+      "de": "In der Mensa geben wir unser Geschirr zurück.",
+      "en": "In the cafeteria, we return our used dishes.",
+      "term": "die Mensa"
+    },
+    {
+      "de": "Ich verlängere die Leihfrist in der Bibliothek.",
+      "en": "I extend the loan period at the library.",
+      "term": "die Bibliothek"
+    },
+    {
+      "de": "Mein Bruder meldet sich in der Musikschule an.",
+      "en": "My brother signs up at the music school.",
+      "term": "die Musikschule"
+    },
+    {
+      "de": "Ich gebe meine Hausaufgaben rechtzeitig ab.",
+      "en": "I hand in my homework on time.",
+      "term": "die Hausaufgabe"
+    },
+    {
+      "de": "Mein Vater blättert in der Zeitung.",
+      "en": "My father browses through the newspaper.",
+      "term": "die Zeitung"
+    },
+    {
+      "de": "Ich arbeite am Computer im Homeoffice.",
+      "en": "I work on the computer from home.",
+      "term": "am Computer arbeiten"
+    },
+    {
+      "de": "Auf der Homepage stehen die Öffnungszeiten.",
+      "en": "The opening hours are listed on the homepage.",
+      "term": "die Homepage"
+    },
+    {
+      "de": "Unter Stress vergesse ich meine Termine.",
+      "en": "Under stress, I forget my appointments.",
+      "term": "der Stress"
+    },
+    {
+      "de": "Meine Uhr geht zehn Minuten nach.",
+      "en": "My watch is ten minutes slow.",
+      "term": "die Uhr"
+    },
+    {
+      "de": "Wie viel Uhr ist es?",
+      "en": "What time is it?",
+      "term": "Wie viel Uhr ist es?"
+    },
+    {
+      "de": "Um vier Uhr endet die Sprechstunde.",
+      "en": "Consultation hours end at four o’clock.",
+      "term": "vier Uhr"
+    },
+    {
+      "de": "Es ist Viertel vor vier.",
+      "en": "It is a quarter to four.",
+      "term": "Es ist Viertel vor vier."
+    },
+    {
+      "de": "Es ist Viertel nach vier.",
+      "en": "It is a quarter past four.",
+      "term": "Es ist Viertel nach vier."
+    },
+    {
+      "de": "Es ist halb fünf.",
+      "en": "It is half past four.",
+      "term": "Es ist halb fünf."
+    },
+    {
+      "de": "Es ist kurz vor vier.",
+      "en": "It is shortly before four.",
+      "term": "Es ist kurz vor vier."
+    },
+    {
+      "de": "Es ist zehn nach vier.",
+      "en": "It is ten past four.",
+      "term": "Es ist zehn nach vier."
+    },
+    {
+      "de": "Eine Minute hat sechzig Sekunden.",
+      "en": "One minute has sixty seconds.",
+      "term": "die Sekunde"
+    },
+    {
+      "de": "Der Film beginnt in fünf Minuten.",
+      "en": "The movie starts in five minutes.",
+      "term": "die Minute"
+    },
+    {
+      "de": "Ich lerne eine halbe Stunde.",
+      "en": "I study for half an hour.",
+      "term": "eine halbe Stunde"
+    },
+    {
+      "de": "Wegen der Verspätung verpasse ich den Anschluss.",
+      "en": "Because of the delay, I miss my connection.",
+      "term": "die Verspätung"
+    },
+    {
+      "de": "Der Bus fährt pünktlich ab.",
+      "en": "The bus departs on time.",
+      "term": "pünktlich"
+    },
+    {
+      "de": "Komm nicht zu spät zum Vorstellungsgespräch!",
+      "en": "Don’t be late for the job interview!",
+      "term": "zu spät kommen"
+    },
+    {
+      "de": "Meine Familie hält zusammen.",
+      "en": "My family sticks together.",
+      "term": "die Familie"
+    },
+    {
+      "de": "Ich übernachte bei meinen Verwandten.",
+      "en": "I stay overnight with my relatives.",
+      "term": "der/die Verwandte"
+    },
+    {
+      "de": "Das Baby wacht nachts häufig auf.",
+      "en": "The baby often wakes up at night.",
+      "term": "das Baby"
+    },
+    {
+      "de": "Das Kind zieht sich selbst an.",
+      "en": "The child gets dressed independently.",
+      "term": "das Kind"
+    },
+    {
+      "de": "Der Junge räumt sein Zimmer auf.",
+      "en": "The boy tidies his room.",
+      "term": "der Junge"
+    },
+    {
+      "de": "Das Mädchen nimmt am Chor teil.",
+      "en": "The girl takes part in the choir.",
+      "term": "das Mädchen"
+    },
+    {
+      "de": "Ich hole meinen Sohn vom Kindergarten ab.",
+      "en": "I pick up my son from kindergarten.",
+      "term": "der Sohn"
+    },
+    {
+      "de": "Meine Tochter begleitet den Chor am Klavier.",
+      "en": "My daughter accompanies the choir on the piano.",
+      "term": "die Tochter"
+    },
+    {
+      "de": "Meine Mutter teilt die Hausarbeit auf.",
+      "en": "My mother divides up the housework.",
+      "term": "die Mutter"
+    },
+    {
+      "de": "Mein Vater arbeitet im Schichtdienst.",
+      "en": "My father works shifts.",
+      "term": "der Vater"
+    },
+    {
+      "de": "Meine Eltern ziehen nach Hanoi um.",
+      "en": "My parents are moving to Hanoi.",
+      "term": "die Eltern"
+    },
+    {
+      "de": "Mein Bruder bewirbt sich um einen Ausbildungsplatz.",
+      "en": "My brother applies for a vocational training position.",
+      "term": "der Bruder"
+    },
+    {
+      "de": "Meine Schwester bereitet sich auf die Deutschprüfung vor.",
+      "en": "My sister prepares for the German exam.",
+      "term": "die Schwester"
+    },
+    {
+      "de": "Ich teile mir ein Zimmer mit meinen Geschwistern.",
+      "en": "I share a room with my siblings.",
+      "term": "die Geschwister"
+    },
+    {
+      "de": "Meine Großmutter liest ihren Enkeln vor.",
+      "en": "My grandmother reads aloud to her grandchildren.",
+      "term": "die Großmutter"
+    },
+    {
+      "de": "Mein Großvater geht nächstes Jahr in Rente.",
+      "en": "My grandfather retires next year.",
+      "term": "der Großvater"
+    },
+    {
+      "de": "Mein Opa passt auf die Enkel auf.",
+      "term": "der Opa",
+      "en": "My grandpa looks after the grandchildren."
+    },
+    {
+      "de": "Meine Großeltern wohnen auf dem Land.",
+      "en": "My grandparents live in the countryside.",
+      "term": "die Großeltern"
+    },
+    {
+      "de": "Mein Mann übernimmt heute den Einkauf.",
+      "en": "My husband takes care of the shopping today.",
+      "term": "der Mann"
+    },
+    {
+      "de": "Meine Frau vereinbart einen Vorsorgetermin.",
+      "en": "My wife arranges a preventive check-up appointment.",
+      "term": "die Frau"
+    },
+    {
+      "de": "Beim Familienstand kreuze ich „ledig“ an.",
+      "en": "Under marital status, I tick “never married”.",
+      "term": "ledig"
+    },
+    {
+      "de": "Meine Eltern sind seit dreißig Jahren verheiratet.",
+      "en": "My parents have been married for thirty years.",
+      "term": "verheiratet"
+    },
+    {
+      "de": "Ich nehme mir Zeit für meine Familie.",
+      "acceptedDe": [
+        "Ich verbringe Zeit mit meiner Familie."
+      ],
+      "en": "I make time for my family.",
+      "term": "die Zeit"
+    },
+    {
+      "de": "Hast du morgen Zeit?",
+      "en": "Do you have time tomorrow?",
+      "term": "Hast du morgen Zeit?"
+    },
+    {
+      "de": "Beim Telefonieren bricht die Verbindung ab.",
+      "en": "The connection drops during the phone call.",
+      "term": "telefonieren"
+    },
+    {
+      "de": "Auf Wiederhören!",
+      "en": "Goodbye! (on the phone)",
+      "term": "Auf Wiederhören!"
+    },
+    {
+      "de": "Am Montag fällt der Deutschkurs aus.",
+      "en": "The German course is cancelled on Monday.",
+      "term": "am"
+    },
+    {
+      "de": "Von Montag bis Freitag bin ich durchgehend erreichbar.",
+      "en": "From Monday to Friday, I am available to contact throughout.",
+      "term": "von ... bis"
+    },
+    {
+      "de": "Ich kann den Termin nicht wahrnehmen.",
+      "en": "I cannot attend the appointment.",
+      "term": "können"
+    },
+    {
+      "de": "Ich muss meinen Termin verschieben.",
+      "en": "I have to reschedule my appointment.",
+      "term": "müssen"
+    },
+    {
+      "de": "Ich will mir das Rauchen abgewöhnen.",
+      "en": "I want to give up smoking.",
+      "term": "wollen",
+      "acceptedDe": [
+        "Ich will das Rauchen aufgeben."
+      ]
+    },
+    {
+      "de": "Für die Party sage ich allen Bescheid.",
+      "acceptedDe": [
+        "Ich sage allen wegen der Party Bescheid."
+      ],
+      "en": "I let everyone know about the party.",
+      "term": "die Party"
+    },
+    {
+      "de": "Wir machen eine Party zum Einzug.",
+      "en": "We throw a housewarming party.",
+      "term": "eine Party machen"
+    },
+    {
+      "de": "In der Bar gilt Selbstbedienung.",
+      "en": "The bar is self-service.",
+      "term": "die Bar"
+    },
+    {
+      "de": "Ich sitze meinem Bruder gegenüber.",
+      "en": "I sit opposite my brother.",
+      "term": "sitzen"
+    },
+    {
+      "de": "Ich trage den Termin in meinen Kalender ein.",
+      "en": "I enter the appointment in my calendar.",
+      "term": "der Kalender"
+    },
+    {
+      "de": "Die Besprechung wird auf morgen verschoben.",
+      "en": "The meeting is postponed until tomorrow.",
+      "term": "die Besprechung"
+    },
+    {
+      "de": "Guten Tag. Was kann ich für Sie tun?",
+      "en": "Good day. What can I do for you?",
+      "term": "Was kann ich für Sie tun?"
+    },
+    {
+      "de": "Ich hätte gern einen Termin.",
+      "en": "I would like an appointment.",
+      "term": "Ich hätte gern einen Termin."
+    },
+    {
+      "de": "Haben Sie am Montag einen Termin frei?",
+      "en": "Do you have a free appointment on Monday?",
+      "term": "Haben Sie am ... einen Termin frei?"
+    },
+    {
+      "de": "Geht es am Dienstag um zehn Uhr?",
+      "en": "Does Tuesday at ten o'clock work?",
+      "term": "Geht es am ... um ...?"
+    },
+    {
+      "de": "Nein, das geht leider nicht.",
+      "en": "No, unfortunately that doesn't work.",
+      "term": "Nein, das geht leider nicht."
+    },
+    {
+      "de": "Ich melde mich heute krank.",
+      "en": "I call in sick today.",
+      "term": "krank"
+    },
+    {
+      "de": "Beim Sport baue ich Stress ab.",
+      "en": "I relieve stress through exercise.",
+      "term": "der Sport"
+    },
+    {
+      "de": "Der Ball rollt unter das Sofa.",
+      "en": "The ball rolls under the sofa.",
+      "term": "der Ball"
+    },
+    {
+      "de": "Mein Motorrad springt nicht an.",
+      "en": "My motorcycle won’t start.",
+      "term": "das Motorrad"
+    },
+    {
+      "de": "Ich stimme die Saiten meiner Geige.",
+      "en": "I tune the strings of my violin.",
+      "term": "die Geige"
+    },
+    {
+      "de": "Ich übe, auf der Geige zu spielen.",
+      "acceptedDe": [
+        "Ich übe, Geige zu spielen.",
+        "Ich übe Geige."
+      ],
+      "en": "I practise playing the violin.",
+      "term": "Geige spielen"
+    },
+    {
+      "de": "Für das Saxofon brauche ich ein Mundstück.",
+      "en": "I need a mouthpiece for the saxophone.",
+      "term": "das Saxofon"
+    },
+    {
+      "de": "Mein Bruder bläst in die Trompete.",
+      "en": "My brother blows into the trumpet.",
+      "term": "die Trompete"
+    },
+    {
+      "de": "Ich führe den Hund an der Leine.",
+      "en": "I walk the dog on a leash.",
+      "term": "der Hund"
+    },
+    {
+      "de": "Der Nachtisch ist mir zu süß.",
+      "en": "The dessert is too sweet for me.",
+      "term": "süß"
+    },
+    {
+      "de": "Deine Idee lässt sich leicht umsetzen.",
+      "en": "Your idea is easy to put into practice.",
+      "term": "die Idee"
+    },
+    {
+      "de": "Gute Idee!",
+      "en": "Good idea!",
+      "term": "Gute Idee!"
+    },
+    {
+      "de": "Liebe Grüße, Anna.",
+      "en": "Warm regards, Anna.",
+      "term": "liebe Grüße"
+    },
+    {
+      "de": "Herzlich willkommen!",
+      "en": "Warmly welcome!",
+      "term": "willkommen"
+    },
+    {
+      "de": "Bleib cool, wir kriegen das hin!",
+      "en": "Stay cool, we’ll manage it!",
+      "term": "cool"
+    },
+    {
+      "de": "Sie haben mich falsch verstanden.",
+      "en": "You have misunderstood me.",
+      "term": "falsch"
+    },
+    {
+      "de": "Wir gehen dem Problem auf den Grund.",
+      "en": "We get to the bottom of the problem.",
+      "term": "das Problem"
+    },
+    {
+      "de": "Die Praxis nimmt keine neuen Patienten auf.",
+      "en": "The practice is not accepting new patients.",
+      "term": "die Praxis"
+    },
+    {
+      "de": "Schade!",
+      "en": "What a pity! / Too bad!",
+      "term": "schade"
+    },
+    {
+      "de": "Tut mir leid. Ich bin zu spät.",
+      "en": "I'm sorry. I am too late.",
+      "term": "Tut mir leid."
+    },
+    {
+      "de": "Bitte entschuldigen Sie.",
+      "en": "Please excuse me.",
+      "term": "Bitte entschuldigen Sie."
+    },
+    {
+      "de": "Macht nichts.",
+      "en": "It doesn't matter. / No worries.",
+      "term": "Macht nichts."
+    }
+  ]
+}

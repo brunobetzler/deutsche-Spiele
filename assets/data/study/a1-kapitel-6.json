@@ -1,0 +1,682 @@
+{
+  "chapter": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html",
+  "groups": [
+    {
+      "id": "freizeit",
+      "title": "Sport, Ausflüge & Verabredungen",
+      "titleEn": "Sports, outings & making plans",
+      "keywords": [
+        "ins Fitness-Studio gehen",
+        "klettern",
+        "Ski fahren",
+        "wandern",
+        "einen Ausflug machen",
+        "die Fahrradtour"
+      ],
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        26,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        80,
+        91,
+        93,
+        94,
+        95,
+        96
+      ]
+    },
+    {
+      "id": "feiern",
+      "title": "Feste, Partys & Geschenke",
+      "titleEn": "Celebrations, parties & gifts",
+      "keywords": [
+        "das Fest",
+        "feiern",
+        "der Geburtstag",
+        "werden",
+        "schenken",
+        "das Geschenk"
+      ],
+      "rows": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Eine Mail schreiben",
+      "titleEn": "Writing an email",
+      "keywords": [
+        "die Mail",
+        "schicken",
+        "der Betreff",
+        "die Anrede",
+        "herzliche Grüße"
+      ],
+      "rows": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "id": "restaurant",
+      "title": "Im Restaurant: bestellen & bezahlen",
+      "titleEn": "At the restaurant: ordering & paying",
+      "keywords": [
+        "die Schorle",
+        "das Eis",
+        "die Salami",
+        "das Schnitzel",
+        "die Tomatensuppe",
+        "das Sandwich"
+      ],
+      "rows": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        88
+      ]
+    },
+    {
+      "id": "tisch",
+      "title": "Geschirr & Besteck",
+      "titleEn": "Dishes & cutlery",
+      "keywords": [
+        "auf dem Tisch",
+        "Auf dem Tisch",
+        "die Gabel",
+        "das Messer",
+        "der Löffel",
+        "das Glas"
+      ],
+      "rows": [
+        35,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Erlebnisse & Redemittel",
+      "titleEn": "Experiences & useful phrases",
+      "keywords": [
+        "glauben",
+        "genießen",
+        "passieren",
+        "zu Hause",
+        "kalt",
+        "warm"
+      ],
+      "rows": [
+        79,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        89,
+        90,
+        92
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Ich melde mich im Fitness-Studio zum Probetraining an.",
+      "en": "I sign up for a trial session at the gym.",
+      "term": "ins Fitness-Studio gehen"
+    },
+    {
+      "de": "Beim Klettern sichere ich meinen Partner.",
+      "en": "I belay my partner while climbing.",
+      "term": "klettern"
+    },
+    {
+      "de": "Ich lerne, auf steilen Pisten Ski zu fahren.",
+      "en": "I learn to ski on steep slopes.",
+      "term": "Ski fahren"
+    },
+    {
+      "de": "Wir wandern auf einem ausgeschilderten Weg.",
+      "en": "We hike along a signposted trail.",
+      "term": "wandern"
+    },
+    {
+      "de": "Wir machen einen Ausflug ins Grüne.",
+      "en": "We take a trip into the countryside.",
+      "term": "einen Ausflug machen"
+    },
+    {
+      "de": "Für die Fahrradtour leihen wir uns Räder aus.",
+      "en": "We rent bikes for the bike tour.",
+      "term": "die Fahrradtour"
+    },
+    {
+      "de": "Zum Picknick bringen alle etwas mit.",
+      "en": "Everyone brings something to the picnic.",
+      "term": "das Picknick"
+    },
+    {
+      "de": "Das Fest findet trotz Regen statt.",
+      "en": "The celebration takes place despite the rain.",
+      "term": "das Fest"
+    },
+    {
+      "de": "Wir feiern unseren Einzug mit den Nachbarn.",
+      "en": "We celebrate moving in with the neighbours.",
+      "term": "feiern"
+    },
+    {
+      "de": "Zum Geburtstag wünsche ich mir einen Ausflug.",
+      "en": "I wish for a day trip for my birthday.",
+      "term": "der Geburtstag"
+    },
+    {
+      "de": "Was möchtest du später werden?",
+      "en": "What would you like to become in the future?",
+      "term": "werden"
+    },
+    {
+      "de": "Ich schenke meiner Mutter einen Blumenstrauß.",
+      "en": "I give my mother a bouquet.",
+      "term": "schenken"
+    },
+    {
+      "de": "Ich packe das Geschenk in Geschenkpapier ein.",
+      "en": "I wrap the present in wrapping paper.",
+      "term": "das Geschenk"
+    },
+    {
+      "de": "Ich lade dich zu meiner Einweihungsparty ein.",
+      "en": "I invite you to my housewarming party.",
+      "term": "einladen"
+    },
+    {
+      "de": "Welches Datum soll ich im Formular eintragen?",
+      "en": "Which date should I enter on the form?",
+      "term": "das Datum"
+    },
+    {
+      "de": "Verrate bitte nichts von der Überraschung!",
+      "en": "Please don’t reveal the surprise!",
+      "term": "die Überraschung"
+    },
+    {
+      "de": "Achtung, beim Aussteigen kommt ein Radfahrer!",
+      "en": "Watch out, a cyclist is coming as you get off!",
+      "term": "Achtung!"
+    },
+    {
+      "de": "Weißt du, wo wir umsteigen müssen?",
+      "en": "Do you know where we need to change trains?",
+      "term": "wissen"
+    },
+    {
+      "de": "Bring bitte etwas Selbstgebackenes mit.",
+      "en": "Please bring something homemade from the oven.",
+      "term": "mitbringen"
+    },
+    {
+      "de": "Beim gemeinsamen Kochen haben wir viel Spaß.",
+      "en": "We have lots of fun cooking together.",
+      "term": "Spaß haben"
+    },
+    {
+      "de": "Hoffentlich fällt unser Ausflug nicht ins Wasser.",
+      "en": "Hopefully our outing won’t fall through.",
+      "term": "hoffentlich"
+    },
+    {
+      "de": "Ich beantworte deine Mail spätestens morgen.",
+      "en": "I’ll answer your email by tomorrow at the latest.",
+      "term": "die Mail"
+    },
+    {
+      "de": "Ich schicke dir die Einladung als Anhang.",
+      "en": "I send you the invitation as an attachment.",
+      "term": "schicken"
+    },
+    {
+      "de": "Im Betreff nenne ich den Anlass der Mail.",
+      "en": "In the subject line, I state the reason for the email.",
+      "term": "der Betreff"
+    },
+    {
+      "de": "Welche Anrede passt zu einer formellen Mail?",
+      "en": "Which greeting suits a formal email?",
+      "term": "die Anrede"
+    },
+    {
+      "de": "Herzliche Grüße an deine Familie!",
+      "en": "Warm regards to your family!",
+      "term": "herzliche Grüße"
+    },
+    {
+      "de": "Könnten Sie mir bitte die Speisekarte bringen?",
+      "en": "Could you please bring me the menu?",
+      "term": "die Speisekarte"
+    },
+    {
+      "de": "Ich hätte gern eine Apfelschorle ohne Eis.",
+      "en": "I’d like an apple juice spritzer without ice.",
+      "term": "die Schorle"
+    },
+    {
+      "de": "Das Eis schmilzt in der Sonne.",
+      "en": "The ice cream melts in the sun.",
+      "term": "das Eis"
+    },
+    {
+      "de": "Ist auf dieser Pizza Salami oder Schinken?",
+      "en": "Does this pizza have salami or ham on it?",
+      "term": "die Salami"
+    },
+    {
+      "de": "Zum Schnitzel hätte ich gern Bratkartoffeln.",
+      "en": "I’d like fried potatoes with the schnitzel.",
+      "term": "das Schnitzel"
+    },
+    {
+      "de": "Können Sie die Tomatensuppe ohne Sahne servieren?",
+      "en": "Can you serve the tomato soup without cream?",
+      "term": "die Tomatensuppe"
+    },
+    {
+      "de": "Ich belege mein Sandwich mit Käse und Gurken.",
+      "en": "I fill my sandwich with cheese and cucumber.",
+      "term": "das Sandwich"
+    },
+    {
+      "de": "Vom Wandern bekomme ich Durst.",
+      "en": "Hiking makes me thirsty.",
+      "term": "der Durst"
+    },
+    {
+      "de": "Ich habe keinen Hunger mehr, ich bin satt.",
+      "en": "I’m no longer hungry; I’m full.",
+      "term": "der Hunger"
+    },
+    {
+      "de": "Leg die Speisekarte bitte auf den Tisch.",
+      "en": "Please put the menu on the table.",
+      "term": "auf dem Tisch"
+    },
+    {
+      "de": "Können wir unsere Bestellung noch ändern?",
+      "en": "Can we still change our order?",
+      "term": "die Bestellung"
+    },
+    {
+      "de": "Ich bestelle das Tagesgericht ohne Beilage.",
+      "en": "I order the dish of the day without a side dish.",
+      "term": "bestellen"
+    },
+    {
+      "de": "Könnten Sie uns noch zwei Gläser bringen?",
+      "en": "Could you bring us two more glasses?",
+      "term": "bringen"
+    },
+    {
+      "de": "Für wen ist der Kaffee ohne Milch?",
+      "en": "Who is the coffee without milk for?",
+      "term": "Für wen ist"
+    },
+    {
+      "de": "Kann ich den Restbetrag bar bezahlen?",
+      "en": "Can I pay the remaining amount in cash?",
+      "term": "bezahlen"
+    },
+    {
+      "de": "Ich zahle meinen Anteil getrennt.",
+      "en": "I pay my share separately.",
+      "term": "zahlen"
+    },
+    {
+      "de": "Könnten Sie die Rechnung bitte aufteilen?",
+      "en": "Could you please split the bill?",
+      "term": "die Rechnung"
+    },
+    {
+      "de": "Zusammen, bitte. Ich übernehme die Rechnung.",
+      "en": "Together, please. I’ll cover the bill.",
+      "term": "Zusammen oder getrennt"
+    },
+    {
+      "de": "Ist das Trinkgeld im Preis enthalten?",
+      "en": "Is the tip included in the price?",
+      "term": "das Trinkgeld"
+    },
+    {
+      "de": "Geben Sie mir bitte auf zwanzig Euro heraus.",
+      "en": "Please give me change from twenty euros.",
+      "term": "geben"
+    },
+    {
+      "de": "Stimmt so.",
+      "en": "Keep the change.",
+      "term": "Stimmt so"
+    },
+    {
+      "de": "Lass dein Handy nicht auf dem Tisch liegen!",
+      "en": "Don’t leave your phone on the table!",
+      "term": "Auf dem Tisch"
+    },
+    {
+      "de": "Mit der Gabel halte ich das Fleisch fest.",
+      "en": "I hold the meat in place with the fork.",
+      "term": "die Gabel"
+    },
+    {
+      "de": "Mit diesem stumpfen Messer kann ich kaum schneiden.",
+      "en": "I can hardly cut with this blunt knife.",
+      "term": "das Messer"
+    },
+    {
+      "de": "Kannst du mir bitte einen Löffel reichen?",
+      "en": "Could you pass me a spoon, please?",
+      "term": "der Löffel"
+    },
+    {
+      "de": "Schenk mir bitte ein halbes Glas ein.",
+      "en": "Please pour me half a glass.",
+      "term": "das Glas"
+    },
+    {
+      "de": "Die Tasse hat einen Sprung.",
+      "en": "The cup has a crack.",
+      "term": "die Tasse"
+    },
+    {
+      "de": "Stell die Teller bitte aufeinander.",
+      "en": "Please stack the plates.",
+      "term": "der Teller"
+    },
+    {
+      "de": "Ich wische den Tisch mit einer Serviette ab.",
+      "en": "I wipe the table with a napkin.",
+      "term": "die Serviette"
+    },
+    {
+      "de": "Das Besteck kommt in die Schublade.",
+      "en": "The cutlery goes in the drawer.",
+      "term": "das Besteck"
+    },
+    {
+      "de": "In der Kneipe um die Ecke läuft Livemusik.",
+      "en": "The pub around the corner has live music.",
+      "term": "die Kneipe"
+    },
+    {
+      "de": "Im Kaffeehaus bestellen wir ein Stück Sachertorte.",
+      "en": "We order a slice of Sachertorte at the coffee house.",
+      "term": "das Kaffeehaus"
+    },
+    {
+      "de": "Für dieses Lokal sollte man vorab reservieren.",
+      "en": "You should book ahead for this restaurant.",
+      "term": "das Lokal"
+    },
+    {
+      "de": "In diesem Biergarten darf man eigenes Essen mitbringen.",
+      "en": "At this beer garden, you may bring your own food.",
+      "term": "der Biergarten"
+    },
+    {
+      "de": "Auf der Bank ist noch ein Platz frei.",
+      "en": "There’s still a seat available on the bench.",
+      "term": "die Bank"
+    },
+    {
+      "de": "Bei Selbstbedienung holen wir die Getränke selbst.",
+      "en": "With self-service, we fetch the drinks ourselves.",
+      "term": "die Selbstbedienung"
+    },
+    {
+      "de": "Ist das Café auch an Feiertagen geöffnet?",
+      "en": "Is the café also open on public holidays?",
+      "term": "geöffnet"
+    },
+    {
+      "de": "Können wir trotz der Kälte draußen sitzen?",
+      "en": "Can we sit outside despite the cold?",
+      "term": "draußen"
+    },
+    {
+      "de": "Im Programm steht eine Führung durch die Altstadt.",
+      "en": "The programme includes a guided tour of the old town.",
+      "term": "das Programm"
+    },
+    {
+      "de": "Was ist los?",
+      "en": "What's going on?",
+      "term": "los sein"
+    },
+    {
+      "de": "Ich habe keine Lust, allein auszugehen.",
+      "en": "I don’t feel like going out alone.",
+      "term": "keine Lust haben"
+    },
+    {
+      "de": "Kommst du mit zum Straßenfest?",
+      "en": "Are you coming along to the street festival?",
+      "term": "mitkommen"
+    },
+    {
+      "de": "Wir vereinbaren den Bahnhof als Treffpunkt.",
+      "en": "We agree on the station as our meeting point.",
+      "term": "der Treffpunkt"
+    },
+    {
+      "de": "Für Kinder ist der Eintritt kostenlos.",
+      "en": "Admission is free for children.",
+      "term": "der Eintritt"
+    },
+    {
+      "de": "Ist eine Anmeldung erforderlich?",
+      "en": "Is registration required?",
+      "term": "die Anmeldung"
+    },
+    {
+      "de": "Der Film beginnt mit einer Rückblende.",
+      "en": "The film begins with a flashback.",
+      "term": "beginnen"
+    },
+    {
+      "de": "Der Kurs endet mit einer Abschlussprüfung.",
+      "en": "The course ends with a final exam.",
+      "term": "enden"
+    },
+    {
+      "de": "Gilt diese Karte auch für die Rückfahrt?",
+      "en": "Is this ticket also valid for the return trip?",
+      "term": "die Karte"
+    },
+    {
+      "de": "Ich hole dich direkt vor dem Eingang ab.",
+      "en": "I pick you up right outside the entrance.",
+      "term": "abholen"
+    },
+    {
+      "de": "Wann fängt die Vorstellung an?",
+      "en": "When does the performance start?",
+      "term": "anfangen"
+    },
+    {
+      "de": "Ich rufe an, um einen Tisch zu reservieren.",
+      "en": "I’m calling to reserve a table.",
+      "term": "anrufen"
+    },
+    {
+      "de": "Hör bitte auf, mich zu unterbrechen!",
+      "en": "Please stop interrupting me!",
+      "term": "aufhören"
+    },
+    {
+      "de": "Darf ich bei eurem Spiel mitmachen?",
+      "en": "May I join your game?",
+      "term": "mitmachen"
+    },
+    {
+      "de": "Ich glaube dir kein Wort.",
+      "en": "I don’t believe a word you say.",
+      "term": "glauben"
+    },
+    {
+      "de": "Wir laufen Gefahr, den Zug zu verpassen.",
+      "en": "We run the risk of missing the train.",
+      "term": "laufen"
+    },
+    {
+      "de": "Wir genießen den Sonnenuntergang am See.",
+      "en": "We enjoy the sunset by the lake.",
+      "term": "genießen"
+    },
+    {
+      "de": "Was passiert, wenn wir zu spät kommen?",
+      "en": "What happens if we arrive late?",
+      "term": "passieren"
+    },
+    {
+      "de": "Fühl dich bei uns wie zu Hause!",
+      "en": "Make yourself at home with us!",
+      "term": "zu Hause"
+    },
+    {
+      "de": "Das Essen wird kalt, bedien dich!",
+      "en": "The food is getting cold; help yourself!",
+      "term": "kalt"
+    },
+    {
+      "de": "Halt die Suppe bitte warm.",
+      "en": "Please keep the soup warm.",
+      "term": "warm"
+    },
+    {
+      "de": "Komm bitte wieder, sobald du Zeit hast.",
+      "en": "Please come again as soon as you have time.",
+      "term": "wieder"
+    },
+    {
+      "de": "Das ist typisch für diese Region.",
+      "en": "That is typical of this region.",
+      "term": "typisch"
+    },
+    {
+      "de": "Das Mitbringen eigener Getränke ist verboten.",
+      "en": "Bringing your own drinks is forbidden.",
+      "term": "verboten",
+      "acceptedDe": [
+        "Eigene Getränke sind nicht gestattet.",
+        "Bitte keine eigenen Getränke mitbringen."
+      ]
+    },
+    {
+      "de": "Überall stehen Schilder mit Wegbeschreibungen.",
+      "en": "There are signs with directions everywhere.",
+      "term": "überall"
+    },
+    {
+      "de": "Besonders gut gefällt mir die Aussicht.",
+      "en": "I especially like the view.",
+      "term": "besonders"
+    },
+    {
+      "de": "Auf dem Spielplatz wechseln sich die Kinder ab.",
+      "en": "The children take turns at the playground.",
+      "term": "der Spielplatz"
+    },
+    {
+      "de": "Je früher wir buchen, desto günstiger wird es.",
+      "en": "The earlier we book, the cheaper it gets.",
+      "term": "früh"
+    },
+    {
+      "de": "Warum nicht?",
+      "en": "Why not?",
+      "term": "Warum nicht"
+    },
+    {
+      "de": "Alles klar?",
+      "en": "Is everything clear/okay?",
+      "term": "Alles klar"
+    },
+    {
+      "de": "Wann denn?",
+      "en": "When then?",
+      "term": "Wann denn"
+    },
+    {
+      "de": "Klingt gut.",
+      "en": "Sounds good.",
+      "term": "Klingt gut"
+    }
+  ]
+}

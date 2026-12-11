@@ -1,0 +1,663 @@
+{
+  "chapter": "chapters/A1/KAPITEL10_Studium_und_Beruf.html",
+  "groups": [
+    {
+      "id": "arbeit",
+      "title": "Arbeit, Bewerbung & Berufe",
+      "titleEn": "Work, job applications & professions",
+      "keywords": [
+        "arbeitslos",
+        "der Arbeitsplatz",
+        "die Stelle",
+        "der Job",
+        "der Saisonjob",
+        "die Karriere"
+      ],
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "studium",
+      "title": "Studium & Weiterbildung",
+      "titleEn": "Studies & further education",
+      "keywords": [
+        "das Studium",
+        "das Semester",
+        "der Unterricht",
+        "die Prüfung",
+        "die Statistik",
+        "die Liste"
+      ],
+      "rows": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "id": "telefon",
+      "title": "Telefonieren im Beruf",
+      "titleEn": "Phone calls at work",
+      "keywords": [
+        "der Anruf",
+        "der Anschluss",
+        "besetzt",
+        "melden",
+        "nachfragen",
+        "verbinden"
+      ],
+      "rows": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "id": "kultur",
+      "title": "Veranstaltungen & Kultur",
+      "titleEn": "Events & culture",
+      "keywords": [
+        "die Veranstaltung",
+        "das Karussell",
+        "der Weihnachtsmarkt",
+        "die Attraktion",
+        "die Bühne",
+        "der Statist"
+      ],
+      "rows": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        72
+      ]
+    },
+    {
+      "id": "freizeit",
+      "title": "Freizeit, Reisen & Familie",
+      "titleEn": "Free time, travel & family",
+      "keywords": [
+        "die Heimat",
+        "das Ausland",
+        "die Ehefrau",
+        "der Ehemann",
+        "beide",
+        "fliegen"
+      ],
+      "rows": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        77,
+        81,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "id": "medien",
+      "title": "Medien & Informationen",
+      "titleEn": "Media & information",
+      "keywords": [
+        "das Internet",
+        "die Nachrichten",
+        "die Radiosendung",
+        "rund ums Jahr"
+      ],
+      "rows": [
+        10,
+        85,
+        86,
+        87
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Zeitangaben & Redemittel",
+      "titleEn": "Time expressions & useful phrases",
+      "keywords": [
+        "durch",
+        "eilig",
+        "freundlich",
+        "leer",
+        "normal",
+        "früher"
+      ],
+      "rows": [
+        11,
+        73,
+        74,
+        75,
+        76,
+        78,
+        79,
+        80,
+        82,
+        83,
+        84
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Seit der Kündigung ist mein Bruder arbeitslos.",
+      "en": "My brother has been unemployed since being dismissed.",
+      "term": "arbeitslos"
+    },
+    {
+      "de": "Mein Arbeitsplatz ist mit öffentlichen Verkehrsmitteln erreichbar.",
+      "en": "My workplace is accessible by public transport.",
+      "term": "der Arbeitsplatz"
+    },
+    {
+      "de": "Die ausgeschriebene Stelle ist bereits besetzt.",
+      "en": "The advertised position has already been filled.",
+      "term": "die Stelle",
+      "achtung": "no article"
+    },
+    {
+      "de": "Für den Job sind gute Deutschkenntnisse erforderlich.",
+      "en": "Good German skills are required for the job.",
+      "term": "der Job"
+    },
+    {
+      "de": "Der Saisonjob ist auf drei Monate befristet.",
+      "en": "The seasonal job is limited to three months.",
+      "term": "der Saisonjob"
+    },
+    {
+      "de": "Sie möchte Karriere im Vertrieb machen.",
+      "en": "She wants to build a career in sales.",
+      "term": "die Karriere",
+      "achtung": "Dieses Nomen verwendet keinen Artikel (kein 'eine/die')!"
+    },
+    {
+      "de": "Wie viel verdient man hier als Berufseinsteiger?",
+      "en": "How much does someone starting their career earn here?",
+      "term": "verdienen"
+    },
+    {
+      "de": "Wir schließen das Projekt fristgerecht ab.",
+      "en": "We complete the project on time.",
+      "term": "das Projekt"
+    },
+    {
+      "de": "Ich reiche meine Bewerbung online ein.",
+      "en": "I submit my application online.",
+      "term": "die Bewerbung"
+    },
+    {
+      "de": "Ich aktualisiere mein berufliches Profil.",
+      "en": "I update my professional profile.",
+      "term": "das Profil"
+    },
+    {
+      "de": "Im Internet recherchiere ich nach Weiterbildungsmöglichkeiten.",
+      "en": "I research further training opportunities on the internet.",
+      "term": "das Internet",
+      "achtung": "Don't forget the preposition 'nach'!"
+    },
+    {
+      "de": "Durch eine Empfehlung bin ich auf die Stelle aufmerksam geworden.",
+      "en": "A recommendation brought the position to my attention.",
+      "term": "durch"
+    },
+    {
+      "de": "Nach Feierabend bin ich dienstlich nicht erreichbar.",
+      "en": "After work, I’m not available for work calls.",
+      "term": "der Feierabend"
+    },
+    {
+      "de": "Ich nehme den restlichen Urlaub am Stück.",
+      "en": "I take my remaining holiday in one block.",
+      "term": "Urlaub nehmen"
+    },
+    {
+      "de": "Der Händler bezieht seine Ware aus der Region.",
+      "en": "The trader sources his goods locally.",
+      "term": "der Händler"
+    },
+    {
+      "de": "Die Händlerin handelt mit gebrauchten Möbeln.",
+      "en": "The trader deals in second-hand furniture.",
+      "term": "die Händlerin"
+    },
+    {
+      "de": "Ich verkaufe das Fahrrad gegen Barzahlung.",
+      "en": "I sell the bicycle for cash.",
+      "term": "verkaufen"
+    },
+    {
+      "de": "Beschädigte Ware kann umgetauscht werden.",
+      "en": "Damaged goods can be exchanged.",
+      "term": "die Ware",
+      "achtung": "Do not use 'Produkte' (use 'Ware' instead)."
+    },
+    {
+      "de": "Der Künstler stellt seine Werke im Rathaus aus.",
+      "en": "The artist exhibits his works in the town hall.",
+      "term": "der Künstler"
+    },
+    {
+      "de": "Die Künstlerin lebt von ihren Aufträgen.",
+      "en": "The artist earns her living from commissions.",
+      "term": "die Künstlerin"
+    },
+    {
+      "de": "Ich male die Wand mit einer Rolle.",
+      "en": "I paint the wall with a roller.",
+      "term": "malen"
+    },
+    {
+      "de": "Der Professor betreut meine Abschlussarbeit.",
+      "en": "The professor supervises my dissertation.",
+      "term": "der Professor"
+    },
+    {
+      "de": "Die Professorin hält eine Vorlesung über Wirtschaft.",
+      "en": "The professor gives a lecture on economics.",
+      "term": "die Professorin"
+    },
+    {
+      "de": "Der Segellehrer erklärt uns die Sicherheitsregeln.",
+      "en": "The sailing instructor explains the safety rules to us.",
+      "term": "der Segellehrer"
+    },
+    {
+      "de": "Die Segellehrerin bringt uns das Wenden bei.",
+      "en": "The sailing instructor teaches us how to tack.",
+      "term": "die Segellehrerin"
+    },
+    {
+      "de": "Bei starkem Wind segeln wir nicht hinaus.",
+      "en": "We don’t sail out in strong winds.",
+      "term": "segeln"
+    },
+    {
+      "de": "Der Sekretär koordiniert die Termine der Abteilung.",
+      "en": "The secretary coordinates the department’s appointments.",
+      "term": "der Sekretär"
+    },
+    {
+      "de": "Die Sekretärin leitet die Anrufe weiter.",
+      "en": "The secretary forwards the calls.",
+      "term": "die Sekretärin"
+    },
+    {
+      "de": "Ich betreue das Projekt bis zum Abschluss.",
+      "en": "I oversee the project through to completion.",
+      "term": "betreuen"
+    },
+    {
+      "de": "Der Hotelchef stellt neue Mitarbeiter ein.",
+      "en": "The hotel manager hires new staff.",
+      "term": "der Hotelchef"
+    },
+    {
+      "de": "Die Hotelchefin teilt die Schichten ein.",
+      "en": "The hotel manager schedules the shifts.",
+      "term": "die Hotelchefin"
+    },
+    {
+      "de": "Auf der Baustelle ist ein Helm vorgeschrieben.",
+      "en": "A helmet is compulsory on the building site.",
+      "term": "die Baustelle"
+    },
+    {
+      "de": "Die Computerfirma entwickelt maßgeschneiderte Software.",
+      "en": "The computer company develops customised software.",
+      "term": "die Computerfirma"
+    },
+    {
+      "de": "Im Kaufhaus leite ich die Haushaltsabteilung.",
+      "en": "At the department store, I manage the household goods department.",
+      "term": "das Kaufhaus"
+    },
+    {
+      "de": "In der Werkstatt lasse ich die Bremsen prüfen.",
+      "en": "I have the brakes checked at the workshop.",
+      "term": "die Werkstatt"
+    },
+    {
+      "de": "Ich finanziere mein Studium mit einem Nebenjob.",
+      "en": "I finance my studies with a part-time job.",
+      "term": "das Studium"
+    },
+    {
+      "de": "Dieses Semester belege ich einen Sprachkurs.",
+      "en": "This semester, I take a language course.",
+      "term": "das Semester"
+    },
+    {
+      "de": "Der Unterricht findet abwechselnd online und vor Ort statt.",
+      "en": "Classes alternate between online and in person.",
+      "term": "der Unterricht",
+      "achtung": "Don't use 'der Kurs' (use 'der Unterricht' instead)."
+    },
+    {
+      "de": "Ich melde mich rechtzeitig zur Prüfung an.",
+      "en": "I register for the exam in good time.",
+      "term": "die Prüfung"
+    },
+    {
+      "de": "Die Statistik zeigt einen deutlichen Anstieg.",
+      "en": "The statistics show a clear increase.",
+      "term": "die Statistik"
+    },
+    {
+      "de": "Ich lasse meinen Namen auf die Warteliste setzen.",
+      "en": "I have my name put on the waiting list.",
+      "term": "die Liste"
+    },
+    {
+      "de": "Trotz fleißigen Lernens habe ich die Prüfung nicht bestanden.",
+      "en": "Despite studying hard, I didn’t pass the exam.",
+      "term": "fleißig"
+    },
+    {
+      "de": "Zum Glück ist die Prüfungszeit vorbei.",
+      "en": "Fortunately, the exam period is over.",
+      "term": "vorbei sein"
+    },
+    {
+      "de": "Ich erwarte einen Rückruf auf meinen Anruf.",
+      "en": "I’m expecting a callback in response to my call.",
+      "term": "der Anruf"
+    },
+    {
+      "de": "Unter diesem Anschluss ist niemand erreichbar.",
+      "en": "Nobody can be reached at this number.",
+      "term": "der Anschluss",
+      "achtung": "the person you are trying to call is already on another call (or their phone line is currently busy)."
+    },
+    {
+      "de": "Bleiben Sie dran, die Leitung ist noch besetzt.",
+      "en": "Stay on the line; the line is still busy.",
+      "term": "besetzt",
+      "achtung": "the person you are trying to call is already on another call (or their phone line is currently busy)."
+    },
+    {
+      "de": "Ich melde mich wegen Ihrer Stellenanzeige.",
+      "en": "I’m contacting you about your job advert.",
+      "term": "melden"
+    },
+    {
+      "de": "Bei Unklarheiten frage ich gezielt nach.",
+      "en": "When something is unclear, I ask specific follow-up questions.",
+      "term": "nachfragen"
+    },
+    {
+      "de": "Ich verbinde Sie direkt mit der Personalabteilung.",
+      "en": "I’ll connect you directly to the HR department.",
+      "term": "verbinden"
+    },
+    {
+      "de": "Können Sie mich bitte mit der zuständigen Person verbinden?",
+      "en": "Could you connect me to the person responsible?",
+      "term": "Können Sie mich"
+    },
+    {
+      "de": "Unter welcher Durchwahl erreiche ich Sie direkt?",
+      "en": "At which extension can I reach you directly?",
+      "term": "die Durchwahl"
+    },
+    {
+      "de": "Könnten Sie mir die Durchwahl von Frau Schmitz durchgeben?",
+      "en": "Could you give me Ms Schmitz’s extension?",
+      "term": "Durchwahl von"
+    },
+    {
+      "de": "Wie bitte? Die Verbindung ist gerade unterbrochen.",
+      "en": "Pardon? The connection has just cut out.",
+      "term": "Wie bitte"
+    },
+    {
+      "de": "Vielen Dank. Auf Wiederhören!",
+      "en": "Thank you very much. Goodbye (on phone)!",
+      "term": "Auf Wiederhören"
+    },
+    {
+      "de": "Für die Veranstaltung ist eine Voranmeldung nötig.",
+      "en": "Advance registration is required for the event.",
+      "term": "die Veranstaltung"
+    },
+    {
+      "de": "Für das Karussell brauchen wir Fahrchips.",
+      "en": "We need ride tokens for the carousel.",
+      "term": "das Karussell"
+    },
+    {
+      "de": "Auf dem Weihnachtsmarkt riecht es nach Zimt.",
+      "en": "The Christmas market smells of cinnamon.",
+      "term": "der Weihnachtsmarkt"
+    },
+    {
+      "de": "Die Hauptattraktion ist wegen Wartung geschlossen.",
+      "en": "The main attraction is closed for maintenance.",
+      "term": "die Attraktion"
+    },
+    {
+      "de": "Die Sängerin tritt gleich auf die Bühne.",
+      "en": "The singer is about to step onto the stage.",
+      "term": "die Bühne"
+    },
+    {
+      "de": "Als Statist stehe ich im Hintergrund.",
+      "en": "As an extra, I stand in the background.",
+      "term": "der Statist"
+    },
+    {
+      "de": "Die Statistin wartet auf ihren Einsatz.",
+      "en": "The extra waits for her cue.",
+      "term": "die Statistin"
+    },
+    {
+      "de": "Die Zuschauer erheben sich zum Applaus.",
+      "en": "The audience rises to applaud.",
+      "term": "der Zuschauer"
+    },
+    {
+      "de": "Die Zuschauerin bittet um eine Zugabe.",
+      "en": "The spectator asks for an encore.",
+      "term": "die Zuschauerin"
+    },
+    {
+      "de": "Für die Oper ziehe ich Abendgarderobe an.",
+      "en": "I put on evening dress for the opera.",
+      "term": "die Oper"
+    },
+    {
+      "de": "Bei schlechtem Wetter findet das Konzert drinnen statt.",
+      "en": "In bad weather, the concert takes place indoors.",
+      "term": "stattfinden"
+    },
+    {
+      "de": "Am Anfang fiel mir das Deutschlernen schwer.",
+      "en": "At first, learning German was difficult for me.",
+      "term": "der Anfang"
+    },
+    {
+      "de": "Am Ende kommt es auf die Erfahrung an.",
+      "en": "In the end, it’s experience that matters.",
+      "term": "das Ende"
+    },
+    {
+      "de": "In meiner Heimat werden andere Feste gefeiert.",
+      "en": "Different festivals are celebrated in my home country.",
+      "term": "die Heimat"
+    },
+    {
+      "de": "Im Ausland sammle ich Berufserfahrung.",
+      "en": "I gain work experience abroad.",
+      "term": "das Ausland"
+    },
+    {
+      "de": "Meine Ehefrau arbeitet in Teilzeit.",
+      "en": "My wife works part-time.",
+      "term": "die Ehefrau"
+    },
+    {
+      "de": "Mein Ehemann übernimmt die Kinderbetreuung.",
+      "en": "My husband takes care of childcare.",
+      "term": "der Ehemann"
+    },
+    {
+      "de": "Beide Bewerber erfüllen die Voraussetzungen.",
+      "en": "Both applicants meet the requirements.",
+      "term": "beide"
+    },
+    {
+      "de": "Die Stadt ist für ihre Festspiele berühmt.",
+      "en": "The town is famous for its arts festival.",
+      "term": "berühmt"
+    },
+    {
+      "de": "Ich habe es eilig, mein Anschlusszug wartet nicht.",
+      "en": "I’m in a hurry; my connecting train won’t wait.",
+      "term": "eilig"
+    },
+    {
+      "de": "Trotz der Beschwerde bleibt sie freundlich.",
+      "en": "Despite the complaint, she remains friendly.",
+      "term": "freundlich"
+    },
+    {
+      "de": "Bitte gib das Formular nicht leer ab.",
+      "en": "Please don’t submit the form blank.",
+      "term": "leer"
+    },
+    {
+      "de": "Am Anfang ist Unsicherheit ganz normal.",
+      "en": "Feeling unsure at first is completely normal.",
+      "term": "normal"
+    },
+    {
+      "de": "Wegen des Streiks fliegen wir einen Tag später.",
+      "en": "Because of the strike, we fly a day later.",
+      "term": "fliegen"
+    },
+    {
+      "de": "Früher hätte ich mich das nicht getraut.",
+      "en": "In the past, I wouldn’t have dared to do that.",
+      "term": "früher"
+    },
+    {
+      "de": "Insgesamt belaufen sich die Kosten auf hundert Euro.",
+      "en": "The costs total one hundred euros.",
+      "term": "insgesamt"
+    },
+    {
+      "de": "Ich habe kaum Gelegenheit, Deutsch zu sprechen.",
+      "en": "I hardly have any opportunity to speak German.",
+      "term": "kaum"
+    },
+    {
+      "de": "Das Programm läuft im Hintergrund weiter.",
+      "en": "The programme keeps running in the background.",
+      "term": "laufen"
+    },
+    {
+      "de": "Letzte Woche habe ich meine Bewerbung zurückgezogen.",
+      "en": "Last week, I withdrew my application.",
+      "term": "letzte"
+    },
+    {
+      "de": "Ist die Teilnahme wirklich verpflichtend?",
+      "en": "Is participation really compulsory?",
+      "term": "wirklich"
+    },
+    {
+      "de": "Schau dir das mal genauer an!",
+      "en": "Take a closer look at that!",
+      "term": "mal"
+    },
+    {
+      "de": "In den Nachrichten wurde darüber berichtet.",
+      "en": "It was reported in the news.",
+      "term": "die Nachrichten"
+    },
+    {
+      "de": "Ich höre die Radiosendung zeitversetzt.",
+      "en": "I listen to the radio programme after its original broadcast.",
+      "term": "die Radiosendung"
+    },
+    {
+      "de": "Das Museum bietet rund ums Jahr Führungen an.",
+      "en": "The museum offers guided tours all year round.",
+      "term": "rund ums Jahr"
+    },
+    {
+      "de": "Bei einem Spaziergang bekomme ich den Kopf frei.",
+      "en": "A walk helps me clear my head.",
+      "term": "der Spaziergang"
+    },
+    {
+      "de": "Den Tennisplatz muss man im Voraus buchen.",
+      "en": "You have to book the tennis court in advance.",
+      "term": "der Tennisplatz"
+    },
+    {
+      "de": "Ich trainiere gezielt für den Wettkampf.",
+      "en": "I train specifically for the competition.",
+      "term": "trainieren"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "chapters/A1/KAPITEL10_Studium_und_Beruf.html": {
+    "source": "a1-kapitel-10.json",
+    "count": 91,
+    "hash": "cf60c9319848db9396fb69fc918d75778006ad8f0e3110453cd0f7ad98d4c890",
+    "notes": 7
+  },
+  "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": {
+    "source": "a1-kapitel-12.json",
+    "count": 99,
+    "hash": "d27ed17980ab69ca7faeb5f8f12085f806b98898806f251887862263cac98f47",
+    "notes": 16
+  },
+  "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": {
+    "source": "a1-kapitel-11.json",
+    "count": 101,
+    "hash": "5a59eb422d3ef39e7a98c86ad7bcf5b7136ed748f89bcac84c950b5e3d7ec1c7",
+    "notes": 18
+  },
+  "chapters/A1/KAPITEL_1_Guten_Tag.html": {
+    "source": "a1-kapitel-1.json",
+    "count": 60,
+    "hash": "603ef4711a919346f32c1fc1406e7976741bcd65f7852f1c8cdf05e010617381",
+    "notes": 0
+  },
+  "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html": {
+    "source": "a1-kapitel-2.json",
+    "count": 135,
+    "hash": "80b9f508e7cac44062cc7a4fa05f4f7ee1730d1692d3397c50d72220a87a9e60",
+    "notes": 52
+  },
+  "chapters/A1/KAPITEL_3_In_Hamburg.html": {
+    "source": "a1-kapitel-3.json",
+    "count": 154,
+    "hash": "c719e653de77f5a53ab42ee0f5169b51430e0c56c1af69c6792ba6c9657e5cdf",
+    "notes": 0
+  },
+  "chapters/A1/KAPITEL_4_Guten_Appetit.html": {
+    "source": "a1-kapitel-4.json",
+    "count": 94,
+    "hash": "946b8e3a3dc8ccc7e0ae2640e9db94d302f97ff0107f9427b3c2fb4cea321f51",
+    "notes": 0
+  },
+  "chapters/A1/KAPITEL_5_Alltag_und_Familie.html": {
+    "source": "a1-kapitel-5.json",
+    "count": 93,
+    "hash": "465efcd34a4f5868981bbf726ba72400526130a32ba79c4a02e8ec0d7033fe6a",
+    "notes": 0
+  },
+  "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html": {
+    "source": "a1-kapitel-6.json",
+    "count": 97,
+    "hash": "3dfc8048a6f09b742ab70157d3751ad299cf202a82a75887db9df35e0ff60260",
+    "notes": 0
+  },
+  "chapters/A1/KAPITEL_7_Arbeitsalltag.html": {
+    "source": "a1-kapitel-7.json",
+    "count": 94,
+    "hash": "93a6b489ff498451a6683496c3382313c38a180822f6087f40e6cee8f2022b41",
+    "notes": 0
+  },
+  "chapters/A1/KAPITEL_8_Fit_und_Gesund.html": {
+    "source": "a1-kapitel-8.json",
+    "count": 111,
+    "hash": "3674a62272dd6c7cb4420f40b484369fe365ae414c6ff73e939fc358540a7dd0",
+    "notes": 11
+  },
+  "chapters/A1/KAPITEL_9_Meine_Wohnung.html": {
+    "source": "a1-kapitel-9.json",
+    "count": 104,
+    "hash": "6f315dfee02d61c1bc5513f1c097205b23ac434f780bd9e7975e93a45e5c278f",
+    "notes": 4
+  },
+  "chapters/A2/A2_KAPITEL_1.html": {
+    "source": "a2-kapitel-1.json",
+    "count": 107,
+    "hash": "94d8e0f6585ca9adfd8808073ba26b1e8b62d2bf20e5f310e4480c043868cbe3",
+    "notes": 23
+  },
+  "chapters/A2/A2_KAPITEL_2.html": {
+    "source": "a2-kapitel-2.json",
+    "count": 165,
+    "hash": "6e97f1b01fbde1f12e74fe98f48561d3c3f5f95fa9599592cbfef18d6afbdf72",
+    "notes": 14
+  },
+  "chapters/A2/A2_KAPITEL_3.html": {
+    "source": "a2-kapitel-3.json",
+    "count": 71,
+    "hash": "0c4483ed2af8a28fbda9c24c6504e6f396e549c9a0b306b3b135bd73ab581906",
+    "notes": 71
+  }
+}

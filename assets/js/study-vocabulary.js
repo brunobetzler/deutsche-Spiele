@@ -1,0 +1,25 @@
+/** Search static examples without loading data or initializing closed tables. */
+document.addEventListener('DOMContentLoaded', () => {
+  const panel=document.getElementById('themen-wortschatz');
+  if(!panel)return;
+  const groups=[...panel.querySelectorAll(':scope > details')].filter(d=>d.querySelector('.vocabulary-table-block'));
+  if(!groups.length)return;
+  const normalize=s=>s.toLocaleLowerCase('de').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const tools=document.createElement('div');tools.className='vocabulary-group-tools';
+  tools.innerHTML='<label for="vocabulary-search">Wörter und Beispiele finden <span lang="en">— Find vocabulary and examples</span></label><input id="vocabulary-search" type="search" placeholder="Deutsch oder Englisch …" autocomplete="off"><p role="status" aria-live="polite"></p>';
+  const heading=panel.querySelector('h3');heading.after(tools);
+  const input=tools.querySelector('input'),status=tools.querySelector('[role="status"]');
+  const initial=new Map(groups.map(g=>[g,g.open]));
+  const supplemental=groups.flatMap(group=>[...group.children].filter(node=>node.tagName!=='SUMMARY'&&!node.classList.contains('vocabulary-table-block')).map(node=>({node,hidden:node.hidden})));
+  const entries=groups.map(group=>({group,rows:[...group.querySelectorAll('[data-study-row]')].map(row=>({row,text:normalize(row.textContent)}))}));
+  const total=entries.reduce((n,e)=>n+e.rows.length,0);
+  const update=()=>{
+    const words=normalize(input.value).trim().split(/\s+/).filter(Boolean);let count=0;
+    entries.forEach(({group,rows})=>{let hits=0;rows.forEach(({row,text})=>{const match=words.every(w=>text.includes(w));row.hidden=!match;if(match)hits++;});count+=hits;group.hidden=words.length>0&&!hits;group.open=words.length>0?hits>0:initial.get(group);});
+    supplemental.forEach(({node,hidden})=>{node.hidden=words.length>0||hidden;});
+    status.textContent=`${count} / ${total} Beispiele · examples`;
+    // Native toggle events prepare only the groups that search opens.
+  };
+  input.addEventListener('input',update);status.textContent=`${total} Beispiele · examples`;
+  panel.querySelector('.chapter-theme-links')?.addEventListener('click',()=>{if(input.value){input.value='';update();}});
+});

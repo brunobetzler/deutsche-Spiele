@@ -1,0 +1,410 @@
+{
+  "chapter": "chapters/A1/KAPITEL_1_Guten_Tag.html",
+  "groups": [
+    {
+      "id": "vorstellen",
+      "title": "Vorstellen & persönliche Angaben",
+      "titleEn": "Introductions & personal details",
+      "keywords": [
+        "außerdem",
+        "sich vorstellen",
+        "buchstabieren",
+        "neun",
+        "schätzen",
+        "sagen"
+      ],
+      "rows": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        13,
+        14,
+        18,
+        25,
+        27,
+        29,
+        31,
+        32,
+        33,
+        38,
+        42,
+        48,
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "id": "begrüssen",
+      "title": "Grüßen & sich verabschieden",
+      "titleEn": "Greetings & saying goodbye",
+      "keywords": [
+        "außerdem",
+        "sich verabschieden",
+        "grüßen"
+      ],
+      "rows": [
+        26,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "id": "herkunft",
+      "title": "Länder, Sprachen & unterwegs",
+      "titleEn": "Countries, languages & getting around",
+      "keywords": [
+        "außerdem",
+        "Österreich",
+        "das Land",
+        "aus",
+        "die Autobahn",
+        "der Kindergarten"
+      ],
+      "rows": [
+        30,
+        39,
+        40,
+        41,
+        57,
+        58
+      ]
+    },
+    {
+      "id": "lernen",
+      "title": "Im Deutschkurs & Aufgaben",
+      "titleEn": "In German class & class tasks",
+      "keywords": [
+        "außerdem",
+        "fragen",
+        "hören",
+        "machen",
+        "auswendig lernen",
+        "das Wort"
+      ],
+      "rows": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11,
+        12,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        23,
+        24,
+        28,
+        43,
+        44,
+        45,
+        50,
+        55,
+        56,
+        59
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Meinungen, Rat & Reaktionen",
+      "titleEn": "Opinions, advice & reactions",
+      "keywords": [
+        "raten",
+        "schätzen"
+      ],
+      "rows": [
+        19,
+        46,
+        47,
+        49
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Wie ist deine Telefonnummer, und wie heißt du mit Nachnamen?",
+      "en": "What is your phone number, and what is your last name?"
+    },
+    {
+      "de": "Sehen Sie Szene 2. Was wissen Sie über die Personen?",
+      "en": "Watch scene 2. What do you know about the people?"
+    },
+    {
+      "de": "Was sagen die Personen? Ordnen Sie die Sprechblasen den Fotos zu. Sehen Sie dann noch einmal den ganzen Film und kontrollieren Sie.",
+      "en": "What do the people say? Match the speech bubbles to the photos. Then watch the whole film again and check."
+    },
+    {
+      "de": "Kennen Sie deutsche Namen oder bekannte deutsche Personen? Sammeln Sie.",
+      "en": "Do you know German names or famous German people? Collect them."
+    },
+    {
+      "de": "Machen Sie zwei Interviews wie in 4b und stellen Sie danach eine Person vor.",
+      "en": "Do two interviews as in 4b and then introduce one person."
+    },
+    {
+      "de": "Wer ist das? Stellen Sie einen Partner / eine Partnerin vor. Die anderen raten den Namen.",
+      "en": "Who is that? Introduce a partner. The others guess the name."
+    },
+    {
+      "de": "Hören Sie. Notieren Sie die Handynummern.",
+      "en": "Listen. Note down the mobile numbers."
+    },
+    {
+      "de": "Fragen Sie Ihren Partner / Ihre Partnerin nach der Telefonnummer. Notieren Sie.",
+      "en": "Ask your partner for the phone number. Take notes."
+    },
+    {
+      "de": "Kennen Sie andere deutsche Wörter? Sammeln Sie und machen Sie ein Kursplakat.",
+      "en": "Do you know other German words? Collect them and make a course poster."
+    },
+    {
+      "de": "Variieren Sie den Dialog und verwenden Sie andere Namen.",
+      "en": "Vary the dialogue and use different names."
+    },
+    {
+      "de": "Das deutsche Alphabet hat sechsundzwanzig Buchstaben plus die Umlaute.",
+      "en": "The German alphabet has twenty-six letters plus the umlauts."
+    },
+    {
+      "de": "Hören Sie den Buchstaben-Rap und lesen Sie dann laut mit.",
+      "en": "Listen to the alphabet rap and then read along loudly."
+    },
+    {
+      "de": "Schreiben Sie fünf Sätze. Es gibt mehrere Möglichkeiten.",
+      "en": "Write five sentences. There are multiple possibilities."
+    },
+    {
+      "de": "Schreiben Sie kurze Texte zu den Personen in 8e.",
+      "en": "Write short texts about the people in 8e."
+    },
+    {
+      "de": "Schreiben Sie Dialoge und spielen Sie die Situationen. Arbeiten Sie zu zweit und stellen Sie Ihre Person vor.",
+      "en": "Write dialogues and play out the situations. Work in pairs and introduce your person."
+    },
+    {
+      "de": "Ordnen Sie die Dialoge und hören Sie zur Kontrolle. Lesen Sie dann laut.",
+      "en": "Order the dialogues and listen to check. Then read aloud."
+    },
+    {
+      "de": "Hören Sie und ordnen Sie die Dialoge den Bildern zu.",
+      "en": "Listen and assign the dialogues to the pictures."
+    },
+    {
+      "de": "Welche Form ist richtig? Kreuzen Sie an.",
+      "en": "Which form is correct? Check the box."
+    },
+    {
+      "de": "Schreiben Sie die Fragen mit du zu den Antworten.",
+      "en": "Write the questions with 'du' for the answers."
+    },
+    {
+      "de": "Ich will kein Fleisch essen, also wähle ich etwas vegetarisches.",
+      "en": "I don't want to eat meat, so I choose something vegetarian."
+    },
+    {
+      "de": "Ergänzen Sie die Sätze mit den Verben unten. Achten Sie auf die richtige Form.",
+      "en": "Complete the sentences with the verbs below. Pay attention to the correct form."
+    },
+    {
+      "de": "Dieser Satz ist ein einfacher Aussagesatz.",
+      "en": "This sentence is a simple declarative sentence."
+    },
+    {
+      "de": "Lesen Sie den Chat. Ergänzen Sie die Informationen.",
+      "en": "Read the chat. Complete the information."
+    },
+    {
+      "de": "Hören Sie die Zahlen und sprechen Sie dann laut mit.",
+      "en": "Listen to the numbers and then speak along loudly."
+    },
+    {
+      "de": "Spielen Sie zu zweit. Fragen Sie und notieren Sie die Antwort.",
+      "en": "Play in pairs. Ask and note down the answer."
+    },
+    {
+      "de": "Ich kann meine Telefonnummer und E-Mail-Adresse sagen.",
+      "en": "Besides, I can say my phone number and e-mail address.",
+      "term": "außerdem"
+    },
+    {
+      "de": "Außerdem kann ich nach dem Befinden fragen und darauf antworten.",
+      "en": "Besides, I can ask how someone is doing and answer to it.",
+      "term": "außerdem"
+    },
+    {
+      "de": "Außerdem kann ich einfache Informationen über Personen verstehen.",
+      "en": "Besides, I can understand simple information about people.",
+      "term": "außerdem"
+    },
+    {
+      "de": "Außerdem kann ich die Zahlen von 0-20 nennen und verstehen.",
+      "en": "Besides, I can name and understand numbers from 0-20.",
+      "term": "außerdem"
+    },
+    {
+      "de": "Außerdem kann ich meinen Nachnamen buchstabieren und meine Adresse sagen.",
+      "en": "Besides, I can spell my last name and say my address.",
+      "term": "außerdem"
+    },
+    {
+      "de": "Außerdem kann ich Länder und Sprachen nennen und verstehen.",
+      "en": "Besides, I can name and understand countries and languages.",
+      "term": "außerdem"
+    },
+    {
+      "de": "Außerdem kann ich einen kurzen Text über mich und andere schreiben.",
+      "en": "Besides, I can write a short text about myself and others.",
+      "term": "außerdem"
+    },
+    {
+      "de": "Darf ich mich kurz vorstellen und Ihnen etwas über meine Familie erzählen?",
+      "en": "May I briefly introduce myself and tell you something about my family?",
+      "term": "sich vorstellen"
+    },
+    {
+      "de": "Ich kann sich und andere vorstellen",
+      "en": "I can introduce myself and others",
+      "term": "sich vorstellen"
+    },
+    {
+      "de": "Ich muss mich jetzt von euch verabschieden.",
+      "en": "I have to say goodbye to you all now.",
+      "term": "sich verabschieden"
+    },
+    {
+      "de": "Ich habe mich gestern von meinen Kollegen verabschiedet.",
+      "en": "I said goodbye to my colleagues yesterday.",
+      "term": "sich verabschieden"
+    },
+    {
+      "de": "Er grüßt mich nie.",
+      "en": "He never says hi to me.",
+      "term": "grüßen"
+    },
+    {
+      "de": "Grüßt euren Vater von mir.",
+      "en": "Say hello to your father for me.",
+      "term": "grüßen"
+    },
+    {
+      "de": "Können Sie Ihren Nachnamen buchstabieren und Ihre E-Mail-Adresse langsam vorlesen?",
+      "en": "Can you spell your last name and read your email address aloud slowly?",
+      "term": "buchstabieren"
+    },
+    {
+      "de": "Wien liegt in Österreich, aber Bern liegt in der Schweiz.",
+      "en": "Vienna is in Austria, but Bern is in Switzerland.",
+      "term": "Österreich"
+    },
+    {
+      "de": "Deutschland ist ein Land in Europa, und dort spricht man Deutsch.",
+      "en": "Germany is a country in Europe, and people speak German there.",
+      "term": "das Land"
+    },
+    {
+      "de": "Er kommt aus den USA und lernt jetzt Deutsch in der Schweiz.",
+      "en": "He comes from the USA and is now learning German in Switzerland.",
+      "term": "aus"
+    },
+    {
+      "de": "Wir sind neun Personen und kommen aus drei Ländern.",
+      "en": "We are nine people and come from three countries.",
+      "term": "neun"
+    },
+    {
+      "de": "Ich frage den Lehrer, aber er versteht meine Frage nicht.",
+      "en": "I ask the teacher, but he does not understand my question.",
+      "term": "fragen"
+    },
+    {
+      "de": "Wir hören einen Dialog und schreiben die Namen auf.",
+      "en": "We listen to a dialogue and write down the names.",
+      "term": "hören"
+    },
+    {
+      "de": "Wir machen zusammen eine Übung und vergleichen die Antworten.",
+      "en": "We do an exercise together and compare the answers.",
+      "term": "machen"
+    },
+    {
+      "de": "Ich rate die Antwort, aber ich bin mir nicht sicher.",
+      "en": "I guess the answer, but I am not sure.",
+      "term": "raten"
+    },
+    {
+      "de": "Ich rate dir, vorsichtig zu sein.",
+      "en": "I advise you to be careful.",
+      "term": "raten"
+    },
+    {
+      "de": "Wie alt schätzt du ihn?",
+      "en": "How old do you estimate him to be?",
+      "term": "schätzen"
+    },
+    {
+      "de": "Ich schätze deine Hilfe sehr.",
+      "en": "I greatly appreciate your help.",
+      "term": "schätzen"
+    },
+    {
+      "de": "Lernen Sie wichtige Fragen und Antworten auswendig.",
+      "en": "Memorize important questions and answers.",
+      "term": "auswendig lernen"
+    },
+    {
+      "de": "Sagen Sie bitte Ihren Namen und buchstabieren Sie ihn.",
+      "en": "Please say your name and spell it.",
+      "term": "sagen"
+    },
+    {
+      "de": "Ich schreibe meinen Namen und meine Telefonnummer auf.",
+      "en": "I write down my name and my phone number.",
+      "term": "schreiben"
+    },
+    {
+      "de": "Ich spreche mit meiner Partnerin über unsere Herkunft und unsere Sprachen.",
+      "en": "I talk with my female partner about our origins and our languages.",
+      "term": "die Partnerin"
+    },
+    {
+      "de": "Auf dem Foto sind drei Personen. Die Frau links ist meine Lehrerin.",
+      "en": "There are three people in the photo. The woman on the left is my teacher.",
+      "term": "die Person"
+    },
+    {
+      "de": "Ich kenne das Wort nicht. Können Sie es bitte erklären?",
+      "en": "I do not know the word. Can you please explain it?",
+      "term": "das Wort"
+    },
+    {
+      "de": "Der Lehrer antwortet mir und erklärt die Aufgabe noch einmal.",
+      "en": "The teacher answers me and explains the task once more.",
+      "term": "antworten"
+    },
+    {
+      "de": "Wir fahren auf der Autobahn von Berlin nach Hamburg.",
+      "en": "We are driving on the highway from Berlin to Hamburg.",
+      "term": "die Autobahn"
+    },
+    {
+      "de": "Das Kind ist heute im Kindergarten und spielt mit anderen Kindern.",
+      "en": "The child is at kindergarten today and plays with other children.",
+      "term": "der Kindergarten"
+    },
+    {
+      "de": "Entschuldigung, das verstehe ich nicht. Können Sie den letzten Satz bitte wiederholen?",
+      "en": "Sorry, I do not understand that. Can you please repeat the last sentence?",
+      "term": "verstehen"
+    }
+  ]
+}

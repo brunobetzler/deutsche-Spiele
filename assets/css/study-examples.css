@@ -1,0 +1,21 @@
+/* Shared grouped examples. Native disclosures work without JavaScript. */
+body.study-page details[data-study-examples]{margin:12px 0 18px;padding:0;border:1px solid #d5e0e8;border-radius:12px;background:#fff;overflow:hidden}
+body.study-page details[data-study-examples]>summary{padding:16px 18px;background:#f2f7fb;color:#173f35;font-size:16px;font-weight:700;cursor:pointer;border:0}
+body.study-page details[data-study-examples]>summary:hover{background:#e8f1f6}
+body.study-page details[data-study-examples]>summary:focus-visible{outline:3px solid #b47623;outline-offset:-3px}
+body.study-page details[data-study-examples][open]>summary{border-bottom:1px solid #d5e0e8}
+body.study-page details[data-study-examples]>.exercise-content{padding:18px 22px}
+body.study-page details[data-study-examples] ol{padding-left:26px;line-height:1.85;margin:12px 0}
+body.study-page details[data-study-examples] li{padding:5px 0 5px 4px;margin:0;background:transparent;border:0;border-radius:0}
+body.study-page details[data-study-examples] li::marker{color:#526963;font-weight:600}
+body.study-page details[data-study-examples] :is(.exercise-answer,li strong){font-weight:700;color:#17483d}
+body.study-page details[data-study-examples] li strong{padding:0;background:transparent;border-radius:0}
+body.study-page details[data-study-examples] u{text-underline-offset:3px;text-decoration-thickness:1.5px}
+@media(max-width:600px){body.study-page details[data-study-examples]>summary{padding:14px}body.study-page details[data-study-examples]>.exercise-content{padding:14px 16px}}
+
+body.study-page details[data-study-examples] .example-reference-table{width:100%;min-width:680px;border-collapse:collapse;text-align:left}
+body.study-page .example-reference-table :is(th,td){padding:12px 14px;border:1px solid #d5e4df;vertical-align:top;line-height:1.75}
+body.study-page .example-reference-table thead th{background:#def2ed;color:#173f35}
+body.study-page .example-reference-table tbody tr:nth-child(odd){background:#fffaf0}
+body.study-page .example-reference-table tbody tr:nth-child(even){background:#fff}
+@media(max-width:650px){body.study-page details[data-study-examples] .example-reference-table{min-width:0!important;display:block}body.study-page .example-reference-table thead{display:none}body.study-page .example-reference-table tbody,body.study-page .example-reference-table tbody tr,body.study-page .example-reference-table tbody :is(th,td){display:block;width:100%}body.study-page .example-reference-table tbody tr{padding:12px;border-bottom:1px solid #d5e4df}body.study-page .example-reference-table tbody :is(th,td){border:0;padding:6px 0!important}body.study-page .example-reference-table tbody td:last-child{color:#526963}}

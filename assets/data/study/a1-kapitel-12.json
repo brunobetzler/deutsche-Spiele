@@ -1,0 +1,722 @@
+{
+  "chapter": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html",
+  "groups": [
+    {
+      "id": "urlaub",
+      "title": "Urlaubsarten, Natur & Kultur",
+      "titleEn": "Types of holiday, nature & culture",
+      "keywords": [
+        "der Badeurlaub",
+        "der Campingurlaub",
+        "der Städteurlaub",
+        "der Berg",
+        "die Insel",
+        "die Sehenswürdigkeit"
+      ],
+      "rows": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        20,
+        34,
+        83,
+        84,
+        85,
+        86,
+        87,
+        91,
+        92
+      ]
+    },
+    {
+      "id": "gepaeck",
+      "title": "Gepäck & Camping",
+      "titleEn": "Luggage & camping",
+      "keywords": [
+        "die Schüssel",
+        "das Schälchen",
+        "einpacken",
+        "das Gepäck",
+        "die Reisetasche",
+        "der Badeanzug"
+      ],
+      "rows": [
+        3,
+        4,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "id": "hotel",
+      "title": "Unterkunft & Rezeption",
+      "titleEn": "Accommodation & reception",
+      "keywords": [
+        "die Anmeldung",
+        "der Ausweis",
+        "die Papiere",
+        "der Pass",
+        "das Doppelzimmer",
+        "das Einzelzimmer"
+      ],
+      "rows": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        97
+      ]
+    },
+    {
+      "id": "verkehr",
+      "title": "Anreise mit Bahn, Bus & Flugzeug",
+      "titleEn": "Travelling by train, bus & plane",
+      "keywords": [
+        "die Reise",
+        "der Flug",
+        "der Flughafen",
+        "der Bahnsteig",
+        "das Gleis",
+        "die Haltestelle"
+      ],
+      "rows": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        60,
+        95
+      ]
+    },
+    {
+      "id": "orientierung",
+      "title": "Orientierung & Himmelsrichtungen",
+      "titleEn": "Orientation & compass directions",
+      "keywords": [
+        "der Platz",
+        "die Ecke",
+        "liegen",
+        "außerhalb",
+        "die Himmelsrichtung",
+        "der Norden"
+      ],
+      "rows": [
+        56,
+        57,
+        58,
+        59,
+        73,
+        74,
+        75,
+        76,
+        77,
+        81,
+        82
+      ]
+    },
+    {
+      "id": "wetter",
+      "title": "Wetter & Temperaturen",
+      "titleEn": "Weather & temperatures",
+      "keywords": [
+        "sonnig",
+        "die Hitze",
+        "die Wolke",
+        "bewölkt",
+        "der Regen",
+        "regnen"
+      ],
+      "rows": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Reisewünsche & Redemittel",
+      "titleEn": "Travel wishes & useful phrases",
+      "keywords": [
+        "alle",
+        "denn",
+        "erst",
+        "zum Schluss",
+        "gehören",
+        "sauber"
+      ],
+      "rows": [
+        54,
+        78,
+        79,
+        80,
+        88,
+        89,
+        90,
+        93,
+        94,
+        96,
+        98
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Für den Badeurlaub buche ich ein Hotel am Meer.",
+      "en": "For the beach holiday, I book a hotel by the sea.",
+      "achtung": "use no article (Badeurlaub)",
+      "term": "der Badeurlaub"
+    },
+    {
+      "de": "Beim Campingurlaub verzichten wir auf viel Komfort.",
+      "en": "On a camping holiday, we do without much comfort.",
+      "achtung": "use no article (Campingurlaub)",
+      "term": "der Campingurlaub"
+    },
+    {
+      "de": "Beim Städteurlaub erkunden wir die Stadt zu Fuß.",
+      "en": "On our city break, we explore the city on foot.",
+      "term": "der Städteurlaub"
+    },
+    {
+      "de": "Die Schüssel eignet sich zum Anrühren des Teigs.",
+      "en": "The bowl is suitable for mixing the dough.",
+      "achtung": "use steht (location/position)",
+      "term": "die Schüssel"
+    },
+    {
+      "de": "Ich fülle die Soße in ein Schälchen um.",
+      "en": "I transfer the sauce into a small bowl.",
+      "achtung": "use ist (property/state)",
+      "term": "das Schälchen"
+    },
+    {
+      "de": "Auf dem Berg schlägt das Wetter schnell um.",
+      "en": "The weather changes quickly on the mountain.",
+      "achtung": "use fahren (mit einem Verkehrsmittel)",
+      "term": "der Berg"
+    },
+    {
+      "de": "Die Insel ist nur mit der Fähre erreichbar.",
+      "en": "The island can only be reached by ferry.",
+      "term": "die Insel"
+    },
+    {
+      "de": "Welche Sehenswürdigkeiten liegen in Gehweite?",
+      "en": "Which sights are within walking distance?",
+      "term": "die Sehenswürdigkeit"
+    },
+    {
+      "de": "An der Stadtführung darf man nur nach Anmeldung teilnehmen.",
+      "en": "You may only join the guided city tour after registering.",
+      "term": "die Stadtführung"
+    },
+    {
+      "de": "Am Strand stellen wir einen Sonnenschirm auf.",
+      "en": "We put up a parasol on the beach.",
+      "term": "der Strand"
+    },
+    {
+      "de": "Im Zoo darf man die Tiere nicht füttern.",
+      "en": "You must not feed the animals at the zoo.",
+      "term": "der Zoo"
+    },
+    {
+      "de": "Ich frankiere die Postkarte für den Versand ins Ausland.",
+      "en": "I put postage on the postcard for sending abroad.",
+      "term": "die Postkarte"
+    },
+    {
+      "de": "Pack die Flüssigkeiten bitte auslaufsicher ein.",
+      "en": "Please pack liquids so they cannot leak.",
+      "term": "einpacken"
+    },
+    {
+      "de": "Mein Gepäck überschreitet das erlaubte Gewicht.",
+      "en": "My luggage exceeds the permitted weight.",
+      "term": "das Gepäck"
+    },
+    {
+      "de": "Die Reisetasche passt ins Gepäckfach.",
+      "en": "The travel bag fits in the luggage compartment.",
+      "term": "die Reisetasche"
+    },
+    {
+      "de": "Ich lasse den Badeanzug in der Sonne trocknen.",
+      "en": "I let the swimsuit dry in the sun.",
+      "achtung": "für Frauen",
+      "term": "der Badeanzug"
+    },
+    {
+      "de": "Die Badehose trocknet besonders schnell.",
+      "en": "The swimming trunks dry particularly quickly.",
+      "term": "die Badehose"
+    },
+    {
+      "de": "Der Bikini hinterlässt helle Streifen auf der Haut.",
+      "en": "The bikini leaves pale lines on the skin.",
+      "term": "der Bikini"
+    },
+    {
+      "de": "Die Regenjacke hält auch starken Regen ab.",
+      "en": "The rain jacket keeps out even heavy rain.",
+      "term": "die Regenjacke"
+    },
+    {
+      "de": "Der Regenschirm klappt im Wind um.",
+      "en": "The umbrella turns inside out in the wind.",
+      "term": "der Regenschirm"
+    },
+    {
+      "de": "Im Reiseführer schlage ich die Öffnungszeiten nach.",
+      "en": "I look up the opening hours in the guidebook.",
+      "term": "der Reiseführer"
+    },
+    {
+      "de": "Die Seife ist biologisch abbaubar.",
+      "en": "The soap is biodegradable.",
+      "term": "die Seife"
+    },
+    {
+      "de": "Meine Sonnenbrille schützt vor UV-Strahlung.",
+      "en": "My sunglasses protect against UV radiation.",
+      "term": "die Sonnenbrille"
+    },
+    {
+      "de": "Ich trage wasserfeste Sonnencreme auf.",
+      "en": "I apply water-resistant sunscreen.",
+      "term": "die Sonnencreme"
+    },
+    {
+      "de": "Das Geschirr muss vor der Abreise gespült werden.",
+      "en": "The dishes must be washed before departure.",
+      "term": "das Geschirr"
+    },
+    {
+      "de": "Der Schlafsack eignet sich für niedrige Temperaturen.",
+      "en": "The sleeping bag is suitable for low temperatures.",
+      "term": "der Schlafsack"
+    },
+    {
+      "de": "Wir bauen das Zelt vor Einbruch der Dunkelheit auf.",
+      "en": "We pitch the tent before nightfall.",
+      "term": "das Zelt"
+    },
+    {
+      "de": "Bei der Anmeldung müssen wir den Ausweis vorlegen.",
+      "en": "At registration, we have to present our ID.",
+      "term": "die Anmeldung"
+    },
+    {
+      "de": "Mein Ausweis ist noch bis Dezember gültig.",
+      "en": "My ID is valid until December.",
+      "term": "der Ausweis"
+    },
+    {
+      "de": "Ich bewahre meine Papiere im Hotelsafe auf.",
+      "en": "I keep my documents in the hotel safe.",
+      "term": "die Papiere"
+    },
+    {
+      "de": "Mein Pass läuft nächsten Monat ab.",
+      "en": "My passport expires next month.",
+      "term": "der Pass"
+    },
+    {
+      "de": "Ist beim Doppelzimmer das Frühstück inbegriffen?",
+      "en": "Is breakfast included with the double room?",
+      "term": "das Doppelzimmer"
+    },
+    {
+      "de": "Für das Einzelzimmer fällt ein Zuschlag an.",
+      "en": "There is a supplement for the single room.",
+      "achtung": "use möchte",
+      "term": "das Einzelzimmer"
+    },
+    {
+      "de": "An der Rezeption hinterlege ich den Schlüssel.",
+      "en": "I leave the key at reception.",
+      "term": "die Rezeption"
+    },
+    {
+      "de": "In der Jugendherberge teilen wir uns einen Schlafsaal.",
+      "en": "At the youth hostel, we share a dormitory.",
+      "term": "die Jugendherberge"
+    },
+    {
+      "de": "Die Pension wird von einer Familie geführt.",
+      "en": "The guesthouse is family-run.",
+      "term": "die Pension"
+    },
+    {
+      "de": "Kann ich die Kaution mit Karte zahlen?",
+      "en": "Can I pay the deposit by card?",
+      "term": "die Karte"
+    },
+    {
+      "de": "Wir übernachten auf der Durchreise bei Freunden.",
+      "en": "We stay overnight with friends while passing through.",
+      "term": "übernachten"
+    },
+    {
+      "de": "Die Reise musste kurzfristig storniert werden.",
+      "en": "The trip had to be cancelled at short notice.",
+      "term": "die Reise"
+    },
+    {
+      "de": "Unser Flug wurde auf morgen umgebucht.",
+      "en": "Our flight was rebooked for tomorrow.",
+      "achtung": "Nicht verwenden: fliegt",
+      "term": "der Flug"
+    },
+    {
+      "de": "Zum Flughafen nehmen wir den Shuttlebus.",
+      "en": "We take the shuttle bus to the airport.",
+      "term": "der Flughafen"
+    },
+    {
+      "de": "Der Bahnsteig ist nur über die Treppe erreichbar.",
+      "en": "The platform can only be reached by stairs.",
+      "term": "der Bahnsteig"
+    },
+    {
+      "de": "Der Zug wird auf ein anderes Gleis umgeleitet.",
+      "en": "The train is diverted to another track.",
+      "achtung": "use steht",
+      "term": "das Gleis"
+    },
+    {
+      "de": "An welcher Haltestelle müssen wir aussteigen?",
+      "en": "At which stop do we need to get off?",
+      "achtung": "use Haltestelle",
+      "term": "die Haltestelle"
+    },
+    {
+      "de": "Wir steigen in den falschen Bus ein.",
+      "en": "We get on the wrong bus.",
+      "term": "einsteigen"
+    },
+    {
+      "de": "Zum Umsteigen bleiben uns nur fünf Minuten.",
+      "en": "We have only five minutes to change trains.",
+      "term": "umsteigen"
+    },
+    {
+      "de": "Am Bahnhof lasse ich mein Gepäck einschließen.",
+      "en": "I have my luggage locked away at the station.",
+      "achtung": "use Bahnhof",
+      "term": "der Bahnhof"
+    },
+    {
+      "de": "Der Zug fährt ab, bevor wir einsteigen können.",
+      "en": "The train departs before we can get on.",
+      "term": "abfahren"
+    },
+    {
+      "de": "Wir fahren über eine andere Strecke zurück.",
+      "en": "We return by a different route.",
+      "term": "zurückfahren"
+    },
+    {
+      "de": "Wenn wir trödeln, verpassen wir die Fähre.",
+      "en": "If we dawdle, we’ll miss the ferry.",
+      "term": "verpassen"
+    },
+    {
+      "de": "Die Abfahrt verzögert sich um zwanzig Minuten.",
+      "en": "Departure is delayed by twenty minutes.",
+      "term": "die Abfahrt"
+    },
+    {
+      "de": "Nach der Ankunft holen wir unser Gepäck ab.",
+      "en": "After arrival, we collect our luggage.",
+      "term": "die Ankunft"
+    },
+    {
+      "de": "Unter welcher Nummer erreiche ich die Rezeption?",
+      "en": "At which number can I reach reception?",
+      "term": "die Nummer"
+    },
+    {
+      "de": "Zum Einchecken benutze ich den Automaten.",
+      "en": "I use the machine to check in.",
+      "term": "benutzen"
+    },
+    {
+      "de": "Alle Fahrgäste müssen hier umsteigen.",
+      "en": "All passengers must change here.",
+      "term": "alle"
+    },
+    {
+      "de": "Folgen Sie den Schildern zum Ausgang.",
+      "en": "Follow the signs to the exit.",
+      "term": "der Ausgang"
+    },
+    {
+      "de": "Ist dieser Platz reserviert oder noch frei?",
+      "en": "Is this seat reserved or still available?",
+      "term": "der Platz"
+    },
+    {
+      "de": "Um die Ecke gibt es eine Gepäckaufbewahrung.",
+      "en": "There is a luggage storage facility around the corner.",
+      "term": "die Ecke"
+    },
+    {
+      "de": "Das Hotel liegt in unmittelbarer Strandnähe.",
+      "en": "The hotel is located very close to the beach.",
+      "term": "liegen"
+    },
+    {
+      "de": "Außerhalb der Hauptsaison sind die Zimmer günstiger.",
+      "en": "Outside peak season, the rooms are cheaper.",
+      "term": "außerhalb"
+    },
+    {
+      "de": "Gegenüber dem Bahnhof befindet sich die Touristeninformation.",
+      "en": "The tourist information office is opposite the station.",
+      "achtung": "use Bahnhof",
+      "term": "der Bahnhof"
+    },
+    {
+      "de": "Morgen bleibt es überwiegend sonnig.",
+      "en": "Tomorrow will remain mostly sunny.",
+      "term": "sonnig"
+    },
+    {
+      "de": "Bei der Hitze suchen wir einen schattigen Platz.",
+      "en": "In this heat, we look for a shady spot.",
+      "term": "die Hitze"
+    },
+    {
+      "de": "Dunkle Wolken ziehen am Himmel auf.",
+      "en": "Dark clouds gather in the sky.",
+      "term": "die Wolke"
+    },
+    {
+      "de": "Am Nachmittag wird es zunehmend bewölkt.",
+      "en": "It becomes increasingly cloudy in the afternoon.",
+      "term": "bewölkt"
+    },
+    {
+      "de": "Wegen des starken Regens fällt die Führung aus.",
+      "en": "The guided tour is cancelled because of the heavy rain.",
+      "term": "der Regen"
+    },
+    {
+      "de": "Es regnet in Strömen.",
+      "en": "It’s pouring with rain.",
+      "term": "regnen"
+    },
+    {
+      "de": "Der Schnee taut in der Mittagssonne.",
+      "en": "The snow thaws in the midday sun.",
+      "term": "der Schnee"
+    },
+    {
+      "de": "Es hat die ganze Nacht geschneit.",
+      "en": "It snowed all night long.",
+      "term": "schneien"
+    },
+    {
+      "de": "Heute Nacht sinkt die Temperatur auf fünf Grad minus.",
+      "en": "Tonight, the temperature drops to minus five degrees.",
+      "term": "Grad minus"
+    },
+    {
+      "de": "Der Wind frischt am Nachmittag auf.",
+      "en": "The wind picks up in the afternoon.",
+      "term": "der Wind"
+    },
+    {
+      "de": "Auf dem Gipfel ist es besonders windig.",
+      "en": "It is particularly windy at the summit.",
+      "term": "windig"
+    },
+    {
+      "de": "Laut Wetterbericht zieht ein Gewitter auf.",
+      "en": "According to the forecast, a thunderstorm is approaching.",
+      "term": "der Wetterbericht"
+    },
+    {
+      "de": "Mit dem Kompass bestimmen wir die Himmelsrichtung.",
+      "en": "We use a compass to determine the direction.",
+      "term": "die Himmelsrichtung"
+    },
+    {
+      "de": "Die Straße führt weiter nach Norden.",
+      "en": "The road continues northwards.",
+      "term": "der Norden"
+    },
+    {
+      "de": "Im Osten geht die Sonne auf.",
+      "en": "The sun rises in the east.",
+      "term": "der Osten"
+    },
+    {
+      "de": "Unser Balkon ist nach Süden ausgerichtet.",
+      "en": "Our balcony faces south.",
+      "term": "der Süden"
+    },
+    {
+      "de": "Von Westen nähert sich ein Tiefdruckgebiet.",
+      "en": "A low-pressure system is approaching from the west.",
+      "term": "der Westen"
+    },
+    {
+      "de": "Wir bleiben im Hotel, denn draußen gewittert es.",
+      "en": "We stay at the hotel because there’s a thunderstorm outside.",
+      "term": "denn"
+    },
+    {
+      "de": "Wir dürfen erst nach der Passkontrolle weiter.",
+      "en": "We may only proceed after passport control.",
+      "achtung": "Nicht verwenden: zuerst",
+      "term": "erst"
+    },
+    {
+      "de": "Zum Schluss überprüfen wir die Reisedokumente.",
+      "en": "Finally, we check the travel documents.",
+      "achtung": "use Zum Schluss",
+      "term": "zum Schluss"
+    },
+    {
+      "de": "Unten im Keller gibt es einen Trockenraum.",
+      "en": "Downstairs in the basement, there is a drying room.",
+      "term": "unten"
+    },
+    {
+      "de": "Bitte steigen Sie vorne beim Fahrer ein.",
+      "en": "Please board at the front by the driver.",
+      "term": "vorne"
+    },
+    {
+      "de": "Zur Kultur gehören auch örtliche Bräuche.",
+      "en": "Local customs are also part of culture.",
+      "term": "die Kultur"
+    },
+    {
+      "de": "Im Museum setzen wir uns mit moderner Kunst auseinander.",
+      "en": "At the museum, we engage with modern art.",
+      "term": "die Kunst"
+    },
+    {
+      "de": "Die Landschaft ist von Vulkanen geprägt.",
+      "en": "The landscape is shaped by volcanoes.",
+      "achtung": "Nicht verwenden: schön (nutze ein Synonym)",
+      "term": "die Landschaft"
+    },
+    {
+      "de": "Im Dorf gibt es kaum öffentliche Verkehrsmittel.",
+      "en": "There is hardly any public transport in the village.",
+      "term": "das Dorf"
+    },
+    {
+      "de": "Beim Spazierengehen entdecken wir versteckte Gassen.",
+      "en": "While taking a walk, we discover hidden alleyways.",
+      "term": "spazieren gehen"
+    },
+    {
+      "de": "Wem gehört das herrenlose Gepäckstück?",
+      "en": "Who does the unattended piece of luggage belong to?",
+      "term": "gehören"
+    },
+    {
+      "de": "Hinterlassen Sie den Campingplatz bitte sauber.",
+      "en": "Please leave the campsite clean.",
+      "term": "sauber"
+    },
+    {
+      "de": "Ich bin froh, dass wir rechtzeitig angekommen sind.",
+      "en": "I’m glad we arrived on time.",
+      "term": "froh"
+    },
+    {
+      "de": "Der Balkon eignet sich wunderbar zum Frühstücken.",
+      "en": "The balcony is a wonderful place to have breakfast.",
+      "term": "wunderbar"
+    },
+    {
+      "de": "Mit dieser Reise geht mein Traum in Erfüllung.",
+      "en": "This trip makes my dream come true.",
+      "term": "der Traum"
+    },
+    {
+      "de": "Bei einer Bekannten können wir kostenlos übernachten.",
+      "en": "We can stay overnight free of charge with an acquaintance.",
+      "achtung": "weiblich (female)",
+      "term": "der/die Bekannte"
+    },
+    {
+      "de": "Meine Tante nimmt uns am Bahnhof in Empfang.",
+      "en": "My aunt meets us at the station.",
+      "term": "die Tante"
+    },
+    {
+      "de": "Können Sie mir Auskunft über die Abfahrtszeiten geben?",
+      "en": "Can you give me information about departure times?",
+      "term": "Auskunft geben"
+    },
+    {
+      "de": "Dein Vorschlag kommt für mich nicht infrage.",
+      "en": "Your suggestion is out of the question for me.",
+      "term": "der Vorschlag"
+    },
+    {
+      "de": "Bitte wecken Sie mich rechtzeitig vor der Landung.",
+      "en": "Please wake me in good time before landing.",
+      "term": "wecken"
+    },
+    {
+      "de": "Ich wünsche dir eine erholsame Reise.",
+      "en": "I wish you a relaxing trip.",
+      "term": "wünschen"
+    }
+  ]
+}

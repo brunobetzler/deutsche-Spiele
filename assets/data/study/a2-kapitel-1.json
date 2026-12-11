@@ -1,0 +1,840 @@
+{
+  "chapter": "chapters/A2/A2_KAPITEL_1.html",
+  "groups": [
+    {
+      "id": "familie",
+      "title": "Familie",
+      "titleEn": "Family",
+      "keywords": [
+        "geboren sein",
+        "geschieden",
+        "heiraten",
+        "die Hochzeit",
+        "romantisch",
+        "der Rentner"
+      ],
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        87,
+        91,
+        97
+      ]
+    },
+    {
+      "id": "wohnen",
+      "title": "Wohnen",
+      "titleEn": "Housing",
+      "keywords": [
+        "mieten",
+        "renovieren",
+        "das Stadtzentrum",
+        "auf dem Land leben",
+        "weitersuchen",
+        "zusammenleben",
+        "der Dom",
+        "die Garage",
+        "der Keller",
+        "Wechselpräpositionen"
+      ],
+      "rows": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        90,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ]
+    },
+    {
+      "id": "freizeit",
+      "title": "Freizeit",
+      "titleEn": "Free time",
+      "keywords": [
+        "vorschlagen",
+        "absagen",
+        "zusagen",
+        "einverstanden sein",
+        "einen Plan ändern",
+        "der Verein"
+      ],
+      "rows": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        89,
+        95,
+        96,
+        98
+      ]
+    },
+    {
+      "id": "restaurant",
+      "title": "Im Restaurant",
+      "titleEn": "At the restaurant",
+      "keywords": [
+        "der Aufenthalt",
+        "der Eingang",
+        "empfangen",
+        "der Platz",
+        "sich informieren über",
+        "auswählen"
+      ],
+      "rows": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "id": "sinne",
+      "title": "Mit allen Sinnen lernen",
+      "titleEn": "Learning with all the senses",
+      "keywords": [
+        "fühlen",
+        "der Gegenstand",
+        "der Sinn",
+        "zuhören"
+      ],
+      "rows": [
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "id": "wendungen",
+      "title": "Wörter & Wendungen",
+      "titleEn": "Words & expressions",
+      "keywords": [
+        "die Angst",
+        "die Grippe (Singular)",
+        "das Handy",
+        "fast",
+        "also",
+        "fließend"
+      ],
+      "rows": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        88,
+        93,
+        94
+      ]
+    },
+    {
+      "id": "weil-gruende",
+      "title": "Gründe mit weil",
+      "titleEn": "Reasons with weil",
+      "keywords": [
+        "weil",
+        "erledigen",
+        "abholen",
+        "teilnehmen",
+        "sich erkälten"
+      ],
+      "rows": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        92
+      ]
+    },
+    {
+      "id": "wahlen-politik",
+      "title": "Wahlen & Politik",
+      "titleEn": "Elections & politics",
+      "keywords": [
+        "der Bundespräsident",
+        "der Präsident",
+        "die Kandidatin",
+        "die Wahl"
+      ],
+      "rows": [
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "id": "telefonnummern",
+      "title": "Telefonnummern wählen",
+      "titleEn": "Dialling phone numbers",
+      "keywords": [
+        "wählen",
+        "die Nummer",
+        "die Rezeption"
+      ],
+      "rows": [
+        40
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "de": "Meine Tochter ist im selben Krankenhaus geboren wie ich.",
+      "en": "My daughter was born in the same hospital as I was.",
+      "term": "geboren sein"
+    },
+    {
+      "de": "Meine Eltern sind geschieden und leben getrennt.",
+      "en": "My parents are divorced and live apart.",
+      "term": "geschieden"
+    },
+    {
+      "de": "Meine Schwester hat ihren Schulfreund geheiratet.",
+      "en": "My sister married her friend from school.",
+      "term": "heiraten"
+    },
+    {
+      "de": "Zur Hochzeit haben wir auch entfernte Verwandte eingeladen.",
+      "en": "We also invited distant relatives to the wedding.",
+      "term": "die Hochzeit, -en"
+    },
+    {
+      "de": "Das Abendessen bei Kerzenlicht war besonders romantisch.",
+      "en": "The candlelit dinner was especially romantic.",
+      "term": "romantisch"
+    },
+    {
+      "de": "Als Rentner kümmert sich mein Vater um den Garten.",
+      "en": "As a pensioner, my father looks after the garden.",
+      "term": "der Rentner, -",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>sich kümmern um</em> (+ Akkusativ)</strong><span>Take responsibility for and actively care for or maintain something, such as tending a garden.<br><span class=\"example-translation\" lang=\"en\">Er kümmert sich um den Garten.</span></span><strong><em>aufpassen auf</em> (+ Akkusativ)</strong><span>Watch over someone or something to keep it safe. This means supervising, not maintaining.<br><span class=\"example-translation\" lang=\"en\">Sie passt auf die Kinder auf.</span></span></div>"
+    },
+    {
+      "de": "Die Rentnerin hilft ihren Nachbarn beim Einkaufen.",
+      "en": "The retired woman helps her neighbours with the shopping.",
+      "term": "die Rentnerin, -nen"
+    },
+    {
+      "de": "Mein Bruder versteht sich gut mit unseren Nachbarn.",
+      "en": "My brother gets along well with our neighbours.",
+      "term": "der Bruder, Brüder"
+    },
+    {
+      "de": "Wir haben ein möbliertes Apartment für drei Monate gemietet.",
+      "en": "We rented a furnished apartment for three months.",
+      "term": "mieten"
+    },
+    {
+      "de": "Vor dem Einzug müssen wir die Küche renovieren.",
+      "en": "Before moving in, we have to renovate the kitchen.",
+      "term": "renovieren"
+    },
+    {
+      "de": "Vom Stadtzentrum aus erreichen Sie die Wohnung zu Fuß.",
+      "en": "From the city centre, you can reach the apartment on foot.",
+      "term": "das Stadtzentrum, Stadtzentren",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>erreichen</em> (+ Akkusativ)</strong><span>Use this when you mean the destination is accessible by a route or means of travel: <em>Die Wohnung ist zu Fuß erreichbar.</em> It sounds formal.</span><strong><em>gehen können</em></strong><span>Use this when asking or saying whether someone is able to walk there: <em>Können Sie zu Fuß zur Wohnung gehen?</em> It sounds more conversational.</span></div>"
+    },
+    {
+      "de": "Wir leben auf dem Land und pendeln zur Arbeit.",
+      "en": "We live in the countryside and commute to work.",
+      "term": "auf dem Land leben",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>pendeln</em></strong><span>To commute regularly between home and work.<br><span class=\"example-translation\" lang=\"vi\">đi lại hàng ngày (từ nhà đến chỗ làm và ngược lại)</span></span></div>"
+    },
+    {
+      "de": "Die Miete war zu hoch, deshalb haben wir weitergesucht.",
+      "en": "The rent was too high, so we kept looking.",
+      "term": "weitersuchen"
+    },
+    {
+      "de": "Wir leben zusammen und teilen uns die Haushaltskosten.",
+      "en": "We live together and share the household expenses.",
+      "term": "zusammenleben"
+    },
+    {
+      "de": "Das Apartment liegt nicht zentral, aber die Nebenkosten sind hoch.",
+      "en": "The apartment is not centrally located, but the additional costs are high.",
+      "term": "das Apartment, -s"
+    },
+    {
+      "de": "Ich schlage vor, am Samstag einen Ausflug zu machen.",
+      "en": "I suggest going on an outing on Saturday.",
+      "term": "vorschlagen"
+    },
+    {
+      "de": "Wegen der Grippe habe ich unsere Verabredung abgesagt.",
+      "en": "Because of the flu, I cancelled our arrangement to meet.",
+      "term": "absagen"
+    },
+    {
+      "de": "Ich habe zugesagt und halte mir den Abend frei.",
+      "en": "I accepted and am keeping that evening free.",
+      "term": "zusagen"
+    },
+    {
+      "de": "Mit deinem Vorschlag bin ich einverstanden.",
+      "en": "I agree with your suggestion.",
+      "term": "einverstanden sein"
+    },
+    {
+      "de": "Wegen des Gewitters mussten wir unseren Plan ändern.",
+      "en": "Because of the thunderstorm, we had to change our plan.",
+      "term": "einen Plan ändern"
+    },
+    {
+      "de": "Unser Verein bietet auch Kurse für Anfänger an.",
+      "en": "Our club also offers courses for beginners.",
+      "term": "der Verein, -e"
+    },
+    {
+      "de": "Ich habe mich bei einem Verein für einen Tenniskurs angemeldet.",
+      "en": "I registered with a club for a tennis course.",
+      "term": "sich anmelden"
+    },
+    {
+      "de": "An diesem Kurs können auch Anfänger teilnehmen.",
+      "en": "Beginners can also take part in this course.",
+      "term": "teilnehmen"
+    },
+    {
+      "de": "Wir haben gemeinsam einen Ausflug für den Verein geplant.",
+      "en": "We planned an outing for the club together.",
+      "term": "gemeinsam"
+    },
+    {
+      "de": "Wer organisiert die Fahrt und kümmert sich um die Tickets?",
+      "en": "Who is organizing the trip and taking care of the tickets?",
+      "term": "organisieren"
+    },
+    {
+      "de": "Auf dem Flohmarkt habe ich mein altes Fahrrad verkauft.",
+      "en": "I sold my old bicycle at the flea market.",
+      "term": "der Flohmarkt, Flohmärkte"
+    },
+    {
+      "de": "Nach dem Training habe ich erschöpft auf dem Sofa gelegen.",
+      "en": "After training, I lay exhausted on the sofa.",
+      "term": "liegen"
+    },
+    {
+      "de": "Bevor ich aufsteige, füttere ich das Pferd.",
+      "en": "Before getting on, I feed the horse.",
+      "term": "das Pferd, -e"
+    },
+    {
+      "de": "Am Wochenende bin ich zum ersten Mal geritten.",
+      "en": "At the weekend, I went horse riding for the first time.",
+      "term": "reiten"
+    },
+    {
+      "de": "Der Film war so spannend, dass niemand gesprochen hat.",
+      "en": "The film was so exciting that nobody spoke.",
+      "term": "spannend"
+    },
+    {
+      "de": "Ich gehe regelmäßig joggen, um fit zu bleiben.",
+      "en": "I go jogging regularly to stay fit.",
+      "term": "joggen"
+    },
+    {
+      "de": "Während unseres Aufenthalts haben wir dort mehrmals gegessen.",
+      "en": "During our stay, we ate there several times.",
+      "term": "der Aufenthalt, -e",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>während</em> + Genitiv</strong><span>In standard German, <em>während</em> takes genitive, not dative: <em>unseres Aufenthalts</em> means “of our stay.”</span><strong><em>der Aufenthalt</em></strong><span>A period spent somewhere; a stay.</span></div>"
+    },
+    {
+      "de": "Bitte warten Sie am Eingang, bis ein Tisch frei wird.",
+      "en": "Please wait at the entrance until a table becomes available.",
+      "term": "der Eingang, Eingänge"
+    },
+    {
+      "de": "Die Kellnerin hat uns freundlich empfangen und zum Tisch geführt.",
+      "en": "The waitress welcomed us warmly and led us to the table.",
+      "term": "empfangen",
+      "acceptedDe": [
+        "Die Kellnerin hat uns freundlich begrüßt und zum Tisch geführt."
+      ]
+    },
+    {
+      "de": "Die Kellnerin führt uns zu unserem reservierten Platz.",
+      "en": "The waitress leads us to our reserved seat.",
+      "term": "der Platz, Plätze",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>zu</em> (+ Dativ)</strong><span>Move to a destination: <em>zu unserem Platz</em> (to our seat).</span><strong><em>in</em> (+ Akkusativ)</strong><span>Use for going inside: <em>ins Restaurant</em>.</span><strong><em>an</em> (+ Akkusativ)</strong><span>Use for moving up to an edge or table: <em>an den Tisch</em>.</span></div>"
+    },
+    {
+      "de": "Ich habe mich über die vegetarischen Gerichte informiert.",
+      "en": "I found out about the vegetarian dishes.",
+      "term": "sich informieren über"
+    },
+    {
+      "de": "Ich habe ein Gericht ohne Milchprodukte ausgewählt.",
+      "en": "I chose a dish without dairy products.",
+      "term": "auswählen",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>auswählen</em></strong><span>Pick an item from a menu or list.</span><strong><em>wählen</em></strong><span>Choose or decide; in elections, vote for someone; with a phone number, dial it.</span></div>"
+    },
+    {
+      "de": "Vor der Wahl trifft die Kandidatin die Wähler.",
+      "en": "The candidate meets voters before the election.",
+      "term": "die Kandidatin"
+    },
+    {
+      "de": "Der Bundespräsident hält eine Rede.",
+      "en": "The Federal President gives a speech.",
+      "term": "der Bundespräsident",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>der Bundespräsident</em></strong><span>Germany’s official title for its head of state.</span><strong><em>der Bundeskanzler</em></strong><span>Means “the Chancellor,” a different office.</span><strong><em>eine Rede halten</em></strong><span>A fixed expression meaning “to give a speech.” Here <em>halten</em> does not mean “to stop”; compare <em>Der Bus hält</em> = “The bus stops.”</span></div>"
+    },
+    {
+      "de": "Der Präsident besucht eine Schule.",
+      "en": "The president visits a school.",
+      "term": "der Präsident"
+    },
+    {
+      "de": "Bitte wählen Sie die Nummer der Rezeption.",
+      "en": "Please dial the reception number.",
+      "term": "eine Nummer wählen"
+    },
+    {
+      "de": "Können Sie die Reservierung auf meinen Namen bestätigen?",
+      "en": "Can you confirm the reservation in my name?",
+      "term": "die Reservierung, -en"
+    },
+    {
+      "de": "Bitte bestätigen Sie die Reservierung spätestens bis morgen.",
+      "en": "Please confirm the reservation by tomorrow at the latest.",
+      "term": "spätestens",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>spätestens bis morgen</em></strong><span>By tomorrow at the latest. <em>Bis</em> introduces the deadline.</span><strong><em>spätestens morgen</em></strong><span>Tomorrow at the latest; this form works without <em>bis</em>.</span></div>"
+    },
+    {
+      "de": "Ohne Zucker schmeckt mir der Kaffee zu bitter.",
+      "en": "Without sugar, the coffee tastes too bitter to me.",
+      "term": "bitter"
+    },
+    {
+      "de": "Die Suppe ist mir zu salzig, ich lasse sie zurückgehen.",
+      "en": "The soup is too salty for me, so I am sending it back.",
+      "term": "salzig",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>die Suppe zurückgehen lassen</em></strong><span>Use <em>lassen</em> because you have the soup sent back; <em>zurückgehen</em> alone usually means that a person goes back.</span><strong><em>zurückschicken</em></strong><span>Also works: <em>Ich schicke die Suppe zurück.</em> It directly means “send the soup back”; <em>zurückgehen lassen</em> is another natural restaurant phrasing.</span></div>"
+    },
+    {
+      "de": "Die Soße schmeckt sauer, weil zu viel Essig darin ist.",
+      "en": "The sauce tastes sour because there is too much vinegar in it.",
+      "term": "sauer",
+      "achtung": "<div class=\"achtung-rows\"><strong>Subject</strong><span><em>zu viel Essig</em> — too much vinegar is what is in the sauce.</span><strong><em>darin</em></strong><span>Means “in it” and refers to <em>die Soße</em>. After <em>weil</em>, the verb <em>ist</em> goes at the end.</span></div>"
+    },
+    {
+      "de": "Könnten Sie das Curry bitte weniger scharf zubereiten?",
+      "en": "Could you prepare the curry less spicy, please?",
+      "term": "scharf",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>zubereiten</em></strong><span>Use for cooking or making food ready to eat. Here, you are asking the kitchen to cook the curry less spicy.</span><strong><em>vorbereiten</em></strong><span>Means to prepare something in advance, such as ingredients or for an event—not to cook the dish.</span></div>"
+    },
+    {
+      "de": "Entschuldigung, befindet sich das WC im Untergeschoss?",
+      "en": "Excuse me, is the toilet in the basement?",
+      "term": "das WC, -s",
+      "acceptedDe": [
+        "Entschuldigung, ist das WC im Untergeschoss?",
+        "Entschuldigung, liegt das WC im Untergeschoss?",
+        "Entschuldigung, befindet sich die Toilette im Untergeschoss?",
+        "Entschuldigung, ist die Toilette im Untergeschoss?"
+      ],
+      "achtung": "<div class=\"achtung-rows\"><strong><em>sich befinden</em></strong><span>Means “to be located.” It is a polite, slightly formal way to ask where something is: <em>Wo befindet sich das WC?</em></span></div>"
+    },
+    {
+      "de": "Können Sie mir bei der Auswahl eines Gerichts weiterhelfen?",
+      "en": "Can you help me choose a dish?",
+      "term": "weiterhelfen",
+      "acceptedDe": [
+        "Können Sie mir bei der Auswahl eines Gerichts helfen?",
+        "Können Sie mir helfen, ein Gericht auszuwählen?"
+      ],
+      "achtung": "<div class=\"achtung-rows\"><strong><em>weiterhelfen</em></strong><span>Literally “to help further”; here, to assist me with choosing a dish.</span><strong><em>können</em> + infinitive</strong><span>Makes a polite request; <em>weiterhelfen</em> stays at the end.</span></div>"
+    },
+    {
+      "de": "Während der Vorstellung müssen alle Handys aus sein.",
+      "en": "All mobile phones must be switched off during the performance.",
+      "term": "aus sein",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>während</em> + Genitiv</strong><span>In standard German, <em>während</em> takes the genitive, not the dative. <em>Der Vorstellung</em> is feminine genitive; its form happens to look like dative.</span></div>"
+    },
+    {
+      "de": "Bitte machen Sie die Zigarette vor dem Eingang aus.",
+      "en": "Please put out your cigarette in front of the entrance.",
+      "term": "die Zigarette, -n"
+    },
+    {
+      "de": "Auf der Speisekarte fehlen die Preise für die Beilagen.",
+      "en": "The menu does not list the prices of the side dishes.",
+      "term": "die Speisekarte, -n"
+    },
+    {
+      "de": "Mit geschlossenen Augen fühle ich den weichen Stoff.",
+      "en": "With my eyes closed, I feel the soft fabric.",
+      "term": "fühlen"
+    },
+    {
+      "de": "Beschreiben Sie den Gegenstand, ohne seinen Namen zu nennen.",
+      "en": "Describe the object without naming it.",
+      "term": "der Gegenstand, Gegenstände"
+    },
+    {
+      "de": "Beim Riechen und Schmecken nutzen wir verschiedene Sinne.",
+      "en": "When smelling and tasting, we use different senses.",
+      "term": "der Sinn, -e"
+    },
+    {
+      "de": "Hören Sie mir bitte zu, statt nebenbei zu telefonieren.",
+      "en": "Please listen to me instead of talking on the phone at the same time.",
+      "term": "zuhören"
+    },
+    {
+      "de": "Ich habe Angst davor, meinen Arbeitsplatz zu verlieren.",
+      "en": "I am afraid of losing my job.",
+      "term": "die Angst, Ängste",
+      "acceptedDe": [
+        "Ich habe Angst davor, meine Arbeit zu verlieren.",
+        "Ich habe Angst davor, meinen Job zu verlieren."
+      ],
+      "achtung": "<div class=\"achtung-rows\"><strong><em>Arbeitsplatz</em></strong><span>A specific job or position; standard and slightly formal.</span><strong><em>Arbeit</em> / <em>Job</em></strong><span><em>Arbeit</em> is neutral; <em>Job</em> is casual. Both are natural here.</span></div>"
+    },
+    {
+      "de": "Wegen der Grippe musste ich mehrere Termine absagen.",
+      "en": "Because of the flu, I had to cancel several appointments.",
+      "term": "die Grippe (Singular)"
+    },
+    {
+      "de": "Mein Handy war ausgeschaltet, deshalb war ich nicht erreichbar.",
+      "en": "My phone was switched off, so I could not be reached.",
+      "term": "das Handy, -s"
+    },
+    {
+      "de": "Ich hätte fast meinen Anschlusszug verpasst.",
+      "en": "I almost missed my connecting train.",
+      "term": "fast"
+    },
+    {
+      "de": "Meine Eltern sprechen verschiedene Sprachen, ich bin also zweisprachig.",
+      "en": "My parents speak different languages, so I am bilingual.",
+      "term": "also",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>also</em></strong><span>Here it means “so / therefore,” showing the result. It does not mean “also / as well” (= <em>auch</em>).</span></div>"
+    },
+    {
+      "de": "Ich spreche fließend Deutsch, aber mir fehlen manche Fachwörter.",
+      "en": "I speak German fluently, but I lack some technical terms.",
+      "term": "fließend"
+    },
+    {
+      "de": "Nach dem Auslandsjahr konnte sie die Sprache fließend sprechen.",
+      "en": "After a year abroad, she could speak the language fluently.",
+      "term": "eine Sprache fließend sprechen"
+    },
+    {
+      "de": "Bitte begründen Sie, warum Sie den Termin absagen.",
+      "en": "Please explain why you are cancelling the appointment.",
+      "term": "begründen"
+    },
+    {
+      "de": "Ich habe nach dem Kellner gerufen, weil die Rechnung falsch war.",
+      "en": "I called for the waiter because the bill was incorrect.",
+      "term": "rufen",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>nach jemandem rufen</em></strong><span>A fixed verb–preposition combination meaning “to call out for someone.” <em>Nach</em> takes the dative: <em>nach dem Kellner</em>.</span></div>"
+    },
+    {
+      "de": "Die Lösung steht ganz am Ende des Textes.",
+      "en": "The answer is right at the end of the text.",
+      "term": "ganz",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>Lösung</em> / <em>Antwort</em></strong><span><em>Lösung</em> is a solution to a puzzle, riddle, math problem, exercise, or tricky issue; <em>Antwort</em> answers a question.</span><strong><em>des Textes</em></strong><span>Genitive: a more formal or written form (“of the text”).</span><strong><em>vom Text</em></strong><span><em>von dem</em> + dative; a natural, more conversational alternative.</span></div>"
+    },
+    {
+      "de": "Mal sehen, ob wir für Samstag noch einen Tisch bekommen.",
+      "en": "We’ll see whether we can still get a table for Saturday.",
+      "term": "Mal sehen."
+    },
+    {
+      "de": "Ich komme später, weil ich noch Überstunden machen muss.",
+      "en": "I am coming later because I still have to work overtime.",
+      "term": "weil",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>Überstunden machen</em></strong><span>A fixed verb–noun collocation meaning “to work overtime” (also: “do overtime”).</span></div>"
+    },
+    {
+      "de": "Marvin bringt seinen Hund mit, weil Ben ihn gern mag.",
+      "en": "Marvin brings his dog along because Ben really likes him.",
+      "term": "mitbringen · weil",
+      "acceptedDe": [
+        "Marvin bringt seinen Hund mit, weil Ben ihn sehr mag.",
+        "Marvin bringt seinen Hund mit, weil Ben ihn gerne mag."
+      ]
+    },
+    {
+      "de": "Inge kommt nicht, weil sie noch etwas erledigen muss.",
+      "en": "Inge is not coming because she still has something to take care of.",
+      "term": "etwas erledigen"
+    },
+    {
+      "de": "Eva kommt nicht, weil sie Besuch von einer Freundin bekommt.",
+      "en": "Eva is not coming because a female friend is coming to visit her.",
+      "term": "Besuch bekommen"
+    },
+    {
+      "de": "Klaus kommt nicht, weil er für die nächste Prüfung lernen muss.",
+      "en": "Klaus is not coming because he has to study for the next exam.",
+      "term": "für eine Prüfung lernen"
+    },
+    {
+      "de": "Ich komme nicht, weil ich ein Referat vorbereite.",
+      "en": "I am not coming because I am preparing a presentation.",
+      "term": "ein Referat vorbereiten"
+    },
+    {
+      "de": "Maria kommt nicht, weil sie ihren Mann vom Flughafen abholt.",
+      "en": "Maria is not coming because she is picking up her husband from the airport.",
+      "term": "vom Flughafen abholen"
+    },
+    {
+      "de": "Ben kommt nicht, weil er an einem Kochkurs teilnimmt.",
+      "en": "Ben is not coming because he is taking part in a cooking course.",
+      "term": "an einem Kochkurs teilnehmen"
+    },
+    {
+      "de": "Werner kommt nicht, weil er sich eine neue Wohnung ansieht.",
+      "en": "Werner is not coming because he is viewing a new apartment.",
+      "term": "sich eine Wohnung ansehen",
+      "acceptedDe": [
+        "Werner kommt nicht, weil er sich eine neue Wohnung anschaut."
+      ]
+    },
+    {
+      "de": "Weil Lisa heute Geburtstag hat, kauft Paul einen Blumenstrauß.",
+      "en": "Because it is Lisa’s birthday today, Paul buys a bouquet of flowers.",
+      "term": "Geburtstag haben · einen Blumenstrauß kaufen"
+    },
+    {
+      "de": "Weil Max Italienisch lernen möchte, meldet er sich für einen Sprachkurs an.",
+      "en": "Because Max wants to learn Italian, he signs up for a language course.",
+      "term": "sich für einen Sprachkurs anmelden"
+    },
+    {
+      "de": "Weil Christian sich erkältet hat, kann er nicht mitkommen.",
+      "en": "Because Christian has a cold, he cannot come along.",
+      "term": "sich erkälten · erkältet sein",
+      "acceptedDe": [
+        "Weil Christian erkältet ist, kann er nicht mitkommen.",
+        "Weil Christian eine Erkältung hat, kann er nicht mitkommen.",
+        "Christian kann nicht mitkommen, weil er sich erkältet hat.",
+        "Christian kann nicht mitkommen, weil er erkältet ist.",
+        "Christian kann nicht mitkommen, weil er eine Erkältung hat."
+      ]
+    },
+    {
+      "de": "Meine Freundin trainiert jeden Tag, weil sie den Berlin-Marathon läuft.",
+      "en": "My girlfriend trains every day because she is running the Berlin Marathon.",
+      "term": "trainieren · Marathon laufen"
+    },
+    {
+      "de": "Ich schwimme nur im Hallenbad, weil mir das Wasser im Freibad zu kalt ist.",
+      "en": "I only swim in the indoor pool because the water in the outdoor pool is too cold for me.",
+      "term": "Hallenbad · Freibad",
+      "acceptedDe": [
+        "Ich schwimme nur im Hallenbad, weil das Wasser im Freibad mir zu kalt ist."
+      ]
+    },
+    {
+      "de": "Else macht einen Spanischkurs, weil sie im Sommer nach Chile reist.",
+      "en": "Else is taking a Spanish course because she is travelling to Chile in summer.",
+      "term": "einen Spanischkurs machen"
+    },
+    {
+      "de": "Du musst mehr Sport machen, weil du sonst krank wirst.",
+      "en": "You have to exercise more because otherwise you will get ill.",
+      "term": "sonst krank werden"
+    },
+    {
+      "de": "Ich bin Mitglied in der Stadtbücherei, weil ich viel lese.",
+      "en": "I am a member of the city library because I read a lot.",
+      "term": "Mitglied · Stadtbücherei"
+    },
+    {
+      "de": "Mein Bruder geht monatlich einmal ins Theater, weil er ein Theaterabo hat.",
+      "en": "My brother goes to the theatre once a month because he has a theatre subscription.",
+      "term": "Theaterabo",
+      "acceptedDe": [
+        "Mein Bruder geht einmal im Monat ins Theater, weil er ein Theaterabo hat."
+      ]
+    },
+    {
+      "de": "Ich bin im Sportverein, weil Sport zusammen mit anderen mehr Spaß macht.",
+      "en": "I am in a sports club because exercising with other people is more fun.",
+      "term": "Sportverein · zusammen Sport machen"
+    },
+    {
+      "de": "Jana geht immer ins Fitnesscenter, weil sie am liebsten allein Sport macht.",
+      "en": "Jana always goes to the fitness centre because she prefers exercising alone.",
+      "term": "am liebsten allein Sport machen"
+    },
+    {
+      "de": "Tareks Eltern arbeiten schon seit drei Jahren nicht mehr. Sie sind Rentner.",
+      "en": "Tarek’s parents have not worked for three years now. They are pensioners.",
+      "term": "Rentner"
+    },
+    {
+      "de": "Elias’ Mutter kommt aus Dänemark, sein Vater aus Schweden. Er spricht also zwei Sprachen fließend.",
+      "en": "Elias’s mother is from Denmark and his father is from Sweden. He therefore speaks two languages fluently.",
+      "term": "also · fließend",
+      "achtung": "<strong>also</strong> = so / therefore / thus (vì vậy): introduces a conclusion from the previous information. It does <strong>not</strong> mean English “also” (= auch)."
+    },
+    {
+      "de": "Ich liebe Sport! Wir haben zwei Pferde und gehen jedes Wochenende reiten.",
+      "en": "I love sport! We have two horses and go horse riding every weekend.",
+      "term": "reiten",
+      "achtung": "<strong>reiten</strong> = ride an animal, usually a horse. For bikes and vehicles use <strong>fahren</strong>: Fahrrad fahren / Motorrad fahren."
+    },
+    {
+      "de": "Wir haben jetzt ein Haus auf dem Land. Es ist sehr alt und wir müssen noch viel renovieren. Aber es ist schön ruhig dort.",
+      "en": "We now have a house in the countryside. It is very old and we still have a lot of renovating to do. But it is pleasantly quiet there.",
+      "term": "renovieren · schön ruhig",
+      "achtung": "<div class=\"achtung-rows\"><strong><em>sehr alt</em></strong><span>Use <em>sehr</em> for degree: very old, but not necessarily beyond a limit. That fits here because the house can still be renovated.</span><strong><em>zu alt</em></strong><span>Use <em>zu</em> when something exceeds a limit: too old for a purpose, e.g. <em>zu alt, um es zu renovieren</em>.</span></div><p><strong>schön ruhig</strong> means pleasantly quiet; <em>schön</em> describes how pleasant it feels.</p>"
+    },
+    {
+      "de": "Herr und Frau Ho haben vor drei Jahren in Las Vegas geheiratet. Jetzt sind sie schon wieder geschieden.",
+      "en": "Mr and Mrs Ho got married in Las Vegas three years ago. Now they are already divorced again.",
+      "term": "heiraten · geschieden"
+    },
+    {
+      "de": "Carla hat einen Tag Urlaub genommen, weil sie Geburtstag hat.",
+      "en": "Carla took a day off because it is her birthday.",
+      "term": "einen Tag Urlaub nehmen · weil"
+    },
+    {
+      "de": "Und, hat dir das Spaß gemacht?",
+      "en": "So, did you enjoy that?",
+      "term": "Spaß machen"
+    },
+    {
+      "de": "Ich hatte keine Ahnung.",
+      "en": "I had no idea.",
+      "term": "keine Ahnung haben"
+    },
+    {
+      "de": "Ich habe viel gesehen und viele Leute aus der ganzen Welt kennengelernt.",
+      "en": "I saw a lot and met many people from all over the world.",
+      "term": "Leute kennenlernen · die ganze Welt"
+    },
+    {
+      "de": "Euch aber ganz viel Spaß!",
+      "en": "Have a really great time, you all!",
+      "term": "jemandem viel Spaß wünschen",
+      "achtung": "<strong>aber</strong> adds warmth / emphasis to the wish: “Have a <strong>really</strong> great time!” It is not a literal “but” here. Depending on the previous conversation it may also contrast your plans with theirs. <strong>Euch</strong> = to you (plural, Dativ); the full wish is <em>Ich wünsche euch ganz viel Spaß!</em>"
+    },
+    {
+      "de": "Ich möchte meiner Mutter danken, weil sie mir immer hilft.",
+      "en": "I would like to thank my mother because she always helps me.",
+      "term": "jemandem danken"
+    },
+    {
+      "de": "Ich komme am Samstag gern zu deiner Party, danke für die Einladung!",
+      "en": "I would love to come to your party on Saturday; thanks for the invitation!",
+      "term": "die Einladung"
+    },
+    {
+      "de": "Der Bus hält vor dem Rathaus.",
+      "en": "The bus stops in front of the town hall.",
+      "term": "l · vor + Dativ (Wo?)"
+    },
+    {
+      "de": "Sie will über die Straße gehen.",
+      "en": "She wants to cross the street.",
+      "term": "q · über + Akkusativ (Wohin?)"
+    },
+    {
+      "de": "Vor dem Dom wartet der Stadtführer auf die Besucher.",
+      "en": "The tour guide is waiting for the visitors in front of the cathedral.",
+      "term": "der Dom · vor + Dativ"
+    },
+    {
+      "de": "Wir gehen durch den Dom und danach in das Museum nebenan.",
+      "en": "We walk through the cathedral and then go into the museum next door.",
+      "term": "der Dom · durch + Akkusativ · in + Akkusativ"
+    },
+    {
+      "de": "Das Auto steht in der Garage, aber das Fahrrad lehnt vor der Garage.",
+      "en": "The car is in the garage, but the bicycle is leaning in front of the garage.",
+      "term": "die Garage · Ortsangaben mit Dativ"
+    },
+    {
+      "de": "Stell die Werkzeugkiste bitte neben das Regal in der Garage.",
+      "en": "Please put the toolbox next to the shelf in the garage.",
+      "term": "die Garage · neben + Akkusativ (Wohin?)"
+    },
+    {
+      "de": "Im Keller lagern die Nachbarn ihre Winterreifen.",
+      "en": "The neighbours store their winter tyres in the cellar.",
+      "term": "der Keller · in + Dativ (Wo?)"
+    },
+    {
+      "de": "Die Nachbarn tragen die Winterreifen in den Keller.",
+      "en": "The neighbours carry the winter tyres into the cellar.",
+      "term": "der Keller · in + Akkusativ (Wohin?)"
+    }
+  ]
+}
