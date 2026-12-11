@@ -1313,18 +1313,6 @@
           ]
         },
         {
-          "term": "der Junge, die Jungen",
-          "meaningEn": "boy",
-          "pos": "nomen",
-          "rows": [],
-          "examples": [
-            {
-              "de": "Der Junge spielt gern Fußball.",
-              "en": "The boy enjoys playing football."
-            }
-          ]
-        },
-        {
           "term": "damals",
           "meaningEn": "back then / at that time",
           "pos": "adverbien",
