@@ -180,7 +180,7 @@ body.study-page {
 }
 .study-page .nullartikel-guide .nullartikel-section > div { padding: 12px; }
 .study-page .nullartikel-guide .nullartikel-scroll {
-  max-height: 440px;
+  max-height: 560px;
   overflow: auto;
   overscroll-behavior: contain;
   scrollbar-color: #92afa0 #f0f5f1;
@@ -197,7 +197,7 @@ body.study-page {
   padding: 5px 8px;
 }
 @media (max-width: 600px) {
-  .study-page .nullartikel-guide .nullartikel-scroll { max-height: 360px; }
+  .study-page .nullartikel-guide .nullartikel-scroll { max-height: 460px; }
 }
 @media print {
   .study-page .nullartikel-guide .nullartikel-scroll { max-height: none; overflow: visible; }
@@ -206,7 +206,7 @@ body.study-page {
 .study-page .study-table-scroll { width: 100%; max-width: 100%; overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 10px; background: #fff; -webkit-overflow-scrolling: touch; }
 .study-page .study-table-scroll table { min-width: 480px; }
 .study-chapter .study-table-scroll {
-  max-height: 440px;
+  max-height: 560px;
   overflow: auto;
   overscroll-behavior: contain;
   scrollbar-color: #92afa0 #f0f5f1;
@@ -272,7 +272,7 @@ body.study-page {
 .study-hub .card:hover { transform: translateY(-3px); border-color: #83b4a5; box-shadow: 0 10px 28px #173f3210; }
 .study-page :is(a, button, input, textarea, summary):focus-visible { outline: 3px solid #318c7d; outline-offset: 4px; }
 @media (max-width: 600px) {
-  .study-chapter .study-table-scroll { max-height: 360px; }
+  .study-chapter .study-table-scroll { max-height: 460px; }
   body.study-page { padding: 0 12px 32px; }
   .study-nav { margin-bottom: 20px; padding: 15px 2px; }
   .study-brand { font-size: 16px; }
