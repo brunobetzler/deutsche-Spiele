@@ -811,13 +811,18 @@
           "pos": "nomen"
         },
         {
-          "term": "Worum geht es im Film?",
-          "meaningEn": "What is the film about?",
+          "term": "es geht um + Akkusativ",
+          "meaningEn": "to be about (a subject)",
           "rows": [
             46
           ],
-          "examples": [],
-          "pos": "wendungen"
+          "examples": [
+            {
+              "de": "Der Film geht um das Leben eines jungen Mannes.",
+              "en": "The film is about the life of a young man."
+            }
+          ],
+          "pos": "verben"
         },
         {
           "term": "der Trailer, die Trailer",
@@ -926,6 +931,54 @@
               "en": "She is reading an autobiography at the moment."
             }
           ]
+        },
+        {
+          "term": "jdm. gefällt etw. (gefallen + Dativ)",
+          "meaningEn": "to appeal to someone / to be liked by someone",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der neue Film hat mir sehr gut gefallen.",
+              "en": "I really liked the new film."
+            }
+          ]
+        },
+        {
+          "term": "der Schauspieler, die Schauspieler · die Schauspielerin, die Schauspielerinnen",
+          "meaningEn": "actor / actress",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Schauspieler waren wirklich sehr gut.",
+              "en": "The actors were really very good."
+            }
+          ]
+        },
+        {
+          "term": "langweilig",
+          "meaningEn": "boring",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Film war ein bisschen langweilig.",
+              "en": "The film was a little boring."
+            }
+          ]
+        },
+        {
+          "term": "die Geschichte, die Geschichten",
+          "meaningEn": "story; history (usually singular in this sense)",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Geschichte des Films ist sehr interessant.",
+              "en": "The story of the film is very interesting."
+            }
+          ]
         }
       ]
     },
@@ -986,7 +1039,12 @@
           "rows": [
             53
           ],
-          "examples": [],
+          "examples": [
+            {
+              "de": "Wir haben gestern viel gelacht.",
+              "en": "We laughed a lot yesterday."
+            }
+          ],
           "pos": "verben"
         },
         {
@@ -1111,6 +1169,10 @@
             {
               "de": "Unsere Freundschaft begann in der Kindheit.",
               "en": "Our friendship began in childhood."
+            },
+            {
+              "de": "Meine Kindheit war sehr schön.",
+              "en": "I had a very happy childhood."
             }
           ],
           "pos": "nomen"
@@ -1247,6 +1309,54 @@
             {
               "de": "Das Mädchen lächelt freundlich.",
               "en": "The girl smiles warmly."
+            }
+          ]
+        },
+        {
+          "term": "der Junge, die Jungen",
+          "meaningEn": "boy",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Junge spielt gern Fußball.",
+              "en": "The boy enjoys playing football."
+            }
+          ]
+        },
+        {
+          "term": "damals",
+          "meaningEn": "back then / at that time",
+          "pos": "adverbien",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Damals wohnte ich noch bei meinen Eltern.",
+              "en": "Back then, I was still living with my parents."
+            }
+          ]
+        },
+        {
+          "term": "lustig",
+          "meaningEn": "funny / amusing / cheerful",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Freund erzählt immer lustige Geschichten.",
+              "en": "My friend always tells funny stories."
+            }
+          ]
+        },
+        {
+          "term": "traurig",
+          "meaningEn": "sad",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Ende des Films war sehr traurig.",
+              "en": "The ending of the film was very sad."
             }
           ]
         }
