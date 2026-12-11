@@ -18,7 +18,7 @@
     "pruefung/index.html": "e2023468a39ca91ef1ac136684ff5f2f79936f971e6b05a5cf715ff0c76ccbe0",
     "pruefung/a2.html": "d271f91b35a7db712245ef3a425f842f807f3a785709994a1381984fd64d5925",
     "index.html": "9d209cd1ceace1c919ce1ca341b9568ed6ccd1034171132c25823c97f2867ab7",
-    "chapters/A2/A2_KAPITEL_3.html": "bd400fb4897c8c419b30640d019d226c79d39d0e76e0e37e8120bd2e92d102e4",
+    "chapters/A2/A2_KAPITEL_3.html": "890f98db51bb461d6dc59e5a3652148fb8b35837c5ad957901ab3e025ed16529",
     "chapters/A2/A2_KAPITEL_2.html": "25b164b01fd5f9eb96a37004012e3865324455c04b60cae0cc1274239d191b4e",
     "chapters/A2/A2_KAPITEL_1.html": "d25f26d7c419142066fcfb3613c6b69149821ab095383c542f9d233729dfc5cc",
     "chapters/A1/KAPITEL_9_Meine_Wohnung.html": "dbb95ff40dc6718c91c7de149a382df1b1189be4a404e7ecb130d106593c5da8",
@@ -108,7 +108,7 @@
     "chapters/A2/A2_KAPITEL_3.html": {
       "source": "a2-kapitel-3.json",
       "count": 71,
-      "hash": "315d29b4a3711521a8f3e201dd784c21001da2ef452997c3ae6e6990b6419931"
+      "hash": "275862f16c021e7867cd248f9ec2e5a6fd2d1e8c56768e562cd8a9b4b3a424cc"
     }
   },
   "annotations": {

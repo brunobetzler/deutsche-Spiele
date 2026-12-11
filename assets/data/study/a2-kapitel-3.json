@@ -957,18 +957,6 @@
           ]
         },
         {
-          "term": "langweilig",
-          "meaningEn": "boring",
-          "pos": "adjektive",
-          "rows": [],
-          "examples": [
-            {
-              "de": "Der Film war ein bisschen langweilig.",
-              "en": "The film was a little boring."
-            }
-          ]
-        },
-        {
           "term": "die Geschichte, die Geschichten",
           "meaningEn": "story; history (usually singular in this sense)",
           "pos": "nomen",
