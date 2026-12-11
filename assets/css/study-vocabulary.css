@@ -18,3 +18,13 @@ body.study-page .vocabulary-study-table tbody td:nth-child(2){width:43%}
 .vocabulary-group-tools p{font-size:14px;color:#526963;margin:8px 0 0}
 @media(max-width:650px){body.study-page .vocabulary-study-table{min-width:0!important;display:block}body.study-page .vocabulary-study-table thead{display:none}body.study-page .vocabulary-study-table tbody{display:block}body.study-page .vocabulary-study-table tbody tr{display:block;padding:14px;margin:12px 0;border:1px solid #d5e4df;border-radius:10px}body.study-page .vocabulary-study-table tbody :is(th,td){display:block;width:100%;padding:7px 0!important;border:0;background:transparent!important}body.study-page .vocabulary-study-table tbody th{font-size:16px}body.study-page .vocabulary-study-table tbody td:last-child{color:#526963}.vocabulary-table-block .study-table-scroll{overflow:visible}}
 body.study-page.study-chapter .reference-details .vocabulary-study-table thead th{background:#def2ed!important;color:#173f35!important}
+.vocabulary-word-class{margin:20px 0}
+.vocabulary-word-class[hidden]{display:none!important}
+.study-chapter .vocabulary-word-class>h4{margin:0 0 10px;padding:9px 12px;border-left:3px solid #709e8a;background:#eef6f1;border-radius:5px;color:#164f43;font-size:17px}
+.vocabulary-word-class>h4 span{font-size:14px;font-weight:400;color:#526963}
+.vocabulary-example+.vocabulary-example{margin-top:14px;padding-top:14px;border-top:1px dashed #d5e4df}
+body.study-page .vocabulary-study-table[data-has-meaning] tbody th{width:22%}
+body.study-page .vocabulary-study-table[data-has-meaning] tbody td:nth-child(2){width:18%}
+body.study-page .vocabulary-study-table[data-has-meaning] tbody td:nth-child(3){width:34%}
+body.study-page .vocabulary-study-table[data-has-meaning] tbody td:nth-child(4){width:26%}
+@media(max-width:650px){body.study-page .vocabulary-study-table[data-has-meaning] tbody :is(th,td){width:100%}}

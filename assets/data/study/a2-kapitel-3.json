@@ -22,6 +22,206 @@
         7,
         8,
         9
+      ],
+      "entries": [
+        {
+          "term": "das E-Book, die E-Books",
+          "meaningEn": "e-book",
+          "rows": [
+            0
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "der E-Book-Reader, die E-Book-Reader",
+          "meaningEn": "e-reader",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich lese das E-Book auf meinem E-Book-Reader.",
+              "en": "I read the e-book on my e-reader."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Laptop, die Laptops",
+          "meaningEn": "laptop",
+          "rows": [
+            1
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "das Radio, die Radios",
+          "meaningEn": "radio",
+          "rows": [
+            2
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "das Smartphone, die Smartphones",
+          "meaningEn": "smartphone",
+          "rows": [
+            3
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Spielekonsole, die Spielekonsolen",
+          "meaningEn": "games console",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Im Radio habe ich von der neuen Spielekonsole gehört.",
+              "en": "I heard about the new games console on the radio."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "das Tablet, die Tablets",
+          "meaningEn": "tablet",
+          "rows": [
+            4
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Bildschirm, die Bildschirme",
+          "meaningEn": "screen",
+          "rows": [
+            5
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Tastatur, die Tastaturen",
+          "meaningEn": "keyboard",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Für das Tablet brauche ich eine Tastatur.",
+              "en": "I need a keyboard for the tablet."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Maus, die Mäuse",
+          "meaningEn": "mouse",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Laptop erkennt die Maus nicht.",
+              "en": "My laptop does not recognize the mouse."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "das Kabel, die Kabel",
+          "meaningEn": "cable",
+          "rows": [
+            6
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Lautsprecher, die Lautsprecher",
+          "meaningEn": "speaker",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ohne dieses Kabel funktioniert der Lautsprecher nicht.",
+              "en": "The speaker does not work without this cable."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Webseite, die Webseiten",
+          "meaningEn": "web page",
+          "rows": [
+            7
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Link, die Links",
+          "meaningEn": "link",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Link führt auf eine falsche Webseite.",
+              "en": "The link leads to an incorrect web page."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Kontakt, die Kontakte",
+          "meaningEn": "contact",
+          "rows": [
+            8
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "in Kontakt bleiben",
+          "meaningEn": "to stay in touch",
+          "rows": [
+            9
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "die Zeitschrift, die Zeitschriften",
+          "meaningEn": "magazine",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich lese eine Zeitschrift über Reisen.",
+              "en": "I am reading a magazine about travel."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "die VR-Brille, die VR-Brillen",
+          "meaningEn": "VR headset",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mit der VR-Brille kann ich eine virtuelle Stadt besuchen.",
+              "en": "With the VR headset, I can visit a virtual city."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Smartwatch, die Smartwatches",
+          "meaningEn": "smartwatch",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Meine Smartwatch zählt meine Schritte.",
+              "en": "My smartwatch counts my steps."
+            }
+          ],
+          "pos": "nomen"
+        }
       ]
     },
     {
@@ -51,6 +251,176 @@
         23,
         24,
         25
+      ],
+      "entries": [
+        {
+          "term": "an sein",
+          "meaningEn": "to be on",
+          "rows": [
+            10
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "anklicken",
+          "meaningEn": "to click on",
+          "rows": [
+            11
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "tippen",
+          "meaningEn": "to type",
+          "rows": [
+            12
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "checken",
+          "meaningEn": "to check",
+          "rows": [
+            13
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "downloaden",
+          "meaningEn": "to download",
+          "rows": [
+            14
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "herunterladen · er lädt herunter · hat heruntergeladen",
+          "meaningEn": "to download",
+          "rows": [
+            15
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "hochladen · er lädt hoch · hat hochgeladen",
+          "meaningEn": "to upload",
+          "rows": [
+            16
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "kopieren",
+          "meaningEn": "to copy",
+          "rows": [
+            17
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "löschen",
+          "meaningEn": "to delete",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Kopiere den Text, bevor du ihn löschst.",
+              "en": "Copy the text before you delete it."
+            }
+          ],
+          "pos": "verben"
+        },
+        {
+          "term": "mailen",
+          "meaningEn": "to email",
+          "rows": [
+            18
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "senden",
+          "meaningEn": "to send",
+          "rows": [
+            19
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "weiterleiten",
+          "meaningEn": "to forward",
+          "rows": [
+            20
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "bloggen",
+          "meaningEn": "to blog",
+          "rows": [
+            21
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "der Blogbeitrag, die Blogbeiträge",
+          "meaningEn": "blog post",
+          "rows": [
+            22
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "chatten",
+          "meaningEn": "to chat online",
+          "rows": [
+            23
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "posten",
+          "meaningEn": "to post",
+          "rows": [
+            24
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "teilen",
+          "meaningEn": "to share",
+          "rows": [
+            25
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "Fotos teilen",
+          "meaningEn": "to share photos",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mit wem teilst du diese Fotos?",
+              "en": "Who do you share these photos with?"
+            }
+          ],
+          "pos": "verben"
+        }
       ]
     },
     {
@@ -68,6 +438,60 @@
         27,
         28,
         29
+      ],
+      "entries": [
+        {
+          "term": "der Vergleich, die Vergleiche",
+          "meaningEn": "comparison",
+          "rows": [
+            26
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "leicht",
+          "meaningEn": "light; easy",
+          "rows": [
+            27,
+            28
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        },
+        {
+          "term": "als",
+          "meaningEn": "than",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Tablet ist leichter als der Laptop.",
+              "en": "The tablet is lighter than the laptop."
+            }
+          ],
+          "pos": "verknuepfungen"
+        },
+        {
+          "term": "wie",
+          "meaningEn": "as",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Laptop ist nicht so leicht wie das Tablet.",
+              "en": "The laptop is not as light as the tablet."
+            }
+          ],
+          "pos": "verknuepfungen"
+        },
+        {
+          "term": "genauso",
+          "meaningEn": "just as",
+          "rows": [
+            29
+          ],
+          "examples": [],
+          "pos": "adverbien"
+        }
       ]
     },
     {
@@ -84,6 +508,71 @@
         30,
         31,
         32
+      ],
+      "entries": [
+        {
+          "term": "das Start-up, die Start-ups",
+          "meaningEn": "start-up",
+          "rows": [
+            30
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "gründen",
+          "meaningEn": "to found",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Zwei Studierende haben ein Start-up gegründet.",
+              "en": "Two students have founded a start-up."
+            }
+          ],
+          "pos": "verben"
+        },
+        {
+          "term": "ein Start-up gründen",
+          "meaningEn": "to found a start-up",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Zwei Studierende haben ein Start-up gegründet.",
+              "en": "Two students have founded a start-up."
+            }
+          ],
+          "pos": "verben"
+        },
+        {
+          "term": "der/die Studierende, die Studierenden",
+          "meaningEn": "student",
+          "rows": [
+            31
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "entwickeln (eine App entwickeln)",
+          "meaningEn": "to develop (an app)",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Studierende entwickelt eine App für ältere Menschen.",
+              "en": "The female student is developing an app for older people."
+            }
+          ],
+          "pos": "verben"
+        },
+        {
+          "term": "programmieren",
+          "meaningEn": "to program",
+          "rows": [
+            32
+          ],
+          "examples": [],
+          "pos": "verben"
+        }
       ]
     },
     {
@@ -105,6 +594,92 @@
         38,
         39,
         40
+      ],
+      "entries": [
+        {
+          "term": "die Umfrage, die Umfragen",
+          "meaningEn": "survey",
+          "rows": [
+            33
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "kommentieren",
+          "meaningEn": "to comment on",
+          "rows": [
+            34
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "meinen",
+          "meaningEn": "to think; to mean",
+          "rows": [
+            35
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "mitteilen",
+          "meaningEn": "to inform; to let someone know",
+          "rows": [
+            36
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "kritisch",
+          "meaningEn": "critical",
+          "rows": [
+            37
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        },
+        {
+          "term": "blöd",
+          "meaningEn": "stupid; annoying",
+          "rows": [
+            38
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        },
+        {
+          "term": "peinlich",
+          "meaningEn": "embarrassing",
+          "rows": [
+            39
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        },
+        {
+          "term": "privat",
+          "meaningEn": "private",
+          "rows": [
+            40
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        },
+        {
+          "term": "dass",
+          "meaningEn": "that",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich finde, dass man Werbung kritisch lesen sollte.",
+              "en": "I think that people should read advertisements critically."
+            }
+          ],
+          "pos": "verknuepfungen"
+        }
       ]
     },
     {
@@ -128,6 +703,194 @@
         48,
         49,
         50
+      ],
+      "entries": [
+        {
+          "term": "der Actionfilm, die Actionfilme",
+          "meaningEn": "action film",
+          "rows": [
+            41
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Fantasy-Film, die Fantasy-Filme",
+          "meaningEn": "fantasy film",
+          "rows": [
+            42
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Komödie, die Komödien",
+          "meaningEn": "comedy",
+          "rows": [
+            43
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Krimi, die Krimis",
+          "meaningEn": "crime film or story",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich sehe lieber einen Krimi als einen Actionfilm.",
+              "en": "I prefer watching a crime film to an action film."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Liebesfilm, die Liebesfilme",
+          "meaningEn": "romantic film",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Komödie hat mir besser gefallen als der Liebesfilm.",
+              "en": "I liked the comedy better than the romantic film."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Thriller, die Thriller",
+          "meaningEn": "thriller",
+          "rows": [
+            44
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Filmmusik (Singular)",
+          "meaningEn": "film score",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ohne die Filmmusik wäre der Thriller weniger spannend.",
+              "en": "Without the film score, the thriller would be less exciting."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Handlung, die Handlungen",
+          "meaningEn": "plot; action",
+          "rows": [
+            45
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "Worum geht es im Film?",
+          "meaningEn": "What is the film about?",
+          "rows": [
+            46
+          ],
+          "examples": [],
+          "pos": "wendungen"
+        },
+        {
+          "term": "der Trailer, die Trailer",
+          "meaningEn": "trailer",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Fantasy-Film war spannender als der Trailer.",
+              "en": "The fantasy film was more exciting than the trailer."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Hauptperson, die Hauptpersonen",
+          "meaningEn": "main character",
+          "rows": [
+            47
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "das Talent, die Talente",
+          "meaningEn": "talent",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Hauptperson hat Talent, aber keinen Humor.",
+              "en": "The main character has talent but no sense of humour."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Humor (Singular)",
+          "meaningEn": "humour",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Hauptperson hat Talent, aber keinen Humor.",
+              "en": "The main character has talent but no sense of humour."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "der Witz, die Witze",
+          "meaningEn": "joke",
+          "rows": [
+            48
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "spielen (Der Film spielt in Berlin.)",
+          "meaningEn": "to be set (a film)",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Handlung spielt in Berlin.",
+              "en": "The plot is set in Berlin."
+            }
+          ],
+          "pos": "verben"
+        },
+        {
+          "term": "einfach (Der Film war einfach toll.)",
+          "meaningEn": "simply; just (emphasis)",
+          "rows": [
+            49
+          ],
+          "examples": [],
+          "pos": "adverbien"
+        },
+        {
+          "term": "logisch",
+          "meaningEn": "logical",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Film war einfach toll, aber das Ende war nicht logisch.",
+              "en": "The film was simply great, but the ending was not logical."
+            }
+          ],
+          "pos": "adjektive"
+        },
+        {
+          "term": "real",
+          "meaningEn": "real",
+          "rows": [
+            50
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        }
       ]
     },
     {
@@ -161,6 +924,272 @@
         68,
         69,
         70
+      ],
+      "entries": [
+        {
+          "term": "ausprobieren",
+          "meaningEn": "to try out",
+          "rows": [
+            51
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "gewinnen · er gewinnt · hat gewonnen",
+          "meaningEn": "to win",
+          "rows": [
+            52
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "lachen",
+          "meaningEn": "to laugh",
+          "rows": [
+            53
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "weinen",
+          "meaningEn": "to cry",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir mussten gleichzeitig lachen und weinen.",
+              "en": "We had to laugh and cry at the same time."
+            }
+          ],
+          "pos": "verben"
+        },
+        {
+          "term": "flüstern",
+          "meaningEn": "to whisper",
+          "rows": [
+            54
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "dumm · dümmer · am dümmsten",
+          "meaningEn": "stupid; more stupid; most stupid",
+          "rows": [
+            55,
+            56,
+            66
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        },
+        {
+          "term": "fröhlich",
+          "meaningEn": "cheerful",
+          "rows": [
+            57
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        },
+        {
+          "term": "nah · näher · am nächsten",
+          "meaningEn": "near; nearer; nearest",
+          "rows": [
+            58,
+            59
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        },
+        {
+          "term": "schwierig",
+          "meaningEn": "difficult",
+          "rows": [
+            60
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        },
+        {
+          "term": "still",
+          "meaningEn": "quiet",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Es ist schwierig, dabei still zu bleiben.",
+              "en": "It is difficult to remain quiet while doing that."
+            }
+          ],
+          "pos": "adjektive"
+        },
+        {
+          "term": "vorsichtig",
+          "meaningEn": "careful",
+          "rows": [
+            61
+          ],
+          "examples": [],
+          "pos": "adjektive"
+        },
+        {
+          "term": "der Enkel, die Enkel",
+          "meaningEn": "grandson",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Flüstere bitte; mein Enkel schläft.",
+              "en": "Please whisper; my grandson is sleeping."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Enkelin, die Enkelinnen",
+          "meaningEn": "granddaughter",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Er gewinnt oft, aber gestern hat seine Enkelin gewonnen.",
+              "en": "He often wins, but yesterday his granddaughter won."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Freundschaft, die Freundschaften",
+          "meaningEn": "friendship",
+          "rows": [
+            62
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Kindheit (Singular)",
+          "meaningEn": "childhood",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Unsere Freundschaft begann in der Kindheit.",
+              "en": "Our friendship began in childhood."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "das Schicksal, die Schicksale",
+          "meaningEn": "fate",
+          "rows": [
+            63
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "die Sorge, die Sorgen · Sorgen haben",
+          "meaningEn": "worry; to have worries",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Sie wirkt fröhlich, aber sie hat viele Sorgen.",
+              "en": "She seems cheerful, but she has many worries."
+            }
+          ],
+          "pos": "nomen"
+        },
+        {
+          "term": "sterben · er stirbt · ist gestorben",
+          "meaningEn": "to die",
+          "rows": [
+            64
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "tot",
+          "meaningEn": "dead",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Tier ist gestern gestorben; jetzt ist es tot.",
+              "en": "The animal died yesterday; now it is dead."
+            }
+          ],
+          "pos": "adjektive"
+        },
+        {
+          "term": "das Tier, die Tiere",
+          "meaningEn": "animal",
+          "rows": [
+            65
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "manche, mancher",
+          "meaningEn": "some",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Manche Tiere brauchen mehr Ruhe als andere.",
+              "en": "Some animals need more peace and quiet than others."
+            }
+          ],
+          "pos": "begleiter"
+        },
+        {
+          "term": "mehrmals",
+          "meaningEn": "several times",
+          "rows": [
+            67
+          ],
+          "examples": [],
+          "pos": "adverbien"
+        },
+        {
+          "term": "plötzlich",
+          "meaningEn": "suddenly",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe ihn mehrmals angerufen, aber plötzlich war sein Handy aus.",
+              "en": "I called him several times, but suddenly his phone was off."
+            }
+          ],
+          "pos": "adverbien"
+        },
+        {
+          "term": "überhaupt (überhaupt nicht)",
+          "meaningEn": "at all (not at all)",
+          "rows": [
+            68
+          ],
+          "examples": [],
+          "pos": "adverbien"
+        },
+        {
+          "term": "unbedingt",
+          "meaningEn": "definitely; absolutely",
+          "rows": [
+            69
+          ],
+          "examples": [],
+          "pos": "adverbien"
+        },
+        {
+          "term": "zuletzt",
+          "meaningEn": "last; most recently",
+          "rows": [
+            70
+          ],
+          "examples": [],
+          "pos": "adverbien"
+        }
       ]
     }
   ],

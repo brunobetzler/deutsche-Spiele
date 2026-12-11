@@ -169,6 +169,279 @@
         21,
         93
       ]
+    },
+    {
+      "id": "geschmack-konsistenz",
+      "title": "Geschmack & Konsistenz",
+      "titleEn": "Taste and texture",
+      "keywords": [],
+      "rows": [],
+      "entries": [
+        {
+          "term": "süß",
+          "meaningEn": "sweet",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Kuchen ist süß.",
+              "en": "The cake is sweet."
+            }
+          ]
+        },
+        {
+          "term": "salzig",
+          "meaningEn": "salty",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Suppe ist etwas salzig.",
+              "en": "The soup is a little salty."
+            }
+          ]
+        },
+        {
+          "term": "sauer",
+          "meaningEn": "sour",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Zitrone schmeckt sauer.",
+              "en": "The lemon tastes sour."
+            }
+          ]
+        },
+        {
+          "term": "bitter",
+          "meaningEn": "bitter",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Kaffee schmeckt bitter.",
+              "en": "The coffee tastes bitter."
+            }
+          ]
+        },
+        {
+          "term": "scharf",
+          "meaningEn": "spicy / hot from chili or pepper",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Soße ist scharf.",
+              "en": "The sauce is spicy."
+            }
+          ]
+        },
+        {
+          "term": "mild",
+          "meaningEn": "mild / gentle in flavor",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich möchte einen milden Käse.",
+              "en": "I would like a mild cheese."
+            }
+          ]
+        },
+        {
+          "term": "würzig",
+          "meaningEn": "well-seasoned / flavorful; not necessarily chili-hot",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Gemüse schmeckt würzig.",
+              "en": "The vegetables taste well-seasoned."
+            }
+          ]
+        },
+        {
+          "term": "herzhaft",
+          "meaningEn": "savory / hearty, rather than sweet",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich mag ein herzhaftes Frühstück.",
+              "en": "I like a savory breakfast."
+            }
+          ]
+        },
+        {
+          "term": "fade",
+          "meaningEn": "bland / lacking flavor",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Reis schmeckt fade.",
+              "en": "The rice tastes bland."
+            }
+          ]
+        },
+        {
+          "term": "versalzen",
+          "meaningEn": "over-salted",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Suppe ist versalzen.",
+              "en": "The soup has too much salt."
+            }
+          ]
+        },
+        {
+          "term": "lecker / köstlich",
+          "meaningEn": "tasty / delicious",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Essen ist köstlich!",
+              "en": "The food is delicious!"
+            }
+          ]
+        },
+        {
+          "term": "knusprig",
+          "meaningEn": "crispy / crunchy",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Pommes sind knusprig.",
+              "en": "The fries are crispy."
+            }
+          ]
+        },
+        {
+          "term": "saftig / trocken",
+          "meaningEn": "juicy or moist / dry",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Kuchen ist saftig, nicht trocken.",
+              "en": "The cake is moist, not dry."
+            }
+          ]
+        },
+        {
+          "term": "cremig",
+          "meaningEn": "creamy",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Joghurt ist cremig.",
+              "en": "The yogurt is creamy."
+            }
+          ]
+        },
+        {
+          "term": "weich / hart",
+          "meaningEn": "soft / hard",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Brot ist hart geworden.",
+              "en": "The bread has gone hard."
+            }
+          ]
+        },
+        {
+          "term": "zart / zäh",
+          "meaningEn": "tender / tough or chewy",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Fleisch ist zart.",
+              "en": "The meat is tender."
+            }
+          ]
+        },
+        {
+          "term": "fettig",
+          "meaningEn": "greasy",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Pommes sind mir zu fettig.",
+              "en": "The fries are too greasy for me."
+            }
+          ]
+        },
+        {
+          "term": "verbrannt",
+          "meaningEn": "burnt",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Toast ist verbrannt.",
+              "en": "The toast is burnt."
+            }
+          ]
+        },
+        {
+          "term": "Wie schmeckt …?",
+          "meaningEn": "How does … taste?",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wie schmeckt die Suppe?",
+              "en": "How does the soup taste?"
+            }
+          ]
+        },
+        {
+          "term": "etwas / ziemlich / zu",
+          "meaningEn": "a little / quite / too",
+          "pos": "adverbien",
+          "rows": [],
+          "examples": [
+            {
+              "de": "etwas salzig · ziemlich süß · zu scharf",
+              "en": "a little salty · quite sweet · too spicy"
+            }
+          ]
+        },
+        {
+          "term": "nicht … genug",
+          "meaningEn": "not … enough",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Suppe ist nicht würzig genug.",
+              "en": "The soup is not flavorful enough."
+            }
+          ]
+        },
+        {
+          "term": "mir zu …",
+          "meaningEn": "too … for me",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das ist mir zu süß.",
+              "en": "That is too sweet for me."
+            }
+          ]
+        }
+      ]
     }
   ],
   "rows": [

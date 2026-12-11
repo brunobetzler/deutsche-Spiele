@@ -11,15 +11,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const input=tools.querySelector('input'),status=tools.querySelector('[role="status"]');
   const initial=new Map(groups.map(g=>[g,g.open]));
   const supplemental=groups.flatMap(group=>[...group.children].filter(node=>node.tagName!=='SUMMARY'&&!node.classList.contains('vocabulary-table-block')).map(node=>({node,hidden:node.hidden})));
-  const entries=groups.map(group=>({group,rows:[...group.querySelectorAll('[data-study-row]')].map(row=>({row,text:normalize(row.textContent)}))}));
+  const entries=groups.map(group=>({group,rows:[...group.querySelectorAll('[data-study-entry]')].map(row=>({row,text:normalize(row.textContent)}))}));
   const total=entries.reduce((n,e)=>n+e.rows.length,0);
   const update=()=>{
     const words=normalize(input.value).trim().split(/\s+/).filter(Boolean);let count=0;
     entries.forEach(({group,rows})=>{let hits=0;rows.forEach(({row,text})=>{const match=words.every(w=>text.includes(w));row.hidden=!match;if(match)hits++;});count+=hits;group.hidden=words.length>0&&!hits;group.open=words.length>0?hits>0:initial.get(group);});
     supplemental.forEach(({node,hidden})=>{node.hidden=words.length>0||hidden;});
-    status.textContent=`${count} / ${total} Beispiele · examples`;
+    panel.querySelectorAll('.vocabulary-word-class').forEach(section=>{section.hidden=![...section.querySelectorAll('[data-study-entry]')].some(row=>!row.hidden);});
+    status.textContent=`${count} / ${total} Einträge · entries`;
     // Native toggle events prepare only the groups that search opens.
   };
-  input.addEventListener('input',update);status.textContent=`${total} Beispiele · examples`;
+  input.addEventListener('input',update);status.textContent=`${total} Einträge · entries`;
   panel.querySelector('.chapter-theme-links')?.addEventListener('click',()=>{if(input.value){input.value='';update();}});
 });

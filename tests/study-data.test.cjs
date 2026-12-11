@@ -7,15 +7,21 @@ for(const [chapter,expected] of Object.entries(audit)){
  assert.equal(crypto.createHash('sha256').update(JSON.stringify(data.rows)).digest('hex'),expected.hash,'Original examples/notes changed: '+chapter);
  assert.equal(data.rows.length,expected.count);
  const indices=data.groups.flatMap(g=>g.rows);assert.equal(indices.length,data.rows.length);assert.equal(new Set(indices).size,data.rows.length);
+ assert.equal((html.match(/data-study-row="/g)||[]).length,data.rows.length,'An original example was duplicated');
+ assert.equal((html.match(/class="vocabulary-achtung"/g)||[]).length,expected.notes,'Achtung duplicated or missing');
+ for(const group of data.groups.filter(g=>g.entries)){const assigned=group.entries.flatMap(e=>e.rows);assert.deepEqual([...assigned].sort((a,b)=>a-b),[...group.rows].sort((a,b)=>a-b),'Entry assignment changed');}
  for(const [i,r] of data.rows.entries()){
-  const begin=html.indexOf('<tr data-study-row="'+i+'">');assert(begin>=0,'Missing example '+i+' in '+chapter);
-  const tags=/<\/?tr\b[^>]*>/g;tags.lastIndex=begin;let depth=0,match,end;
+  const marker='<div class="vocabulary-example" data-study-row="'+i+'">';
+  const begin=html.indexOf(marker);assert(begin>=0,'Missing example '+i+' in '+chapter);
+  const tags=/<\/?div\b[^>]*>/g;tags.lastIndex=begin;let depth=0,match,end;
   while(match=tags.exec(html)){depth+=match[0].startsWith('</')?-1:1;if(!depth){end=tags.lastIndex;break;}}
   const row=html.slice(begin,end);
-  assert(row.includes(escape(r.de)));assert(row.includes(escape(r.en)));
+  assert(row.includes(escape(r.de)));
+  assert(html.includes('<div class="vocabulary-example" data-study-translation="'+i+'">'+escape(r.en)+'</div>'));
   if(r.achtung){assert(row.includes(r.achtung),'Missing Achtung '+i);notes++;}
   for(const alt of r.acceptedDe||[])assert(row.includes(escape(alt)),'Missing alternate expression');
  }
+ for(const group of data.groups){const block=html.slice(html.indexOf('id="lernwortschatz-'+group.id+'"'));const end=block.indexOf('<!-- study-table-block:end -->');const keys=[...block.slice(0,end).matchAll(/data-study-entry="([^"]+)"/g)].map(m=>m[1]);assert.equal(keys.length,new Set(keys).size,'Duplicate vocabulary entry within '+group.title);}
  assert(!/quiz-loader|quiz-engine|practice-stage|checkAnswer\(/.test(html),'Quiz UI remains: '+chapter);count+=data.rows.length;
 }
 assert.equal(count,1576);assert.equal(notes,216);
