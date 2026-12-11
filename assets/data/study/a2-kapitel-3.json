@@ -679,6 +679,18 @@
             }
           ],
           "pos": "verknuepfungen"
+        },
+        {
+          "term": "meckern",
+          "meaningEn": "to complain / grumble",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Bruder meckert oft über das Essen.",
+              "en": "My brother often complains about the food."
+            }
+          ]
         }
       ]
     },
@@ -890,6 +902,18 @@
           ],
           "examples": [],
           "pos": "adjektive"
+        },
+        {
+          "term": "die Autobiografie, die Autobiografien",
+          "meaningEn": "autobiography",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Sie liest gerade eine Autobiografie.",
+              "en": "She is reading an autobiography at the moment."
+            }
+          ]
         }
       ]
     },
@@ -1189,6 +1213,30 @@
           ],
           "examples": [],
           "pos": "adverbien"
+        },
+        {
+          "term": "gelangweilt",
+          "meaningEn": "bored",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Nach zwei Stunden war ich sehr gelangweilt.",
+              "en": "After two hours, I was very bored."
+            }
+          ]
+        },
+        {
+          "term": "lächeln",
+          "meaningEn": "to smile",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Mädchen lächelt freundlich.",
+              "en": "The girl smiles warmly."
+            }
+          ]
         }
       ]
     }
