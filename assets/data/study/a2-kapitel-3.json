@@ -807,7 +807,12 @@
           "rows": [
             45
           ],
-          "examples": [],
+          "examples": [
+            {
+              "de": "Die Handlung ist nicht logisch.",
+              "en": "The plot is not logical."
+            }
+          ],
           "pos": "nomen"
         },
         {
