@@ -226,6 +226,116 @@
         104,
         105,
         106
+      ],
+      "entries": [
+        {
+          "term": "ausschlafen, er schläft aus, hat ausgeschlafen",
+          "pos": "verben",
+          "rows": [
+            90
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Erholung (Sg.)",
+          "pos": "nomen",
+          "rows": [
+            94
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Erinnerung, -en",
+          "pos": "nomen",
+          "rows": [
+            95
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Weltreise, -n",
+          "pos": "nomen",
+          "rows": [
+            96
+          ],
+          "examples": []
+        },
+        {
+          "term": "erwachsen",
+          "pos": "adjektive",
+          "rows": [
+            97
+          ],
+          "examples": []
+        },
+        {
+          "term": "unabhängig",
+          "pos": "wendungen",
+          "rows": [
+            98
+          ],
+          "examples": []
+        },
+        {
+          "term": "freiwillig",
+          "pos": "wendungen",
+          "rows": [
+            99
+          ],
+          "examples": []
+        },
+        {
+          "term": "sozial",
+          "pos": "wendungen",
+          "rows": [
+            100
+          ],
+          "examples": []
+        },
+        {
+          "term": "erst mal",
+          "pos": "wendungen",
+          "rows": [
+            103
+          ],
+          "examples": []
+        },
+        {
+          "term": "paar",
+          "pos": "wendungen",
+          "rows": [
+            104
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Kontakt, -e",
+          "pos": "nomen",
+          "rows": [
+            105
+          ],
+          "examples": []
+        },
+        {
+          "term": "verlieren, er verliert, hat verloren",
+          "pos": "verben",
+          "rows": [
+            106
+          ],
+          "examples": []
+        },
+        {
+          "term": "damals",
+          "meaningEn": "back then / at that time",
+          "pos": "adverbien",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Damals wohnte ich noch bei meinen Eltern.",
+              "en": "Back then, I was still living with my parents."
+            }
+          ]
+        }
       ]
     },
     {

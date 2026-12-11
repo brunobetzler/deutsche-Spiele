@@ -1,5 +1,8 @@
 {
   "pages": {
+    "pruefung/index.html": "e2023468a39ca91ef1ac136684ff5f2f79936f971e6b05a5cf715ff0c76ccbe0",
+    "pruefung/a2.html": "d271f91b35a7db712245ef3a425f842f807f3a785709994a1381984fd64d5925",
+    "index.html": "9d209cd1ceace1c919ce1ca341b9568ed6ccd1034171132c25823c97f2867ab7",
     "references/vokale_lang_oder_kurz.html": "031786792a76363c89d76ef1c96d98328a310c18eca9f647f062e4c3678af222",
     "references/verbkonjugation_perfekt.html": "90ba49630c340d65fe7f6e2ebdedff32c2d1ee8df1808f846888cfa7ca14f618",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "3fa28d7aa70333e071551882de8e9ef1c129efea5b9637e6d907b5373faf123c",
@@ -15,11 +18,8 @@
     "references/just_zu_infinitiv.html": "efb7d58687a09bbda51e245363c9f64dd2403989bebf1c841b9bbd6c914aea9e",
     "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
     "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3",
-    "pruefung/index.html": "e2023468a39ca91ef1ac136684ff5f2f79936f971e6b05a5cf715ff0c76ccbe0",
-    "pruefung/a2.html": "d271f91b35a7db712245ef3a425f842f807f3a785709994a1381984fd64d5925",
-    "index.html": "9d209cd1ceace1c919ce1ca341b9568ed6ccd1034171132c25823c97f2867ab7",
-    "chapters/A2/A2_KAPITEL_3.html": "d8e56e06a3a08d3903f70a2b372cadd2fa7dbb38a127a4691a3658d03c3a829a",
-    "chapters/A2/A2_KAPITEL_2.html": "42765cb345673bde681440164077b675be4771c9036da5b0324f5bdb2b8b6539",
+    "chapters/A2/A2_KAPITEL_3.html": "3b4e73dc6ef4db75cda6822130c2fde5cde7f05e3bb3c5f7d9041fe4806b6ede",
+    "chapters/A2/A2_KAPITEL_2.html": "25b164b01fd5f9eb96a37004012e3865324455c04b60cae0cc1274239d191b4e",
     "chapters/A2/A2_KAPITEL_1.html": "d25f26d7c419142066fcfb3613c6b69149821ab095383c542f9d233729dfc5cc",
     "chapters/A1/KAPITEL_9_Meine_Wohnung.html": "dbb95ff40dc6718c91c7de149a382df1b1189be4a404e7ecb130d106593c5da8",
     "chapters/A1/KAPITEL_8_Fit_und_Gesund.html": "bc3afc191c5d692fefb22e564fd4c1fd962aaaf05f484e601c7d9c1ce773387b",
@@ -27,7 +27,7 @@
     "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html": "12b19ea1b83351bec1dea2f26fd79e0693e8b09f2916ea0acc473345c5800d1a",
     "chapters/A1/KAPITEL_5_Alltag_und_Familie.html": "4647d7875b024f0f14fa4de0fa7946bdadc3ef4024ca31f1c074a13572f7f811",
     "chapters/A1/KAPITEL_4_Guten_Appetit.html": "3ec543483308e939ea10b368be32e128b4f5b5e5fa668686d7f7911c0871a80f",
-    "chapters/A1/KAPITEL_3_In_Hamburg.html": "616d92da73838b4734e5a220f285b768d7ed45ea4c26f363ceb8c6421bbb78ae",
+    "chapters/A1/KAPITEL_3_In_Hamburg.html": "1fab03c7ccb0804b831f4875923409fff286ae8a4dde2077a5eed1c3dc1a7855",
     "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html": "3becbb5ad41be4f2f240cfa64eb3a4ac20bfc4252ff61d6f2d2abd9f2e4f0773",
     "chapters/A1/KAPITEL_1_Guten_Tag.html": "72219e5acb8ca7d8c0d6be81cae606ce03e961dbc2878e8595b938c6b07036d9",
     "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "a1c93cb2eef36e3c9835303300da4c40c0c9b5261559ca6b6ad43ee4cb175d0e",
@@ -63,7 +63,7 @@
     "chapters/A1/KAPITEL_3_In_Hamburg.html": {
       "source": "a1-kapitel-3.json",
       "count": 154,
-      "hash": "4da6eac947cf4dd27e53817e4256cc3a154f5f8c410e0b6485195dff174c75a5"
+      "hash": "25805815c095723e14272651f382b4a1f444e905b2120a17e763f052d2071075"
     },
     "chapters/A1/KAPITEL_4_Guten_Appetit.html": {
       "source": "a1-kapitel-4.json",
@@ -103,15 +103,18 @@
     "chapters/A2/A2_KAPITEL_2.html": {
       "source": "a2-kapitel-2.json",
       "count": 165,
-      "hash": "e754dd208567563f15a69a9bd250bcde4236e07e19157c54040e6c13341d6f04"
+      "hash": "6ae446ac866b420c95ebd0c3a3ffaa29bd4fc11fd85659e2f7530cf6cbcadc61"
     },
     "chapters/A2/A2_KAPITEL_3.html": {
       "source": "a2-kapitel-3.json",
       "count": 71,
-      "hash": "e2ffe719925152fc171dd8688868ee64a09be6e0b5543969dc403652f08d33ec"
+      "hash": "8ff2218aa7774ae85bf36285da3b53bb13c9491ca8f311f8d50f4a00741f0f50"
     }
   },
   "annotations": {
+    "pruefung/index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/vokale_lang_oder_kurz.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/verbkonjugation_perfekt.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -127,9 +130,6 @@
     "references/just_zu_infinitiv.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/imperativ.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/german_verb_conjugation_reference.html": "b5d51cbfb1edb744b750a256be3f655d60e707efa790413f46d5ff3c6891746c",
-    "pruefung/index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A2/A2_KAPITEL_3.html": "bcec789004f4b4cc412feaf8d688c07ac922e4fd1d70464441bd79fb5dcbbec0",
     "chapters/A2/A2_KAPITEL_2.html": "edfe93a791f40b5bd19c666b0a9ffeae3713455ad3a167b7299dce7553a96f62",
     "chapters/A2/A2_KAPITEL_1.html": "62bfd8626d5b5f40176bf7d6b94d1b3cd431e2270dcec564538c50496c9c793e",

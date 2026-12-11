@@ -691,6 +691,18 @@
               "en": "My brother often complains about the food."
             }
           ]
+        },
+        {
+          "term": "recht haben",
+          "meaningEn": "to be right",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Du hast recht, der Film war wirklich gut.",
+              "en": "You’re right, the film was really good."
+            }
+          ]
         }
       ]
     },

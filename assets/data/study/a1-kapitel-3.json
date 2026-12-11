@@ -177,6 +177,242 @@
         122,
         123,
         124
+      ],
+      "entries": [
+        {
+          "term": "Der Eintrittspreis ist 15 Euro, Popcorn inklusive.",
+          "pos": "wendungen",
+          "rows": [
+            8
+          ],
+          "examples": []
+        },
+        {
+          "term": "Der Stargast spielt heute Abend Violine.",
+          "pos": "wendungen",
+          "rows": [
+            9
+          ],
+          "examples": []
+        },
+        {
+          "term": "Der Dirigent leitet heute das Konzert.",
+          "pos": "wendungen",
+          "rows": [
+            10
+          ],
+          "examples": []
+        },
+        {
+          "term": "Am Wochenende gehen wir auf ein Open-Air-Festival.",
+          "pos": "wendungen",
+          "rows": [
+            12
+          ],
+          "examples": []
+        },
+        {
+          "term": "präsentieren (dem Publikum etwas präsentieren) — Der Regisseur präsentiert dem Publikum seinen neuen Film.",
+          "pos": "wendungen",
+          "rows": [
+            28
+          ],
+          "examples": []
+        },
+        {
+          "term": "dirigieren — Wer dirigiert heute das Konzert?",
+          "pos": "wendungen",
+          "rows": [
+            29
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Veranstaltungstipp, -s — Im Heft gibt es viele Veranstaltungstipps für das Wochenende.",
+          "pos": "nomen",
+          "rows": [
+            30
+          ],
+          "examples": []
+        },
+        {
+          "term": "deutschsprachig — Das Festival zeigt deutschsprachige Theaterstücke.",
+          "pos": "wendungen",
+          "rows": [
+            31
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Produktion, -en — Das Theater zeigt heute eine neue Produktion.",
+          "pos": "nomen",
+          "rows": [
+            32
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Schauspielhaus, -\"er — Wir treffen uns vor dem Schauspielhaus.",
+          "pos": "nomen",
+          "rows": [
+            33
+          ],
+          "examples": []
+        },
+        {
+          "term": "zu Gast sein — Ein berühmtes Orchester ist heute zu Gast in Hamburg.",
+          "pos": "wendungen",
+          "rows": [
+            34
+          ],
+          "examples": []
+        },
+        {
+          "term": "Das Buch kostet zehn Euro.",
+          "pos": "wendungen",
+          "rows": [
+            78
+          ],
+          "examples": []
+        },
+        {
+          "term": "Das Event beginnt um 18 Uhr.",
+          "pos": "wendungen",
+          "rows": [
+            105
+          ],
+          "examples": []
+        },
+        {
+          "term": "Das Festival ist im Sommer.",
+          "pos": "wendungen",
+          "rows": [
+            106
+          ],
+          "examples": []
+        },
+        {
+          "term": "Ich kaufe ein Ticket.",
+          "pos": "wendungen",
+          "rows": [
+            107
+          ],
+          "examples": []
+        },
+        {
+          "term": "Nachdem das Orchester das letzte Stück gespielt hat, klatscht das Publikum begeistert.",
+          "pos": "wendungen",
+          "rows": [
+            108
+          ],
+          "examples": []
+        },
+        {
+          "term": "Das Konzert beginnt um acht Uhr.",
+          "pos": "wendungen",
+          "rows": [
+            112
+          ],
+          "examples": []
+        },
+        {
+          "term": "Das Orchester spielt Musik.",
+          "pos": "wendungen",
+          "rows": [
+            113
+          ],
+          "examples": []
+        },
+        {
+          "term": "Der Chor singt sehr schön.",
+          "pos": "wendungen",
+          "rows": [
+            114
+          ],
+          "examples": []
+        },
+        {
+          "term": "Ich habe eine Konzertkarte.",
+          "pos": "wendungen",
+          "rows": [
+            115
+          ],
+          "examples": []
+        },
+        {
+          "term": "Der Film läuft mit deutschen Untertiteln.",
+          "pos": "wendungen",
+          "rows": [
+            116
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Schauspieler, die Schauspieler",
+          "pos": "nomen",
+          "rows": [
+            117
+          ],
+          "examples": [],
+          "meaningEn": "actor"
+        },
+        {
+          "term": "die Schauspielerin, die Schauspielerinnen",
+          "pos": "nomen",
+          "rows": [
+            118
+          ],
+          "examples": [],
+          "meaningEn": "actress / female actor"
+        },
+        {
+          "term": "Der Star kommt aus den USA.",
+          "pos": "wendungen",
+          "rows": [
+            119
+          ],
+          "examples": []
+        },
+        {
+          "term": "Der Regisseur macht einen neuen Film.",
+          "pos": "wendungen",
+          "rows": [
+            120
+          ],
+          "examples": []
+        },
+        {
+          "term": "Die Regisseurin arbeitet in Berlin.",
+          "pos": "wendungen",
+          "rows": [
+            121
+          ],
+          "examples": []
+        },
+        {
+          "term": "Die Ausstellung zeigt zeitgenössische Kunst.",
+          "pos": "wendungen",
+          "rows": [
+            122
+          ],
+          "examples": []
+        },
+        {
+          "term": "Ich finde den Film gut.",
+          "pos": "wendungen",
+          "rows": [
+            123
+          ],
+          "examples": []
+        },
+        {
+          "term": "Ja, ich finde das Konzert gut.",
+          "pos": "wendungen",
+          "rows": [
+            124
+          ],
+          "examples": []
+        }
       ]
     },
     {
