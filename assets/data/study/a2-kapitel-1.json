@@ -799,12 +799,12 @@
     {
       "de": "Der Bus hält vor dem Rathaus.",
       "en": "The bus stops in front of the town hall.",
-      "term": "l · vor + Dativ (Wo?)"
+      "term": "vor + Dativ (Wo?)"
     },
     {
       "de": "Sie will über die Straße gehen.",
       "en": "She wants to cross the street.",
-      "term": "q · über + Akkusativ (Wohin?)"
+      "term": "über + Akkusativ (Wohin?)"
     },
     {
       "de": "Vor dem Dom wartet der Stadtführer auf die Besucher.",

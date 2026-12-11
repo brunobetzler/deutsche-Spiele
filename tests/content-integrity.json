@@ -1,9 +1,11 @@
 {
   "pages": {
+    "pruefung/index.html": "e2023468a39ca91ef1ac136684ff5f2f79936f971e6b05a5cf715ff0c76ccbe0",
+    "pruefung/a2.html": "d271f91b35a7db712245ef3a425f842f807f3a785709994a1381984fd64d5925",
     "index.html": "cdf9913d8a02e46a042c8c95636d652e4dad92a3a233c53298f9c67e6f4bf3a6",
     "chapters/A2/A2_KAPITEL_3.html": "bba3c57999249cc4a040f801ae81a76f6102c1fef41bfa110af88546f34e1bc5",
     "chapters/A2/A2_KAPITEL_2.html": "f0e8b277d9149cf7ebc1a1b2d9c52d94890dbe00c4ece8a519f412600d158545",
-    "chapters/A2/A2_KAPITEL_1.html": "80015711d0dda7de9e071e858ac4a120c9a7af8e98b63e05b665a38adca275ac",
+    "chapters/A2/A2_KAPITEL_1.html": "bca2c314f4edd749cf7a649c9b42ae9c80326ca3ac3d406a1b304706c3430931",
     "chapters/A1/KAPITEL_9_Meine_Wohnung.html": "6adf57318d5684f1ba4c23407c40d58b05b5e768ac24b1ab96fbb9e43aa614be",
     "chapters/A1/KAPITEL_8_Fit_und_Gesund.html": "f1b9cddadafdd7e16a0c973fd40bb61c94d25896bed03f7057e3b7f26b7ec5fa",
     "chapters/A1/KAPITEL_7_Arbeitsalltag.html": "1763f7b6ce95d2933cdbb14f089fd98c04bfd9fe202d815fb53a2eed5d0d7fcb",
@@ -16,13 +18,6 @@
     "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "8945ab11e224571d45eee5a4ea810a1d71862b5ec97ebab1ed14d7648cf6bf06",
     "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "d1317f0300930bf3d30e4943aeed9fef136d18483aeb1f999c9b88ad292f6e61",
     "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "fca693066126d8c62ff3dd51f0d359c448d8ea481246e8ab890cadba7f18f4fc",
-    "pruefung/index.html": "e2023468a39ca91ef1ac136684ff5f2f79936f971e6b05a5cf715ff0c76ccbe0",
-    "pruefung/a2.html": "d271f91b35a7db712245ef3a425f842f807f3a785709994a1381984fd64d5925",
-    "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
-    "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3",
-    "references/kasus_adjektivendungen.html": "40ae02b2b9a17bd5805d223988c44f625fade69b1da865d94d8357e8713cf125",
-    "references/just_zu_infinitiv.html": "efb7d58687a09bbda51e245363c9f64dd2403989bebf1c841b9bbd6c914aea9e",
-    "references/komparativ_superlativ.html": "033f2162a857f74cb9b92d5626ad781cd897ae0a56dd320ed103b82b25754f42",
     "references/vokale_lang_oder_kurz.html": "031786792a76363c89d76ef1c96d98328a310c18eca9f647f062e4c3678af222",
     "references/verbkonjugation_perfekt.html": "90ba49630c340d65fe7f6e2ebdedff32c2d1ee8df1808f846888cfa7ca14f618",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "3fa28d7aa70333e071551882de8e9ef1c129efea5b9637e6d907b5373faf123c",
@@ -32,7 +27,12 @@
     "references/passiv_werden_oder_sein.html": "fd37049e4df7d8eb1124891ca2d50f43f3d8a94dab94dcbeef5e656499641109",
     "references/nicht_oder_kein.html": "7083b8f49805dc60f9b8b1c8b80d3b10a8a0ad7c4deff216259dc670be741f89",
     "references/modalverben.html": "91c5f422cf9a7083ce63427fbb69244f04ebf07e401eadefa86973cb71c97f50",
-    "references/modalpartikeln.html": "a2ffc2d427647f560b4586f1865828b07b306e6fb76b396363f31fa6c499fba3"
+    "references/modalpartikeln.html": "a2ffc2d427647f560b4586f1865828b07b306e6fb76b396363f31fa6c499fba3",
+    "references/komparativ_superlativ.html": "033f2162a857f74cb9b92d5626ad781cd897ae0a56dd320ed103b82b25754f42",
+    "references/kasus_adjektivendungen.html": "40ae02b2b9a17bd5805d223988c44f625fade69b1da865d94d8357e8713cf125",
+    "references/just_zu_infinitiv.html": "efb7d58687a09bbda51e245363c9f64dd2403989bebf1c841b9bbd6c914aea9e",
+    "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
+    "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3"
   },
   "studyTables": {
     "chapters/A1/KAPITEL_1_Guten_Tag.html": {
@@ -98,7 +98,7 @@
     "chapters/A2/A2_KAPITEL_1.html": {
       "source": "a2-kapitel-1.json",
       "count": 107,
-      "hash": "ec42da3155faf527052b40c8e0557effe1f81614534b15888294ca748f45531b"
+      "hash": "ee38d629f4f2eddbc0e05d1f7af1eace20219bbe1ae1b8aaab584eeb89847a44"
     },
     "chapters/A2/A2_KAPITEL_2.html": {
       "source": "a2-kapitel-2.json",
@@ -112,6 +112,8 @@
     }
   },
   "annotations": {
+    "pruefung/index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A2/A2_KAPITEL_3.html": "df66117b022ce1fe670b452a83f9688e2a2ed312d37d95227cde1b4f3aa84af3",
     "chapters/A2/A2_KAPITEL_2.html": "edfe93a791f40b5bd19c666b0a9ffeae3713455ad3a167b7299dce7553a96f62",
@@ -128,13 +130,6 @@
     "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "pruefung/index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/imperativ.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/german_verb_conjugation_reference.html": "b5d51cbfb1edb744b750a256be3f655d60e707efa790413f46d5ff3c6891746c",
-    "references/kasus_adjektivendungen.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/just_zu_infinitiv.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/komparativ_superlativ.html": "19160d46542156f0244244b9fb120e6212eccc259399813a85e356b305c310bd",
     "references/vokale_lang_oder_kurz.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/verbkonjugation_perfekt.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -144,6 +139,11 @@
     "references/passiv_werden_oder_sein.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/nicht_oder_kein.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/modalverben.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/modalpartikeln.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    "references/modalpartikeln.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/komparativ_superlativ.html": "19160d46542156f0244244b9fb120e6212eccc259399813a85e356b305c310bd",
+    "references/kasus_adjektivendungen.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/just_zu_infinitiv.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/imperativ.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references/german_verb_conjugation_reference.html": "b5d51cbfb1edb744b750a256be3f655d60e707efa790413f46d5ff3c6891746c"
   }
 }
