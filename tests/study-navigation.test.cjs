@@ -60,3 +60,17 @@ assert.equal(moves[1].behavior,'instant','respect reduced motion');
 assert.equal(links[0].attrs['aria-current'],'location');
 assert.equal(links[1].attrs['aria-current'],undefined);
 console.log('Active shortcuts: horizontal reveal in both directions, stable selection and reduced motion passed.');
+
+// Static and dynamic shortcut bars must follow target document order.
+const orderTargets = [0,1,2].map((index)=>({compareDocumentPosition(other){return index < orderTargets.indexOf(other) ? 4 : index > orderTargets.indexOf(other) ? 2 : 0;}}));
+const orderBar=makeNav('sticky',60);
+const orderedLinks=[2,0,1].map(i=>({hash:'#s'+i,parentElement:orderBar}));
+orderBar.querySelectorAll=()=>orderedLinks;
+orderBar.appendChild=link=>{orderedLinks.splice(orderedLinks.indexOf(link),1);orderedLinks.push(link);};
+const orderDoc={querySelectorAll:()=>[orderBar],addEventListener(t,fn){fn();},getElementById:id=>orderTargets[Number(id.slice(1))]};
+const orderWin={addEventListener(){}};
+vm.runInNewContext(fs.readFileSync('assets/js/study-navigation.js','utf8'),{window:orderWin,document:orderDoc,getComputedStyle:()=>({display:'grid'})});
+assert.deepEqual(orderedLinks.map(l=>l.hash),['#s0','#s1','#s2']);
+orderWin.StudyNavigation.init();
+assert.deepEqual(orderedLinks.map(l=>l.hash),['#s0','#s1','#s2']);
+console.log('Shortcut order follows document sections and stays stable on reinitialization.');

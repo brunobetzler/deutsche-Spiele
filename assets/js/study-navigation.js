@@ -41,10 +41,31 @@
       scope.style.setProperty('--navigation-scroll-offset', `${top + (nav.getBoundingClientRect().height || 90) + 16}px`);
     });
   }
+  // Anchor shortcuts follow the document, including bars created dynamically.
+  // Controlled tabs keep the order chosen by their tab controller.
+  function orderShortcuts(nav) {
+    if (nav.dataset.studyNavigation !== 'sticky') return;
+    const links = [...nav.querySelectorAll('a[href^="#"]')];
+    const items = links.map(link => {
+      let target;
+      try { target = document.getElementById(decodeURIComponent(link.hash.slice(1))); } catch { return null; }
+      return target && link.parentElement === nav ? { link, target } : null;
+    });
+    if (items.length < 2 || items.some(item => !item)) return;
+    const sorted = [...items].sort((a, b) => {
+      const position = a.target.compareDocumentPosition?.(b.target) || 0;
+      if (position & 1) return 0;
+      return position & 4 ? -1 : position & 2 ? 1 : 0;
+    });
+    if (sorted.some((item, index) => item !== items[index])) {
+      sorted.forEach(item => nav.appendChild(item.link));
+    }
+  }
   function init(root = document) {
     const found = [...root.querySelectorAll('[data-study-navigation]')];
     if (root.matches?.('[data-study-navigation]')) found.unshift(root);
     found.forEach(nav => {
+      orderShortcuts(nav);
       if (initialized.has(nav)) return;
       initialized.add(nav);
       bars.add(nav);
