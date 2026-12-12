@@ -20,3 +20,5 @@ When adding vocabulary or solved exercise examples, choose the topic group prima
 If no existing topic group fits the context, create a clearly named new topic group instead of forcing the entry into an unrelated group. Reuse a suitable existing group whenever possible and follow the topic translation and synchronization requirements above.
 
 When adding or reviewing vocabulary, include common fixed prepositions, reflexive forms and required cases where useful. Maintain shared constructions in assets/data/word-patterns.json and rebuild static tables; distinguish noun and verb patterns (for example, eine Bitte an jdn. haben versus jdn. um etw. bitten). Patterns are common constructions, not claims that every use requires the same preposition.
+
+The main modal-particle overview is generated from assets/data/modal-particles.json by node scripts/build-modal-particles.cjs. Keep each use classified by sentence type, keep examples aligned one per translation row, and distinguish other grammatical functions of the same word in the comparison table.

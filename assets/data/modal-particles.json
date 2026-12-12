@@ -1,0 +1,550 @@
+[
+  {
+    "particle": "ja",
+    "cases": [
+      {
+        "effect": "<strong>Statement · Shared background</strong><p lang=\"en\"><strong>Shared background:</strong> “as you know / of course”. The speaker presents the fact as already known or obvious, usually without correcting the listener. In exclamations, ja can also express surprise.</p><p lang=\"vi\"><strong>ja:</strong> “như bạn biết / mà” — xem đó là thông tin chung, không nhất thiết đang nhắc người kia vì họ quên. Trong câu cảm thán còn có thể bày tỏ ngạc nhiên.</p><a href=\"#ja-doch\">Compare ja and doch ↓</a>",
+        "examples": [
+          {
+            "de": "Es gibt <strong>ja</strong> billige Flüge.",
+            "meaning": "After all, there are cheap flights."
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Statement · Shared appointment information</strong><p lang=\"en\">“As you know”: refers to an appointment already arranged with the listener. It is background, not a complaint that they forgot.</p><p lang=\"vi\">“Anh/chị có hẹn … mà”: nhắc thông tin lịch hẹn chung làm nền, không trách người kia quên.</p>",
+        "examples": [
+          {
+            "de": "Sie haben morgen <strong>ja</strong> einen Termin bei uns.",
+            "meaning": "<p lang=\"en\">You have an appointment with us tomorrow, as you know.</p><p lang=\"vi\">Anh/chị có hẹn với chúng tôi ngày mai mà.</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Exclamation · Surprise</strong><p lang=\"en\">An unexpected discovery: “Oh / really!” This use does not assume that the listener already knew the fact.</p><p lang=\"vi\">Phát hiện điều bất ngờ: “Ồ / … thật!” Không nhất thiết là thông tin cả hai đã biết.</p>",
+        "examples": [
+          {
+            "de": "Das ist <strong>ja</strong> toll!",
+            "meaning": "<p lang=\"en\">Oh, that’s great!</p><p lang=\"vi\">Ồ, tuyệt thật!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Strong warning</strong><p lang=\"en\">Stressed JA reinforces a warning: “don’t you dare”. Tone is forceful, not a friendly reminder.</p><p lang=\"vi\">Nhấn mạnh JA để cảnh báo: “liệu mà / đừng có”.</p>",
+        "examples": [
+          {
+            "de": "Geh <strong>ja</strong> nicht weg!",
+            "meaning": "<p lang=\"en\">Don’t you dare leave!</p><p lang=\"vi\">Đừng có bỏ đi đấy!</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "mal",
+    "cases": [
+      {
+        "effect": "<strong>Imperative · Casual request</strong><p lang=\"en\"><strong>Meaning in requests:</strong> roughly “just / a moment” or a friendly “please”. It makes the action sound small, casual and easy to do. English often leaves it untranslated.</p><p lang=\"vi\"><strong>Nghĩa trong lời nhờ:</strong> “một chút / chút nhé / thử … xem”, tùy câu. Làm lời nhờ tự nhiên, nhẹ hơn; không phải lúc nào cũng dịch là “một lần”.</p>",
+        "examples": [
+          {
+            "de": "Schau <strong>mal</strong>!",
+            "meaning": "<p lang=\"en\">Have a look!</p><p lang=\"vi\">Nhìn thử xem!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Casual request to pause</strong><p lang=\"en\">“Just a moment”: makes the pause sound small and casual. It does not count how many times the person waits.</p><p lang=\"vi\">“Đợi một chút nhé”: lời nhờ nhẹ, không có nghĩa đợi “một lần”.</p>",
+        "examples": [
+          {
+            "de": "Warte <strong>mal</strong> kurz!",
+            "meaning": "<p lang=\"en\">Just wait a moment!</p><p lang=\"vi\">Đợi một chút nhé!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Request phrased as a question</strong><p lang=\"en\">Makes a request sound small and casual: “could you just …?” It does not mean “once” here.</p><p lang=\"vi\">Lời nhờ dưới dạng câu hỏi: “giúp … một chút được không?” Không phải “một lần” ở đây.</p>",
+        "examples": [
+          {
+            "de": "Kannst du mir <strong>mal</strong> helfen?",
+            "meaning": "<p lang=\"en\">Could you give me a hand?</p><p lang=\"vi\">Bạn giúp mình một chút được không?</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "denn",
+    "cases": [
+      {
+        "effect": "<strong>Question · Interest / surprise</strong>Interest or surprise in questions; stronger with an annoyed tone.",
+        "examples": [
+          {
+            "de": "Warum kannst du <strong>denn</strong> nicht kommen?",
+            "meaning": "Why can’t you come, then? (“On earth” only with strong surprise / annoyance.)"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Yes/no follow-up</strong><p lang=\"en\">Links the question to the situation or what was just said: “then / in that case”. The particle itself is not the conjunction “because”.</p><p lang=\"vi\">Hỏi tiếp theo tình huống: “thế thì / vậy …?” Không phải liên từ “bởi vì”.</p>",
+        "examples": [
+          {
+            "de": "Hast du <strong>denn</strong> Zeit?",
+            "meaning": "<p lang=\"en\">Do you have time, then?</p><p lang=\"vi\">Thế bạn có thời gian không?</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "doch",
+    "cases": [
+      {
+        "effect": "<strong>Statement · Reminder</strong><p lang=\"en\">“You know / remember”: recalls a fact the listener should already take into account. Unlike background ja, doch responds to apparent forgetting or a contrary assumption.</p><p lang=\"vi\">“Bạn biết mà / nhớ chứ”: nhắc lại điều người kia đáng lẽ phải nhớ. Khác ja chỉ làm thông tin nền.</p>",
+        "examples": [
+          {
+            "de": "Du bist <strong>doch</strong> gut in Mathe!",
+            "meaning": "<p lang=\"en\">You’re good at maths, after all!</p><p lang=\"vi\">Bạn giỏi toán mà!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Statement · Defence</strong><p lang=\"en\">“But I have … already!” The speaker defends themselves against a complaint or an unnecessary instruction.</p><p lang=\"vi\">“Tôi … rồi mà!” Thanh minh khi bị trách hoặc bị giục dù đã làm xong.</p>",
+        "examples": [
+          {
+            "de": "Ich bin <strong>doch</strong> schon fertig.",
+            "meaning": "<p lang=\"en\">I’ve finished already!</p><p lang=\"vi\">Tôi xong rồi mà.</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Statement · Reproach</strong><p lang=\"en\">“You always …, you know”: treats the habit as familiar and criticises it.</p><p lang=\"vi\">“Bạn lúc nào cũng … mà”: nhắc một thói quen cả hai đã biết với ý trách nhẹ.</p>",
+        "examples": [
+          {
+            "de": "Du hast <strong>doch</strong> immer irgendetwas zu meckern.",
+            "meaning": "<p lang=\"en\">You always find something to complain about, you know!</p><p lang=\"vi\">Bạn lúc nào cũng có chuyện để phàn nàn mà!</p><p lang=\"en\"><strong>In this dialogue:</strong> doch treats the habit as already familiar and adds a reproachful “you know / after all”. It is not “but” or a standalone “yes”.</p><p lang=\"vi\"><strong>Trong hội thoại:</strong> người nói coi thói quen hay phàn nàn là điều cả hai đã biết và nhắc lại với giọng trách nhẹ: “lúc nào cũng … mà!”.</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Statement · Contradiction</strong><p lang=\"en\">Rejects an assumption or claim.<br><em>Meaning here:</em> “but / actually”</p><p lang=\"vi\"><strong>Nghĩa:</strong> chứ / mà (bác bỏ điều vừa nói)</p>",
+        "examples": [
+          {
+            "de": "Das stimmt <strong>doch</strong> nicht!",
+            "meaning": "<p lang=\"en\">But that isn’t true!</p><p lang=\"vi\">Điều đó đâu có đúng!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Friendly invitation</strong><p lang=\"en\">“Why don’t you …?” Encourages the listener to join in.</p><p lang=\"vi\">“Đi cùng đi!” Mời gọi thân thiện.</p>",
+        "examples": [
+          {
+            "de": "Komm <strong>doch</strong> mit!",
+            "meaning": "<p lang=\"en\">Why don’t you come along?</p><p lang=\"vi\">Đi cùng đi!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Polite suggestion</strong><p lang=\"en\">“Please go ahead and …”: a helpful, polite suggestion; bitte reinforces the courtesy.</p><p lang=\"vi\">“Anh/chị cứ … nhé”: đề nghị lịch sự; bitte tăng sự lịch sự.</p>",
+        "examples": [
+          {
+            "de": "Rufen Sie uns <strong>doch</strong> bitte an!",
+            "meaning": "<p lang=\"en\">Please go ahead and give us a call!</p><p lang=\"vi\">Anh/chị cứ gọi cho chúng tôi nhé!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Impatient urging</strong><p lang=\"en\">“Come on, just …!” Urges the listener to stop delaying. Here doch strengthens the request rather than simply softening it.</p><p lang=\"vi\">“Thôi, … đi nào!” Giục vì thiếu kiên nhẫn, không chỉ làm lời nhờ nhẹ hơn.</p>",
+        "examples": [
+          {
+            "de": "Jetzt leg <strong>doch</strong> das Handy weg.",
+            "meaning": "<p lang=\"en\">Come on, put your phone away now.</p><p lang=\"vi\">Thôi, cất điện thoại đi nào.</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Reproach / pleading</strong><p lang=\"en\">“Oh, don’t …!” Appeals to the listener to change their reaction. It can sound reproachful or pleading depending on tone.</p><p lang=\"vi\">“Thôi, đừng … mà!” Muốn người kia đổi thái độ; có thể trách nhẹ hoặc nài nỉ tùy giọng.</p>",
+        "examples": [
+          {
+            "de": "Jetzt sei <strong>doch</strong> nicht so!",
+            "meaning": "<p lang=\"en\">Oh, don’t be like that!</p><p lang=\"vi\">Thôi, đừng như thế mà!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Confirmation</strong><p lang=\"en\">A statement-shaped question checks a strong expectation. This is not the general particle for every yes/no question.<br><em>Meaning here:</em> “… right? / surely …?”</p><p lang=\"vi\"><strong>Nghĩa:</strong> … đúng không? / chắc là … chứ?</p>",
+        "examples": [
+          {
+            "de": "Du hast <strong>doch</strong> bestimmt eine Serie gesehen?",
+            "meaning": "<p lang=\"en\">You surely watched a series, right?</p><p lang=\"vi\">Chắc bạn đã xem một bộ phim dài tập rồi, đúng không?</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Recall</strong><p lang=\"en\">Helps the speaker retrieve a forgotten detail, often with gleich or noch.<br><em>Meaning here:</em> “again”</p><p lang=\"vi\"><strong>Nghĩa:</strong> … ấy nhỉ?</p>",
+        "examples": [
+          {
+            "de": "Wie hieß das <strong>doch</strong> gleich?",
+            "meaning": "<p lang=\"en\">What was that called again?</p><p lang=\"vi\">Cái đó tên là gì ấy nhỉ?</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Exclamation · Realisation / reproach</strong><p lang=\"en\">Adds emphasis to an evaluation, often against an expectation or another person’s view.<br><em>Meaning here:</em> “really / surely / but …!”</p><p lang=\"vi\"><strong>Nghĩa:</strong> thật là / quá đi / … mà!</p>",
+        "examples": [
+          {
+            "de": "Das ist <strong>doch</strong> unglaublich!",
+            "meaning": "<p lang=\"en\">That’s really unbelievable!</p><p lang=\"vi\">Thật là không thể tin nổi!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Wish · Regret</strong><p lang=\"en\">Expresses a strong wish, often with Konjunktiv II.<br><em>Meaning here:</em> “if only”</p><p lang=\"vi\"><strong>Nghĩa:</strong> giá mà / ước gì</p>",
+        "examples": [
+          {
+            "de": "Wenn wir <strong>doch</strong> schon zu Hause wären!",
+            "meaning": "<p lang=\"en\">If only we were already at home!</p><p lang=\"vi\">Giá mà chúng ta đã ở nhà rồi!</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "eigentlich",
+    "cases": [
+      {
+        "effect": "<strong>Question · By the way / topic shift</strong>Gently introduces a question; can signal a contrast.",
+        "examples": [
+          {
+            "de": "Hast du <strong>eigentlich</strong> Zeit?",
+            "meaning": "Are you free, by the way?"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Conversational topic shift</strong><p lang=\"en\">“By the way”: brings up the listener’s job as a new conversational topic.</p><p lang=\"vi\">“À mà …?” Chuyển sang hỏi về nghề nghiệp.</p>",
+        "examples": [
+          {
+            "de": "Was machst du <strong>eigentlich</strong> beruflich?",
+            "meaning": "<p lang=\"en\">What do you do for a living, by the way?</p><p lang=\"vi\">À mà bạn làm nghề gì?</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Challenge / impatience</strong><p lang=\"en\">With a sharp tone, a question can challenge someone’s behaviour: “just what …?” It is not always gentle.</p><p lang=\"vi\">Với giọng gắt, có thể chất vấn hoặc tỏ vẻ bực: “rốt cuộc / … đấy?”</p>",
+        "examples": [
+          {
+            "de": "Was willst du <strong>eigentlich</strong> von mir?",
+            "meaning": "<p lang=\"en\">Just what do you want from me?</p><p lang=\"vi\">Rốt cuộc bạn muốn gì ở tôi?</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "eben / halt",
+    "cases": [
+      {
+        "effect": "<strong>Statement · Acceptance / resignation</strong>Accepts something as simply the way it is.",
+        "examples": [
+          {
+            "de": "Dann bleiben wir <strong>halt</strong> zu Hause.",
+            "meaning": "Then we’ll just stay home."
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Statement · Acceptance of a fact</strong><p lang=\"en\">“That’s just how it is”: presents the situation as something to accept.</p><p lang=\"vi\">“Nó vốn là thế thôi”: coi tình huống là điều cần chấp nhận.</p>",
+        "examples": [
+          {
+            "de": "Das ist <strong>eben</strong> so.",
+            "meaning": "<p lang=\"en\">That’s just the way it is.</p><p lang=\"vi\">Nó vốn là như vậy thôi.</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Practical / resigned advice</strong><p lang=\"en\">Presents a course of action as the obvious remaining option: “then just …”. It may sound pragmatic or dismissive.</p><p lang=\"vi\">Đưa ra cách làm như lựa chọn đương nhiên còn lại: “thì cứ … đi”. Có thể thực tế hoặc hơi gạt đi.</p>",
+        "examples": [
+          {
+            "de": "Dann frag ihn <strong>eben</strong>!",
+            "meaning": "<p lang=\"en\">Then just ask him!</p><p lang=\"vi\">Thì cứ hỏi anh ấy đi!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Practical alternative</strong><p lang=\"en\">“Then just …”: suggests the obvious remaining option, sometimes with resignation.</p><p lang=\"vi\">“Thì … đi”: đưa ra phương án còn lại, đôi khi có vẻ đành vậy.</p>",
+        "examples": [
+          {
+            "de": "Dann nimm <strong>halt</strong> den Bus!",
+            "meaning": "<p lang=\"en\">Then just take the bus!</p><p lang=\"vi\">Thì đi xe buýt đi!</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "wohl",
+    "cases": [
+      {
+        "effect": "<strong>Statement · Tentative assumption</strong>A guess or uncertainty.",
+        "examples": [
+          {
+            "de": "Er ist <strong>wohl</strong> krank.",
+            "meaning": "He’s probably ill."
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Wondering / uncertainty</strong><p lang=\"en\">The speaker wonders rather than expects a confident answer: “I wonder …”.</p><p lang=\"vi\">Tự hỏi, chưa chắc chắn: “không biết … nhỉ?”</p>",
+        "examples": [
+          {
+            "de": "Wo ist er <strong>wohl</strong>?",
+            "meaning": "<p lang=\"en\">I wonder where he is.</p><p lang=\"vi\">Không biết anh ấy ở đâu nhỉ?</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Wondering whether something will work</strong><p lang=\"en\">“I wonder whether …”: expresses uncertainty rather than a confident prediction.</p><p lang=\"vi\">“Không biết … có được không nhỉ?” Tự hỏi vì chưa chắc.</p>",
+        "examples": [
+          {
+            "de": "Ob das <strong>wohl</strong> klappt?",
+            "meaning": "<p lang=\"en\">I wonder whether that will work.</p><p lang=\"vi\">Không biết như thế có được không nhỉ?</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "schon",
+    "cases": [
+      {
+        "effect": "<strong>Statement · Reassurance</strong><p lang=\"en\">Expresses confidence that things will work out.<br><em>Meaning here:</em> “it will …, don’t worry”.</p><p lang=\"vi\"><strong>Nghĩa:</strong> “rồi sẽ … thôi / … được thôi, đừng lo”. Dùng để trấn an.</p>",
+        "examples": [
+          {
+            "de": "Das wird <strong>schon</strong> klappen.",
+            "meaning": "<p lang=\"en\">It’ll work out, don’t worry.</p><p lang=\"vi\">Rồi sẽ ổn thôi, đừng lo.</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Statement · Concession / partial agreement</strong><p lang=\"en\">Admits that a point is true, often before an expressed or implied “but”.<br><em>Meaning here:</em> “you do have a point / yes, to be fair / … admittedly”. It does not mean “already” here.</p><p lang=\"vi\"><strong>Nghĩa:</strong> “cũng đúng / công nhận là … / đúng thì đúng, nhưng …”. Người nói đồng ý một phần, vẫn có ý dè dặt hoặc phản biện; không phải “đã/rồi” chỉ thời gian.</p>",
+        "examples": [
+          {
+            "de": "Ja, du hast <strong>schon</strong> recht, schlecht war der Film nicht.",
+            "meaning": "<p lang=\"en\">Yes, you do have a point; the film wasn’t bad.</p><p lang=\"vi\">Ừ, bạn nói cũng đúng; bộ phim đâu có tệ.</p><p lang=\"en\">In the dialogue, the speaker concedes this before explaining what they disliked about the film.</p><p lang=\"vi\">Trong hội thoại, người nói công nhận điểm này rồi mới nêu điều mình không thích về bộ phim.</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Urging / impatience</strong><p lang=\"en\">Urges someone to act: “come on / do it already”. It is not reassurance in this context.</p><p lang=\"vi\">Thúc giục: “nào / nhanh lên / làm đi chứ”. Không phải trấn an ở đây.</p>",
+        "examples": [
+          {
+            "de": "Komm <strong>schon</strong>!",
+            "meaning": "<p lang=\"en\">Come on!</p><p lang=\"vi\">Nhanh lên nào!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Rhetorical limitation</strong><p lang=\"en\">Often implies “hardly anyone / what difference would it make?” rather than asking for information.</p><p lang=\"vi\">Thường ngầm nói “mấy ai biết / thì có gì đâu?”, không phải hỏi lấy thông tin.</p>",
+        "examples": [
+          {
+            "de": "Wer weiß das <strong>schon</strong>?",
+            "meaning": "<p lang=\"en\">Who really knows that, anyway?</p><p lang=\"vi\">Mấy ai biết được điều đó chứ?</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "aber",
+    "cases": [
+      {
+        "effect": "<strong>Exclamation · Unexpected degree</strong><p lang=\"en\">Intensifies an evaluation: “really / so / … indeed!” Not the conjunction “but” here.</p><p lang=\"vi\">Nhấn mạnh mức độ: “quá / thật là!” Không phải liên từ “nhưng” ở đây.</p>",
+        "examples": [
+          {
+            "de": "Das ist <strong>aber</strong> teuer!",
+            "meaning": "<p lang=\"en\">That’s really expensive!</p><p lang=\"vi\">Cái đó đắt quá!</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "vielleicht",
+    "cases": [
+      {
+        "effect": "<strong>Exclamation · Amazement / disapproval</strong><p lang=\"en\">With exclamatory intonation: “so / really / what a …!” This is not the probability meaning “perhaps”.</p><p lang=\"vi\">Giọng cảm thán: “thật là / quá!” Không phải nghĩa phỏng đoán “có lẽ”.</p>",
+        "examples": [
+          {
+            "de": "Der ist <strong>vielleicht</strong> frech!",
+            "meaning": "<p lang=\"en\">He’s so cheeky!</p><p lang=\"vi\">Anh ta thật là hỗn!</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "bloß",
+    "cases": [
+      {
+        "effect": "<strong>Imperative · Warning</strong><p lang=\"en\">Strengthens a warning, especially with stress: “don’t you dare”.</p><p lang=\"vi\">Nhấn mạnh cảnh báo: “đừng có / liệu mà”.</p>",
+        "examples": [
+          {
+            "de": "Komm <strong>bloß</strong> nicht zu spät!",
+            "meaning": "<p lang=\"en\">Don’t you dare be late!</p><p lang=\"vi\">Đừng có đến muộn đấy!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Worry / puzzlement</strong><p lang=\"en\">Adds urgency or bewilderment: “on earth”.</p><p lang=\"vi\">Lo lắng hoặc bối rối: “rốt cuộc / … thế nhỉ?”</p>",
+        "examples": [
+          {
+            "de": "Wo ist <strong>bloß</strong> mein Schlüssel?",
+            "meaning": "<p lang=\"en\">Where on earth is my key?</p><p lang=\"vi\">Chìa khóa của tôi ở đâu mất rồi nhỉ?</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Wish · Strong longing</strong><p lang=\"en\">In an unreal wish: “if only”.</p><p lang=\"vi\">Trong câu ước không thực: “giá mà / ước gì”.</p>",
+        "examples": [
+          {
+            "de": "Wenn ich <strong>bloß</strong> mehr Zeit hätte!",
+            "meaning": "<p lang=\"en\">If only I had more time!</p><p lang=\"vi\">Giá mà tôi có thêm thời gian!</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "nur",
+    "cases": [
+      {
+        "effect": "<strong>Question · Worry / uncertainty</strong><p lang=\"en\">Adds concern: “what on earth / whatever …?” Not restrictive “only” here.</p><p lang=\"vi\">Thể hiện lo lắng: “biết … thế nào đây?” Không phải nghĩa giới hạn “chỉ”.</p>",
+        "examples": [
+          {
+            "de": "Was soll ich <strong>nur</strong> tun?",
+            "meaning": "<p lang=\"en\">What on earth should I do?</p><p lang=\"vi\">Tôi biết phải làm gì đây?</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Permission / encouragement</strong><p lang=\"en\">Can encourage someone: “go ahead / do …”. Tone determines whether it sounds welcoming or challenging.</p><p lang=\"vi\">Có thể khuyến khích: “cứ … đi”. Giọng nói quyết định là thân thiện hay thách thức.</p>",
+        "examples": [
+          {
+            "de": "Komm <strong>nur</strong> herein!",
+            "meaning": "<p lang=\"en\">Do come in!</p><p lang=\"vi\">Cứ vào đi!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Warning</strong><p lang=\"en\">With a negative command, can reinforce a warning.</p><p lang=\"vi\">Trong mệnh lệnh phủ định, có thể tăng sắc thái cảnh báo.</p>",
+        "examples": [
+          {
+            "de": "Mach das <strong>nur</strong> nicht noch einmal!",
+            "meaning": "<p lang=\"en\">Don’t you dare do that again!</p><p lang=\"vi\">Đừng có làm thế lần nữa đấy!</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Wish · Regret</strong><p lang=\"en\">In an unreal wish: “if only”.</p><p lang=\"vi\">Trong câu ước không thực: “giá mà”.</p>",
+        "examples": [
+          {
+            "de": "Hätte ich <strong>nur</strong> besser aufgepasst!",
+            "meaning": "<p lang=\"en\">If only I had paid more attention!</p><p lang=\"vi\">Giá mà tôi đã chú ý hơn!</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "ruhig",
+    "cases": [
+      {
+        "effect": "<strong>Statement with a modal verb · Permission</strong><p lang=\"en\">Permission or encouragement without worry.<br><em>Meaning here:</em> “feel free to / go ahead and”.</p><p lang=\"vi\"><strong>Nghĩa:</strong> “cứ … đi / thoải mái … / không cần ngại”. Cho phép hoặc khuyến khích người nghe làm gì; ở đây không có nghĩa là “yên lặng”.</p>",
+        "examples": [
+          {
+            "de": "Du kannst <strong>ruhig</strong> fragen.",
+            "meaning": "<p lang=\"en\">Feel free to ask.</p><p lang=\"vi\">Bạn cứ hỏi đi, không cần ngại.</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Imperative · Permission / encouragement</strong><p lang=\"en\">“Go ahead and …”: the listener need not hesitate. This is not the adjective “quiet / calm”.</p><p lang=\"vi\">“Cứ … đi”: người nghe không cần ngại. Không phải tính từ “yên lặng / bình tĩnh”.</p>",
+        "examples": [
+          {
+            "de": "Fang <strong>ruhig</strong> an!",
+            "meaning": "<p lang=\"en\">Go ahead and start!</p><p lang=\"vi\">Cứ bắt đầu đi!</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "etwa",
+    "cases": [
+      {
+        "effect": "<strong>Yes/no question · Unwelcome possibility</strong>A question suggesting an unwelcome possibility.",
+        "examples": [
+          {
+            "de": "Hast du <strong>etwa</strong> den Termin vergessen?",
+            "meaning": "Don’t tell me you forgot the appointment?"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Yes/no question · Unwelcome suspicion</strong><p lang=\"en\">“Don’t tell me …?” Checks an unexpected or unwelcome possibility.</p><p lang=\"vi\">“Chẳng lẽ … à?” Hỏi vì nghi ngờ điều bất ngờ hoặc không mong muốn.</p>",
+        "examples": [
+          {
+            "de": "Bist du <strong>etwa</strong> krank?",
+            "meaning": "<p lang=\"en\">Don’t tell me you’re ill?</p><p lang=\"vi\">Chẳng lẽ bạn bị ốm à?</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "einfach",
+    "cases": [
+      {
+        "effect": "<strong>Imperative · Straightforward advice</strong>Makes an action sound straightforward.",
+        "examples": [
+          {
+            "de": "Frag <strong>einfach</strong> nach.",
+            "meaning": "Just ask."
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Statement · Emphatic assessment</strong><p lang=\"en\">Presents an assessment as obvious or unavoidable: “just / simply”.</p><p lang=\"vi\">Nhấn mạnh đánh giá như điều rõ ràng hoặc khó thay đổi: “đơn giản là / thật sự là”.</p>",
+        "examples": [
+          {
+            "de": "Das geht <strong>einfach</strong> nicht!",
+            "meaning": "<p lang=\"en\">That just won’t work!</p><p lang=\"vi\">Như thế thì thật sự không được!</p>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "particle": "überhaupt",
+    "cases": [
+      {
+        "effect": "<strong>Yes/no question · Basic doubt</strong>Questions whether something is true or relevant at all.",
+        "examples": [
+          {
+            "de": "Hast du <strong>überhaupt</strong> Zeit?",
+            "meaning": "Do you even have time?"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Open question · Relevance / basic reason</strong><p lang=\"en\">Questions the basic reason for something: “even / in the first place”. Can sound challenging.</p><p lang=\"vi\">Hỏi lý do căn bản hoặc tính liên quan: “rốt cuộc / ngay từ đầu”. Có thể mang giọng chất vấn.</p>",
+        "examples": [
+          {
+            "de": "Warum bist du <strong>überhaupt</strong> hier?",
+            "meaning": "<p lang=\"en\">Why are you even here?</p><p lang=\"vi\">Rốt cuộc bạn ở đây làm gì?</p>"
+          }
+        ]
+      }
+    ]
+  }
+]
