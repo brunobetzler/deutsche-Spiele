@@ -75,7 +75,6 @@ body.study-page.study-reference.adjective-page > .page-container { max-width: 11
       .comparison-table { min-width: 620px; }
     }
 
-.comparison-ending-table{width:100%;min-width:720px;border-collapse:collapse;text-align:left}.comparison-ending-table th,.comparison-ending-table td{padding:12px;border:1px solid var(--border-row);vertical-align:top}.comparison-ending-table thead th{background:#e5eddc}.comparison-ending-table tbody tr:nth-child(even){background:var(--bg-subtle)}.ending-line{display:flex;justify-content:space-between;gap:12px;padding:4px 8px;margin:4px 0;background:var(--bg-subtle);border-radius:5px}.ending-line strong{color:var(--accent)}
 
 /* Clear section landmarks on the comparison reference. */
 .comparison-reference .comparison-card :is(h2[id],h3[id]){display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;font-size:clamp(21px,2.2vw,28px);font-weight:750;line-height:1.35;color:#104f47;background:#e7f1eb;border:0;border-left:5px solid #21796b;border-radius:0 10px 10px 0;padding:16px 18px;margin:30px 0 20px}

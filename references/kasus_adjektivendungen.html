@@ -129,131 +129,6 @@
       min-width: 680px;
     }
 
-    /* Top four-case table styling */
-    .case-table th,
-    .case-table td {
-      border: 1px solid var(--border-amber);
-      padding: 7px 8px;
-      vertical-align: middle;
-      text-align: left;
-    }
-
-    .case-table thead th {
-      background-color: var(--amber-light);
-      color: var(--brown-mid);
-      font-size: 12px;
-      font-weight: 700;
-      text-align: center;
-      padding: 6px 8px;
-    }
-
-    .case-table .case-label {
-      font-weight: 700;
-      font-size: 12px;
-      width: 120px;
-    }
-
-    .case-table .case-sub {
-      display: block;
-      font-size: 10.5px;
-      font-weight: 500;
-      opacity: 0.8;
-      margin-top: 1px;
-    }
-
-    /* Per-case styling on top four-case rows */
-    .case-table tr.row-nom .case-label {
-      background-color: var(--case-nom-bg);
-      color: var(--case-nom-fg);
-      border-left: 3.5px solid var(--case-nom-border);
-    }
-    .case-table tr.row-nom td:not(.case-label) {
-      background-color: var(--case-nom-tint);
-    }
-
-    .case-table tr.row-akk .case-label {
-      background-color: var(--case-akk-bg);
-      color: var(--case-akk-fg);
-      border-left: 3.5px solid var(--case-akk-border);
-    }
-    .case-table tr.row-akk td:not(.case-label) {
-      background-color: var(--case-akk-tint);
-    }
-
-    .case-table tr.row-dat .case-label {
-      background-color: var(--case-dat-bg);
-      color: var(--case-dat-fg);
-      border-left: 3.5px solid var(--case-dat-border);
-    }
-    .case-table tr.row-dat td:not(.case-label) {
-      background-color: var(--case-dat-tint);
-    }
-
-    .case-table tr.row-gen .case-label {
-      background-color: var(--case-gen-bg);
-      color: var(--case-gen-fg);
-      border-left: 3.5px solid var(--case-gen-border);
-    }
-    .case-table tr.row-gen td:not(.case-label) {
-      background-color: var(--case-gen-tint);
-    }
-
-    .col-cell {
-      width: 210px;
-    }
-
-    .line-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 4px;
-      padding: 2.5px 6px;
-      border-radius: 6px;
-      font-size: 12px;
-      background-color: rgba(255, 255, 255, 0.85);
-    }
-
-    .line-row + .line-row {
-      margin-top: 2.5px;
-    }
-
-    .line-bestimmt {
-      font-weight: 600;
-      border: 1px solid rgba(120, 53, 15, 0.14);
-    }
-
-    .line-unbestimmt {
-      border: 1px dashed rgba(120, 53, 15, 0.28);
-    }
-
-    .line-kein {
-      background-color: rgba(254, 243, 199, 0.55);
-      border: 1px solid rgba(120, 53, 15, 0.12);
-    }
-
-    .article-text u {
-      text-decoration-color: var(--brown-accent);
-      text-underline-offset: 2px;
-      font-weight: 700;
-    }
-
-    .adj-tag {
-      display: inline-block;
-      padding: 1px 6px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 600;
-      background-color: var(--amber-light);
-      color: var(--brown-mid);
-      border: 1px solid var(--border-strong);
-      white-space: nowrap;
-    }
-
-    .badge-m { background-color: var(--masc-bg); color: var(--masc-fg); border-color: #bfdbfe; }
-    .badge-f { background-color: var(--fem-bg); color: var(--fem-fg); border-color: #fbcfe8; }
-    .badge-n { background-color: var(--neut-bg); color: var(--neut-fg); border-color: #bbf7d0; }
-    .badge-pl { background-color: var(--plur-bg); color: var(--plur-fg); border-color: #ddd6fe; }
-
     /* Bottom Possessivartikel table styling */
     .poss-table th,
     .poss-table td {
@@ -335,6 +210,7 @@
     .reflexive-table thead th { background: var(--amber-light); }
   </style>
     <link rel="stylesheet" href="../assets/css/study-theme.css">
+<link rel="stylesheet" href="../assets/css/study-case-tables.css">
   <style>
     /* Compact only tables 2–4; the case/adjective table retains its existing styles. */
     .kasus-reference .compact-reference-table {
@@ -423,22 +299,26 @@
               <div class="line-row line-bestimmt"><span class="article-text">d<u>er</u></span><span class="adj-tag">-e</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein</span><span class="adj-tag">-er</span></div>
               <div class="line-row line-kein"><span class="article-text">kein</span><span class="adj-tag">-er</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-er</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">di<u>e</u></span><span class="adj-tag">-e</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein<u>e</u></span><span class="adj-tag">-e</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>e</u></span><span class="adj-tag">-e</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-e</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">da<u>s</u></span><span class="adj-tag">-e</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein</span><span class="adj-tag">-es</span></div>
               <div class="line-row line-kein"><span class="article-text">kein</span><span class="adj-tag">-es</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-es</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">di<u>e</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">&mdash;</span><span class="adj-tag">-e</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>e</u></span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-e</span></div>
+</td>
           </tr>
 
           <!-- Akkusativ -->
@@ -448,22 +328,26 @@
               <div class="line-row line-bestimmt"><span class="article-text">d<u>en</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein<u>en</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>en</u></span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-en</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">di<u>e</u></span><span class="adj-tag">-e</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein<u>e</u></span><span class="adj-tag">-e</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>e</u></span><span class="adj-tag">-e</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-e</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">da<u>s</u></span><span class="adj-tag">-e</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein</span><span class="adj-tag">-es</span></div>
               <div class="line-row line-kein"><span class="article-text">kein</span><span class="adj-tag">-es</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-es</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">di<u>e</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">&mdash;</span><span class="adj-tag">-e</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>e</u></span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-e</span></div>
+</td>
           </tr>
 
           <!-- Dativ -->
@@ -473,22 +357,26 @@
               <div class="line-row line-bestimmt"><span class="article-text">d<u>em</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein<u>em</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>em</u></span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-em</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">d<u>er</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein<u>er</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>er</u></span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-er</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">d<u>em</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein<u>em</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>em</u></span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-em</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">d<u>en</u> ... +n</span><span class="adj-tag">-en</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">&mdash; ... +n</span><span class="adj-tag">-en</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>en</u> ... +n</span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø … +n</span><span class="adj-tag">-en</span></div>
+</td>
           </tr>
 
           <!-- Genitiv -->
@@ -498,27 +386,32 @@
               <div class="line-row line-bestimmt"><span class="article-text">d<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø … -(e)s</span><span class="adj-tag">-en</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">d<u>er</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein<u>er</u></span><span class="adj-tag">-en</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>er</u></span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-er</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">d<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
               <div class="line-row line-unbestimmt"><span class="article-text">ein<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>es</u> ... -(e)s</span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø … -(e)s</span><span class="adj-tag">-en</span></div>
+</td>
             <td class="col-cell">
               <div class="line-row line-bestimmt"><span class="article-text">d<u>er</u></span><span class="adj-tag">-en</span></div>
-              <div class="line-row line-unbestimmt"><span class="article-text">&mdash;</span><span class="adj-tag">-en</span></div>
+              <div class="line-row line-unbestimmt"><span class="article-text">&mdash;</span><span class="adj-tag">-er</span></div>
               <div class="line-row line-kein"><span class="article-text">kein<u>er</u></span><span class="adj-tag">-en</span></div>
-            </td>
+            <div class="line-row line-ohne"><span class="article-text">Ø</span><span class="adj-tag">-er</span></div>
+</td>
           </tr>
         </tbody>
       </table>
     </div>
 
+<p class="comparison-note"><strong>Ø = ohne Artikel · no article:</strong> use the strong adjective ending. The right-hand badge is the adjective ending, not the noun ending. Plural has no indefinite article; the dashed — row already uses the no-article ending. Dative plural nouns normally add -n unless they already end in -n/-s. Genitive masculine/neuter nouns usually add -(e)s; weak masculine nouns take -(e)n instead. Even without an article, genitive masculine/neuter adjectives take -en: <span lang="de">guten Weines / kalten Wassers</span>. Forms shown are regular attributive adjective patterns.</p><p>Source: <a href="https://grammis.ids-mannheim.de/kontrastive-grammatik/3627">IDS grammis: adjective inflection</a></p>
     <h2 class="reference-table-title" id="possessivartikel">2. Possessivartikel nach Person und Kasus <span class="topic-title-en" lang="en">— Possessive determiners by person and case</span></h2>
     <!-- Possessivartikel reference table -->
     <div class="table-wrap compact-reference-table possessive-overview">
