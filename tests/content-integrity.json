@@ -1,5 +1,6 @@
 {
   "pages": {
+    "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3",
     "references/vokale_lang_oder_kurz.html": "031786792a76363c89d76ef1c96d98328a310c18eca9f647f062e4c3678af222",
     "references/verbkonjugation_perfekt.html": "90ba49630c340d65fe7f6e2ebdedff32c2d1ee8df1808f846888cfa7ca14f618",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "3fa28d7aa70333e071551882de8e9ef1c129efea5b9637e6d907b5373faf123c",
@@ -14,11 +15,10 @@
     "references/kasus_adjektivendungen.html": "11c9769bcbeb7eed84c9214269a58f019d3cd87877844213acaf6430ddb39342",
     "references/just_zu_infinitiv.html": "efb7d58687a09bbda51e245363c9f64dd2403989bebf1c841b9bbd6c914aea9e",
     "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
-    "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3",
     "pruefung/index.html": "e2023468a39ca91ef1ac136684ff5f2f79936f971e6b05a5cf715ff0c76ccbe0",
     "pruefung/a2.html": "d271f91b35a7db712245ef3a425f842f807f3a785709994a1381984fd64d5925",
     "index.html": "307a363b8a91de57d1b9aa6d363ac7b4206b707f8a5e8da947f826d3a79d5fd5",
-    "chapters/A2/A2_KAPITEL_3.html": "15870625a9fc677a59d7a5493af04c826e6f8a24c9ecbffdd695d3152c83f6a5",
+    "chapters/A2/A2_KAPITEL_3.html": "6329f2f0271fe9658856346ed2e7d620bb0f71d585f80e438ef4ebfb229b5da7",
     "chapters/A2/A2_KAPITEL_2.html": "955371a90ad7878ed41c239c6be04ea98b1d5d4faefe48758f20e32ff9b71508",
     "chapters/A2/A2_KAPITEL_1.html": "9f5f1d55efb5568045150650dd632c454f273642a8237e01eeeca1b8df2d9450",
     "chapters/A1/KAPITEL_9_Meine_Wohnung.html": "a3349520f009226ea28832df8e853cbf47dedb12a5949115b4d1fbef806df7bd",
@@ -112,6 +112,7 @@
     }
   },
   "annotations": {
+    "references/german_verb_conjugation_reference.html": "b5d51cbfb1edb744b750a256be3f655d60e707efa790413f46d5ff3c6891746c",
     "references/vokale_lang_oder_kurz.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/verbkonjugation_perfekt.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -126,7 +127,6 @@
     "references/kasus_adjektivendungen.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/just_zu_infinitiv.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/imperativ.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "references/german_verb_conjugation_reference.html": "b5d51cbfb1edb744b750a256be3f655d60e707efa790413f46d5ff3c6891746c",
     "pruefung/index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
