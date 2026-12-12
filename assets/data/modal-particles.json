@@ -360,15 +360,6 @@
             "meaning": "<p lang=\"en\">Who really knows that, anyway?</p><p lang=\"vi\">Mấy ai biết được điều đó chứ?</p>"
           }
         ]
-      },
-      {
-        "effect": "<strong>Statement · Earlier than expected (time use)</strong><p lang=\"en\"><strong>Meaning here:</strong> “as early as / already at”. The event happens earlier than the expected or previously arranged time. Here schon is a temporal adverb, not the reassuring or concessive modal particle.</p><p lang=\"vi\"><strong>Nghĩa:</strong> “ngay từ / đã … rồi” — sớm hơn dự kiến. Lịch hẹn là 14 giờ, sớm hơn mốc 16 giờ vừa nhắc. Đây là nghĩa thời gian, không phải trấn an hoặc nhượng bộ.</p>",
-        "examples": [
-          {
-            "de": "Der Termin mit den Kunden aus Norwegen findet nicht um 16 Uhr statt, sondern <strong>schon</strong> um 14 Uhr.",
-            "meaning": "<p lang=\"en\">The meeting with the customers from Norway is not at 4 p.m., but as early as 2 p.m.</p><p lang=\"vi\">Cuộc hẹn với khách hàng từ Na Uy không phải lúc 16 giờ mà ngay từ 14 giờ.</p>"
-          }
-        ]
       }
     ]
   },
