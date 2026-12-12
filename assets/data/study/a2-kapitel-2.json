@@ -57,7 +57,8 @@
         118,
         119,
         124,
-        138
+        138,
+        19
       ]
     },
     {
@@ -75,8 +76,7 @@
         141,
         161,
         162,
-        163,
-        164
+        101
       ]
     },
     {
@@ -91,7 +91,6 @@
       ],
       "rows": [
         10,
-        19,
         43,
         44,
         45,
@@ -141,7 +140,16 @@
         157,
         158,
         159,
-        160
+        160,
+        163,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        154
       ]
     },
     {
@@ -160,12 +168,15 @@
         68,
         69,
         70,
-        71,
         117,
         125,
         126,
         130,
-        131
+        131,
+        164,
+        144,
+        152,
+        153
       ]
     },
     {
@@ -198,9 +209,9 @@
         88,
         89,
         93,
-        101,
         102,
-        107
+        107,
+        71
       ]
     },
     {
@@ -356,37 +367,6 @@
         137,
         142,
         143
-      ]
-    },
-    {
-      "id": "beruf-reisen-anspruchsvoll",
-      "title": "Beruf & Reisen – anspruchsvoll",
-      "titleEn": "Work & travel — challenge set",
-      "keywords": [
-        "Informatik studieren",
-        "Krankenschwester",
-        "Grafikerin bei einer Zeitschrift",
-        "als Verkäufer arbeiten",
-        "Altenpfleger",
-        "Hotelkaufmann",
-        "Au-pair in England",
-        "Praktikum bei einer Werbeagentur",
-        "Grafik studieren",
-        "durch Südamerika reisen",
-        "auf Messen jobben"
-      ],
-      "rows": [
-        144,
-        145,
-        146,
-        147,
-        148,
-        149,
-        150,
-        151,
-        152,
-        153,
-        154
       ]
     }
   ],

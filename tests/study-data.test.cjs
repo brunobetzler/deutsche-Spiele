@@ -25,5 +25,5 @@ for(const [chapter,expected] of Object.entries(audit)){
  assert(!/quiz-loader|quiz-engine|practice-stage|checkAnswer\(/.test(html),'Quiz UI remains: '+chapter);count+=data.rows.length;
 }
 assert.equal(count,1576);assert.equal(notes,216);
-for(const file of ['references/praepositionen.html','references/komparativ_superlativ.html']){const html=fs.readFileSync(file,'utf8');assert.equal((html.match(/<details data-study-examples>/g)||[]).length,8);assert(!/data-hide-answers|study-exercises.js|data-study-exercise[\s>]/.test(html));}
+for(const file of ['references/praepositionen.html','references/komparativ_superlativ.html']){const html=fs.readFileSync(file,'utf8');assert.equal((html.match(/<details data-study-examples>/g)||[]).length,file.includes('komparativ_superlativ')?9:8);assert(!/data-hide-answers|study-exercises.js|data-study-exercise[\s>]/.test(html));}
 console.log('Migration verified: all 1576 original examples, 216 Achtung notes and alternate expressions remain; no chapter quiz runtime.');

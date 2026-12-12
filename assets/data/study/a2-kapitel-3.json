@@ -250,7 +250,9 @@
         22,
         23,
         24,
-        25
+        25,
+        51,
+        67
       ],
       "entries": [
         {
@@ -420,6 +422,36 @@
             }
           ],
           "pos": "verben"
+        },
+        {
+          "term": "ausprobieren",
+          "meaningEn": "to try out",
+          "rows": [
+            51
+          ],
+          "examples": [],
+          "pos": "verben"
+        },
+        {
+          "term": "mehrmals",
+          "meaningEn": "several times",
+          "rows": [
+            67
+          ],
+          "examples": [],
+          "pos": "adverbien"
+        },
+        {
+          "term": "plötzlich",
+          "meaningEn": "suddenly",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe ihn mehrmals angerufen, aber plötzlich war sein Handy aus.",
+              "en": "I called him several times, but suddenly his phone was off."
+            }
+          ],
+          "pos": "adverbien"
         }
       ]
     },
@@ -437,7 +469,9 @@
         26,
         27,
         28,
-        29
+        29,
+        58,
+        59
       ],
       "entries": [
         {
@@ -491,6 +525,16 @@
           ],
           "examples": [],
           "pos": "adverbien"
+        },
+        {
+          "term": "nah · näher · am nächsten",
+          "meaningEn": "near; nearer; nearest",
+          "rows": [
+            58,
+            59
+          ],
+          "examples": [],
+          "pos": "adjektive"
         }
       ]
     },
@@ -572,6 +616,18 @@
           ],
           "examples": [],
           "pos": "verben"
+        },
+        {
+          "term": "etw. schaffen",
+          "meaningEn": "to manage / accomplish something",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe die Prüfung geschafft.",
+              "en": "I passed the exam."
+            }
+          ]
         }
       ]
     },
@@ -593,7 +649,8 @@
         37,
         38,
         39,
-        40
+        40,
+        61
       ],
       "entries": [
         {
@@ -703,6 +760,15 @@
               "en": "You’re right, the film was really good."
             }
           ]
+        },
+        {
+          "term": "vorsichtig",
+          "meaningEn": "careful",
+          "rows": [
+            61
+          ],
+          "examples": [],
+          "pos": "adjektive"
         }
       ]
     },
@@ -726,7 +792,10 @@
         47,
         48,
         49,
-        50
+        50,
+        63,
+        68,
+        69
       ],
       "entries": [
         {
@@ -972,6 +1041,62 @@
               "en": "The story of the film is very interesting."
             }
           ]
+        },
+        {
+          "term": "das Schicksal, die Schicksale",
+          "meaningEn": "fate",
+          "rows": [
+            63
+          ],
+          "examples": [],
+          "pos": "nomen"
+        },
+        {
+          "term": "überhaupt (überhaupt nicht)",
+          "meaningEn": "at all (not at all)",
+          "rows": [
+            68
+          ],
+          "examples": [
+            {
+              "de": "Der Film hat mir überhaupt nicht gefallen.",
+              "en": "I did not like the film at all."
+            }
+          ],
+          "pos": "adverbien"
+        },
+        {
+          "term": "unbedingt",
+          "meaningEn": "definitely; absolutely",
+          "rows": [
+            69
+          ],
+          "examples": [],
+          "pos": "adverbien"
+        },
+        {
+          "term": "gelangweilt",
+          "meaningEn": "bored",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Nach zwei Stunden war ich sehr gelangweilt.",
+              "en": "After two hours, I was very bored."
+            }
+          ]
+        },
+        {
+          "term": "traurig",
+          "meaningEn": "sad",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Ende des Films war sehr traurig.",
+              "en": "The ending of the film was very sad."
+            }
+          ]
         }
       ]
     },
@@ -986,37 +1111,20 @@
         "weinen"
       ],
       "rows": [
-        51,
         52,
         53,
         54,
         55,
         56,
         57,
-        58,
-        59,
         60,
-        61,
         62,
-        63,
         64,
         65,
         66,
-        67,
-        68,
-        69,
         70
       ],
       "entries": [
-        {
-          "term": "ausprobieren",
-          "meaningEn": "to try out",
-          "rows": [
-            51
-          ],
-          "examples": [],
-          "pos": "verben"
-        },
         {
           "term": "gewinnen · er gewinnt · hat gewonnen",
           "meaningEn": "to win",
@@ -1082,16 +1190,6 @@
           "pos": "adjektive"
         },
         {
-          "term": "nah · näher · am nächsten",
-          "meaningEn": "near; nearer; nearest",
-          "rows": [
-            58,
-            59
-          ],
-          "examples": [],
-          "pos": "adjektive"
-        },
-        {
           "term": "schwierig",
           "meaningEn": "difficult",
           "rows": [
@@ -1110,15 +1208,6 @@
               "en": "It is difficult to remain quiet while doing that."
             }
           ],
-          "pos": "adjektive"
-        },
-        {
-          "term": "vorsichtig",
-          "meaningEn": "careful",
-          "rows": [
-            61
-          ],
-          "examples": [],
           "pos": "adjektive"
         },
         {
@@ -1168,15 +1257,6 @@
               "en": "I had a very happy childhood."
             }
           ],
-          "pos": "nomen"
-        },
-        {
-          "term": "das Schicksal, die Schicksale",
-          "meaningEn": "fate",
-          "rows": [
-            63
-          ],
-          "examples": [],
           "pos": "nomen"
         },
         {
@@ -1234,50 +1314,6 @@
           "pos": "begleiter"
         },
         {
-          "term": "mehrmals",
-          "meaningEn": "several times",
-          "rows": [
-            67
-          ],
-          "examples": [],
-          "pos": "adverbien"
-        },
-        {
-          "term": "plötzlich",
-          "meaningEn": "suddenly",
-          "rows": [],
-          "examples": [
-            {
-              "de": "Ich habe ihn mehrmals angerufen, aber plötzlich war sein Handy aus.",
-              "en": "I called him several times, but suddenly his phone was off."
-            }
-          ],
-          "pos": "adverbien"
-        },
-        {
-          "term": "überhaupt (überhaupt nicht)",
-          "meaningEn": "at all (not at all)",
-          "rows": [
-            68
-          ],
-          "examples": [
-            {
-              "de": "Der Film hat mir überhaupt nicht gefallen.",
-              "en": "I did not like the film at all."
-            }
-          ],
-          "pos": "adverbien"
-        },
-        {
-          "term": "unbedingt",
-          "meaningEn": "definitely; absolutely",
-          "rows": [
-            69
-          ],
-          "examples": [],
-          "pos": "adverbien"
-        },
-        {
           "term": "zuletzt",
           "meaningEn": "last; most recently",
           "rows": [
@@ -1285,18 +1321,6 @@
           ],
           "examples": [],
           "pos": "adverbien"
-        },
-        {
-          "term": "gelangweilt",
-          "meaningEn": "bored",
-          "pos": "adjektive",
-          "rows": [],
-          "examples": [
-            {
-              "de": "Nach zwei Stunden war ich sehr gelangweilt.",
-              "en": "After two hours, I was very bored."
-            }
-          ]
         },
         {
           "term": "lächeln",
@@ -1335,14 +1359,242 @@
           ]
         },
         {
-          "term": "traurig",
-          "meaningEn": "sad",
-          "pos": "adjektive",
+          "term": "hoffen",
+          "meaningEn": "to hope",
+          "pos": "verben",
           "rows": [],
           "examples": [
             {
-              "de": "Das Ende des Films war sehr traurig.",
-              "en": "The ending of the film was very sad."
+              "de": "Ich hoffe, dass du heute Zeit hast.",
+              "en": "I hope you have time today."
+            }
+          ]
+        },
+        {
+          "term": "die Hoffnung, die Hoffnungen",
+          "meaningEn": "hope",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe die Hoffnung, dass alles gut wird.",
+              "en": "I hope that everything will turn out well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "telefon-und-bitten",
+      "title": "Telefonieren und um Hilfe bitten",
+      "titleEn": "Phone calls and asking for help",
+      "rows": [],
+      "entries": [
+        {
+          "term": "die Praxis, die Praxen",
+          "meaningEn": "doctor’s surgery / medical practice",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe morgen einen Termin in der Praxis.",
+              "en": "I have an appointment at the doctor’s surgery tomorrow."
+            }
+          ]
+        },
+        {
+          "term": "am Apparat",
+          "meaningEn": "speaking / on the phone (when identifying yourself)",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Guten Tag, hier ist Frau Müller am Apparat.",
+              "en": "Hello, this is Ms Müller speaking."
+            }
+          ]
+        },
+        {
+          "term": "jdn. unter der Nummer … anrufen",
+          "meaningEn": "to call someone on the number …",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich rufe dich heute Abend unter dieser Nummer an.",
+              "en": "I will call you on this number tonight."
+            }
+          ]
+        },
+        {
+          "term": "jdn. um etw. bitten",
+          "meaningEn": "to ask someone for something",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich möchte dich um einen Gefallen bitten.",
+              "en": "I would like to ask you a favour."
+            }
+          ]
+        },
+        {
+          "term": "die Bitte, die Bitten",
+          "meaningEn": "request",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe eine kleine Bitte an dich.",
+              "en": "I have a small favour to ask you."
+            }
+          ]
+        },
+        {
+          "term": "zurückrufen",
+          "meaningEn": "to call back",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich kann gerade nicht sprechen, aber ich rufe dich später zurück.",
+              "en": "I can’t talk right now, but I will call you back later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "termine-und-besprechungen",
+      "title": "Termine und Besprechungen",
+      "titleEn": "Appointments and meetings",
+      "rows": [],
+      "entries": [
+        {
+          "term": "etw. vereinbaren",
+          "meaningEn": "to arrange / agree on something",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir müssen einen neuen Termin vereinbaren.",
+              "en": "We need to arrange a new appointment."
+            }
+          ]
+        },
+        {
+          "term": "stattfinden",
+          "meaningEn": "to take place",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Konzert findet am Samstag statt.",
+              "en": "The concert takes place on Saturday."
+            }
+          ]
+        },
+        {
+          "term": "der Treffpunkt, die Treffpunkte",
+          "meaningEn": "meeting point",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Bahnhof ist unser Treffpunkt.",
+              "en": "The station is our meeting point."
+            }
+          ]
+        },
+        {
+          "term": "der Besprechungsraum, die Besprechungsräume",
+          "meaningEn": "meeting room",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Besprechung findet im Besprechungsraum statt.",
+              "en": "The meeting takes place in the meeting room."
+            }
+          ]
+        },
+        {
+          "term": "die Besprechung, die Besprechungen",
+          "meaningEn": "meeting / discussion",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Besprechung beginnt um neun Uhr.",
+              "en": "The meeting starts at nine o’clock."
+            }
+          ]
+        },
+        {
+          "term": "der Raum, die Räume",
+          "meaningEn": "room",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Unser Klassenraum ist im zweiten Stock.",
+              "en": "Our classroom is on the second floor."
+            }
+          ]
+        },
+        {
+          "term": "rechtzeitig",
+          "meaningEn": "in time / early enough",
+          "pos": "adverbien",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Bitte komm rechtzeitig zum Termin.",
+              "en": "Please arrive in good time for the appointment."
+            }
+          ]
+        },
+        {
+          "term": "etw. vorbereiten",
+          "meaningEn": "to prepare something",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Heute Abend muss ich eine Präsentation vorbereiten.",
+              "en": "I have to prepare a presentation this evening."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoffnung-und-angebote",
+      "title": "Angebote und Service",
+      "titleEn": "Offers and services",
+      "rows": [],
+      "entries": [
+        {
+          "term": "etw. anbieten",
+          "meaningEn": "to offer something",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Café bietet auch vegetarisches Essen an.",
+              "en": "The café also offers vegetarian food."
+            }
+          ]
+        },
+        {
+          "term": "das Angebot, die Angebote",
+          "meaningEn": "offer / deal; range of products or services",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Hotel hat ein günstiges Angebot für Familien.",
+              "en": "The hotel has a good-value offer for families."
             }
           ]
         }
