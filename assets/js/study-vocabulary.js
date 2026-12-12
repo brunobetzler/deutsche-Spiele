@@ -1,9 +1,22 @@
+/** Count unique German examples, excluding Achtung notes and repeated keyword copies. */
+const countVocabularyExamples = root => new Set([...root.querySelectorAll('.vocabulary-table-block td[lang="de"] > .vocabulary-example')].map(example => [...example.childNodes].filter(node => node.nodeType === 3).map(node => node.textContent).join('').replace(/\s+/g, ' ').trim()).filter(Boolean)).size;
+
 /** Search static examples without loading data or initializing closed tables. */
 document.addEventListener('DOMContentLoaded', () => {
   const panel=document.getElementById('themen-wortschatz');
   if(!panel)return;
   const groups=[...panel.querySelectorAll(':scope > details')].filter(d=>d.querySelector('.vocabulary-table-block'));
   if(!groups.length)return;
+  groups.forEach(group => {
+    const summary = group.querySelector(':scope > summary');
+    if (!summary || summary.querySelector('.study-example-count')) return;
+    const count = countVocabularyExamples(group);
+    const badge = document.createElement('span');
+    badge.className = 'study-example-count';
+    badge.textContent = count + ' Beispiele';
+    badge.title = count + ' unique solved examples';
+    summary.append(badge);
+  });
   const normalize=s=>s.toLocaleLowerCase('de').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const tools=document.createElement('div');tools.className='vocabulary-group-tools';
   tools.innerHTML='<label for="vocabulary-search">Wörter und Beispiele finden <span lang="en">— Find vocabulary and examples</span></label><input id="vocabulary-search" type="search" placeholder="Deutsch oder Englisch …" autocomplete="off"><p role="status" aria-live="polite"></p>';

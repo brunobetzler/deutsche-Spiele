@@ -1,0 +1,655 @@
+[
+  {
+    "keywords": [
+      "die Bitte"
+    ],
+    "de": "eine Bitte an jdn. (Akk.) haben / richten; eine Bitte um etw. (Akk.)",
+    "en": "a request addressed to someone; a request for something"
+  },
+  {
+    "keywords": [
+      "bitten"
+    ],
+    "de": "jdn. (Akk.) um etw. (Akk.) bitten; jdn. bitten, etw. zu tun",
+    "en": "ask someone for something; ask someone to do something"
+  },
+  {
+    "keywords": [
+      "fragen"
+    ],
+    "de": "jdn. (Akk.) nach etw. (Dat.) fragen",
+    "en": "ask someone about something"
+  },
+  {
+    "keywords": [
+      "nachfragen"
+    ],
+    "de": "bei jdm. (Dat.) nach etw. (Dat.) nachfragen",
+    "en": "check with someone about something"
+  },
+  {
+    "keywords": [
+      "erfragen"
+    ],
+    "de": "etw. (Akk.) bei jdm. (Dat.) erfragen",
+    "en": "ask someone for information"
+  },
+  {
+    "keywords": [
+      "antworten"
+    ],
+    "de": "jdm. (Dat.) auf etw. (Akk.) antworten",
+    "en": "reply to someone / to a question or message"
+  },
+  {
+    "keywords": [
+      "warten"
+    ],
+    "de": "auf jdn. / etw. (Akk.) warten",
+    "en": "wait for someone / something"
+  },
+  {
+    "keywords": [
+      "denken"
+    ],
+    "de": "an jdn. / etw. (Akk.) denken; über etw. (Akk.) nachdenken",
+    "en": "think of someone / something; think something over"
+  },
+  {
+    "keywords": [
+      "glauben"
+    ],
+    "de": "jdm. (Dat.) glauben; an jdn. / etw. (Akk.) glauben",
+    "en": "believe someone; believe in someone / something"
+  },
+  {
+    "keywords": [
+      "hoffen"
+    ],
+    "de": "auf etw. (Akk.) hoffen; hoffen, dass …",
+    "en": "hope for something; hope that …"
+  },
+  {
+    "keywords": [
+      "die Hoffnung"
+    ],
+    "de": "die Hoffnung auf etw. (Akk.); die Hoffnung haben, dass …",
+    "en": "hope of / for something; hope that …"
+  },
+  {
+    "keywords": [
+      "träumen"
+    ],
+    "de": "von jdm. / etw. (Dat.) träumen",
+    "en": "dream of / about someone or something"
+  },
+  {
+    "keywords": [
+      "der Traum"
+    ],
+    "de": "der Traum von etw. (Dat.)",
+    "en": "the dream of something"
+  },
+  {
+    "keywords": [
+      "die Vorliebe",
+      "eine Vorliebe"
+    ],
+    "de": "eine Vorliebe für etw. (Akk.) haben",
+    "en": "have a preference for something"
+  },
+  {
+    "keywords": [
+      "sich vorstellen"
+    ],
+    "de": "sich (Akk.) jdm. (Dat.) vorstellen; sich (Dat.) etw. (Akk.) vorstellen",
+    "en": "introduce yourself to someone; imagine something"
+  },
+  {
+    "keywords": [
+      "sich verabschieden"
+    ],
+    "de": "sich von jdm. (Dat.) verabschieden",
+    "en": "say goodbye to someone"
+  },
+  {
+    "keywords": [
+      "grüßen"
+    ],
+    "de": "jdn. (Akk.) von jdm. (Dat.) grüßen",
+    "en": "give someone another person’s regards"
+  },
+  {
+    "keywords": [
+      "sagen"
+    ],
+    "de": "jdm. (Dat.) etw. (Akk.) sagen",
+    "en": "tell someone something"
+  },
+  {
+    "keywords": [
+      "schreiben"
+    ],
+    "de": "jdm. (Dat.) / an jdn. (Akk.) schreiben",
+    "en": "write to someone"
+  },
+  {
+    "keywords": [
+      "raten"
+    ],
+    "de": "etw. (Akk.) raten [guess]; jdm. (Dat.) zu etw. (Dat.) raten [advise]",
+    "en": "guess something; advise someone to do something (different meanings)"
+  },
+  {
+    "keywords": [
+      "sich verabreden"
+    ],
+    "de": "sich mit jdm. (Dat.) verabreden; sich zu etw. (Dat.) verabreden",
+    "en": "arrange to meet someone; arrange to do something"
+  },
+  {
+    "keywords": [
+      "die Verabredung"
+    ],
+    "de": "eine Verabredung mit jdm. (Dat.) haben",
+    "en": "have an arrangement to meet someone"
+  },
+  {
+    "keywords": [
+      "der Termin"
+    ],
+    "de": "einen Termin mit jdm. (Dat.) / bei jdm. (Dat.) vereinbaren",
+    "en": "arrange a meeting with someone / an appointment at someone’s practice"
+  },
+  {
+    "keywords": [
+      "die Einladung"
+    ],
+    "de": "eine Einladung zu etw. (Dat.); jdn. (Akk.) zu etw. (Dat.) einladen",
+    "en": "an invitation to something; invite someone to something"
+  },
+  {
+    "keywords": [
+      "einladen"
+    ],
+    "de": "jdn. (Akk.) zu etw. (Dat.) einladen",
+    "en": "invite someone to something"
+  },
+  {
+    "keywords": [
+      "keine Lust",
+      "die Lust"
+    ],
+    "de": "Lust auf etw. (Akk.) haben; Lust haben, etw. zu tun",
+    "en": "feel like having / doing something"
+  },
+  {
+    "keywords": [
+      "interessieren"
+    ],
+    "de": "sich für jdn. / etw. (Akk.) interessieren; etw. interessiert jdn. (Akk.)",
+    "en": "be interested in something; something interests someone"
+  },
+  {
+    "keywords": [
+      "diskutieren"
+    ],
+    "de": "mit jdm. (Dat.) über etw. (Akk.) diskutieren",
+    "en": "discuss something with someone"
+  },
+  {
+    "keywords": [
+      "reden"
+    ],
+    "de": "mit jdm. (Dat.) über jdn. / etw. (Akk.) reden",
+    "en": "talk with someone about someone / something"
+  },
+  {
+    "keywords": [
+      "sprechen"
+    ],
+    "de": "mit jdm. (Dat.) über etw. (Akk.) sprechen; eine Sprache sprechen (Akk.)",
+    "en": "speak with someone about something; speak a language"
+  },
+  {
+    "keywords": [
+      "erzählen"
+    ],
+    "de": "jdm. (Dat.) von etw. (Dat.) erzählen; jdm. etw. (Akk.) erzählen",
+    "en": "tell someone about something; tell someone something"
+  },
+  {
+    "keywords": [
+      "der Kontakt",
+      "in Kontakt"
+    ],
+    "de": "Kontakt zu / mit jdm. (Dat.) haben; mit jdm. in Kontakt bleiben",
+    "en": "have / stay in contact with someone"
+  },
+  {
+    "keywords": [
+      "kennenlernen"
+    ],
+    "de": "jdn. (Akk.) kennenlernen",
+    "en": "get to know someone"
+  },
+  {
+    "keywords": [
+      "danken"
+    ],
+    "de": "jdm. (Dat.) für etw. (Akk.) danken",
+    "en": "thank someone for something"
+  },
+  {
+    "keywords": [
+      "wünschen"
+    ],
+    "de": "jdm. (Dat.) etw. (Akk.) wünschen; sich (Dat.) etw. (Akk.) wünschen",
+    "en": "wish someone something; wish for something yourself"
+  },
+  {
+    "keywords": [
+      "der Wunsch"
+    ],
+    "de": "der Wunsch nach etw. (Dat.); sich (Dat.) einen Wunsch erfüllen",
+    "en": "the wish for something; fulfil a wish"
+  },
+  {
+    "keywords": [
+      "der Glückwunsch"
+    ],
+    "de": "jdm. (Dat.) einen Glückwunsch zu etw. (Dat.) aussprechen",
+    "en": "congratulate someone on something"
+  },
+  {
+    "keywords": [
+      "die Bewerbung"
+    ],
+    "de": "eine Bewerbung um etw. (Akk.) bei jdm. (Dat.)",
+    "en": "an application for a position at an employer"
+  },
+  {
+    "keywords": [
+      "sich anmelden",
+      "anmelden"
+    ],
+    "de": "sich für etw. (Akk.) / zu etw. (Dat.) bei jdm. (Dat.) anmelden",
+    "en": "register for something with an organiser; both für and zu occur"
+  },
+  {
+    "keywords": [
+      "die Anmeldung"
+    ],
+    "de": "die Anmeldung für etw. (Akk.) / zu etw. (Dat.)",
+    "en": "registration for something"
+  },
+  {
+    "keywords": [
+      "teilnehmen"
+    ],
+    "de": "an etw. (Dat.) teilnehmen",
+    "en": "take part in something"
+  },
+  {
+    "keywords": [
+      "einverstanden"
+    ],
+    "de": "mit jdm. / etw. (Dat.) einverstanden sein",
+    "en": "agree with someone / something"
+  },
+  {
+    "keywords": [
+      "sich informieren"
+    ],
+    "de": "sich bei jdm. (Dat.) über etw. (Akk.) informieren",
+    "en": "get information from someone about something"
+  },
+  {
+    "keywords": [
+      "die Angst"
+    ],
+    "de": "Angst vor jdm. / etw. (Dat.) haben; Angst um jdn. / etw. (Akk.) haben",
+    "en": "be afraid of someone / something; worry about someone / something"
+  },
+  {
+    "keywords": [
+      "die Erinnerung"
+    ],
+    "de": "die Erinnerung an jdn. / etw. (Akk.)",
+    "en": "a memory of someone / something"
+  },
+  {
+    "keywords": [
+      "die Sorge"
+    ],
+    "de": "die Sorge um jdn. / etw. (Akk.); sich Sorgen um jdn. / etw. machen; für jdn. / etw. (Akk.) sorgen",
+    "en": "worry about someone / something; take care of someone / something"
+  },
+  {
+    "keywords": [
+      "kümmern"
+    ],
+    "de": "sich um jdn. / etw. (Akk.) kümmern",
+    "en": "take care of someone / something"
+  },
+  {
+    "keywords": [
+      "zufrieden"
+    ],
+    "de": "mit jdm. / etw. (Dat.) zufrieden sein",
+    "en": "be satisfied with someone / something"
+  },
+  {
+    "keywords": [
+      "böse"
+    ],
+    "de": "auf jdn. (Akk.) böse sein; jdm. (Dat.) böse sein",
+    "en": "be angry with someone"
+  },
+  {
+    "keywords": [
+      "bekannt für"
+    ],
+    "de": "für etw. (Akk.) bekannt sein",
+    "en": "be known for something"
+  },
+  {
+    "keywords": [
+      "unabhängig"
+    ],
+    "de": "von jdm. / etw. (Dat.) unabhängig sein",
+    "en": "be independent of someone / something"
+  },
+  {
+    "keywords": [
+      "der Unterschied"
+    ],
+    "de": "der Unterschied zwischen … (Dat.) und … (Dat.)",
+    "en": "the difference between two things"
+  },
+  {
+    "keywords": [
+      "die Erfahrung",
+      "die Berufserfahrung"
+    ],
+    "de": "Erfahrung mit etw. (Dat.) / in etw. (Dat.) haben",
+    "en": "have experience with something / in a field"
+  },
+  {
+    "keywords": [
+      "die Meinung"
+    ],
+    "de": "die Meinung zu etw. (Dat.); der Meinung sein, dass …",
+    "en": "an opinion on something; be of the opinion that …"
+  },
+  {
+    "keywords": [
+      "zustimmen"
+    ],
+    "de": "jdm. / etw. (Dat.) zustimmen",
+    "en": "agree with someone / something"
+  },
+  {
+    "keywords": [
+      "gefallen"
+    ],
+    "de": "etw. gefällt jdm. (Dat.)",
+    "en": "something appeals to someone / someone likes it"
+  },
+  {
+    "keywords": [
+      "passen"
+    ],
+    "de": "etw. passt jdm. (Dat.) [size]; zu jdm. / etw. (Dat.) passen [match]",
+    "en": "fit someone in size; match / go with someone or something"
+  },
+  {
+    "keywords": [
+      "schmecken"
+    ],
+    "de": "etw. schmeckt jdm. (Dat.); nach etw. (Dat.) schmecken",
+    "en": "someone likes the taste; taste of something"
+  },
+  {
+    "keywords": [
+      "stehen"
+    ],
+    "de": "etw. steht jdm. (Dat.) [clothing]",
+    "en": "clothing suits someone; spatial stehen has other patterns"
+  },
+  {
+    "keywords": [
+      "helfen",
+      "weiterhelfen"
+    ],
+    "de": "jdm. (Dat.) bei etw. (Dat.) helfen / weiterhelfen",
+    "en": "help someone with something"
+  },
+  {
+    "keywords": [
+      "anrufen"
+    ],
+    "de": "jdn. (Akk.) unter einer Nummer anrufen",
+    "en": "call someone on a number; no preposition before the person"
+  },
+  {
+    "keywords": [
+      "zurückrufen"
+    ],
+    "de": "jdn. (Akk.) zurückrufen",
+    "en": "call someone back"
+  },
+  {
+    "keywords": [
+      "mitteilen"
+    ],
+    "de": "jdm. (Dat.) etw. (Akk.) mitteilen",
+    "en": "inform someone of something"
+  },
+  {
+    "keywords": [
+      "schicken",
+      "senden",
+      "mailen"
+    ],
+    "de": "jdm. (Dat.) / an jdn. (Akk.) etw. (Akk.) schicken / senden / mailen",
+    "en": "send something to someone"
+  },
+  {
+    "keywords": [
+      "teilen"
+    ],
+    "de": "etw. (Akk.) mit jdm. (Dat.) teilen",
+    "en": "share something with someone"
+  },
+  {
+    "keywords": [
+      "meckern"
+    ],
+    "de": "über jdn. / etw. (Akk.) meckern",
+    "en": "complain about someone / something"
+  },
+  {
+    "keywords": [
+      "lachen"
+    ],
+    "de": "über jdn. / etw. (Akk.) lachen",
+    "en": "laugh at / about someone or something"
+  },
+  {
+    "keywords": [
+      "es geht um",
+      "Worum geht es"
+    ],
+    "de": "es geht um jdn. / etw. (Akk.)",
+    "en": "it is about someone / something"
+  },
+  {
+    "keywords": [
+      "die Freundschaft"
+    ],
+    "de": "Freundschaft mit jdm. (Dat.); Freundschaft zwischen … (Dat.) und … (Dat.)",
+    "en": "friendship with someone / between people"
+  },
+  {
+    "keywords": [
+      "der Vergleich"
+    ],
+    "de": "der Vergleich mit etw. (Dat.) / zwischen … (Dat.) und … (Dat.)",
+    "en": "a comparison with something / between things"
+  },
+  {
+    "keywords": [
+      "die Umfrage"
+    ],
+    "de": "eine Umfrage zu etw. (Dat.) / über etw. (Akk.)",
+    "en": "a survey on / about a topic"
+  },
+  {
+    "keywords": [
+      "die Vorbereitung"
+    ],
+    "de": "die Vorbereitung auf etw. (Akk.)",
+    "en": "preparation for something"
+  },
+  {
+    "keywords": [
+      "vorbereiten"
+    ],
+    "de": "etw. (Akk.) vorbereiten; sich / jdn. auf etw. (Akk.) vorbereiten",
+    "en": "prepare something; prepare yourself / someone for something"
+  },
+  {
+    "keywords": [
+      "das Angebot"
+    ],
+    "de": "ein Angebot für jdn. / etw. (Akk.); ein Angebot an jdn. (Akk.) richten",
+    "en": "an offer for someone / something; address an offer to someone"
+  },
+  {
+    "keywords": [
+      "anbieten"
+    ],
+    "de": "jdm. (Dat.) etw. (Akk.) anbieten",
+    "en": "offer someone something"
+  },
+  {
+    "keywords": [
+      "vereinbaren"
+    ],
+    "de": "etw. (Akk.) mit jdm. (Dat.) vereinbaren",
+    "en": "arrange / agree on something with someone"
+  },
+  {
+    "keywords": [
+      "vergleichen"
+    ],
+    "de": "jdn. / etw. (Akk.) mit jdm. / etw. (Dat.) vergleichen",
+    "en": "compare someone / something with someone / something"
+  },
+  {
+    "keywords": [
+      "gehören"
+    ],
+    "de": "jdm. (Dat.) gehören [ownership]; zu etw. (Dat.) gehören [membership]",
+    "en": "belong to someone; be part of something"
+  },
+  {
+    "keywords": [
+      "empfehlen"
+    ],
+    "de": "jdm. (Dat.) etw. (Akk.) empfehlen",
+    "en": "recommend something to someone"
+  },
+  {
+    "keywords": [
+      "verbinden"
+    ],
+    "de": "jdn. / etw. (Akk.) mit jdm. / etw. (Dat.) verbinden",
+    "en": "connect someone / something with someone / something; also match items in a course task"
+  },
+  {
+    "keywords": [
+      "abholen"
+    ],
+    "de": "jdn. / etw. (Akk.) von / bei … (Dat.) abholen",
+    "en": "pick someone / something up from somewhere"
+  },
+  {
+    "keywords": [
+      "entschuldigen"
+    ],
+    "de": "jdn. (Akk.) entschuldigen; sich bei jdm. (Dat.) für etw. (Akk.) entschuldigen",
+    "en": "excuse someone; apologise to someone for something"
+  },
+  {
+    "keywords": [
+      "begründen"
+    ],
+    "de": "etw. (Akk.) mit etw. (Dat.) begründen",
+    "en": "justify something with a reason"
+  },
+  {
+    "keywords": [
+      "erklären"
+    ],
+    "de": "jdm. (Dat.) etw. (Akk.) erklären",
+    "en": "explain something to someone"
+  },
+  {
+    "keywords": [
+      "vorlesen"
+    ],
+    "de": "jdm. (Dat.) etw. (Akk.) vorlesen",
+    "en": "read something aloud to someone"
+  },
+  {
+    "keywords": [
+      "gratulieren"
+    ],
+    "de": "jdm. (Dat.) zu etw. (Dat.) gratulieren",
+    "en": "congratulate someone on something"
+  },
+  {
+    "keywords": [
+      "Spaß machen"
+    ],
+    "de": "etw. macht jdm. (Dat.) Spaß",
+    "en": "something is enjoyable for someone"
+  },
+  {
+    "keywords": [
+      "eine Ausbildung"
+    ],
+    "de": "eine Ausbildung zum / zur … (Dat.) machen",
+    "en": "train to become a professional"
+  },
+  {
+    "keywords": [
+      "heiraten"
+    ],
+    "de": "jdn. (Akk.) heiraten; mit jdm. (Dat.) verheiratet sein",
+    "en": "marry someone; be married to someone"
+  },
+  {
+    "keywords": [
+      "geschieden"
+    ],
+    "de": "von jdm. (Dat.) geschieden sein",
+    "en": "be divorced from someone"
+  },
+  {
+    "keywords": [
+      "versorgen"
+    ],
+    "de": "jdn. (Akk.) mit etw. (Dat.) versorgen",
+    "en": "provide someone with something / care for someone"
+  },
+  {
+    "keywords": [
+      "schützen"
+    ],
+    "de": "jdn. / etw. (Akk.) vor etw. (Dat.) schützen",
+    "en": "protect someone / something from something"
+  }
+]
