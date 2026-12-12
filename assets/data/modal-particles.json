@@ -108,7 +108,16 @@
         ]
       },
       {
-        "effect": "<strong>Statement · Defence</strong><p lang=\"en\">“But I have … already!” The speaker defends themselves against a complaint or an unnecessary instruction.</p><p lang=\"vi\">“Tôi … rồi mà!” Thanh minh khi bị trách hoặc bị giục dù đã làm xong.</p>",
+        "effect": "<strong>Statement · Reminder</strong><p lang=\"en\">“Remember / you know”: brings a previously mentioned arrangement back into the conversation.</p><p lang=\"vi\">“Bạn nhớ chứ / … mà”: nhắc lại lịch đã nói và người kia đã biết.</p>",
+        "examples": [
+          {
+            "de": "Du, am Samstag ist <strong>doch</strong> meine Geburtstagsparty.",
+            "meaning": "<p lang=\"en\">Hey, my birthday party is on Saturday, remember?</p><p lang=\"vi\">Này, tiệc sinh nhật của tôi vào thứ Bảy mà, bạn nhớ chứ?</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Statement · Defending yourself</strong><p lang=\"en\">“But I have … already!” The speaker defends themselves against a complaint or an unnecessary instruction.</p><p lang=\"vi\">“Tôi … rồi mà!” Thanh minh khi bị trách hoặc bị giục dù đã làm xong.</p>",
         "examples": [
           {
             "de": "Ich bin <strong>doch</strong> schon fertig.",
