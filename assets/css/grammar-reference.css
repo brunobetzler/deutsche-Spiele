@@ -111,12 +111,7 @@
       gap: 18px;
     }
 
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-card);
-      border-radius: var(--radius-card);
-      box-shadow: var(--shadow-card);
-    }
+
 
     /* =====================================================================
        Header Card
@@ -125,14 +120,7 @@
       padding: 24px 28px;
     }
 
-    .header-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 10px;
-    }
+
 
     .tag-pill {
       display: inline-flex;
@@ -232,24 +220,9 @@
       border-color: var(--cat-regular-bg);
     }
 
-    .clear-btn {
-      appearance: none;
-      border: 1px solid var(--border-card);
-      background: var(--bg-subtle);
-      color: var(--text-secondary);
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 600;
-      padding: 8px 11px;
-      border-radius: 10px;
-      cursor: pointer;
-      white-space: nowrap;
-    }
 
-    .clear-btn:hover {
-      background: #e2e8f0;
-      color: var(--text-primary);
-    }
+
+
 
     .filter-group {
       display: flex;

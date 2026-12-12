@@ -241,7 +241,7 @@
 <script src="../assets/js/study-tables.js" defer></script>
 <link rel="stylesheet" href="../assets/css/study-navigation.css">
 <script src="../assets/js/study-navigation.js" defer></script>
-</head>
+<script src="../assets/js/study-filter.js" defer></script><script src="../assets/js/reaction-reference.js" defer></script></head>
 <body class="study-page study-reference">
 <nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../index.html">All chapters</a></nav>
   <!-- Main container holding header, interactive filter bar, and collapsible Spickzettel cards -->
@@ -477,77 +477,5 @@
       Keine passenden Ausdrücke gefunden. (No matching expressions found.)
     </div>
   </div>
-
-  <script>
-    (function () {
-      try {
-        const input = document.getElementById("filterInput");
-        const buttons = document.querySelectorAll(".filter-btn");
-        const sections = document.querySelectorAll("details.noticeable-tip");
-        const emptyState = document.getElementById("emptyState");
-        let activeCategory = "all";
-
-        /**
-         * Filters individual table rows by their data-category and search query,
-         * and hides/shows parent <details> sections based on whether any rows match.
-         */
-        function applyFilter() {
-          const query = (input ? input.value : "").trim().toLowerCase();
-          let totalVisibleSections = 0;
-
-          sections.forEach((section) => {
-            const rows = section.querySelectorAll("tbody tr");
-            let visibleRows = 0;
-
-            rows.forEach((row) => {
-              const rowCategories = (row.getAttribute("data-category") || "")
-                .trim()
-                .split(/\s+/)
-                .filter(Boolean);
-              const matchesCategory =
-                activeCategory === "all" || rowCategories.includes(activeCategory);
-              const text = row.textContent.toLowerCase();
-              const matchesText = !query || text.includes(query);
-              const showRow = matchesCategory && matchesText;
-
-              row.style.display = showRow ? "" : "none";
-              if (showRow) {
-                visibleRows += 1;
-              }
-            });
-
-            // Keep the section visible whenever it has at least one matching row
-            const showSection = visibleRows > 0;
-            section.style.display = showSection ? "" : "none";
-            if (showSection) {
-              totalVisibleSections += 1;
-            }
-          });
-
-          if (emptyState) {
-            emptyState.style.display = totalVisibleSections === 0 ? "block" : "none";
-          }
-        }
-
-        if (input) {
-          input.addEventListener("input", applyFilter);
-        }
-
-        buttons.forEach((btn) => {
-          btn.addEventListener("click", () => {
-            buttons.forEach((b) => b.classList.remove("active"));
-            btn.classList.add("active");
-            activeCategory = btn.getAttribute("data-category") || "all";
-            applyFilter();
-          });
-        });
-
-        // Apply initial filter state on load
-        applyFilter();
-      } catch (err) {
-        console.error("Filter initialization error:", err);
-      }
-    })();
-  </script>
 </body>
 </html>

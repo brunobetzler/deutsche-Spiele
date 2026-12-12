@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+function node(dataset={},textContent=''){const classes=new Set();return {dataset,textContent,events:{},attrs:{},value:'',classList:{toggle(k,v){v?classes.add(k):classes.delete(k);},contains:k=>classes.has(k)},addEventListener(k,v){this.events[k]=v;},setAttribute(k,v){this.attrs[k]=v;},focus(){this.focused=true;}};}
+const window={};vm.runInNewContext(fs.readFileSync('assets/js/study-filter.js','utf8'),{window});
+const rows=[node({cat:'a'},'Größer'),node({cat:'b',search:'extra'},'Kleiner')],buttons=[node({filter:'all'}),node({filter:'a'}),node({filter:'b'})],search=node(),clear=node(),empty=node();let latest;
+const f=window.StudyFilter.create({rows,buttons,search,clear,empty,clearCategory:'all',onUpdate:s=>latest=s});
+assert.equal(latest.count,2);buttons[1].events.click();assert.equal(latest.count,1);assert.equal(buttons[1].attrs['aria-pressed'],'true');
+search.value=' GRÖßER ';search.events.input();assert.equal(latest.count,1);search.value='missing';search.events.input();assert.equal(latest.count,0);assert(!empty.classList.contains('is-hidden'));
+clear.events.click();assert.equal(latest.count,2);assert(search.focused);search.value='extra';search.events.input();assert.equal(latest.count,1);assert(rows[0].classList.contains('is-hidden'));
+const tabSearch=node();const tab=window.StudyFilter.create({rows,search:tabSearch,initialCategory:'a',searchAll:true,clearOnSelect:true,onUpdate:s=>latest=s});tabSearch.value='kleiner';tabSearch.events.input();assert.equal(latest.count,1);tab.select('b',true);assert.equal(tabSearch.value,'');assert.equal(latest.count,1);
+const multi=[node({category:'a b'},'Hallo')];window.StudyFilter.create({rows:multi,categoryKey:'category',initialCategory:'b',onUpdate:s=>latest=s});assert.equal(latest.count,1);
+for(const file of fs.readdirSync('references').filter(f=>f.endsWith('.html'))){const h=fs.readFileSync('references/'+file,'utf8');const consumers=[...h.matchAll(/<script src="([^\"]*(?:grammar-reference|adjective-reference|reaction-reference|preposition-reference)\.js)"/g)];if(consumers.length){assert.equal((h.match(/src="\.\.\/assets\/js\/study-filter.js"/g)||[]).length,1,file);assert(h.indexOf('study-filter.js')<h.indexOf(consumers[0][1]),file);}}
+console.log('Shared filter: category, German case-insensitive search, metadata, empty state, clear/reset, cross-category search, multi-category rows and script ordering passed.');
