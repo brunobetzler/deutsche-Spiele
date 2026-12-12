@@ -1,6 +1,5 @@
 {
   "pages": {
-    "index.html": "016d62e09ae22867762028b3bc30301e7fa82b5ce464dbdb6ef22ff68e65a24c",
     "references/vokale_lang_oder_kurz.html": "031786792a76363c89d76ef1c96d98328a310c18eca9f647f062e4c3678af222",
     "references/verbkonjugation_perfekt.html": "90ba49630c340d65fe7f6e2ebdedff32c2d1ee8df1808f846888cfa7ca14f618",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "3fa28d7aa70333e071551882de8e9ef1c129efea5b9637e6d907b5373faf123c",
@@ -17,8 +16,9 @@
     "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
     "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3",
     "pruefung/index.html": "e2023468a39ca91ef1ac136684ff5f2f79936f971e6b05a5cf715ff0c76ccbe0",
-    "chapters/A2/A2_KAPITEL_3.html": "921ce5ecf0ba1ff857d9201943218a313648d4a4fc12ad5e745d82630cf4dee0",
     "pruefung/a2.html": "d271f91b35a7db712245ef3a425f842f807f3a785709994a1381984fd64d5925",
+    "index.html": "016d62e09ae22867762028b3bc30301e7fa82b5ce464dbdb6ef22ff68e65a24c",
+    "chapters/A2/A2_KAPITEL_3.html": "c45ccf86535db9dc121e8e6975180cc20e0a7e6fc25da7fb516c683f3064079a",
     "chapters/A2/A2_KAPITEL_2.html": "955371a90ad7878ed41c239c6be04ea98b1d5d4faefe48758f20e32ff9b71508",
     "chapters/A2/A2_KAPITEL_1.html": "9f5f1d55efb5568045150650dd632c454f273642a8237e01eeeca1b8df2d9450",
     "chapters/A1/KAPITEL_9_Meine_Wohnung.html": "a3349520f009226ea28832df8e853cbf47dedb12a5949115b4d1fbef806df7bd",
@@ -112,7 +112,6 @@
     }
   },
   "annotations": {
-    "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/vokale_lang_oder_kurz.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/verbkonjugation_perfekt.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -129,8 +128,9 @@
     "references/imperativ.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/german_verb_conjugation_reference.html": "b5d51cbfb1edb744b750a256be3f655d60e707efa790413f46d5ff3c6891746c",
     "pruefung/index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "chapters/A2/A2_KAPITEL_3.html": "eec528b581f8dad71be538a7b652994a3b456aaf755614cae3e448d8a5ef1c3f",
     "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "chapters/A2/A2_KAPITEL_3.html": "eec528b581f8dad71be538a7b652994a3b456aaf755614cae3e448d8a5ef1c3f",
     "chapters/A2/A2_KAPITEL_2.html": "edfe93a791f40b5bd19c666b0a9ffeae3713455ad3a167b7299dce7553a96f62",
     "chapters/A2/A2_KAPITEL_1.html": "62bfd8626d5b5f40176bf7d6b94d1b3cd431e2270dcec564538c50496c9c793e",
     "chapters/A1/KAPITEL_9_Meine_Wohnung.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
