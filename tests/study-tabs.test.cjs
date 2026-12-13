@@ -15,3 +15,8 @@ location.hash='#inside-two';events.popstate();assert.equal(items[1].panel.hidden
 events['document:click']({target:{closest:()=>({hash:'#inside-two'})}});assert.equal(items[1].panel.hidden,false);
 assert(prepared>0);const before=prepared;window.StudyTabs.create({navigation:nav,items});assert.equal(prepared,before);
 console.log('Shared tabs: hash routing, nested destinations, keyboard navigation, history and idempotency passed.');
+
+// Topic browsers can return to the selected panel without changing other tab users.
+let scrolled=0;const topicItems=['alpha','beta'].map(id=>({trigger:trigger('#'+id),panel:{...panel(id),scrollIntoView(options){assert.equal(options.block,'start');scrolled++;}}}));
+window.StudyTabs.create({navigation:{dataset:{},setAttribute(){}},items:topicItems,scrollOnSelect:true});
+topicItems[1].trigger.click();assert.equal(scrolled,1);assert.equal(topicItems[1].panel.hidden,false);

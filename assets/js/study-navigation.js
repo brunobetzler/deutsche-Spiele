@@ -35,7 +35,7 @@
     const stackedHeight = sidebar && getComputedStyle(sidebar).display === 'flex' ? sidebar.getBoundingClientRect().height + 14 : 12;
     bars.forEach(nav => {
       if (nav.dataset.studyNavigation !== 'sticky') return;
-      const top = nav.closest('.topic-workshop') ? stackedHeight : 8;
+      const top = nav.closest('.topic-workshop, [data-navigation-stacked]') ? stackedHeight : 8;
       nav.style.setProperty('--navigation-top', `${top}px`);
       const scope = nav.closest('[data-navigation-scope]') || nav.parentElement;
       scope.style.setProperty('--navigation-scroll-offset', `${top + (nav.getBoundingClientRect().height || 90) + 16}px`);

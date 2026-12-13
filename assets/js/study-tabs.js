@@ -1,6 +1,6 @@
 /** Small, reusable hash-aware tab controller. Keeps existing anchors usable. */
 (() => {
-  function create({ navigation, items, initial = 0 }) {
+  function create({ navigation, items, initial = 0, scrollOnSelect = false }) {
     if (!navigation || !items.length || navigation.dataset.tabsReady) return;
     navigation.dataset.tabsReady = 'true';
     navigation.setAttribute('role', 'tablist');
@@ -27,6 +27,7 @@
       trigger.addEventListener('click', event => {
         event.preventDefault();
         select(index);
+        if (scrollOnSelect) panel.scrollIntoView({ block: 'start', behavior: 'instant' });
         if (location.hash !== trigger.hash) history.pushState(null, '', trigger.hash);
       });
       trigger.addEventListener('keydown', event => {
