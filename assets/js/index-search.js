@@ -3,8 +3,7 @@
   const normalize = value => value.toLocaleLowerCase('de').replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const matches = (text, query) => normalize(query).trim().split(/\s+/).every(word => normalize(text).includes(word));
   const aliases = {
-    'satzverbindungen.html': 'Konjunktionen Subjunktionen Konnektoren Verbindungsadverbien Nebensätze dass weil ob wenn als obwohl deshalb trotzdem linking clauses conjunctions',
-    'satzbau.html': 'word order sentence structure Satzstellung TeKaMoLo Mittelfeld Objekt Pronomen ganz allein füttern Bruder',
+    'satzbau.html': 'word order sentence structure Satzstellung TeKaMoLo Mittelfeld Objekt Pronomen ganz allein füttern Bruder Satzverbindungen Konjunktionen Subjunktionen Konnektoren Verbindungsadverbien Nebensätze dass weil ob wenn als obwohl deshalb trotzdem linking clauses conjunctions',
     'komparativ_superlativ.html': 'Komparativ Superlativ Gleichheit Vergleich so wie als genauso ebenso comparison',
     'simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html': 'adjectives opposites Wortschatz',
     'german_verb_conjugation_reference.html': 'Verben conjugation present perfect',
