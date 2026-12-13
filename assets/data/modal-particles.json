@@ -108,6 +108,15 @@
         ]
       },
       {
+        "effect": "<strong>Statement · Reminder supporting an argument</strong><p lang=\"en\">“After all”: reminds the listener of an understandable point to support a conclusion or objection.</p><p lang=\"vi\">“Mà / cơ mà”: nhắc một điều dễ đồng tình để củng cố lập luận.</p>",
+        "examples": [
+          {
+            "de": "Ich möchte <strong>doch</strong> auch nicht, dass jemand zum Beispiel ein Foto von mir beim Schlafen hochlädt!",
+            "meaning": "<p lang=\"en\">After all, I wouldn’t want someone uploading a photo of me asleep either!</p><p lang=\"vi\">Bản thân tôi cũng đâu muốn ai đăng ảnh mình đang ngủ lên mạng mà!</p><p lang=\"en\"><strong>Here:</strong> a reminder supporting an argument. Ferdinand appeals to an understandable preference: children deserve the same consideration. It is not “but” or a standalone “yes”.</p>"
+          }
+        ]
+      },
+      {
         "effect": "<strong>Statement · Reminder</strong><p lang=\"en\">“Remember / you know”: brings a previously mentioned arrangement back into the conversation.</p><p lang=\"vi\">“Bạn nhớ chứ / … mà”: nhắc lại lịch đã nói và người kia đã biết.</p>",
         "examples": [
           {
