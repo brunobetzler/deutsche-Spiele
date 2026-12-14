@@ -21,6 +21,15 @@
         ]
       },
       {
+        "effect": "<strong>Exclamation · Remembering / recognising a known fact</strong><p lang=\"en\">Marks a fact the speaker has just remembered or recognised: “Oh, that’s right!” Unlike surprise at something new, this often brings previously known information back to mind. Here <em>ja</em> is a modal particle, not a standalone “yes”.</p><p lang=\"vi\">Đánh dấu việc người nói chợt nhớ ra hoặc nhận ra điều đã biết: “À, đúng rồi nhỉ!” Khác với ngạc nhiên trước thông tin mới; ở đây <em>ja</em> không phải câu trả lời “có / vâng”.</p>",
+        "examples": [
+          {
+            "de": "Ach, stimmt <strong>ja</strong>!",
+            "meaning": "<p lang=\"en\">Oh, that’s right!</p><p lang=\"vi\">À, đúng rồi nhỉ!</p><p lang=\"en\">In the dialogue, the speaker remembers that Fiona got married last week.</p>"
+          }
+        ]
+      },
+      {
         "effect": "<strong>Exclamation · Surprise</strong><p lang=\"en\">An unexpected discovery: “Oh / really!” This use does not assume that the listener already knew the fact.</p><p lang=\"vi\">Phát hiện điều bất ngờ: “Ồ / … thật!” Không nhất thiết là thông tin cả hai đã biết.</p>",
         "examples": [
           {
