@@ -1,12 +1,11 @@
 {
   "pages": {
-    "index.html": "b8a671d58c1401c30a0d2ea9cf7ceea92b0b5eeb3b826e5775826f596561208f",
     "references/vokale_lang_oder_kurz.html": "031786792a76363c89d76ef1c96d98328a310c18eca9f647f062e4c3678af222",
     "references/verbkonjugation_perfekt.html": "90ba49630c340d65fe7f6e2ebdedff32c2d1ee8df1808f846888cfa7ca14f618",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "3fa28d7aa70333e071551882de8e9ef1c129efea5b9637e6d907b5373faf123c",
     "references/simple_german_adjectives_opposites_einfache_adjektive_gegenteile.html": "495b67b7e30c4dc6a9df29646818dbdfad9649afc4fd3af0dd3366dcf182a702",
     "references/satzverbindungen.html": "0eea26943743df6c1259e4d70f9338ce5626fd2acbbc2d0e79dc74ff8a3a2ece",
-    "references/satzbau.html": "04ad4e59c6cffcdd0af1e36a40013952bbebe1e0f685f932eb8aa09efc87370d",
+    "references/satzbau.html": "eeae17d569c5326cd5543de88299c4c18b93887b0339b1319541c9e483fa7445",
     "references/praepositionen.html": "47685b0133086767edd8b528c9ba74ce1113748b6811fc5dfabcc7f1e3c9c5d7",
     "references/passiv_werden_oder_sein.html": "fd37049e4df7d8eb1124891ca2d50f43f3d8a94dab94dcbeef5e656499641109",
     "references/nicht_oder_kein.html": "7083b8f49805dc60f9b8b1c8b80d3b10a8a0ad7c4deff216259dc670be741f89",
@@ -19,6 +18,7 @@
     "references/german_verb_conjugation_reference.html": "74c73a06154c173e969d16f83d696b808703df0c7dfb05ffa77c9ff667d49ee3",
     "pruefung/index.html": "e2023468a39ca91ef1ac136684ff5f2f79936f971e6b05a5cf715ff0c76ccbe0",
     "pruefung/a2.html": "d271f91b35a7db712245ef3a425f842f807f3a785709994a1381984fd64d5925",
+    "index.html": "b8a671d58c1401c30a0d2ea9cf7ceea92b0b5eeb3b826e5775826f596561208f",
     "chapters/A2/A2_KAPITEL_3.html": "166aa7296b6c2ba0476f35a7715401e6a6799a0e6b901bfa3f72f4271af19466",
     "chapters/A2/A2_KAPITEL_2.html": "955371a90ad7878ed41c239c6be04ea98b1d5d4faefe48758f20e32ff9b71508",
     "chapters/A2/A2_KAPITEL_1.html": "9f5f1d55efb5568045150650dd632c454f273642a8237e01eeeca1b8df2d9450",
@@ -113,7 +113,6 @@
     }
   },
   "annotations": {
-    "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/vokale_lang_oder_kurz.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/verbkonjugation_perfekt.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -132,6 +131,7 @@
     "references/german_verb_conjugation_reference.html": "b5d51cbfb1edb744b750a256be3f655d60e707efa790413f46d5ff3c6891746c",
     "pruefung/index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A2/A2_KAPITEL_3.html": "c5bdc841d13c37557fd8b6ab264c6e304381bb64c8dbd47b71dc359025e2e0aa",
     "chapters/A2/A2_KAPITEL_2.html": "edfe93a791f40b5bd19c666b0a9ffeae3713455ad3a167b7299dce7553a96f62",
     "chapters/A2/A2_KAPITEL_1.html": "62bfd8626d5b5f40176bf7d6b94d1b3cd431e2270dcec564538c50496c9c793e",
