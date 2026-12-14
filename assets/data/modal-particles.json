@@ -78,6 +78,15 @@
             "meaning": "<p lang=\"en\">Hmm, let me think for a moment.</p><p lang=\"vi\">Ừm, để tôi nghĩ một chút đã.</p>"
           }
         ]
+      },
+      {
+        "effect": "<strong>Imperative · Getting attention / introducing a question</strong><p lang=\"en\"><em>Sag mal, …</em> is a casual way to get someone’s attention and lead into a question: “tell me / say / by the way”. Although <em>sag</em> is an imperative, the whole expression often serves as a conversational opener. Here <em>mal</em> does not mean “once”. Tone can also make this opener sound surprised or annoyed in other contexts.</p><p lang=\"vi\"><em>Sag mal, …</em> dùng để mở lời thân mật trước khi hỏi: “này / cho mình hỏi / mà này”. <em>Sag</em> là dạng mệnh lệnh, nhưng cả cụm thường chỉ để dẫn vào câu hỏi, không phải “nói một lần”. Tùy giọng và ngữ cảnh khác, cụm này cũng có thể diễn tả ngạc nhiên hoặc bực mình.</p>",
+        "examples": [
+          {
+            "de": "Sag <strong>mal</strong>, wann hast du Urlaub dieses Jahr?",
+            "meaning": "<p lang=\"en\">Tell me, when are you taking your holiday this year?</p><p lang=\"vi\">Này, năm nay khi nào bạn nghỉ phép?</p>"
+          }
+        ]
       }
     ]
   },
