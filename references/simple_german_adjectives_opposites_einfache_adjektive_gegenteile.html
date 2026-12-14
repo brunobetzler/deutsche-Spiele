@@ -343,7 +343,7 @@
     <script src="../assets/js/study-filter.js" defer></script><script src="../assets/js/adjective-reference.js" defer></script>
 <link rel="stylesheet" href="../assets/css/study-navigation.css">
 <script src="../assets/js/study-navigation.js" defer></script>
-</head>
+<link rel="stylesheet" href="../assets/css/study-content.css"><link rel="stylesheet" href="../assets/css/study-examples.css"></head>
 <body class="study-page study-reference adjective-page">
 <nav class="study-nav" aria-label="Main navigation"><a class="study-brand" href="../index.html"><span>DE</span>Deutsche Spiele</a><a class="study-home" href="../index.html">All chapters</a></nav>
   <div class="page-container" data-navigation-scope>
@@ -384,7 +384,8 @@
           <button type="button" class="filter-btn active" data-group="all">All — Alle</button>
           <button type="button" class="filter-btn" data-group="size">Size &amp; Length — Größe &amp; Länge</button>
           <button type="button" class="filter-btn" data-group="body">Age, Body &amp; Health — Alter, Körper &amp; Gesundheit</button>
-          <button type="button" class="filter-btn" data-group="feeling">Feelings &amp; Speed — Gefühle &amp; Tempo</button>
+          <button type="button" class="filter-btn" data-group="emotion" aria-controls="emotion-practice">Gefühle — Emotions · Übungen</button>
+<button type="button" class="filter-btn" data-group="feeling">Zustände &amp; Tempo — States &amp; speed</button>
           <button type="button" class="filter-btn" data-group="quality">Temp, Price &amp; Quality — Temperatur, Preis &amp; Qualität</button>
         </div>
       </div>
@@ -508,7 +509,7 @@
             </tr>
 
             <!-- Feelings & Speed -->
-            <tr data-group="feeling">
+            <tr data-group="emotion">
               <td>
                 <span class="adj-main">glücklich</span>
                 <span class="en-sub">happy</span>
@@ -518,7 +519,7 @@
                 <span class="en-sub">sad</span>
               </td>
               <td>
-                <div class="badge-row"><span class="group-pill">Feelings &amp; Speed — Gefühle &amp; Tempo</span></div>
+                <div class="badge-row"><span class="group-pill">Gefühle — Emotions</span></div>
               </td>
               <td>
                 <span class="ex-de">Sie ist glücklich, er ist traurig.</span>
@@ -535,7 +536,7 @@
                 <span class="en-sub">full (not hungry)</span>
               </td>
               <td>
-                <div class="badge-row"><span class="group-pill">Feelings &amp; Speed — Gefühle &amp; Tempo</span></div>
+                <div class="badge-row"><span class="group-pill">Zustände &amp; Tempo — States &amp; speed</span></div>
               </td>
               <td>
                 <span class="ex-de">Jetzt bin ich hungrig, später bin ich satt.</span>
@@ -552,7 +553,7 @@
                 <span class="en-sub">slow</span>
               </td>
               <td>
-                <div class="badge-row"><span class="group-pill">Feelings &amp; Speed — Gefühle &amp; Tempo</span></div>
+                <div class="badge-row"><span class="group-pill">Zustände &amp; Tempo — States &amp; speed</span></div>
               </td>
               <td>
                 <span class="ex-de">Er läuft schnell, sie ist langsam.</span>
@@ -569,14 +570,14 @@
                 <span class="en-sub">awake / fit</span>
               </td>
               <td>
-                <div class="badge-row"><span class="group-pill">Feelings &amp; Speed — Gefühle &amp; Tempo</span></div>
+                <div class="badge-row"><span class="group-pill">Zustände &amp; Tempo — States &amp; speed</span></div>
               </td>
               <td>
                 <span class="ex-de">Abends bin ich müde, morgens bin ich wach.</span>
                 <span class="ex-en">In the evening I am tired, in the morning I am awake.</span>
               </td>
             </tr>
-            <tr data-group="feeling">
+            <tr data-group="emotion">
               <td>
                 <span class="adj-main">froh</span>
                 <span class="en-sub">glad / cheerful</span>
@@ -586,7 +587,7 @@
                 <span class="en-sub">sad</span>
               </td>
               <td>
-                <div class="badge-row"><span class="group-pill">Feelings &amp; Speed — Gefühle &amp; Tempo</span></div>
+                <div class="badge-row"><span class="group-pill">Gefühle — Emotions</span></div>
               </td>
               <td>
                 <span class="ex-de">Wir sind froh und nicht traurig.</span>
@@ -731,7 +732,9 @@
                 <span class="ex-en">The question is easy, the exam is difficult.</span>
               </td>
             </tr>
-          </tbody>
+          <tr data-group="emotion"><td><span class="adj-main">nervös</span><span class="en-sub">nervous</span></td><td><span class="adj-opp">entspannt</span><span class="en-sub">relaxed</span></td><td><div class="badge-row"><span class="group-pill">Gefühle — Emotions</span></div></td><td><span class="ex-de">Vor der Prüfung bin ich nervös, danach bin ich entspannt.</span><span class="ex-en">Before the exam I am nervous; afterwards I am relaxed.</span></td></tr>
+<tr data-group="emotion"><td><span class="adj-main">ängstlich</span><span class="en-sub">afraid / anxious</span></td><td><span class="adj-opp">mutig</span><span class="en-sub">brave</span></td><td><div class="badge-row"><span class="group-pill">Gefühle — Emotions</span></div></td><td><span class="ex-de">Im Dunkeln bin ich ängstlich, aber meine Schwester ist mutig.</span><span class="ex-en">I am afraid in the dark, but my sister is brave.</span></td></tr>
+<tr data-group="emotion"><td><span class="adj-main">genervt</span><span class="en-sub">annoyed</span></td><td><span class="adj-opp">gelassen</span><span class="en-sub">calm / unruffled</span></td><td><div class="badge-row"><span class="group-pill">Gefühle — Emotions</span></div></td><td><span class="ex-de">Bei lautem Lärm bin ich genervt, mein Bruder bleibt gelassen.</span><span class="ex-en">Loud noise annoys me, but my brother stays calm.</span></td></tr></tbody>
         </table>
         <div id="adj-empty" class="empty-state is-hidden">
           No adjectives match your current filter or search query.
@@ -740,7 +743,27 @@
     </section>
 
 
-    <p class="card header-card">Vergleichsregeln und Beispiele sind umgezogen: <a id="equality" href="komparativ_superlativ.html#equality">Gleichheit · so … wie</a> · <a id="comparative" href="komparativ_superlativ.html#comparative">Komparativ · als</a> · <a id="superlative" href="komparativ_superlativ.html#superlative">Superlativ</a>.</p>
+    <section class="card conversation-notes" id="emotion-practice" hidden><h2>Gefühle ausdrücken <span class="topic-title-en" lang="en">— Expressing emotions</span></h2><p lang="en">All six worksheet words are adjectives here: <span lang="de">glücklich, traurig, nervös, ängstlich, genervt, entspannt</span>. Use <span lang="de"><strong>sich fühlen + adjective</strong></span> without an adjective ending. The vocabulary table gives useful contrasts; these are not interchangeable in every situation.</p><p lang="en"><strong>Achtung:</strong> <span lang="de">Ich habe Angst = Ich fühle mich ängstlich.</span> Both express feeling afraid. A wenn-clause puts its finite verb at the end; if that clause comes first, the main clause starts with the finite verb: <span lang="de">Wenn ich Sport <strong>mache</strong>, <strong>fühle</strong> ich mich entspannt.</span></p><p lang="en">Open a group below for completed examples with English translations. Feelings can differ between people; the speaking answers are models, not the only correct answers. Picture letters refer to your worksheet; alternative interpretations are possible.</p><details data-study-examples><summary>Gefühle erkennen <span class="topic-title-en" lang="en">— Recognising feelings</span></summary><div class="exercise-content"><div class="table-wrap"><table><thead><tr><th scope="col">Bild · Picture</th><th scope="col">Mögliche Lösung · Suggested answer</th><th scope="col">English</th></tr></thead><tbody><tr><th scope="row">A</th><td>glücklich — Die Person lächelt.</td><td>happy — The person is smiling.</td></tr>
+<tr><th scope="row">B</th><td>traurig — Die Person schaut nach unten.</td><td>sad — The person is looking down.</td></tr>
+<tr><th scope="row">C</th><td>nervös — Die Person wirkt angespannt.</td><td>nervous — The person seems tense.</td></tr>
+<tr><th scope="row">D</th><td>ängstlich — Die Person sieht erschrocken aus.</td><td>afraid / anxious — The person looks frightened.</td></tr>
+<tr><th scope="row">E</th><td>genervt — Die Person hält sich die Ohren zu.</td><td>annoyed — The person is covering their ears.</td></tr></tbody></table></div></div></details><details data-study-examples><summary>Welches Gefühl passt? <span class="topic-title-en" lang="en">— Choosing a feeling</span></summary><div class="exercise-content"><div class="table-wrap"><table><thead><tr><th scope="col">Situation</th><th scope="col">Vollständiger Satz · Completed sentence</th><th scope="col">English translation</th></tr></thead><tbody><tr><th scope="row">1 · Urlaub am Strand</th><td>Endlich Urlaub! Ich liege am Strand und fühle mich <strong>entspannt</strong>.</td><td>Finally, a holiday! I am lying on the beach and feel relaxed.</td></tr>
+<tr><th scope="row">2 · Eine wichtige Prüfung</th><td>Morgen habe ich eine wichtige Prüfung. Ich fühle mich <strong>nervös</strong>.</td><td>I have an important exam tomorrow. I feel nervous.</td></tr>
+<tr><th scope="row">3 · Ein Freund zieht weg</th><td>Mein bester Freund zieht weit weg. Ich fühle mich <strong>traurig</strong>.</td><td>My best friend is moving far away. I feel sad.</td></tr>
+<tr><th scope="row">4 · Ein Geschenk</th><td>Ich bekomme ein schönes Geschenk. Ich fühle mich <strong>glücklich</strong>.</td><td>I receive a lovely present. I feel happy.</td></tr>
+<tr><th scope="row">5 · Ein Geräusch in der Nacht</th><td>Ich höre nachts ein seltsames Geräusch und fühle mich <strong>ängstlich</strong>.</td><td>I hear a strange noise at night and feel afraid.</td></tr>
+<tr><th scope="row">6 · Laute Musik</th><td>Mein Nachbar hört nachts sehr laut Musik. Ich fühle mich <strong>genervt</strong>.</td><td>My neighbour plays very loud music at night. I feel annoyed.</td></tr></tbody></table></div></div></details><details data-study-examples><summary>Wie fühlen Sie sich, wenn …? <span class="topic-title-en" lang="en">— Talking about feelings in situations</span></summary><div class="exercise-content"><div class="table-wrap"><table><thead><tr><th scope="col">Frage · Question</th><th scope="col">Modellantwort und Nachfrage · Model answer and follow-up</th><th scope="col">English translation</th></tr></thead><tbody><tr><th scope="row">Beispiel: Wie fühlen Sie sich, wenn Sie Geburtstag mit Freunden feiern?</th><td>Wenn ich Geburtstag mit Freunden feiere, fühle ich mich <strong>glücklich</strong>.</td><td>When I celebrate my birthday with friends, I feel happy.</td></tr><tr><th scope="row">Wie fühlen Sie sich, wenn Sie einen Horrorfilm sehen?</th><td>Wenn ich einen Horrorfilm sehe, fühle ich mich <strong>ängstlich</strong>.<br>Warum? — Weil ich die Szenen unheimlich finde.</td><td>When I watch a horror film, I feel afraid.<br>Why? — Because I find the scenes frightening.</td></tr>
+<tr><th scope="row">Wie fühlen Sie sich, wenn Sie im Regen warten müssen?</th><td>Wenn ich im Regen warten muss, fühle ich mich <strong>genervt</strong>.<br>Warum? — Weil ich nass werde.</td><td>When I have to wait in the rain, I feel annoyed.<br>Why? — Because I get wet.</td></tr>
+<tr><th scope="row">Wie fühlen Sie sich, wenn Sie eine wichtige Prüfung haben?</th><td>Wenn ich eine wichtige Prüfung habe, fühle ich mich <strong>nervös</strong>.<br>Warum? — Weil ich die Prüfung bestehen möchte.</td><td>When I have an important exam, I feel nervous.<br>Why? — Because I want to pass it.</td></tr>
+<tr><th scope="row">Wie fühlen Sie sich, wenn Ihre Freundin oder Ihr Freund wegfährt?</th><td>Wenn meine Freundin wegfährt, fühle ich mich <strong>traurig</strong>.<br>Warum? — Weil ich sie vermisse.</td><td>When my friend goes away, I feel sad.<br>Why? — Because I miss her.</td></tr>
+<tr><th scope="row">Wie fühlen Sie sich, wenn Sie nach einem langen Tag endlich frei haben?</th><td>Wenn ich nach einem langen Tag endlich frei habe, fühle ich mich <strong>entspannt</strong>.<br>Was machen Sie dann? — Ich höre Musik.</td><td>When I finally have time off after a long day, I feel relaxed.<br>What do you do then? — I listen to music.</td></tr>
+<tr><th scope="row">Wie fühlen Sie sich, wenn Sie ein Gespräch auf Deutsch verstehen?</th><td>Wenn ich ein Gespräch auf Deutsch verstehe, fühle ich mich <strong>glücklich</strong>.<br>Warum? — Weil ich merke, dass mein Deutsch besser wird.</td><td>When I understand a conversation in German, I feel happy.<br>Why? — Because I notice that my German is improving.</td></tr></tbody></table></div></div></details><details data-study-examples><summary>Meine Gefühle im Alltag <span class="topic-title-en" lang="en">— My feelings in everyday life</span></summary><div class="exercise-content"><div class="table-wrap"><table><thead><tr><th scope="col">Vorgabe · Prompt</th><th scope="col">Modellantwort · Model answer</th><th scope="col">English translation</th></tr></thead><tbody><tr><th scope="row">1 · Wenn …, fühle ich mich glücklich.</th><td>Wenn ich meine Freunde treffe, fühle ich mich <strong>glücklich</strong>.</td><td>When I meet my friends, I feel happy.</td></tr>
+<tr><th scope="row">2 · Wenn …, fühle ich mich nervös.</th><td>Wenn ich vor vielen Menschen sprechen muss, fühle ich mich <strong>nervös</strong>.</td><td>When I have to speak in front of many people, I feel nervous.</td></tr>
+<tr><th scope="row">3 · Ich fühle mich genervt, wenn …</th><td>Ich fühle mich <strong>genervt</strong>, wenn mein Bus zu spät kommt.</td><td>I feel annoyed when my bus arrives late.</td></tr>
+<tr><th scope="row">4 · Ich fühle mich entspannt, wenn …</th><td>Ich fühle mich <strong>entspannt</strong>, wenn ich im Park spazieren gehe.</td><td>I feel relaxed when I go for a walk in the park.</td></tr></tbody></table></div></div></details><details data-study-examples><summary>Gemeinsamkeiten finden <span class="topic-title-en" lang="en">— Finding things in common</span></summary><div class="exercise-content"><div class="table-wrap"><table><thead><tr><th scope="col">Frage · Question</th><th scope="col">Beispieldialog und Bericht · Model dialogue and report</th><th scope="col">English translation</th></tr></thead><tbody><tr><th scope="row">Wann fühlst du dich glücklich?</th><td>Anna: Wenn ich meine Freunde treffe, fühle ich mich glücklich.<br>Ich: Ich fühle mich auch glücklich, wenn ich meine Freunde treffe.<br>Bericht: Anna und ich fühlen uns glücklich, wenn wir unsere Freunde treffen.</td><td>Anna: I feel happy when I meet my friends.<br>Me: I also feel happy when I meet my friends.<br>Report: Anna and I feel happy when we meet our friends.</td></tr>
+<tr><th scope="row">Wann fühlst du dich nervös?</th><td>Ben: Wenn ich eine Prüfung habe, fühle ich mich nervös.<br>Ich: Ich fühle mich auch nervös, wenn ich eine Prüfung habe.<br>Bericht: Ben und ich fühlen uns nervös, wenn wir eine Prüfung haben.</td><td>Ben: I feel nervous when I have an exam.<br>Me: I also feel nervous when I have an exam.<br>Report: Ben and I feel nervous when we have an exam.</td></tr>
+<tr><th scope="row">Wann fühlst du dich entspannt?</th><td>Anna: Wenn ich Sport mache, fühle ich mich entspannt.<br>Ich: Ich fühle mich auch entspannt, wenn ich Sport mache.<br>Bericht: Anna und ich fühlen uns entspannt, wenn wir Sport machen.</td><td>Anna: I feel relaxed when I exercise.<br>Me: I also feel relaxed when I exercise.<br>Report: Anna and I feel relaxed when we exercise.</td></tr></tbody></table></div></div></details></section>
+<p class="card header-card">Vergleichsregeln und Beispiele sind umgezogen: <a id="equality" href="komparativ_superlativ.html#equality">Gleichheit · so … wie</a> · <a id="comparative" href="komparativ_superlativ.html#comparative">Komparativ · als</a> · <a id="superlative" href="komparativ_superlativ.html#superlative">Superlativ</a>.</p>
   </div>
 </body>
 </html>
