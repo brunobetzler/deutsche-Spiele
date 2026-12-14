@@ -362,6 +362,15 @@
         ]
       },
       {
+        "effect": "<strong>Statement · Reassurance</strong><p lang=\"en\">Expresses confidence that things will work out.<br><em>Meaning here:</em> “it will …, don’t worry”.</p><p lang=\"vi\"><strong>Nghĩa:</strong> “rồi sẽ … thôi / … được thôi, đừng lo”. Dùng để trấn an.</p>",
+        "examples": [
+          {
+            "de": "Das schaffst du <strong>schon</strong>.",
+            "meaning": "<p lang=\"en\">You’ll manage it, don’t worry.</p><p lang=\"vi\">Bạn làm được thôi, đừng lo.</p><p lang=\"en\">Encouragement before the presentation: <em>schon</em> expresses confidence, not temporal “already”.</p>"
+          }
+        ]
+      },
+      {
         "effect": "<strong>Statement · Concession / partial agreement</strong><p lang=\"en\">Admits that a point is true, often before an expressed or implied “but”.<br><em>Meaning here:</em> “you do have a point / yes, to be fair / … admittedly”. It does not mean “already” here.</p><p lang=\"vi\"><strong>Nghĩa:</strong> “cũng đúng / công nhận là … / đúng thì đúng, nhưng …”. Người nói đồng ý một phần, vẫn có ý dè dặt hoặc phản biện; không phải “đã/rồi” chỉ thời gian.</p>",
         "examples": [
           {
