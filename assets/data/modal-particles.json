@@ -80,11 +80,20 @@
         ]
       },
       {
-        "effect": "<strong>Statement · Taking a moment to think</strong><p lang=\"en\">Presents the speaker’s own next action as a small, casual step: roughly “just / for a moment”. Here the speaker takes a moment to think before answering; it is not a request to the listener and does not count “one time”.</p><p lang=\"vi\">Diễn tả việc người nói sắp làm như một bước nhỏ, tự nhiên: “để tôi … một chút / thử … xem”. Ở đây người nói cần nghĩ một chút trước khi trả lời; không phải lời nhờ hay nghĩa “một lần”.</p>",
+        "effect": "<strong>Statement · One’s own action</strong><p lang=\"en\">Makes the speaker’s own action sound casual: roughly “just / for a moment”, often left untranslated. Here the speaker takes a moment to think before answering; it is not a request to the listener.</p><p lang=\"vi\">Làm hành động của chính người nói nghe tự nhiên, nhẹ hơn: “để tôi … một chút / thử … xem”. Ở đây người nói nghĩ một chút trước khi trả lời.</p>",
         "examples": [
           {
             "de": "Hm! Ich muss <strong>mal</strong> überlegen.",
             "meaning": "<p lang=\"en\">Hmm, let me think for a moment.</p><p lang=\"vi\">Ừm, để tôi nghĩ một chút đã.</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Statement · One’s own action</strong><p lang=\"en\">The same casual use, here for taking a break when the opportunity arises. It does not specify an exact duration or count repetitions.</p><p lang=\"vi\">Cùng cách dùng thân mật cho hành động của bản thân: tranh thủ nghỉ ngơi cho thoải mái. Không chỉ thời lượng chính xác hay đếm số lần.</p>",
+        "examples": [
+          {
+            "de": "Endlich Wochenende! Da kann ich mich <strong>mal</strong> so richtig ausruhen.",
+            "meaning": "<p lang=\"en\">At last, the weekend! Now I can finally have a proper rest.</p><p lang=\"vi\">Cuối cùng cũng đến cuối tuần! Thế là tôi có thể nghỉ ngơi cho thật thoải mái một bữa.</p>"
           }
         ]
       },
