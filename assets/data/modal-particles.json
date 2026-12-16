@@ -105,6 +105,24 @@
             "meaning": "<p lang=\"en\">Tell me, when are you taking your holiday this year?</p><p lang=\"vi\">Này, năm nay khi nào bạn nghỉ phép?</p>"
           }
         ]
+      },
+      {
+        "effect": "<strong>Question · Casual suggestion / reminder</strong><p lang=\"en\">In this context, the question gently prompts people to take a break: “When are you going to get some rest for a change?” <em>Mal</em> presents resting as something to make room for, rather than counting one occasion. <em>Eigentlich</em> adds “actually”; concern or impatience comes from the context and tone, not from <em>mal</em> alone.</p><p lang=\"vi\">Trong ngữ cảnh này, câu hỏi nhắc người nghe dành thời gian nghỉ: “Thế bao giờ các bạn mới chịu nghỉ ngơi một bữa đây?” <em>Mal</em> làm việc nghỉ ngơi nghe như điều nên dành dịp làm, không đếm đúng một lần. <em>Eigentlich</em> thêm ý “thế / thực ra”; sắc thái quan tâm hay sốt ruột tùy ngữ cảnh và giọng nói.</p>",
+        "examples": [
+          {
+            "de": "Wann ruht ihr euch eigentlich <strong>mal</strong> aus?",
+            "meaning": "<p lang=\"en\">When are you actually going to get some rest?</p><p lang=\"vi\">Thế bao giờ các bạn mới chịu nghỉ ngơi một bữa đây?</p>"
+          }
+        ]
+      },
+      {
+        "effect": "<strong>Question · Hoping for an opportunity</strong><p lang=\"en\">A casual wish to find time for a shared activity: “When can we have a proper chat again?” <em>Mal</em> makes the proposed occasion sound informal; <em>wieder</em> means “again” and <em>in Ruhe</em> means “without rushing or interruption”. It is not a precise “once” or a specified short duration.</p><p lang=\"vi\">Hỏi với mong muốn có dịp cùng làm gì: “Bao giờ chúng ta mới có dịp lại trò chuyện thong thả nhỉ?” <em>Mal</em> tạo giọng thân mật; <em>wieder</em> = “lại”, <em>in Ruhe</em> = “thong thả, không bị làm phiền”. Không chỉ đúng một lần hay một khoảng thời gian ngắn cụ thể.</p>",
+        "examples": [
+          {
+            "de": "Wann können wir uns <strong>mal</strong> wieder in Ruhe unterhalten?",
+            "meaning": "<p lang=\"en\">When can we have a relaxed chat again?</p><p lang=\"vi\">Bao giờ chúng ta mới có dịp lại trò chuyện thong thả nhỉ?</p>"
+          }
+        ]
       }
     ]
   },
