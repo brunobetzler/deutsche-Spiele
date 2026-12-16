@@ -18,6 +18,7 @@
       frame.setAttribute('aria-label',`${heading?.textContent.trim() || 'Reference table'} — scroll to see more`);
       const firstRow=table.rows[0];
       if (!table.tHead && firstRow && [...firstRow.cells].every(cell=>cell.tagName==='TH')) firstRow.classList.add('study-column-header');
+      window.StudyTableTools?.enhance(table, frame);
     });
   }
   window.StudyTables={prepare};

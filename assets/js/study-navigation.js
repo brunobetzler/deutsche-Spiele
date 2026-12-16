@@ -80,6 +80,7 @@
         for (let node = target; node; node = node.parentElement) {
           if (node.tagName === 'DETAILS') node.open = true;
         }
+        window.StudyTableTools?.reveal(target);
         updateOffsets();
       });
       // Scroll-position feedback is for anchor shortcuts, not controlled tablists.
