@@ -693,5 +693,33 @@
     ],
     "de": "sich auf etw. (Akk.) freuen; sich über jdn. / etw. (Akk.) freuen",
     "en": "look forward to something; be pleased about someone / something"
+  },
+  {
+    "keywords": [
+      "erinnern"
+    ],
+    "de": "sich an jdn. / etw. (Akk.) erinnern; jdn. (Akk.) an etw. (Akk.) erinnern",
+    "en": "remember someone / something; remind someone of something"
+  },
+  {
+    "keywords": [
+      "treffen"
+    ],
+    "de": "sich mit jdm. (Dat.) treffen; jdn. (Akk.) treffen",
+    "en": "meet up with someone; meet someone"
+  },
+  {
+    "keywords": [
+      "unterhalten"
+    ],
+    "de": "sich mit jdm. (Dat.) über etw. (Akk.) unterhalten",
+    "en": "chat with someone about something"
+  },
+  {
+    "keywords": [
+      "streiten"
+    ],
+    "de": "sich mit jdm. (Dat.) über etw. (Akk.) streiten",
+    "en": "argue with someone about something"
   }
 ]
