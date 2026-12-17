@@ -8,15 +8,11 @@
           {
             "de": "Es gibt <strong>ja</strong> billige Flüge.",
             "meaning": "After all, there are cheap flights."
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Statement · Shared appointment information</strong><p lang=\"en\">“As you know”: refers to an appointment already arranged with the listener. It is background, not a complaint that they forgot.</p><p lang=\"vi\">“Anh/chị có hẹn … mà”: nhắc thông tin lịch hẹn chung làm nền, không trách người kia quên.</p>",
-        "examples": [
+          },
           {
             "de": "Sie haben morgen <strong>ja</strong> einen Termin bei uns.",
-            "meaning": "<p lang=\"en\">You have an appointment with us tomorrow, as you know.</p><p lang=\"vi\">Anh/chị có hẹn với chúng tôi ngày mai mà.</p>"
+            "meaning": "<p lang=\"en\">You have an appointment with us tomorrow, as you know.</p><p lang=\"vi\">Anh/chị có hẹn với chúng tôi ngày mai mà.</p>",
+            "note": "<p lang=\"en\">“As you know”: refers to an appointment already arranged with the listener. It is background, not a complaint that they forgot.</p><p lang=\"vi\">“Anh/chị có hẹn … mà”: nhắc thông tin lịch hẹn chung làm nền, không trách người kia quên.</p>"
           }
         ]
       },
@@ -58,12 +54,7 @@
           {
             "de": "Schau <strong>mal</strong>!",
             "meaning": "<p lang=\"en\">Have a look!</p><p lang=\"vi\">Nhìn thử xem!</p>"
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Imperative · Casual request to pause</strong><p lang=\"en\">“Just a moment”: makes the pause sound small and casual. It does not count how many times the person waits.</p><p lang=\"vi\">“Đợi một chút nhé”: lời nhờ nhẹ, không có nghĩa đợi “một lần”.</p>",
-        "examples": [
+          },
           {
             "de": "Warte <strong>mal</strong> kurz!",
             "meaning": "<p lang=\"en\">Just wait a moment!</p><p lang=\"vi\">Đợi một chút nhé!</p>"
@@ -80,20 +71,17 @@
         ]
       },
       {
-        "effect": "<strong>Statement · One’s own action</strong><p lang=\"en\">Makes the speaker’s own action sound casual: roughly “just / for a moment”, often left untranslated. Here the speaker takes a moment to think before answering; it is not a request to the listener.</p><p lang=\"vi\">Làm hành động của chính người nói nghe tự nhiên, nhẹ hơn: “để tôi … một chút / thử … xem”. Ở đây người nói nghĩ một chút trước khi trả lời.</p>",
+        "effect": "<strong>Statement · One’s own action</strong><p lang=\"en\"><em>Mal</em> makes the speaker’s own action sound casual and relaxed, often with no direct English equivalent. It does not specify a number of repetitions or a precise duration. The activity and context determine whether “just”, “for a moment” or no translation fits.</p><p lang=\"vi\"><em>Mal</em> làm hành động của chính người nói nghe nhẹ nhàng, thân mật. Không chỉ số lần hay thời lượng cụ thể. Tùy hành động và ngữ cảnh, có thể dịch “để tôi … một chút”, “làm … một bữa” hoặc không dịch riêng.</p>",
         "examples": [
           {
             "de": "Hm! Ich muss <strong>mal</strong> überlegen.",
-            "meaning": "<p lang=\"en\">Hmm, let me think for a moment.</p><p lang=\"vi\">Ừm, để tôi nghĩ một chút đã.</p>"
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Statement · One’s own action</strong><p lang=\"en\"><em>Mal</em> gives the idea of resting a casual, relaxed tone: “have myself a proper rest”. Without <em>mal</em>, the sentence simply states that a proper rest is possible; with it, the speaker sounds more conversational and personally involved. The feeling “at last I have the chance” comes from <em>Endlich Wochenende!</em> and the context, not from <em>mal</em> alone. It does not specify “once” or “for a short time”.</p><p lang=\"vi\"><em>Mal</em> làm ý nghỉ ngơi nghe nhẹ nhàng, thoải mái: “nghỉ ngơi một bữa cho thật đã”. Không có <em>mal</em>: “Tôi có thể nghỉ ngơi thật thoải mái” — chỉ nêu khả năng. Có <em>mal</em>: giọng thân mật hơn, như tự cho mình nghỉ ngơi một bữa. Cảm giác “cuối cùng cũng có dịp” đến từ <em>Endlich Wochenende!</em> và ngữ cảnh, không phải nghĩa riêng của <em>mal</em>. Ở đây không chỉ chính xác “một lần” hay “một lát”.</p>",
-        "examples": [
+            "meaning": "<p lang=\"en\">Hmm, let me think for a moment.</p><p lang=\"vi\">Ừm, để tôi nghĩ một chút đã.</p>",
+            "note": "<p lang=\"en\">Here: “Let me think for a moment” before answering; this is not a request to the listener.</p><p lang=\"vi\">Ở đây: “Để tôi nghĩ một chút đã” trước khi trả lời, không phải lời nhờ người nghe.</p>"
+          },
           {
             "de": "Endlich Wochenende! Da kann ich mich <strong>mal</strong> so richtig ausruhen.",
-            "meaning": "<p lang=\"en\">At last, the weekend! Now I can finally have a proper rest.</p><p lang=\"vi\">Cuối cùng cũng đến cuối tuần! Thế là tôi có thể nghỉ ngơi cho thật thoải mái một bữa.</p>"
+            "meaning": "<p lang=\"en\">At last, the weekend! Now I can finally have a proper rest.</p><p lang=\"vi\">Cuối cùng cũng đến cuối tuần! Thế là tôi có thể nghỉ ngơi cho thật thoải mái một bữa.</p>",
+            "note": "<p lang=\"en\"><em>Mal</em> gives the idea of resting a casual, relaxed tone: “have myself a proper rest”. Without <em>mal</em>, the sentence simply states that a proper rest is possible; with it, the speaker sounds more conversational and personally involved. The feeling “at last I have the chance” comes from <em>Endlich Wochenende!</em> and the context, not from <em>mal</em> alone. It does not specify “once” or “for a short time”.</p><p lang=\"vi\"><em>Mal</em> làm ý nghỉ ngơi nghe nhẹ nhàng, thoải mái: “nghỉ ngơi một bữa cho thật đã”. Không có <em>mal</em>: “Tôi có thể nghỉ ngơi thật thoải mái” — chỉ nêu khả năng. Có <em>mal</em>: giọng thân mật hơn, như tự cho mình nghỉ ngơi một bữa. Cảm giác “cuối cùng cũng có dịp” đến từ <em>Endlich Wochenende!</em> và ngữ cảnh, không phải nghĩa riêng của <em>mal</em>. Ở đây không chỉ chính xác “một lần” hay “một lát”.</p>"
           }
         ]
       },
@@ -107,20 +95,17 @@
         ]
       },
       {
-        "effect": "<strong>Question · Casual suggestion / reminder</strong><p lang=\"en\">In this context, the question gently prompts people to take a break: “When are you going to get some rest for a change?” <em>Mal</em> presents resting as something to make room for, rather than counting one occasion. <em>Eigentlich</em> adds “actually”; concern or impatience comes from the context and tone, not from <em>mal</em> alone.</p><p lang=\"vi\">Trong ngữ cảnh này, câu hỏi nhắc người nghe dành thời gian nghỉ: “Thế bao giờ các bạn mới chịu nghỉ ngơi một bữa đây?” <em>Mal</em> làm việc nghỉ ngơi nghe như điều nên dành dịp làm, không đếm đúng một lần. <em>Eigentlich</em> thêm ý “thế / thực ra”; sắc thái quan tâm hay sốt ruột tùy ngữ cảnh và giọng nói.</p>",
+        "effect": "<strong>Question · Making time for an activity</strong><p lang=\"en\">In a question with <em>wann</em>, <em>mal</em> presents an activity as something to find an opportunity for. It makes the question conversational rather than counting “once”. Depending on context and tone, this can be a reminder or a wish to spend time together.</p><p lang=\"vi\">Trong câu hỏi với <em>wann</em>, <em>mal</em> nói đến việc dành một dịp để làm gì, tạo giọng thân mật chứ không đếm “một lần”. Tùy ngữ cảnh và giọng nói, câu có thể là lời nhắc nhở hoặc mong có thời gian bên nhau.</p>",
         "examples": [
           {
             "de": "Wann ruht ihr euch eigentlich <strong>mal</strong> aus?",
-            "meaning": "<p lang=\"en\">When are you actually going to get some rest?</p><p lang=\"vi\">Thế bao giờ các bạn mới chịu nghỉ ngơi một bữa đây?</p>"
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Question · Hoping for an opportunity</strong><p lang=\"en\">A casual wish to find time for a shared activity: “When can we have a proper chat again?” <em>Mal</em> makes the proposed occasion sound informal; <em>wieder</em> means “again” and <em>in Ruhe</em> means “without rushing or interruption”. It is not a precise “once” or a specified short duration.</p><p lang=\"vi\">Hỏi với mong muốn có dịp cùng làm gì: “Bao giờ chúng ta mới có dịp lại trò chuyện thong thả nhỉ?” <em>Mal</em> tạo giọng thân mật; <em>wieder</em> = “lại”, <em>in Ruhe</em> = “thong thả, không bị làm phiền”. Không chỉ đúng một lần hay một khoảng thời gian ngắn cụ thể.</p>",
-        "examples": [
+            "meaning": "<p lang=\"en\">When are you actually going to get some rest?</p><p lang=\"vi\">Thế bao giờ các bạn mới chịu nghỉ ngơi một bữa đây?</p>",
+            "note": "<p lang=\"en\">Here <em>eigentlich</em> and the context add a reminder: “When are you actually going to get some rest?” Concern or impatience depends on tone.</p><p lang=\"vi\">Ở đây <em>eigentlich</em> và ngữ cảnh thêm ý nhắc: “Thế bao giờ các bạn mới chịu nghỉ ngơi một bữa?” Có thể quan tâm hoặc sốt ruột tùy giọng.</p>"
+          },
           {
             "de": "Wann können wir uns <strong>mal</strong> wieder in Ruhe unterhalten?",
-            "meaning": "<p lang=\"en\">When can we have a relaxed chat again?</p><p lang=\"vi\">Bao giờ chúng ta mới có dịp lại trò chuyện thong thả nhỉ?</p>"
+            "meaning": "<p lang=\"en\">When can we have a relaxed chat again?</p><p lang=\"vi\">Bao giờ chúng ta mới có dịp lại trò chuyện thong thả nhỉ?</p>",
+            "note": "<p lang=\"en\">A casual wish to find time for a shared activity: “When can we have a proper chat again?” <em>Mal</em> makes the proposed occasion sound informal; <em>wieder</em> means “again” and <em>in Ruhe</em> means “without rushing or interruption”. It is not a precise “once” or a specified short duration.</p><p lang=\"vi\">Hỏi với mong muốn có dịp cùng làm gì: “Bao giờ chúng ta mới có dịp lại trò chuyện thong thả nhỉ?” <em>Mal</em> tạo giọng thân mật; <em>wieder</em> = “lại”, <em>in Ruhe</em> = “thong thả, không bị làm phiền”. Không chỉ đúng một lần hay một khoảng thời gian ngắn cụ thể.</p>"
           }
         ]
       }
@@ -158,6 +143,10 @@
           {
             "de": "Du bist <strong>doch</strong> gut in Mathe!",
             "meaning": "<p lang=\"en\">You’re good at maths, after all!</p><p lang=\"vi\">Bạn giỏi toán mà!</p>"
+          },
+          {
+            "de": "Du, am Samstag ist <strong>doch</strong> meine Geburtstagsparty.",
+            "meaning": "<p lang=\"en\">Hey, my birthday party is on Saturday, remember?</p><p lang=\"vi\">Này, tiệc sinh nhật của tôi vào thứ Bảy mà, bạn nhớ chứ?</p>"
           }
         ]
       },
@@ -167,15 +156,6 @@
           {
             "de": "Ich möchte <strong>doch</strong> auch nicht, dass jemand zum Beispiel ein Foto von mir beim Schlafen hochlädt!",
             "meaning": "<p lang=\"en\">After all, I wouldn’t want someone uploading a photo of me asleep either!</p><p lang=\"vi\">Bản thân tôi cũng đâu muốn ai đăng ảnh mình đang ngủ lên mạng mà!</p><p lang=\"en\"><strong>Here:</strong> a reminder supporting an argument. Ferdinand appeals to an understandable preference: children deserve the same consideration. It is not “but” or a standalone “yes”.</p>"
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Statement · Reminder</strong><p lang=\"en\">“Remember / you know”: brings a previously mentioned arrangement back into the conversation.</p><p lang=\"vi\">“Bạn nhớ chứ / … mà”: nhắc lại lịch đã nói và người kia đã biết.</p>",
-        "examples": [
-          {
-            "de": "Du, am Samstag ist <strong>doch</strong> meine Geburtstagsparty.",
-            "meaning": "<p lang=\"en\">Hey, my birthday party is on Saturday, remember?</p><p lang=\"vi\">Này, tiệc sinh nhật của tôi vào thứ Bảy mà, bạn nhớ chứ?</p>"
           }
         ]
       },
@@ -289,12 +269,7 @@
           {
             "de": "Hast du <strong>eigentlich</strong> Zeit?",
             "meaning": "Are you free, by the way?"
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Question · Conversational topic shift</strong><p lang=\"en\">“By the way”: brings up the listener’s job as a new conversational topic.</p><p lang=\"vi\">“À mà …?” Chuyển sang hỏi về nghề nghiệp.</p>",
-        "examples": [
+          },
           {
             "de": "Was machst du <strong>eigentlich</strong> beruflich?",
             "meaning": "<p lang=\"en\">What do you do for a living, by the way?</p><p lang=\"vi\">À mà bạn làm nghề gì?</p>"
@@ -321,12 +296,7 @@
           {
             "de": "Dann bleiben wir <strong>halt</strong> zu Hause.",
             "meaning": "Then we’ll just stay home."
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Statement · Acceptance of a fact</strong><p lang=\"en\">“That’s just how it is”: presents the situation as something to accept.</p><p lang=\"vi\">“Nó vốn là thế thôi”: coi tình huống là điều cần chấp nhận.</p>",
-        "examples": [
+          },
           {
             "de": "Das ist <strong>eben</strong> so.",
             "meaning": "<p lang=\"en\">That’s just the way it is.</p><p lang=\"vi\">Nó vốn là như vậy thôi.</p>"
@@ -339,12 +309,7 @@
           {
             "de": "Dann frag ihn <strong>eben</strong>!",
             "meaning": "<p lang=\"en\">Then just ask him!</p><p lang=\"vi\">Thì cứ hỏi anh ấy đi!</p>"
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Imperative · Practical alternative</strong><p lang=\"en\">“Then just …”: suggests the obvious remaining option, sometimes with resignation.</p><p lang=\"vi\">“Thì … đi”: đưa ra phương án còn lại, đôi khi có vẻ đành vậy.</p>",
-        "examples": [
+          },
           {
             "de": "Dann nimm <strong>halt</strong> den Bus!",
             "meaning": "<p lang=\"en\">Then just take the bus!</p><p lang=\"vi\">Thì đi xe buýt đi!</p>"
@@ -371,12 +336,7 @@
           {
             "de": "Wo ist er <strong>wohl</strong>?",
             "meaning": "<p lang=\"en\">I wonder where he is.</p><p lang=\"vi\">Không biết anh ấy ở đâu nhỉ?</p>"
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Question · Wondering whether something will work</strong><p lang=\"en\">“I wonder whether …”: expresses uncertainty rather than a confident prediction.</p><p lang=\"vi\">“Không biết … có được không nhỉ?” Tự hỏi vì chưa chắc.</p>",
-        "examples": [
+          },
           {
             "de": "Ob das <strong>wohl</strong> klappt?",
             "meaning": "<p lang=\"en\">I wonder whether that will work.</p><p lang=\"vi\">Không biết như thế có được không nhỉ?</p>"
@@ -394,12 +354,7 @@
           {
             "de": "Das wird <strong>schon</strong> klappen.",
             "meaning": "<p lang=\"en\">It’ll work out, don’t worry.</p><p lang=\"vi\">Rồi sẽ ổn thôi, đừng lo.</p>"
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Statement · Reassurance</strong><p lang=\"en\">Expresses confidence that things will work out.<br><em>Meaning here:</em> “it will …, don’t worry”.</p><p lang=\"vi\"><strong>Nghĩa:</strong> “rồi sẽ … thôi / … được thôi, đừng lo”. Dùng để trấn an.</p>",
-        "examples": [
+          },
           {
             "de": "Das schaffst du <strong>schon</strong>.",
             "meaning": "<p lang=\"en\">You’ll manage it, don’t worry.</p><p lang=\"vi\">Bạn làm được thôi, đừng lo.</p><p lang=\"en\">Encouragement before the presentation: <em>schon</em> expresses confidence, not temporal “already”.</p>"
@@ -412,15 +367,11 @@
           {
             "de": "Ja, du hast <strong>schon</strong> recht, schlecht war der Film nicht.",
             "meaning": "<p lang=\"en\">Yes, you do have a point; the film wasn’t bad.</p><p lang=\"vi\">Ừ, bạn nói cũng đúng; bộ phim đâu có tệ.</p><p lang=\"en\">In the dialogue, the speaker concedes this before explaining what they disliked about the film.</p><p lang=\"vi\">Trong hội thoại, người nói công nhận điểm này rồi mới nêu điều mình không thích về bộ phim.</p>"
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Statement · Concession / admitting a point</strong><p lang=\"en\"><strong>schon</strong> = “I do / to be fair, yes”. Carla corrects her earlier denial and admits interest, but her reservation follows: she would prefer a personal call. <strong>eigentlich</strong> = “actually / when I think about it”. This is not temporal “already”.</p><p lang=\"vi\"><strong>schon</strong> = “cũng có / công nhận là có”. Carla sửa ý phủ định trước đó và thừa nhận mình quan tâm, nhưng sau đó nói muốn bạn gọi riêng. <strong>eigentlich</strong> = “thật ra / nghĩ lại thì”. Không phải nghĩa thời gian “đã/rồi”.</p>",
-        "examples": [
+          },
           {
             "de": "Oder doch, es interessiert mich eigentlich <strong>schon</strong>.",
-            "meaning": "<p lang=\"en\">Or actually, yes—I do find it interesting.</p><p lang=\"vi\">À mà có, thật ra tôi cũng có quan tâm đấy.</p>"
+            "meaning": "<p lang=\"en\">Or actually, yes—I do find it interesting.</p><p lang=\"vi\">À mà có, thật ra tôi cũng có quan tâm đấy.</p>",
+            "note": "<p lang=\"en\"><strong>schon</strong> = “I do / to be fair, yes”. Carla corrects her earlier denial and admits interest, but her reservation follows: she would prefer a personal call. <strong>eigentlich</strong> = “actually / when I think about it”. This is not temporal “already”.</p><p lang=\"vi\"><strong>schon</strong> = “cũng có / công nhận là có”. Carla sửa ý phủ định trước đó và thừa nhận mình quan tâm, nhưng sau đó nói muốn bạn gọi riêng. <strong>eigentlich</strong> = “thật ra / nghĩ lại thì”. Không phải nghĩa thời gian “đã/rồi”.</p>"
           }
         ]
       },
@@ -577,12 +528,7 @@
           {
             "de": "Hast du <strong>etwa</strong> den Termin vergessen?",
             "meaning": "Don’t tell me you forgot the appointment?"
-          }
-        ]
-      },
-      {
-        "effect": "<strong>Yes/no question · Unwelcome suspicion</strong><p lang=\"en\">“Don’t tell me …?” Checks an unexpected or unwelcome possibility.</p><p lang=\"vi\">“Chẳng lẽ … à?” Hỏi vì nghi ngờ điều bất ngờ hoặc không mong muốn.</p>",
-        "examples": [
+          },
           {
             "de": "Bist du <strong>etwa</strong> krank?",
             "meaning": "<p lang=\"en\">Don’t tell me you’re ill?</p><p lang=\"vi\">Chẳng lẽ bạn bị ốm à?</p>"

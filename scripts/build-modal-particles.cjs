@@ -10,7 +10,7 @@ const rows=groups.flatMap(group=>{
  return group.cases.flatMap(use=>use.examples.map((example,index)=>{
   const anchor=first?` id="${idFor(group)}"`:'';
   const label=first?`<th scope="rowgroup" rowspan="${size}" class="particle-label">${group.particle}</th>`:'';first=false;
-  return `<tr${anchor}>${label}${index===0?`<td rowspan="${use.examples.length}">${use.effect}</td>`:''}<td lang="de">${example.de}</td><td>${example.meaning}</td></tr>`;
+  return `<tr${anchor}>${label}${index===0?`<td rowspan="${use.examples.length}">${use.effect}</td>`:''}<td lang="de">${example.de}</td><td>${example.meaning}${example.note || ''}</td></tr>`;
  }));
 }).join('\n');
 html=html.slice(0,start)+'\n'+rows+'\n'+html.slice(end);
