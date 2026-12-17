@@ -59,6 +59,377 @@
         124,
         138,
         19
+      ],
+      "entries": [
+        {
+          "term": "der Abschluss, Abschlüsse",
+          "pos": "nomen",
+          "rows": [
+            0
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Schulabschluss, Schulabschlüsse",
+          "pos": "nomen",
+          "rows": [
+            1
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Abitur (Sg.)",
+          "pos": "nomen",
+          "rows": [
+            2
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Zeugnis, Zeugnisse",
+          "pos": "nomen",
+          "rows": [
+            3
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Direktor, Direktoren",
+          "pos": "nomen",
+          "rows": [
+            4
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Direktorin, Direktorinnen",
+          "pos": "nomen",
+          "rows": [
+            5
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Schüler, -",
+          "pos": "nomen",
+          "rows": [
+            6
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Schülerin, -nen",
+          "pos": "nomen",
+          "rows": [
+            7
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Klasse, -n",
+          "pos": "nomen",
+          "rows": [
+            8
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Klassenzimmer, -",
+          "pos": "nomen",
+          "rows": [
+            9
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Unterrichtszeit, -en",
+          "pos": "nomen",
+          "rows": [
+            11
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Stundenplan, Stundenpläne",
+          "pos": "nomen",
+          "rows": [
+            12
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Fremdsprache, -n",
+          "pos": "nomen",
+          "rows": [
+            13
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Cafeteria, Cafeterien",
+          "pos": "nomen",
+          "rows": [
+            14
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Schulweg, -e",
+          "pos": "nomen",
+          "rows": [
+            15
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Klassenfahrt, -en",
+          "pos": "nomen",
+          "rows": [
+            16
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Ferien (Pl.)",
+          "pos": "nomen",
+          "rows": [
+            17
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Schuluniform, -en",
+          "pos": "nomen",
+          "rows": [
+            18
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Vorbereitung, -en",
+          "pos": "nomen",
+          "rows": [
+            20
+          ],
+          "examples": []
+        },
+        {
+          "term": "üben",
+          "pos": "verben",
+          "rows": [
+            21
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Vokabeltest, -s",
+          "pos": "nomen",
+          "rows": [
+            22
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Fach, Fächer",
+          "pos": "nomen",
+          "rows": [
+            23
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Lieblingsfach, -fächer",
+          "pos": "nomen",
+          "rows": [
+            24
+          ],
+          "examples": []
+        },
+        {
+          "term": "Chemie",
+          "pos": "nomen",
+          "rows": [
+            25
+          ],
+          "examples": []
+        },
+        {
+          "term": "Geografie",
+          "pos": "nomen",
+          "rows": [
+            26
+          ],
+          "examples": []
+        },
+        {
+          "term": "Geschichte",
+          "pos": "nomen",
+          "rows": [
+            27
+          ],
+          "examples": []
+        },
+        {
+          "term": "Informatik",
+          "pos": "nomen",
+          "rows": [
+            28
+          ],
+          "examples": []
+        },
+        {
+          "term": "Latein",
+          "pos": "nomen",
+          "rows": [
+            29
+          ],
+          "examples": []
+        },
+        {
+          "term": "Kunsterziehung / Kunst",
+          "pos": "nomen",
+          "rows": [
+            30
+          ],
+          "examples": []
+        },
+        {
+          "term": "Mathematik / Mathe",
+          "pos": "nomen",
+          "rows": [
+            31,
+            118
+          ],
+          "examples": []
+        },
+        {
+          "term": "Physik",
+          "pos": "nomen",
+          "rows": [
+            32
+          ],
+          "examples": []
+        },
+        {
+          "term": "Sozialkunde",
+          "pos": "nomen",
+          "rows": [
+            33
+          ],
+          "examples": []
+        },
+        {
+          "term": "die AG, -s",
+          "pos": "nomen",
+          "rows": [
+            34
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Grundschule, -n",
+          "pos": "nomen",
+          "rows": [
+            35
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Hauptschule, -n",
+          "pos": "nomen",
+          "rows": [
+            36
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Realschule, -n",
+          "pos": "nomen",
+          "rows": [
+            37
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Gymnasium, Gymnasien",
+          "pos": "nomen",
+          "rows": [
+            38
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Gesamtschule, -n",
+          "pos": "nomen",
+          "rows": [
+            39
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Berufsschule, -n",
+          "pos": "nomen",
+          "rows": [
+            40
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Schulsystem, -e",
+          "pos": "nomen",
+          "rows": [
+            41
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Bundesland, Bundesländer",
+          "pos": "nomen",
+          "rows": [
+            42
+          ],
+          "examples": []
+        },
+        {
+          "term": "beenden",
+          "pos": "verben",
+          "rows": [
+            110
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Note, -n",
+          "pos": "nomen",
+          "rows": [
+            119
+          ],
+          "examples": []
+        },
+        {
+          "term": "Abitur machen",
+          "pos": "verben",
+          "rows": [
+            124
+          ],
+          "examples": []
+        },
+        {
+          "term": "Fächer wählen · den Stundenplan vergleichen",
+          "pos": "verben",
+          "rows": [
+            138
+          ],
+          "examples": []
+        },
+        {
+          "term": "streng",
+          "pos": "adjektive",
+          "rows": [
+            19
+          ],
+          "examples": []
+        }
       ]
     },
     {
