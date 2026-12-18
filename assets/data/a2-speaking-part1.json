@@ -134,6 +134,19 @@
               "answer": "Er ist freundlich und hilfsbereit. Wenn ich ein Problem habe, hört er mir zu."
             }
           ]
+        },
+        {
+          "term": "Familienname",
+          "examples": [
+            {
+              "question": "Wie ist dein Familienname?",
+              "answer": "Mein Familienname ist Nguyen. Mein Vorname ist Linh."
+            },
+            {
+              "question": "Wie schreibt man deinen Familiennamen?",
+              "answer": "Man schreibt ihn N-G-U-Y-E-N. Das ist ein häufiger Familienname in Vietnam."
+            }
+          ]
         }
       ]
     },
@@ -314,6 +327,58 @@
               "answer": "Die Fahrt dauert ungefähr eine halbe Stunde. Unterwegs höre ich oft Musik."
             }
           ]
+        },
+        {
+          "term": "Arbeit",
+          "examples": [
+            {
+              "question": "Wo arbeitest du?",
+              "answer": "Ich arbeite in einem kleinen Café im Stadtzentrum. Dort bediene ich die Gäste und bereite Getränke zu."
+            },
+            {
+              "question": "Gefällt dir deine Arbeit?",
+              "answer": "Ja, die Arbeit gefällt mir, weil ich viel Kontakt mit Menschen habe. Am Wochenende ist es aber oft stressig."
+            }
+          ]
+        },
+        {
+          "term": "Arbeitszeit",
+          "examples": [
+            {
+              "question": "Wann beginnt und endet deine Arbeit?",
+              "answer": "Ich arbeite normalerweise von acht bis sechzehn Uhr. Mittags habe ich eine halbe Stunde Pause."
+            },
+            {
+              "question": "Arbeitest du auch am Wochenende?",
+              "answer": "Manchmal arbeite ich am Samstag. Dafür habe ich dann an einem anderen Tag frei."
+            }
+          ]
+        },
+        {
+          "term": "Traumberuf",
+          "examples": [
+            {
+              "question": "Was ist dein Traumberuf?",
+              "answer": "Mein Traumberuf ist Pflegefachmann. Ich möchte Menschen helfen und in einem Krankenhaus arbeiten."
+            },
+            {
+              "question": "Warum möchtest du diesen Beruf machen?",
+              "answer": "Ich arbeite gern mit Menschen und finde die Aufgaben interessant. Außerdem kann ich in diesem Beruf viel lernen."
+            }
+          ]
+        },
+        {
+          "term": "Studium",
+          "examples": [
+            {
+              "question": "Möchtest du später studieren?",
+              "answer": "Im Moment möchte ich lieber eine Ausbildung machen. Vielleicht studiere ich später noch, wenn ich mehr Erfahrung habe."
+            },
+            {
+              "question": "Was möchtest du studieren?",
+              "answer": "Ich möchte Informatik studieren, weil ich gern mit Computern arbeite. Besonders interessant finde ich das Programmieren."
+            }
+          ]
         }
       ]
     },
@@ -384,6 +449,71 @@
             {
               "question": "Welches Haustier möchtest du gern haben?",
               "answer": "Ich möchte gern einen Hund haben, weil ich Hunde mag. Im Moment habe ich aber nicht genug Zeit dafür."
+            }
+          ]
+        },
+        {
+          "term": "Wohnung",
+          "examples": [
+            {
+              "question": "Wie groß ist deine Wohnung?",
+              "answer": "Unsere Wohnung ist ungefähr sechzig Quadratmeter groß. Sie hat zwei Schlafzimmer, ein Wohnzimmer und eine Küche."
+            },
+            {
+              "question": "Wohnst du lieber in einer Wohnung oder in einem Haus?",
+              "answer": "Ich wohne lieber in einer Wohnung, weil sie leichter sauber zu machen ist. Wichtig ist mir ein heller Balkon."
+            }
+          ]
+        },
+        {
+          "term": "Wetter",
+          "examples": [
+            {
+              "question": "Wie ist das Wetter heute bei dir?",
+              "answer": "Heute ist es warm und sonnig. Deshalb möchte ich nach dem Kurs spazieren gehen."
+            },
+            {
+              "question": "Welches Wetter magst du am liebsten?",
+              "answer": "Ich mag sonniges Wetter, wenn es nicht zu heiß ist. Dann kann ich draußen Sport machen."
+            }
+          ]
+        },
+        {
+          "term": "Einkaufen",
+          "examples": [
+            {
+              "question": "Wo kaufst du normalerweise ein?",
+              "answer": "Lebensmittel kaufe ich meistens im Supermarkt in der Nähe. Obst kaufe ich auch gern auf dem Markt."
+            },
+            {
+              "question": "Wie oft gehst du einkaufen?",
+              "answer": "Ich kaufe ungefähr zweimal pro Woche ein. Vorher schreibe ich eine Liste, damit ich nichts vergesse."
+            }
+          ]
+        },
+        {
+          "term": "Verkehrsmittel",
+          "examples": [
+            {
+              "question": "Welche Verkehrsmittel benutzt du oft?",
+              "answer": "Ich fahre meistens mit dem Bus zum Kurs. Kurze Wege gehe ich zu Fuß."
+            },
+            {
+              "question": "Fährst du lieber mit dem Auto oder mit dem Zug?",
+              "answer": "Ich fahre lieber mit dem Zug, weil ich mich unterwegs entspannen kann. Außerdem muss ich keinen Parkplatz suchen."
+            }
+          ]
+        },
+        {
+          "term": "Tiere",
+          "examples": [
+            {
+              "question": "Welche Tiere magst du besonders?",
+              "answer": "Ich mag besonders Hunde, weil sie freundlich und aktiv sind. Ich gehe gern mit dem Hund meiner Schwester spazieren."
+            },
+            {
+              "question": "Hast du als Kind ein Haustier gehabt?",
+              "answer": "Ja, als Kind hatte ich eine Katze. Ich habe ihr jeden Tag Futter gegeben und mit ihr gespielt."
             }
           ]
         }
@@ -628,6 +758,19 @@
               "answer": "Ich lese ungefähr einmal im Monat eine Zeitschrift. Meistens lese ich aber kurze Texte im Internet."
             }
           ]
+        },
+        {
+          "term": "Medien",
+          "examples": [
+            {
+              "question": "Wie informierst du dich über aktuelle Nachrichten?",
+              "answer": "Ich lese meistens kurze Nachrichten im Internet. Manchmal sehe ich auch Nachrichten im Fernsehen."
+            },
+            {
+              "question": "Siehst du oft fern?",
+              "answer": "Nein, nur ab und zu am Wochenende. Meistens sehe ich einen Film oder eine interessante Sendung."
+            }
+          ]
         }
       ]
     },
@@ -743,8 +886,41 @@
               "answer": "Ich möchte gern mit meiner Schwester verreisen. Wir interessieren uns beide für neue Städte und gutes Essen."
             }
           ]
+        },
+        {
+          "term": "Weihnachten",
+          "examples": [
+            {
+              "question": "Feierst du Weihnachten?",
+              "answer": "Ja, ich treffe an Weihnachten gern meine Freunde. Wir essen zusammen und machen manchmal kleine Geschenke."
+            },
+            {
+              "question": "Was machst du an Weihnachten gern?",
+              "answer": "Ich gehe gern mit Freunden in die Stadt und sehe mir die Dekoration an. Danach trinken wir etwas zusammen."
+            }
+          ]
+        },
+        {
+          "term": "Feste / Lieblingsfest",
+          "examples": [
+            {
+              "question": "Was ist dein Lieblingsfest?",
+              "answer": "Mein Lieblingsfest ist das vietnamesische Neujahrsfest. Dann trifft sich die ganze Familie und wir essen besondere Gerichte."
+            },
+            {
+              "question": "Wie feierst du dieses Fest?",
+              "answer": "Wir besuchen unsere Verwandten und essen zusammen. Die Kinder bekommen kleine Geschenke und alle wünschen sich ein gutes neues Jahr."
+            }
+          ]
         }
       ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wordwall · Goethe Zertifikat A2 – Sprechen Teil 1",
+      "url": "https://wordwall.net/de/resource/60215009/goethe-zertifikat-a2-sprechen-teil-1",
+      "note": "Topic prompts only; questions and model answers are written for this site."
     }
   ]
 }
