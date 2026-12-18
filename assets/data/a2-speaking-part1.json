@@ -10,11 +10,18 @@
           "examples": [
             {
               "question": "Woher kommst du?",
-              "answer": "Ich komme aus Vietnam."
+              "answer": "Ich komme aus Vietnam. Meine Heimatstadt Hanoi ist lebendig und hat viele schöne Seen.",
+              "difficulty": "easy"
             },
             {
               "question": "Wo bist du geboren?",
-              "answer": "Ich bin in Hanoi geboren. Dort habe ich auch meine Kindheit verbracht."
+              "answer": "Ich bin in Hanoi geboren. Dort habe ich auch meine Kindheit verbracht.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was gefällt dir besonders an deinem Heimatland?",
+              "answer": "Mir gefällt besonders das Essen, weil es frisch und abwechslungsreich ist. Außerdem finde ich es schön, dass meine Familie dort lebt.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -23,11 +30,18 @@
           "examples": [
             {
               "question": "Wo wohnst du?",
-              "answer": "Ich wohne mit meiner Familie in Hanoi."
+              "answer": "Ich wohne mit meiner Familie in Hanoi. Unsere Wohnung liegt in einer ruhigen Straße, und die Bushaltestelle ist ganz in der Nähe.",
+              "difficulty": "easy"
             },
             {
               "question": "Wohnst du allein oder mit deiner Familie?",
-              "answer": "Ich wohne mit meiner Familie in einer Wohnung. Wir essen oft zusammen."
+              "answer": "Ich wohne mit meiner Familie in einer Wohnung. Wir essen oft zusammen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was gefällt dir an deinem Wohnort und was gefällt dir nicht?",
+              "answer": "Ich mag die vielen kleinen Geschäfte und Cafés in meiner Nähe. Der Verkehr ist aber oft laut und die Busse sind sehr voll.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -36,11 +50,18 @@
           "examples": [
             {
               "question": "In welchem Land möchtest du leben?",
-              "answer": "Ich möchte in Deutschland leben, weil ich dort eine Ausbildung machen möchte."
+              "answer": "Ich möchte in Deutschland leben, weil ich dort eine Ausbildung machen möchte. Dafür lerne ich jeden Tag Deutsch und informiere mich über verschiedene Städte.",
+              "difficulty": "easy"
             },
             {
               "question": "Warst du schon einmal in Deutschland?",
-              "answer": "Nein, noch nicht. Ich möchte nächstes Jahr dorthin reisen und mein Deutsch üben."
+              "answer": "Nein, ich war noch nicht in Deutschland. Ich möchte nächstes Jahr dorthin reisen und mein Deutsch üben.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was möchtest du zuerst machen, wenn du in Deutschland bist?",
+              "answer": "Zuerst möchte ich meine neue Stadt kennenlernen und einen Deutschkurs besuchen. Ich möchte auch mit meinen Nachbarn sprechen, damit ich schnell Kontakte finde.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -49,11 +70,18 @@
           "examples": [
             {
               "question": "Was machst du gern mit deiner Familie?",
-              "answer": "Wir kochen gern zusammen und besuchen am Wochenende meine Großeltern."
+              "answer": "Wir kochen gern zusammen und besuchen am Wochenende meine Großeltern. Beim Essen erzählen wir uns, was wir in der Woche erlebt haben.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie groß ist deine Familie?",
-              "answer": "Meine Familie besteht aus vier Personen: meinen Eltern, meiner Schwester und mir."
+              "answer": "Meine Familie besteht aus vier Personen: meinen Eltern, meiner Schwester und mir. Wir wohnen zusammen und helfen uns im Alltag.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wie bleibt ihr in Kontakt, wenn jemand weit weg wohnt?",
+              "answer": "Wir telefonieren regelmäßig und schicken uns Fotos. So wissen wir, wie es den anderen geht, auch wenn wir uns nicht oft sehen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -62,11 +90,18 @@
           "examples": [
             {
               "question": "Wo wohnen deine Eltern?",
-              "answer": "Meine Eltern wohnen in Vietnam. Ich telefoniere mehrmals pro Woche mit ihnen."
+              "answer": "Meine Eltern wohnen in Vietnam. Ich telefoniere mehrmals pro Woche mit ihnen.",
+              "difficulty": "easy"
             },
             {
               "question": "Was machen deine Eltern beruflich?",
-              "answer": "Mein Vater ist Fahrer und meine Mutter arbeitet in einem Geschäft. Beide arbeiten von Montag bis Samstag."
+              "answer": "Mein Vater ist Fahrer und meine Mutter arbeitet in einem Geschäft. Beide arbeiten von Montag bis Samstag.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was hast du von deinen Eltern gelernt?",
+              "answer": "Von meinen Eltern habe ich gelernt, anderen Menschen zu helfen. Wenn jemand in der Familie ein Problem hat, suchen wir gemeinsam eine Lösung.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -75,11 +110,18 @@
           "examples": [
             {
               "question": "Hast du Geschwister?",
-              "answer": "Ja, ich habe eine ältere Schwester. Wir verstehen uns gut und telefonieren oft."
+              "answer": "Ja, ich habe eine ältere Schwester. Wir verstehen uns gut und telefonieren oft.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie alt ist deine Schwester?",
-              "answer": "Sie ist fünfundzwanzig Jahre alt und arbeitet in einem Büro. Am Wochenende treffen wir uns oft."
+              "answer": "Sie ist fünfundzwanzig Jahre alt und arbeitet in einem Büro. Am Wochenende treffen wir uns oft.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du gern mit deiner Schwester und warum?",
+              "answer": "Ich koche gern mit meiner Schwester, weil wir dabei Zeit zum Reden haben. Danach essen wir zusammen und sehen manchmal einen Film.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -88,11 +130,18 @@
           "examples": [
             {
               "question": "Möchtest du später Kinder haben?",
-              "answer": "Ja, vielleicht zwei. Aber zuerst möchte ich meine Ausbildung abschließen."
+              "answer": "Ja, ich möchte später vielleicht zwei Kinder haben. Aber zuerst möchte ich meine Ausbildung abschließen und eine Arbeit finden.",
+              "difficulty": "easy"
             },
             {
               "question": "Hast du Kinder?",
-              "answer": "Nein, ich habe noch keine Kinder. Im Moment konzentriere ich mich auf meinen Deutschkurs."
+              "answer": "Nein, ich habe noch keine Kinder. Im Moment konzentriere ich mich auf meinen Deutschkurs.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was möchtest du gern mit deinen Kindern machen, wenn du später welche hast?",
+              "answer": "Ich möchte viel mit ihnen draußen spielen und ihnen Bücher vorlesen. Das finde ich wichtig, weil Kinder dabei viel lernen und Spaß haben.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -101,11 +150,18 @@
           "examples": [
             {
               "question": "Besuchst du deine Verwandten oft?",
-              "answer": "Ja, ungefähr einmal im Monat. Wir essen zusammen und erzählen uns Neuigkeiten."
+              "answer": "Ja, ich besuche meine Verwandten ungefähr einmal im Monat. Wir essen zusammen und erzählen uns Neuigkeiten.",
+              "difficulty": "easy"
             },
             {
               "question": "Wen besuchst du am Wochenende?",
-              "answer": "Ich besuche meine Großeltern."
+              "answer": "Ich besuche meine Großeltern. Meistens essen wir zusammen, und danach helfen meine Schwester und ich im Garten.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was habt ihr bei eurem letzten Familienbesuch gemacht?",
+              "answer": "Wir haben meine Großeltern besucht und zusammen zu Mittag gegessen. Danach haben sie uns alte Fotos gezeigt und von früher erzählt.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -114,11 +170,18 @@
           "examples": [
             {
               "question": "Wie oft triffst du deine Freunde?",
-              "answer": "Wir treffen uns meistens am Wochenende und gehen zusammen essen."
+              "answer": "Wir treffen uns meistens am Wochenende und gehen zusammen essen. Wenn das Wetter schön ist, spielen wir auch Badminton im Park.",
+              "difficulty": "easy"
             },
             {
               "question": "Was machst du mit deinen Freunden?",
-              "answer": "Wir gehen gern zusammen essen oder spielen Badminton. Meistens treffen wir uns am Wochenende."
+              "answer": "Wir gehen gern zusammen essen oder spielen Badminton. Meistens treffen wir uns am Wochenende.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was ist dir bei einem guten Freund wichtig?",
+              "answer": "Mir ist wichtig, dass ein Freund ehrlich ist und gut zuhört. Wenn ich Hilfe brauche, möchte ich mit ihm offen sprechen können.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -127,11 +190,18 @@
           "examples": [
             {
               "question": "Kannst du deine Freundin beschreiben?",
-              "answer": "Ja, sie ist ziemlich klein und hat dunkle Haare. Sie ist immer sehr lustig."
+              "answer": "Ja, sie ist ziemlich klein und hat dunkle Haare. Sie ist immer sehr lustig.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie ist dein bester Freund?",
-              "answer": "Er ist freundlich und hilfsbereit. Wenn ich ein Problem habe, hört er mir zu."
+              "answer": "Er ist freundlich und hilfsbereit. Wenn ich ein Problem habe, hört er mir zu.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum verbringst du gern Zeit mit deinem besten Freund?",
+              "answer": "Ich verbringe gern Zeit mit ihm, weil wir ähnliche Hobbys haben. Er bringt mich oft zum Lachen und hilft mir, wenn ich ein Problem habe.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -140,11 +210,18 @@
           "examples": [
             {
               "question": "Wie ist dein Familienname?",
-              "answer": "Mein Familienname ist Nguyen. Mein Vorname ist Linh."
+              "answer": "Mein Familienname ist Nguyen. Mein Vorname ist Linh.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie schreibt man deinen Familiennamen?",
-              "answer": "Man schreibt ihn N-G-U-Y-E-N. Das ist ein häufiger Familienname in Vietnam."
+              "answer": "Man schreibt ihn N-G-U-Y-E-N. Das ist ein häufiger Familienname in Vietnam.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wie möchtest du angesprochen werden, wenn du neue Leute kennenlernst?",
+              "answer": "Die Leute können mich gern mit meinem Vornamen Linh ansprechen. Das finde ich freundlich und persönlich.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -153,12 +230,19 @@
           "examples": [
             {
               "question": "Mit wem triffst du dich oft?",
-              "answer": "Ich treffe mich oft mit meinem besten Freund. Wir kennen uns seit der Schule und verstehen uns sehr gut."
+              "answer": "Ich treffe mich oft mit meinem besten Freund. Wir kennen uns seit der Schule und verstehen uns sehr gut.",
+              "difficulty": "easy"
             },
             {
               "question": "Wo trefft ihr euch?",
               "answer": "Meistens treffen wir uns in einem Café in der Nähe. Manchmal besuchen wir uns auch zu Hause.",
-              "followUp": true
+              "followUp": true,
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was macht ihr, wenn ihr euch wegen des Wetters nicht draußen treffen könnt?",
+              "answer": "Dann treffen wir uns bei mir zu Hause und kochen zusammen. Manchmal spielen wir Karten oder sehen einen Film.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -167,12 +251,19 @@
           "examples": [
             {
               "question": "Mit wem streitest du dich manchmal?",
-              "answer": "Ich streite mich manchmal mit meiner Schwester. Meistens verstehen wir uns aber gut."
+              "answer": "Ich streite mich manchmal mit meiner Schwester. Meistens verstehen wir uns aber gut.",
+              "difficulty": "easy"
             },
             {
               "question": "Worüber streitet ihr euch?",
               "answer": "Wir streiten uns manchmal über die Hausarbeit. Ich finde, dass wir beide gleich viel helfen sollten.",
-              "followUp": true
+              "followUp": true,
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn du dich mit jemandem gestritten hast?",
+              "answer": "Zuerst versuche ich, ruhig zu werden. Danach spreche ich mit der Person und entschuldige mich, wenn ich einen Fehler gemacht habe.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -181,12 +272,19 @@
           "examples": [
             {
               "question": "Mit wem unterhältst du dich gern?",
-              "answer": "Ich unterhalte mich gern mit meiner besten Freundin. Sie hört gut zu und wir lachen viel zusammen."
+              "answer": "Ich unterhalte mich gern mit meiner besten Freundin. Sie hört gut zu und wir lachen viel zusammen.",
+              "difficulty": "easy"
             },
             {
               "question": "Worüber unterhaltet ihr euch?",
               "answer": "Wir unterhalten uns oft über unseren Alltag und unsere Pläne. Manchmal sprechen wir auch über Filme oder Musik.",
-              "followUp": true
+              "followUp": true,
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn du in einem Gespräch etwas nicht verstehst?",
+              "answer": "Ich bitte die Person, den Satz noch einmal langsam zu sagen. Wenn ich ein Wort nicht kenne, frage ich nach seiner Bedeutung.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -195,12 +293,19 @@
           "examples": [
             {
               "question": "Bei wem bedankst du dich oft?",
-              "answer": "Ich bedanke mich oft bei meiner Mutter. Sie hilft mir viel und unterstützt mich beim Deutschlernen."
+              "answer": "Ich bedanke mich oft bei meiner Mutter. Sie hilft mir viel und unterstützt mich beim Deutschlernen.",
+              "difficulty": "easy"
             },
             {
               "question": "Wofür bedankst du dich?",
               "answer": "Ich bedanke mich für ihre Hilfe und ihre Geduld. Manchmal koche ich für sie, um Danke zu sagen.",
-              "followUp": true
+              "followUp": true,
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wie bedankst du dich, wenn dir jemand besonders geholfen hat?",
+              "answer": "Ich sage der Person, warum ihre Hilfe für mich wichtig war. Manchmal lade ich sie zum Essen ein oder bringe ein kleines Geschenk mit.",
+              "difficulty": "a2-plus"
             }
           ]
         }
@@ -215,12 +320,19 @@
           "term": "Schule",
           "examples": [
             {
-              "question": "Was gefällt dir gut in der Schule? Was magst du nicht?",
-              "answer": "Mir gefallen die Gruppenarbeiten, weil wir uns gegenseitig helfen. Ich mag es nicht, wenn wir viele Prüfungen in einer Woche haben."
+              "question": "Was gefällt dir gut in der Schule?",
+              "answer": "Mir gefallen die Gruppenarbeiten, weil wir uns gegenseitig helfen. Ich mag es nicht, wenn wir viele Prüfungen in einer Woche haben.",
+              "difficulty": "easy"
             },
             {
               "question": "Welches Fach magst du am liebsten?",
-              "answer": "Am liebsten mag ich Deutsch, weil ich gern Sprachen lerne. Besonders gern spreche ich im Unterricht."
+              "answer": "Am liebsten mag ich Deutsch, weil ich gern Sprachen lerne. Besonders gern spreche ich im Unterricht.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was würdest du an deiner Schule gern ändern?",
+              "answer": "Ich möchte gern längere Pausen haben, weil wir uns dann besser erholen können. Außerdem wünsche ich mir mehr praktische Aufgaben im Unterricht.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -229,11 +341,18 @@
           "examples": [
             {
               "question": "Wie viele Schüler sind in deiner Klasse?",
-              "answer": "In meiner Klasse sind zwanzig Schüler. Wir lernen oft in kleinen Gruppen."
+              "answer": "In meiner Klasse sind zwanzig Schüler. Wir lernen oft in kleinen Gruppen.",
+              "difficulty": "easy"
             },
             {
               "question": "Verstehst du dich gut mit deinen Mitschülern?",
-              "answer": "Ja, wir verstehen uns gut. Wir helfen uns bei den Hausaufgaben und lernen manchmal zusammen."
+              "answer": "Ja, wir verstehen uns gut. Wir helfen uns bei den Hausaufgaben und lernen manchmal zusammen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wie helft ihr euch in deiner Klasse beim Lernen?",
+              "answer": "Wir erklären uns schwierige Aufgaben und üben vor Prüfungen zusammen. Ich helfe gern bei den Hausaufgaben und lerne dabei selbst etwas dazu.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -242,11 +361,18 @@
           "examples": [
             {
               "question": "Was machst du in der Schulpause?",
-              "answer": "Ich esse etwas mit meinen Freunden. Danach gehen wir oft kurz nach draußen."
+              "answer": "Ich esse etwas mit meinen Freunden. Danach gehen wir oft kurz nach draußen.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie lange dauert deine Pause?",
-              "answer": "Die Pause dauert zwanzig Minuten. In dieser Zeit esse ich etwas und spreche mit meinen Freunden."
+              "answer": "Die Pause dauert zwanzig Minuten. In dieser Zeit esse ich etwas und spreche mit meinen Freunden.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum sind Pausen für dich wichtig?",
+              "answer": "In den Pausen kann ich mich bewegen und mit meinen Freunden sprechen. Danach kann ich im Unterricht wieder besser aufpassen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -255,11 +381,18 @@
           "examples": [
             {
               "question": "Wie kommst du morgens in die Schule?",
-              "answer": "Ich fahre morgens mit dem Bus. Die Fahrt dauert ungefähr zwanzig Minuten."
+              "answer": "Ich fahre morgens mit dem Bus. Die Fahrt dauert ungefähr zwanzig Minuten.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie lange brauchst du zur Schule?",
-              "answer": "Ich brauche ungefähr zwanzig Minuten mit dem Bus. Bei viel Verkehr dauert es etwas länger."
+              "answer": "Ich brauche ungefähr zwanzig Minuten mit dem Bus. Bei viel Verkehr dauert es etwas länger.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn du deinen Bus zur Schule verpasst?",
+              "answer": "Ich nehme den nächsten Bus und informiere meine Lehrerin. Wenn es sehr dringend ist, fährt mich manchmal mein Vater zur Schule.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -268,15 +401,18 @@
           "examples": [
             {
               "question": "Welche Sprache möchtest du noch lernen?",
-              "answer": "Ich möchte noch Englisch lernen, weil ich die Sprache auf Reisen gut gebrauchen kann."
+              "answer": "Ich möchte noch Englisch lernen, weil ich die Sprache auf Reisen gut gebrauchen kann. Ich möchte zum Beispiel im Hotel selbst nach Informationen fragen können.",
+              "difficulty": "easy"
             },
             {
               "question": "Welche Sprachen sprichst du?",
-              "answer": "Ich spreche Vietnamesisch, etwas Englisch und ein bisschen Deutsch."
+              "answer": "Ich spreche Vietnamesisch, etwas Englisch und ein bisschen Deutsch. Vietnamesisch ist meine Muttersprache, und Deutsch übe ich jeden Tag im Kurs.",
+              "difficulty": "easy"
             },
             {
-              "question": "Welche Fremdsprachen lernst du in der Schule?",
-              "answer": "Ich lerne Englisch und Deutsch. Deutsch finde ich besonders interessant."
+              "question": "Welche Fremdsprache sprichst du am besten und warum?",
+              "answer": "Englisch spreche ich am besten, weil ich es schon in der Schule gelernt habe. Ich sehe auch oft englische Videos und übe dabei neue Wörter.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -285,11 +421,18 @@
           "examples": [
             {
               "question": "Warum lernst du Deutsch?",
-              "answer": "Ich lerne Deutsch, weil ich in Deutschland eine Ausbildung machen möchte."
+              "answer": "Ich lerne Deutsch, weil ich in Deutschland eine Ausbildung machen möchte. Besonders gern übe ich Gespräche, die ich später bei der Arbeit brauche.",
+              "difficulty": "easy"
             },
             {
               "question": "Seit wann lernst du Deutsch?",
-              "answer": "Ich lerne seit sechs Monaten Deutsch. Ich besuche jeden Tag einen Kurs und übe auch zu Hause."
+              "answer": "Ich lerne seit sechs Monaten Deutsch. Ich besuche jeden Tag einen Kurs und übe auch zu Hause.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was findest du beim Deutschlernen schwierig und wie übst du das?",
+              "answer": "Ich finde die Artikel schwierig, weil ich sie oft verwechsle. Deshalb lerne ich jedes neue Nomen mit einem Beispielsatz und wiederhole es regelmäßig.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -298,11 +441,18 @@
           "examples": [
             {
               "question": "Wie lernst du am besten?",
-              "answer": "Ich lerne mit kurzen Beispielsätzen und wiederhole neue Wörter jeden Tag."
+              "answer": "Ich lerne mit kurzen Beispielsätzen und wiederhole neue Wörter jeden Tag. Neue Wörter schreibe ich auf kleine Karten, die ich auch im Bus lesen kann.",
+              "difficulty": "easy"
             },
             {
               "question": "Wann lernst du normalerweise?",
-              "answer": "Meistens lerne ich am Abend nach dem Essen. Dann ist es zu Hause ruhig."
+              "answer": "Meistens lerne ich am Abend nach dem Essen. Dann ist es zu Hause ruhig.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn du beim Lernen etwas nicht verstehst?",
+              "answer": "Ich lese zuerst noch einmal das Beispiel und suche nach einfachen Erklärungen. Wenn das nicht hilft, frage ich meine Lehrerin oder einen Freund.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -311,11 +461,18 @@
           "examples": [
             {
               "question": "Was findest du im Unterricht besonders interessant?",
-              "answer": "Ich finde die Gespräche besonders interessant, weil ich dabei neue Wörter benutzen kann."
+              "answer": "Ich finde die Gespräche besonders interessant, weil ich dabei neue Wörter benutzen kann. Wenn ich einen Fehler mache, hilft mir meine Lehrerin mit einem Beispiel.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie oft hast du Deutschunterricht?",
-              "answer": "Ich habe von Montag bis Freitag Unterricht. Jeden Tag lernen wir ungefähr vier Stunden."
+              "answer": "Ich habe von Montag bis Freitag Unterricht. Jeden Tag lernen wir ungefähr vier Stunden.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Lernst du lieber allein oder mit anderen und warum?",
+              "answer": "Ich lerne neue Wörter gern allein, weil ich mich dann gut konzentrieren kann. Sprechen übe ich aber lieber mit anderen, denn dabei kann ich direkt Fragen stellen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -324,11 +481,18 @@
           "examples": [
             {
               "question": "Wann machst du dein Abitur?",
-              "answer": "Ich mache nächstes Jahr mein Abitur. Danach möchte ich eine Ausbildung anfangen."
+              "answer": "Ich mache nächstes Jahr mein Abitur. Danach möchte ich eine Ausbildung anfangen.",
+              "difficulty": "easy"
             },
             {
               "question": "Was möchtest du nach dem Abitur machen?",
-              "answer": "Nach dem Abitur möchte ich für ein Jahr nach England gehen."
+              "answer": "Nach dem Abitur möchte ich für ein Jahr nach England gehen. Dort möchte ich mein Englisch verbessern und neue Leute kennenlernen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum möchtest du nach dem Abitur ins Ausland gehen?",
+              "answer": "Ich möchte für ein Jahr nach England gehen, um mein Englisch zu verbessern. Außerdem möchte ich neue Menschen kennenlernen und selbstständiger werden.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -337,11 +501,18 @@
           "examples": [
             {
               "question": "Welche Ausbildung möchtest du machen?",
-              "answer": "Ich möchte eine Ausbildung zum Pflegefachmann machen. Die Arbeit ist abwechslungsreich und sinnvoll."
+              "answer": "Ich möchte eine Ausbildung zum Pflegefachmann machen. Die Arbeit ist abwechslungsreich und sinnvoll.",
+              "difficulty": "easy"
             },
             {
               "question": "Wo möchtest du deine Ausbildung machen?",
-              "answer": "Ich möchte meine Ausbildung in Deutschland machen. Am liebsten würde ich in einem Krankenhaus arbeiten."
+              "answer": "Ich möchte meine Ausbildung in Deutschland machen. Am liebsten würde ich in einem Krankenhaus arbeiten.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was ist dir bei einem Ausbildungsplatz besonders wichtig?",
+              "answer": "Mir sind freundliche Kollegen und eine gute Betreuung wichtig. Ich möchte Fragen stellen können und Schritt für Schritt neue Aufgaben lernen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -350,11 +521,18 @@
           "examples": [
             {
               "question": "Was möchtest du später beruflich machen?",
-              "answer": "Ich möchte als Pflegefachmann arbeiten, weil ich gern Menschen helfe."
+              "answer": "Ich möchte als Pflegefachmann arbeiten, weil ich gern Menschen helfe. Am liebsten würde ich in einem Krankenhaus arbeiten und jeden Tag etwas Neues lernen.",
+              "difficulty": "easy"
             },
             {
               "question": "Arbeitest du schon oder lernst du noch?",
-              "answer": "Im Moment lerne ich Deutsch und arbeite noch nicht. Später möchte ich eine Ausbildung machen."
+              "answer": "Im Moment lerne ich Deutsch und arbeite noch nicht. Später möchte ich eine Ausbildung machen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was ist dir bei deinem zukünftigen Beruf wichtig und warum?",
+              "answer": "Ich möchte eine sinnvolle Arbeit haben und anderen Menschen helfen. Gute Arbeitszeiten sind mir auch wichtig, damit ich genug Zeit für meine Familie habe.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -363,11 +541,18 @@
           "examples": [
             {
               "question": "Wann beginnt dein Deutschkurs?",
-              "answer": "Er beginnt morgens um acht Uhr."
+              "answer": "Er beginnt morgens um acht Uhr. Ich bin meistens zehn Minuten früher da, damit ich meine Sachen in Ruhe vorbereiten kann.",
+              "difficulty": "easy"
             },
             {
               "question": "Um wie viel Uhr endet dein Kurs?",
-              "answer": "Mein Kurs endet um zwölf Uhr. Danach fahre ich nach Hause und esse zu Mittag."
+              "answer": "Mein Kurs endet um zwölf Uhr. Danach fahre ich nach Hause und esse zu Mittag.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum passt die Uhrzeit deines Kurses gut zu deinem Alltag?",
+              "answer": "Der Kurs beginnt um acht Uhr, und das passt gut zu meinem Tagesablauf. Am Nachmittag habe ich dann Zeit für Hausaufgaben und andere Termine.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -376,11 +561,18 @@
           "examples": [
             {
               "question": "Wie kommst du zum Kurs?",
-              "answer": "Ich fahre mit dem Bus."
+              "answer": "Ich fahre mit dem Bus. Die Haltestelle ist nur fünf Minuten von meiner Wohnung entfernt, deshalb ist das für mich sehr praktisch.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie lange dauert die Fahrt zum Kurs?",
-              "answer": "Die Fahrt dauert ungefähr eine halbe Stunde. Unterwegs höre ich oft Musik."
+              "answer": "Die Fahrt dauert ungefähr eine halbe Stunde. Unterwegs höre ich oft Musik.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum fährst du mit dem Bus zum Kurs?",
+              "answer": "Die Bushaltestelle ist direkt bei meiner Wohnung, und die Fahrt ist nicht teuer. Unterwegs kann ich Musik hören und muss keinen Parkplatz suchen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -389,11 +581,18 @@
           "examples": [
             {
               "question": "Wo arbeitest du?",
-              "answer": "Ich arbeite in einem kleinen Café im Stadtzentrum. Dort bediene ich die Gäste und bereite Getränke zu."
+              "answer": "Ich arbeite in einem kleinen Café im Stadtzentrum. Dort bediene ich die Gäste und bereite Getränke zu.",
+              "difficulty": "easy"
             },
             {
               "question": "Gefällt dir deine Arbeit?",
-              "answer": "Ja, die Arbeit gefällt mir, weil ich viel Kontakt mit Menschen habe. Am Wochenende ist es aber oft stressig."
+              "answer": "Ja, die Arbeit gefällt mir, weil ich viel Kontakt mit Menschen habe. Am Wochenende ist es aber oft stressig.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn bei der Arbeit sehr viel los ist?",
+              "answer": "Ich versuche, ruhig zu bleiben und eine Aufgabe nach der anderen zu machen. Wenn ich Hilfe brauche, frage ich meine Kollegen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -402,11 +601,18 @@
           "examples": [
             {
               "question": "Wann beginnt und endet deine Arbeit?",
-              "answer": "Ich arbeite normalerweise von acht bis sechzehn Uhr. Mittags habe ich eine halbe Stunde Pause."
+              "answer": "Ich arbeite normalerweise von acht bis sechzehn Uhr. Mittags habe ich eine halbe Stunde Pause.",
+              "difficulty": "easy"
             },
             {
               "question": "Arbeitest du auch am Wochenende?",
-              "answer": "Manchmal arbeite ich am Samstag. Dafür habe ich dann an einem anderen Tag frei."
+              "answer": "Manchmal arbeite ich am Samstag. Dafür habe ich dann an einem anderen Tag frei.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Arbeitest du lieber früh oder spät und warum?",
+              "answer": "Ich arbeite lieber früh, weil ich morgens viel Energie habe. Dann bin ich am Nachmittag fertig und kann noch Sport machen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -415,11 +621,18 @@
           "examples": [
             {
               "question": "Was ist dein Traumberuf?",
-              "answer": "Mein Traumberuf ist Pflegefachmann. Ich möchte Menschen helfen und in einem Krankenhaus arbeiten."
+              "answer": "Mein Traumberuf ist Pflegefachmann. Ich möchte Menschen helfen und in einem Krankenhaus arbeiten.",
+              "difficulty": "easy"
             },
             {
               "question": "Warum möchtest du diesen Beruf machen?",
-              "answer": "Ich arbeite gern mit Menschen und finde die Aufgaben interessant. Außerdem kann ich in diesem Beruf viel lernen."
+              "answer": "Ich arbeite gern mit Menschen und finde die Aufgaben interessant. Außerdem kann ich in diesem Beruf viel lernen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Welche Nachteile hat dein Traumberuf?",
+              "answer": "Als Pflegefachmann muss man manchmal nachts und am Wochenende arbeiten. Die Arbeit kann anstrengend sein, aber es gefällt mir, Menschen zu helfen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -428,11 +641,18 @@
           "examples": [
             {
               "question": "Möchtest du später studieren?",
-              "answer": "Im Moment möchte ich lieber eine Ausbildung machen. Vielleicht studiere ich später noch, wenn ich mehr Erfahrung habe."
+              "answer": "Im Moment möchte ich lieber eine Ausbildung machen. Vielleicht studiere ich später noch, wenn ich mehr Erfahrung habe.",
+              "difficulty": "easy"
             },
             {
               "question": "Was möchtest du studieren?",
-              "answer": "Ich möchte Informatik studieren, weil ich gern mit Computern arbeite. Besonders interessant finde ich das Programmieren."
+              "answer": "Ich möchte Informatik studieren, weil ich gern mit Computern arbeite. Besonders interessant finde ich das Programmieren.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Möchtest du lieber studieren oder eine Ausbildung machen und warum?",
+              "answer": "Zuerst möchte ich eine Ausbildung machen, weil ich gern praktisch lerne. Später kann ich immer noch studieren, wenn ich noch mehr lernen möchte.",
+              "difficulty": "a2-plus"
             }
           ]
         }
@@ -447,12 +667,19 @@
           "term": "Zimmer",
           "examples": [
             {
-              "question": "Hast du ein eigenes Zimmer? Wie sieht es aus?",
-              "answer": "Ja, mein Zimmer ist klein, aber hell. Dort stehen ein Bett, ein Schreibtisch und ein Kleiderschrank."
+              "question": "Wie sieht dein Zimmer aus?",
+              "answer": "Mein Zimmer ist klein, aber hell. Dort stehen ein Bett, ein Schreibtisch und ein Kleiderschrank.",
+              "difficulty": "easy"
             },
             {
               "question": "Was machst du gern in deinem Zimmer?",
-              "answer": "Dort lerne ich Deutsch und höre Musik. Am Abend lese ich manchmal ein Buch."
+              "answer": "Dort lerne ich Deutsch und höre Musik. Am Abend lese ich manchmal ein Buch.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was möchtest du in deinem Zimmer verändern und warum?",
+              "answer": "Ich möchte einen größeren Schreibtisch haben, weil ich dort jeden Tag lerne. Eine kleine Lampe wäre auch praktisch, damit ich abends besser lesen kann.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -461,11 +688,18 @@
           "examples": [
             {
               "question": "Wie sieht dein Tagesablauf aus?",
-              "answer": "Ich stehe um sieben auf, frühstücke und gehe zum Deutschkurs. Abends koche ich und mache meine Hausaufgaben."
+              "answer": "Ich stehe um sieben auf, frühstücke und gehe zum Deutschkurs. Abends koche ich und mache meine Hausaufgaben.",
+              "difficulty": "easy"
             },
             {
               "question": "Wann stehst du morgens auf?",
-              "answer": "Unter der Woche stehe ich um sieben Uhr auf. Am Wochenende schlafe ich meistens etwas länger."
+              "answer": "Unter der Woche stehe ich um sieben Uhr auf. Am Wochenende schlafe ich meistens etwas länger.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was ist an deinem Tagesablauf am Wochenende anders?",
+              "answer": "Am Wochenende stehe ich später auf und frühstücke in Ruhe. Danach treffe ich Freunde, statt zum Kurs zu gehen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -474,11 +708,18 @@
           "examples": [
             {
               "question": "Welche Kleidung trägst du gern?",
-              "answer": "Ich trage gern Jeans und ein T-Shirt, weil das bequem ist."
+              "answer": "Ich trage gern Jeans und ein T-Shirt, weil das bequem ist. Dazu ziehe ich meistens Turnschuhe an, besonders wenn ich viel zu Fuß unterwegs bin.",
+              "difficulty": "easy"
             },
             {
-              "question": "Interessierst du dich für Mode? Welche Kleidung findest du gut? Was ziehst du gern an?",
-              "answer": "Ein bisschen. Mir ist wichtig, dass meine Kleidung bequem ist. Ich trage gern Jeans, T-Shirts und Turnschuhe."
+              "question": "Interessierst du dich für Mode?",
+              "answer": "Ich interessiere mich ein bisschen für Mode, aber bequeme Kleidung ist mir wichtiger. Im Alltag trage ich gern Jeans, T-Shirts und Turnschuhe.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was ziehst du zu einem wichtigen Termin an und warum?",
+              "answer": "Zu einem wichtigen Termin trage ich ein Hemd und eine dunkle Hose. So sehe ich ordentlich aus und fühle mich trotzdem wohl.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -486,12 +727,19 @@
           "term": "Taschengeld",
           "examples": [
             {
-              "question": "Bekommst du Taschengeld? Musst du deine Kleidung selbst bezahlen?",
-              "answer": "Ja, ich bekomme jeden Monat Taschengeld. Kleine Dinge bezahle ich selbst, aber meine Eltern bezahlen meistens meine Kleidung."
+              "question": "Bekommst du Taschengeld?",
+              "answer": "Ja, ich bekomme jeden Monat Taschengeld. Kleine Dinge bezahle ich selbst, aber meine Eltern bezahlen meistens meine Kleidung.",
+              "difficulty": "easy"
             },
             {
               "question": "Was musst du von deinem Taschengeld bezahlen?",
-              "answer": "Ich muss meine Schulsachen selbst kaufen, aber nicht die Bücher. Die bezahlt mein Vater."
+              "answer": "Ich muss meine Schulsachen selbst kaufen, aber nicht die Bücher. Die bezahlt mein Vater.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wofür sparst du gerade und warum?",
+              "answer": "Ich spare gerade für einen Laptop, weil ich ihn zum Lernen brauche. Deshalb kaufe ich im Moment weniger Kleidung und lege jeden Monat etwas Geld zur Seite.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -500,11 +748,18 @@
           "examples": [
             {
               "question": "Hast du ein Haustier?",
-              "answer": "Ja, ich habe eine Katze. Sie heißt Luna und schläft sehr viel."
+              "answer": "Ja, ich habe eine Katze. Sie heißt Luna und schläft sehr viel.",
+              "difficulty": "easy"
             },
             {
               "question": "Welches Haustier möchtest du gern haben?",
-              "answer": "Ich möchte gern einen Hund haben, weil ich Hunde mag. Im Moment habe ich aber nicht genug Zeit dafür."
+              "answer": "Ich möchte gern einen Hund haben, weil ich Hunde mag. Im Moment habe ich aber nicht genug Zeit dafür.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was muss man beachten, wenn man ein Haustier hat?",
+              "answer": "Man muss jeden Tag Zeit für das Tier haben und ihm genug Futter geben. Außerdem braucht es Bewegung und manchmal einen Besuch beim Tierarzt.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -513,11 +768,18 @@
           "examples": [
             {
               "question": "Wie groß ist deine Wohnung?",
-              "answer": "Unsere Wohnung ist ungefähr sechzig Quadratmeter groß. Sie hat zwei Schlafzimmer, ein Wohnzimmer und eine Küche."
+              "answer": "Unsere Wohnung ist ungefähr sechzig Quadratmeter groß. Sie hat zwei Schlafzimmer, ein Wohnzimmer und eine Küche.",
+              "difficulty": "easy"
             },
             {
               "question": "Wohnst du lieber in einer Wohnung oder in einem Haus?",
-              "answer": "Ich wohne lieber in einer Wohnung, weil sie leichter sauber zu machen ist. Wichtig ist mir ein heller Balkon."
+              "answer": "Ich wohne lieber in einer Wohnung, weil sie leichter sauber zu machen ist. Wichtig ist mir ein heller Balkon.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was ist dir bei einer neuen Wohnung besonders wichtig?",
+              "answer": "Die Wohnung sollte hell sein und nicht zu weit von meinem Kurs entfernt liegen. Eine gute Busverbindung ist mir wichtiger als ein sehr großes Wohnzimmer.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -526,11 +788,18 @@
           "examples": [
             {
               "question": "Wie ist das Wetter heute bei dir?",
-              "answer": "Heute ist es warm und sonnig. Deshalb möchte ich nach dem Kurs spazieren gehen."
+              "answer": "Heute ist es warm und sonnig. Deshalb möchte ich nach dem Kurs spazieren gehen.",
+              "difficulty": "easy"
             },
             {
               "question": "Welches Wetter magst du am liebsten?",
-              "answer": "Ich mag sonniges Wetter, wenn es nicht zu heiß ist. Dann kann ich draußen Sport machen."
+              "answer": "Ich mag sonniges Wetter, wenn es nicht zu heiß ist. Dann kann ich draußen Sport machen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn es am Wochenende den ganzen Tag regnet?",
+              "answer": "Dann bleibe ich oft zu Hause und koche etwas mit meiner Familie. Manchmal gehe ich mit Freunden ins Kino, weil wir dort nicht nass werden.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -539,11 +808,18 @@
           "examples": [
             {
               "question": "Wo kaufst du normalerweise ein?",
-              "answer": "Lebensmittel kaufe ich meistens im Supermarkt in der Nähe. Obst kaufe ich auch gern auf dem Markt."
+              "answer": "Lebensmittel kaufe ich meistens im Supermarkt in der Nähe. Obst kaufe ich auch gern auf dem Markt.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie oft gehst du einkaufen?",
-              "answer": "Ich kaufe ungefähr zweimal pro Woche ein. Vorher schreibe ich eine Liste, damit ich nichts vergesse."
+              "answer": "Ich kaufe ungefähr zweimal pro Woche ein. Vorher schreibe ich eine Liste, damit ich nichts vergesse.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Kaufst du lieber im Geschäft oder im Internet ein und warum?",
+              "answer": "Kleidung kaufe ich lieber im Geschäft, weil ich sie dort anprobieren kann. Bücher bestelle ich manchmal im Internet, wenn ich genau weiß, welches Buch ich möchte.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -552,11 +828,18 @@
           "examples": [
             {
               "question": "Welche Verkehrsmittel benutzt du oft?",
-              "answer": "Ich fahre meistens mit dem Bus zum Kurs. Kurze Wege gehe ich zu Fuß."
+              "answer": "Ich fahre meistens mit dem Bus zum Kurs. Kurze Wege gehe ich zu Fuß.",
+              "difficulty": "easy"
             },
             {
               "question": "Fährst du lieber mit dem Auto oder mit dem Zug?",
-              "answer": "Ich fahre lieber mit dem Zug, weil ich mich unterwegs entspannen kann. Außerdem muss ich keinen Parkplatz suchen."
+              "answer": "Ich fahre lieber mit dem Zug, weil ich mich unterwegs entspannen kann. Außerdem muss ich keinen Parkplatz suchen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Welches Verkehrsmittel ist für deinen Alltag am praktischsten und warum?",
+              "answer": "Für mich ist der Bus am praktischsten, weil er direkt vor meinem Haus hält. Ich muss nicht selbst fahren und kann unterwegs etwas lesen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -565,11 +848,18 @@
           "examples": [
             {
               "question": "Welche Tiere magst du besonders?",
-              "answer": "Ich mag besonders Hunde, weil sie freundlich und aktiv sind. Ich gehe gern mit dem Hund meiner Schwester spazieren."
+              "answer": "Ich mag besonders Hunde, weil sie freundlich und aktiv sind. Ich gehe gern mit dem Hund meiner Schwester spazieren.",
+              "difficulty": "easy"
             },
             {
               "question": "Hast du als Kind ein Haustier gehabt?",
-              "answer": "Ja, als Kind hatte ich eine Katze. Ich habe ihr jeden Tag Futter gegeben und mit ihr gespielt."
+              "answer": "Ja, als Kind hatte ich eine Katze. Ich habe ihr jeden Tag Futter gegeben und mit ihr gespielt.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn du auf der Straße ein Tier ohne Besitzer findest?",
+              "answer": "Ich frage zuerst die Leute in der Nähe, ob sie das Tier kennen. Wenn niemand helfen kann, rufe ich ein Tierheim an und frage, was ich tun soll.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -578,12 +868,19 @@
           "examples": [
             {
               "question": "Worüber ärgerst du dich manchmal?",
-              "answer": "Ich ärgere mich manchmal über laute Musik in der Nacht. Dann kann ich nicht gut schlafen."
+              "answer": "Ich ärgere mich manchmal über laute Musik in der Nacht. Dann kann ich nicht gut schlafen.",
+              "difficulty": "easy"
             },
             {
               "question": "Was machst du dann?",
               "answer": "Ich spreche freundlich mit meinen Nachbarn und bitte sie, die Musik leiser zu machen. Meistens hilft das.",
-              "followUp": true
+              "followUp": true,
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wie bleibst du ruhig, wenn du dich über etwas ärgerst?",
+              "answer": "Ich atme tief durch und mache eine kurze Pause. Danach kann ich meistens ruhiger über das Problem sprechen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -592,12 +889,19 @@
           "examples": [
             {
               "question": "Wann ruhst du dich aus?",
-              "answer": "Ich ruhe mich meistens am Abend aus, wenn ich mit meinen Hausaufgaben fertig bin. Dann höre ich Musik oder liege auf dem Sofa."
+              "answer": "Ich ruhe mich meistens am Abend aus, wenn ich mit meinen Hausaufgaben fertig bin. Dann höre ich Musik oder liege auf dem Sofa.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie lange ruhst du dich aus?",
               "answer": "Meistens ruhe ich mich eine halbe Stunde aus. Am Wochenende nehme ich mir manchmal mehr Zeit.",
-              "followUp": true
+              "followUp": true,
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum ist es wichtig, sich nach einem anstrengenden Tag auszuruhen?",
+              "answer": "Nach einem anstrengenden Tag brauche ich eine Pause, damit ich wieder Energie habe. Wenn ich mich gut erhole, kann ich mich am nächsten Tag besser konzentrieren.",
+              "difficulty": "a2-plus"
             }
           ]
         }
@@ -612,12 +916,19 @@
           "term": "Essen",
           "examples": [
             {
-              "question": "Findest du gutes Essen wichtig? Wer kocht bei euch zu Hause?",
-              "answer": "Ja, gutes Essen ist mir wichtig. Bei uns kocht meistens meine Mutter, aber am Wochenende helfe ich ihr."
+              "question": "Wer kocht bei euch zu Hause?",
+              "answer": "Bei uns kocht meistens meine Mutter, aber am Wochenende helfe ich ihr. Wir kochen oft mit frischem Gemüse, weil gutes Essen uns wichtig ist.",
+              "difficulty": "easy"
             },
             {
               "question": "Isst du oft im Restaurant?",
-              "answer": "Nein, ich esse meistens zu Hause. Einmal im Monat gehe ich mit Freunden ins Restaurant."
+              "answer": "Nein, ich esse meistens zu Hause. Einmal im Monat gehe ich mit Freunden ins Restaurant.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Isst du lieber zu Hause oder im Restaurant und warum?",
+              "answer": "Ich esse lieber zu Hause, weil ich dort selbst auswählen kann, was ich koche. Außerdem ist es günstiger und wir können in Ruhe zusammen essen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -629,11 +940,18 @@
               "answer": "Mein Lieblingsessen ist Pho. Besonders gern esse ich die Suppe, die meine Mutter kocht.",
               "alternatives": [
                 "Mein Lieblingsessen ist Reis mit Gemüse. Das esse ich mehrmals pro Woche."
-              ]
+              ],
+              "difficulty": "easy"
             },
             {
               "question": "Wie oft isst du dein Lieblingsessen?",
-              "answer": "Ich esse es ungefähr zweimal pro Woche. Am Wochenende koche ich es manchmal selbst."
+              "answer": "Ich esse es ungefähr zweimal pro Woche. Am Wochenende koche ich es manchmal selbst.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum magst du dein Lieblingsessen besonders gern?",
+              "answer": "Ich mag Pho besonders gern, weil die Suppe frisch und würzig schmeckt. Sie erinnert mich auch an die gemeinsamen Mahlzeiten mit meiner Familie.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -642,11 +960,18 @@
           "examples": [
             {
               "question": "Was trinkst du am liebsten?",
-              "answer": "Am liebsten trinke ich Wasser und ungesüßten Tee, weil diese Getränke keinen Zucker enthalten."
+              "answer": "Am liebsten trinke ich Wasser und ungesüßten Tee, weil diese Getränke keinen Zucker enthalten. Im Sommer nehme ich immer eine Flasche Wasser mit zum Kurs.",
+              "difficulty": "easy"
             },
             {
               "question": "Was trinkst du morgens?",
-              "answer": "Morgens trinke ich meistens Tee. Manchmal trinke ich auch eine Tasse Kaffee mit Milch."
+              "answer": "Morgens trinke ich meistens Tee. Manchmal trinke ich auch eine Tasse Kaffee mit Milch.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was trinkst du an heißen Tagen und warum?",
+              "answer": "An heißen Tagen trinke ich gern kühles Wasser mit Zitrone. Es schmeckt frisch und enthält keinen Zucker.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -655,11 +980,18 @@
           "examples": [
             {
               "question": "Was isst du zum Frühstück?",
-              "answer": "Zum Frühstück esse ich ein Brötchen mit Butter und Obst."
+              "answer": "Zum Frühstück esse ich ein Brötchen mit Butter und Obst. Dazu trinke ich eine Tasse Tee, bevor ich zum Deutschkurs fahre.",
+              "difficulty": "easy"
             },
             {
               "question": "Wann frühstückst du normalerweise?",
-              "answer": "Ich frühstücke um halb acht, bevor ich zum Kurs gehe. Am Wochenende frühstücke ich etwas später."
+              "answer": "Ich frühstücke um halb acht, bevor ich zum Kurs gehe. Am Wochenende frühstücke ich etwas später.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum ist Frühstück für dich wichtig?",
+              "answer": "Wenn ich frühstücke, habe ich im Unterricht mehr Energie. Ohne Frühstück bekomme ich schnell Hunger und kann mich nicht so gut konzentrieren.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -668,11 +1000,18 @@
           "examples": [
             {
               "question": "Wer kocht bei euch in der Familie?",
-              "answer": "Meistens kocht meine Mutter. Am Wochenende koche ich manchmal selbst."
+              "answer": "Meistens kocht meine Mutter. Am Wochenende koche ich manchmal selbst.",
+              "difficulty": "easy"
             },
             {
               "question": "Kochst du gern?",
-              "answer": "Ja, ich koche gern einfache Gerichte mit Reis und Gemüse. Manchmal probiere ich ein neues Rezept aus."
+              "answer": "Ja, ich koche gern einfache Gerichte mit Reis und Gemüse. Manchmal probiere ich ein neues Rezept aus.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was kochst du, wenn Freunde zu Besuch kommen?",
+              "answer": "Ich koche gern Reis mit Gemüse und Hähnchen, weil ich das gut vorbereiten kann. Meine Freunde helfen beim Schneiden, und danach essen wir zusammen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -680,12 +1019,19 @@
           "term": "Ernährung",
           "examples": [
             {
-              "question": "Warum willst du kein Fleisch essen?",
-              "answer": "Ich möchte weniger Fleisch essen, weil mir Tiere und die Umwelt wichtig sind."
+              "question": "Möchtest du weniger Fleisch essen?",
+              "answer": "Ich möchte weniger Fleisch essen, weil mir Tiere und die Umwelt wichtig sind. Deshalb koche ich oft mit Gemüse und probiere neue Gerichte ohne Fleisch aus.",
+              "difficulty": "easy"
             },
             {
               "question": "Isst du oft Obst und Gemüse?",
-              "answer": "Ja, ich esse jeden Tag Obst und Gemüse. Ich finde eine gesunde Ernährung wichtig."
+              "answer": "Ja, ich esse jeden Tag Obst und Gemüse. Ich finde eine gesunde Ernährung wichtig.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wie versuchst du, dich im Alltag gesund zu ernähren?",
+              "answer": "Ich esse jeden Tag Obst und Gemüse und trinke viel Wasser. Wenn ich wenig Zeit habe, bereite ich mir am Abend etwas für den nächsten Tag vor.",
+              "difficulty": "a2-plus"
             }
           ]
         }
@@ -701,11 +1047,18 @@
           "examples": [
             {
               "question": "Was machst du in deiner Freizeit?",
-              "answer": "Meistens spiele ich mit meinem Freund am Computer. Bei gutem Wetter gehen wir spazieren."
+              "answer": "Meistens spiele ich mit meinem Freund am Computer. Bei gutem Wetter gehen wir spazieren.",
+              "difficulty": "easy"
             },
             {
               "question": "Mit wem bist du in deiner Freizeit gern zusammen?",
-              "answer": "Am liebsten bin ich mit meinen Freunden zusammen. Wir kochen oder spielen Badminton."
+              "answer": "Am liebsten bin ich mit meinen Freunden zusammen. Wir kochen oder spielen Badminton.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn du nur wenig Freizeit hast?",
+              "answer": "Dann gehe ich kurz spazieren oder höre Musik, weil ich dabei schnell entspannen kann. Für lange Ausflüge nehme ich mir am Wochenende Zeit.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -713,12 +1066,19 @@
           "term": "Hobbys",
           "examples": [
             {
-              "question": "Hast du Hobbys? Was machst du am liebsten?",
-              "answer": "Ja, ich fahre gern Fahrrad und höre Musik. Am liebsten fahre ich am Wochenende mit Freunden Fahrrad."
+              "question": "Was machst du am liebsten in deiner Freizeit?",
+              "answer": "Am liebsten fahre ich am Wochenende mit Freunden Fahrrad. Ich höre auch gern Musik, besonders wenn ich mich zu Hause entspannen möchte.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie oft hast du Zeit für deine Hobbys?",
-              "answer": "Meistens habe ich am Wochenende Zeit dafür. Unter der Woche muss ich viel lernen."
+              "answer": "Meistens habe ich am Wochenende Zeit dafür. Unter der Woche muss ich viel lernen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Welches neue Hobby möchtest du ausprobieren und warum?",
+              "answer": "Ich möchte gern fotografieren lernen, weil ich auf Reisen schöne Bilder machen möchte. Zuerst möchte ich mit meinem Handy üben.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -727,15 +1087,18 @@
           "examples": [
             {
               "question": "Welchen Sport machst du gern?",
-              "answer": "Ich fahre gern Fahrrad. Das macht Spaß und hält mich fit."
+              "answer": "Ich fahre gern Fahrrad. Das macht Spaß und hält mich fit.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie oft machst du Sport?",
-              "answer": "Ich mache dreimal pro Woche Sport."
+              "answer": "Ich mache dreimal pro Woche Sport. Zweimal spiele ich mit Freunden Badminton, und am Wochenende fahre ich gern Fahrrad.",
+              "difficulty": "easy"
             },
             {
-              "question": "Welchen Sport magst du besonders?",
-              "answer": "Ich mag besonders Badminton."
+              "question": "Fährst du lieber Fahrrad oder spielst du lieber Badminton und warum?",
+              "answer": "Mit Freunden spiele ich lieber Badminton, weil wir dabei viel lachen. Wenn ich allein bin, fahre ich lieber Fahrrad und genieße die frische Luft.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -744,11 +1107,18 @@
           "examples": [
             {
               "question": "Welche Musik hörst du gern?",
-              "answer": "Ich höre gern Popmusik, besonders beim Kochen oder unterwegs."
+              "answer": "Ich höre gern Popmusik, besonders beim Kochen oder unterwegs. Meine Lieblingslieder singe ich manchmal mit, auch wenn ich nicht besonders gut singe.",
+              "difficulty": "easy"
             },
             {
-              "question": "Was für Musik hörst du gern?",
-              "answer": "Ich höre gern ruhige Popmusik."
+              "question": "Wann hörst du am liebsten Musik?",
+              "answer": "Am liebsten höre ich am Abend ruhige Popmusik. Sie hilft mir, nach einem langen Tag zu entspannen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wann hilft dir Musik besonders und warum?",
+              "answer": "Musik hilft mir besonders nach einem stressigen Tag, weil ich dabei entspannen kann. Beim Lernen höre ich aber lieber keine Musik, damit ich mich gut konzentriere.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -757,11 +1127,18 @@
           "examples": [
             {
               "question": "Wofür benutzt du dein Handy?",
-              "answer": "Ich schreibe Nachrichten, höre Musik und lerne Deutsch mit einer App."
+              "answer": "Ich schreibe Nachrichten, höre Musik und lerne Deutsch mit einer App. Beim Warten auf den Bus wiederhole ich oft ein paar neue Wörter.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie oft benutzt du dein Handy?",
-              "answer": "Ich benutze es mehrmals am Tag, besonders für Nachrichten. Beim Lernen lege ich es weg."
+              "answer": "Ich benutze es mehrmals am Tag, besonders für Nachrichten. Beim Lernen lege ich es weg.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn du dein Handy zu Hause vergessen hast?",
+              "answer": "Wenn ich es nicht dringend brauche, hole ich es erst am Abend. Für einen wichtigen Anruf bitte ich einen Freund, mir sein Handy kurz zu leihen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -770,11 +1147,18 @@
           "examples": [
             {
               "question": "Wie lange bist du täglich im Internet?",
-              "answer": "Ungefähr zwei Stunden. Ich suche Informationen und schaue Videos."
+              "answer": "Ich bin täglich ungefähr zwei Stunden im Internet. Meistens suche ich Informationen und schaue Videos, manchmal telefoniere ich auch mit meiner Familie.",
+              "difficulty": "easy"
             },
             {
-              "question": "Wie lange bist du pro Tag im Internet? Was machst du im Internet?",
-              "answer": "Ich bin täglich ungefähr zwei Stunden online. Ich lerne Deutsch, schreibe Nachrichten und schaue Videos."
+              "question": "Was machst du normalerweise im Internet?",
+              "answer": "Ich lerne Deutsch, schreibe Nachrichten und schaue Videos. Besonders gern sehe ich kurze Videos mit einfachen deutschen Gesprächen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was findest du am Internet gut und was stört dich?",
+              "answer": "Ich finde gut, dass ich schnell Informationen finden und mit meiner Familie sprechen kann. Mich stört aber, dass ich manchmal zu viel Zeit mit kurzen Videos verbringe.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -783,11 +1167,18 @@
           "examples": [
             {
               "question": "Wofür brauchst du den Computer?",
-              "answer": "Ich suche Informationen im Internet, schreibe Texte und mache manchmal Spiele."
+              "answer": "Ich suche Informationen im Internet, schreibe Texte und spiele manchmal Computerspiele. Für längere Hausaufgaben benutze ich lieber den Computer als mein Handy.",
+              "difficulty": "easy"
             },
             {
               "question": "Hast du einen eigenen Computer?",
-              "answer": "Ja, ich habe einen Laptop. Ich benutze ihn vor allem zum Lernen und für meinen Deutschkurs."
+              "answer": "Ja, ich habe einen Laptop. Ich benutze ihn vor allem zum Lernen und für meinen Deutschkurs.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum benutzt du zum Lernen einen Computer statt nur dein Handy?",
+              "answer": "Auf dem Computer kann ich längere Texte leichter lesen und schreiben. Außerdem sehe ich die Aufgaben besser, weil der Bildschirm größer ist.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -796,11 +1187,18 @@
           "examples": [
             {
               "question": "Welche Computerspiele findest du gut?",
-              "answer": "Ich finde Strategiespiele gut, weil ich dabei nachdenken und planen muss."
+              "answer": "Ich finde Strategiespiele gut, weil ich dabei nachdenken und planen muss. Am Wochenende spiele ich manchmal mit einem Freund, aber wir machen auch regelmäßig Pausen.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie oft spielst du am Computer?",
-              "answer": "Ich spiele ein- oder zweimal pro Woche. Meistens spiele ich am Wochenende mit einem Freund."
+              "answer": "Ich spiele ein- oder zweimal pro Woche. Meistens spiele ich am Wochenende mit einem Freund.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Spielst du lieber allein oder mit Freunden und warum?",
+              "answer": "Ich spiele lieber mit Freunden, weil wir uns dabei unterhalten und zusammen Aufgaben lösen können. Wir spielen meistens nur eine Stunde, damit noch Zeit für andere Dinge bleibt.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -809,11 +1207,18 @@
           "examples": [
             {
               "question": "Wie oft telefonierst du mit dem Handy?",
-              "answer": "Ich telefoniere fast jeden Tag mit meiner Familie, meistens am Abend."
+              "answer": "Ich telefoniere fast jeden Tag mit meiner Familie, meistens am Abend. So kann ich erzählen, wie mein Tag war, und höre auch die Neuigkeiten von zu Hause.",
+              "difficulty": "easy"
             },
             {
               "question": "Mit wem telefonierst du am häufigsten?",
-              "answer": "Am häufigsten telefoniere ich mit meinen Eltern. Wir erzählen uns, wie unser Tag war."
+              "answer": "Am häufigsten telefoniere ich mit meinen Eltern. Wir erzählen uns, wie unser Tag war.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wann rufst du lieber an, statt eine Nachricht zu schreiben?",
+              "answer": "Ich rufe an, wenn etwas dringend ist oder ich viel erzählen möchte. Im Gespräch kann ich direkt nachfragen und bekomme schneller eine Antwort.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -822,11 +1227,18 @@
           "examples": [
             {
               "question": "Wem schreibst du oft Nachrichten?",
-              "answer": "Ich schreibe meinen Freunden oft Nachrichten."
+              "answer": "Ich schreibe meinen Freunden oft Nachrichten. Wir planen damit unsere Treffen und schicken uns manchmal lustige Fotos.",
+              "difficulty": "easy"
             },
             {
               "question": "Schreibst du lieber Nachrichten oder telefonierst du lieber?",
-              "answer": "Ich schreibe lieber Nachrichten, weil das schnell geht. Wenn etwas wichtig ist, rufe ich an."
+              "answer": "Ich schreibe lieber Nachrichten, weil das schnell geht. Wenn etwas wichtig ist, rufe ich an.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn du eine Nachricht nicht richtig verstehst?",
+              "answer": "Ich frage die Person, was sie genau meint. Wenn die Erklärung sehr lang ist, telefoniere ich lieber kurz mit ihr.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -835,11 +1247,18 @@
           "examples": [
             {
               "question": "Welche Zeitschriften liest du gern?",
-              "answer": "Ich lese gern Reisezeitschriften. Dort finde ich Ideen für meinen nächsten Urlaub."
+              "answer": "Ich lese gern Reisezeitschriften. Dort finde ich Ideen für meinen nächsten Urlaub.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie oft liest du Zeitschriften?",
-              "answer": "Ich lese ungefähr einmal im Monat eine Zeitschrift. Meistens lese ich aber kurze Texte im Internet."
+              "answer": "Ich lese ungefähr einmal im Monat eine Zeitschrift. Meistens lese ich aber kurze Texte im Internet.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Liest du lieber auf Papier oder auf dem Handy und warum?",
+              "answer": "Ich lese lieber auf Papier, weil ich dann nicht ständig auf mein Handy schaue. Auf Reisen lese ich aber oft digital, damit ich weniger tragen muss.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -848,11 +1267,18 @@
           "examples": [
             {
               "question": "Wie informierst du dich über aktuelle Nachrichten?",
-              "answer": "Ich lese meistens kurze Nachrichten im Internet. Manchmal sehe ich auch Nachrichten im Fernsehen."
+              "answer": "Ich lese meistens kurze Nachrichten im Internet. Manchmal sehe ich auch Nachrichten im Fernsehen.",
+              "difficulty": "easy"
             },
             {
               "question": "Siehst du oft fern?",
-              "answer": "Nein, nur ab und zu am Wochenende. Meistens sehe ich einen Film oder eine interessante Sendung."
+              "answer": "Nein, nur ab und zu am Wochenende. Meistens sehe ich einen Film oder eine interessante Sendung.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Welche Medien helfen dir beim Deutschlernen und wie benutzt du sie?",
+              "answer": "Kurze Videos helfen mir, neue Wörter und die Aussprache zu üben. Ich höre einen Satz mehrmals und spreche ihn dann laut nach.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -861,12 +1287,19 @@
           "examples": [
             {
               "question": "Wann langweilst du dich?",
-              "answer": "Ich langweile mich manchmal, wenn ich lange auf den Bus warten muss. Besonders langweilig ist es, wenn ich allein bin."
+              "answer": "Ich langweile mich manchmal, wenn ich lange auf den Bus warten muss. Besonders langweilig ist es, wenn ich allein bin.",
+              "difficulty": "easy"
             },
             {
               "question": "Was machst du dann?",
               "answer": "Dann höre ich Musik oder lese etwas auf meinem Handy. Manchmal wiederhole ich auch deutsche Wörter.",
-              "followUp": true
+              "followUp": true,
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was empfiehlst du einem Freund, der sich zu Hause langweilt?",
+              "answer": "Ich empfehle ihm, ein einfaches Rezept auszuprobieren oder einen Freund anzurufen. Wenn das Wetter gut ist, können wir auch zusammen spazieren gehen.",
+              "difficulty": "a2-plus"
             }
           ]
         }
@@ -882,15 +1315,18 @@
           "examples": [
             {
               "question": "Wie feierst du deinen Geburtstag?",
-              "answer": "Meistens lade ich ein paar Freunde ein. Wir essen zusammen und spielen Spiele."
+              "answer": "Meistens lade ich ein paar Freunde ein. Wir essen zusammen und spielen Spiele.",
+              "difficulty": "easy"
             },
             {
               "question": "Wann hast du Geburtstag?",
-              "answer": "Ich habe am zwölften März Geburtstag. Meistens feiere ich am nächsten Wochenende."
+              "answer": "Ich habe am zwölften März Geburtstag. Meistens feiere ich am nächsten Wochenende.",
+              "difficulty": "easy"
             },
             {
-              "question": "Was möchtest du gern an deinem Geburtstag machen?",
-              "answer": "Ich möchte mit meinen Freunden zusammen kochen und danach einen Film ansehen."
+              "question": "Wie möchtest du deinen nächsten Geburtstag feiern und warum?",
+              "answer": "Ich möchte mit ein paar Freunden zusammen kochen und danach einen Film ansehen. Das ist nicht teuer und wir haben viel Zeit zum Reden.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -899,11 +1335,18 @@
           "examples": [
             {
               "question": "Was hast du zu deinem letzten Geburtstag bekommen?",
-              "answer": "Ich habe Kopfhörer von meiner Schwester bekommen. Ich benutze sie jeden Tag."
+              "answer": "Ich habe Kopfhörer von meiner Schwester bekommen. Ich benutze sie jeden Tag.",
+              "difficulty": "easy"
             },
             {
               "question": "Was verschenkst du gern?",
-              "answer": "Ich verschenke gern Bücher. Für gute Freunde backe ich manchmal einen Kuchen."
+              "answer": "Ich verschenke gern Bücher. Für gute Freunde backe ich manchmal einen Kuchen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wie suchst du ein passendes Geschenk für jemanden aus?",
+              "answer": "Ich überlege zuerst, was die Person gern macht und was sie braucht. Manchmal frage ich ihre Familie, damit ich etwas Passendes finde.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -912,11 +1355,18 @@
           "examples": [
             {
               "question": "Was macht ihr am Wochenende?",
-              "answer": "Am Sonntagnachmittag machen wir einen Ausflug mit dem Fahrrad."
+              "answer": "Am Sonntagnachmittag machen wir einen Ausflug mit dem Fahrrad. Unterwegs machen wir eine Pause und essen etwas zusammen.",
+              "difficulty": "easy"
             },
             {
               "question": "Was möchtest du nächstes Wochenende machen?",
-              "answer": "Ich möchte Freunde treffen und mit ihnen kochen. Bei gutem Wetter gehen wir spazieren."
+              "answer": "Ich möchte Freunde treffen und mit ihnen kochen. Bei gutem Wetter gehen wir spazieren.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wie sieht ein schönes Wochenende für dich aus?",
+              "answer": "Am Samstag treffe ich gern Freunde und mache etwas draußen. Am Sonntag möchte ich Zeit für meine Familie haben und mich auf die neue Woche vorbereiten.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -925,11 +1375,18 @@
           "examples": [
             {
               "question": "Was hast du am letzten Wochenende gemacht?",
-              "answer": "Am Samstag habe ich Freunde getroffen. Am Sonntag habe ich Deutsch gelernt und für meine Familie gekocht."
+              "answer": "Am Samstag habe ich Freunde getroffen. Am Sonntag habe ich Deutsch gelernt und für meine Familie gekocht.",
+              "difficulty": "easy"
             },
             {
               "question": "Mit wem hast du das Wochenende verbracht?",
-              "answer": "Am Samstag war ich mit meinen Freunden zusammen. Den Sonntag habe ich mit meiner Familie verbracht."
+              "answer": "Am Samstag war ich mit meinen Freunden zusammen. Den Sonntag habe ich mit meiner Familie verbracht.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was hat dir am letzten Wochenende besonders gefallen und warum?",
+              "answer": "Mir hat das gemeinsame Kochen am Samstag besonders gefallen, weil alle mitgeholfen haben. Danach haben wir lange geredet und viel gelacht.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -938,11 +1395,18 @@
           "examples": [
             {
               "question": "Wohin machst du gern einen Ausflug?",
-              "answer": "Ich fahre gern mit Freunden ans Meer. Dort schwimmen wir und essen zusammen."
+              "answer": "Ich fahre gern mit Freunden ans Meer. Dort schwimmen wir und essen zusammen.",
+              "difficulty": "easy"
             },
             {
               "question": "Mit wem machst du gern Ausflüge?",
-              "answer": "Am liebsten mit meinen Freunden. Wir fahren oft mit dem Fahrrad und machen unterwegs eine Pause."
+              "answer": "Am liebsten mache ich Ausflüge mit meinen Freunden. Wir fahren oft mit dem Fahrrad und machen unterwegs eine Pause.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was nimmst du für einen Tagesausflug mit und warum?",
+              "answer": "Ich nehme Wasser, etwas zu essen und eine leichte Jacke mit. So muss ich unterwegs nicht alles kaufen und bin auch bei kühlem Wetter gut vorbereitet.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -951,11 +1415,18 @@
           "examples": [
             {
               "question": "Wie verbringst du deinen Urlaub gern?",
-              "answer": "Ich fahre gern ans Meer. Dort kann ich schwimmen und mich entspannen."
+              "answer": "Ich fahre gern ans Meer. Dort kann ich schwimmen und mich entspannen.",
+              "difficulty": "easy"
             },
             {
               "question": "Wo warst du im letzten Urlaub?",
-              "answer": "Ich war mit meiner Familie am Meer. Wir sind viel geschwommen und haben leckeren Fisch gegessen."
+              "answer": "Ich war mit meiner Familie am Meer. Wir sind viel geschwommen und haben leckeren Fisch gegessen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Machst du lieber einen ruhigen oder einen aktiven Urlaub und warum?",
+              "answer": "Ich mache lieber einen ruhigen Urlaub am Meer, weil ich mich vom Alltag erholen möchte. Ein paar Ausflüge finde ich aber auch schön, damit ich die Gegend kennenlerne.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -964,11 +1435,18 @@
           "examples": [
             {
               "question": "Welche Pläne habt ihr für die Ferien?",
-              "answer": "Wir fahren auf einen Campingplatz an der Adria. Die ganze Familie kommt mit."
+              "answer": "Wir fahren auf einen Campingplatz an der Adria. Die ganze Familie kommt mit.",
+              "difficulty": "easy"
             },
             {
               "question": "Was machst du in den Ferien, wenn du zu Hause bleibst?",
-              "answer": "Ich treffe Freunde und helfe meiner Familie. Außerdem habe ich mehr Zeit für Sport."
+              "answer": "Ich treffe Freunde und helfe meiner Familie. Außerdem habe ich mehr Zeit für Sport.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was möchtest du in den nächsten Ferien zum ersten Mal machen?",
+              "answer": "Ich möchte zum ersten Mal mit Freunden zelten gehen. Wir wollen einen Campingplatz in der Nähe suchen, damit die Fahrt nicht zu lange dauert.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -977,11 +1455,18 @@
           "examples": [
             {
               "question": "Wohin möchtest du am liebsten reisen?",
-              "answer": "Am liebsten möchte ich nach Japan reisen, weil mich das Essen und die Kultur interessieren."
+              "answer": "Am liebsten möchte ich nach Japan reisen, weil mich das Essen und die Kultur interessieren. Ich spare gerade Geld dafür und lese über interessante Orte in Tokio.",
+              "difficulty": "easy"
             },
             {
               "question": "Mit wem möchtest du verreisen?",
-              "answer": "Ich möchte gern mit meiner Schwester verreisen. Wir interessieren uns beide für neue Städte und gutes Essen."
+              "answer": "Ich möchte gern mit meiner Schwester verreisen. Wir interessieren uns beide für neue Städte und gutes Essen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum möchtest du nach Japan reisen und was möchtest du dort machen?",
+              "answer": "Ich möchte nach Japan reisen, weil mich das Essen und die Kultur interessieren. Dort möchte ich Tokio besuchen und verschiedene Gerichte probieren.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -990,11 +1475,18 @@
           "examples": [
             {
               "question": "Feierst du Weihnachten?",
-              "answer": "Ja, ich treffe an Weihnachten gern meine Freunde. Wir essen zusammen und machen manchmal kleine Geschenke."
+              "answer": "Ja, ich treffe an Weihnachten gern meine Freunde. Wir essen zusammen und machen manchmal kleine Geschenke.",
+              "difficulty": "easy"
             },
             {
               "question": "Was machst du an Weihnachten gern?",
-              "answer": "Ich gehe gern mit Freunden in die Stadt und sehe mir die Dekoration an. Danach trinken wir etwas zusammen."
+              "answer": "Ich gehe gern mit Freunden in die Stadt und sehe mir die Dekoration an. Danach trinken wir etwas zusammen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wie unterscheidet sich Weihnachten bei dir vom Neujahrsfest?",
+              "answer": "Weihnachten verbringe ich eher mit Freunden und wir machen kleine Geschenke. Beim vietnamesischen Neujahrsfest treffe ich dagegen viele Verwandte und wir feiern mehrere Tage.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -1003,11 +1495,18 @@
           "examples": [
             {
               "question": "Was ist dein Lieblingsfest?",
-              "answer": "Mein Lieblingsfest ist das vietnamesische Neujahrsfest. Dann trifft sich die ganze Familie und wir essen besondere Gerichte."
+              "answer": "Mein Lieblingsfest ist das vietnamesische Neujahrsfest. Dann trifft sich die ganze Familie und wir essen besondere Gerichte.",
+              "difficulty": "easy"
             },
             {
               "question": "Wie feierst du dieses Fest?",
-              "answer": "Wir besuchen unsere Verwandten und essen zusammen. Die Kinder bekommen kleine Geschenke und alle wünschen sich ein gutes neues Jahr."
+              "answer": "Wir besuchen unsere Verwandten und essen zusammen. Die Kinder bekommen kleine Geschenke und alle wünschen sich ein gutes neues Jahr.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum ist dein Lieblingsfest für dich wichtig?",
+              "answer": "Das vietnamesische Neujahrsfest ist mir wichtig, weil dann die ganze Familie zusammenkommt. Wir nehmen uns Zeit füreinander und wünschen uns Glück für das neue Jahr.",
+              "difficulty": "a2-plus"
             }
           ]
         },
@@ -1016,12 +1515,19 @@
           "examples": [
             {
               "question": "Worauf freust du dich gerade?",
-              "answer": "Ich freue mich gerade auf meinen nächsten Urlaub. Ich möchte mit meiner Familie ans Meer fahren."
+              "answer": "Ich freue mich gerade auf meinen nächsten Urlaub. Ich möchte mit meiner Familie ans Meer fahren.",
+              "difficulty": "easy"
             },
             {
               "question": "Warum freust du dich darauf?",
               "answer": "Weil ich dann viel Zeit mit meiner Familie verbringen kann. Außerdem schwimme ich sehr gern.",
-              "followUp": true
+              "followUp": true,
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wie bereitest du dich auf etwas vor, auf das du dich freust?",
+              "answer": "Vor einem Urlaub plane ich die Fahrt und packe meinen Koffer. Ich spreche auch mit meiner Familie darüber, was wir zusammen machen möchten.",
+              "difficulty": "a2-plus"
             }
           ]
         }
