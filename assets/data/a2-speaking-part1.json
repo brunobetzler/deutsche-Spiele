@@ -1,0 +1,750 @@
+{
+  "groups": [
+    {
+      "id": "person",
+      "title": "Person, Familie und Freunde",
+      "titleEn": "About yourself, family and friends",
+      "topics": [
+        {
+          "term": "Herkunft",
+          "examples": [
+            {
+              "question": "Woher kommst du?",
+              "answer": "Ich komme aus Vietnam."
+            },
+            {
+              "question": "Wo bist du geboren?",
+              "answer": "Ich bin in Hanoi geboren. Dort habe ich auch meine Kindheit verbracht."
+            }
+          ]
+        },
+        {
+          "term": "Wohnort",
+          "examples": [
+            {
+              "question": "Wo wohnst du?",
+              "answer": "Ich wohne mit meiner Familie in Hanoi."
+            },
+            {
+              "question": "Wohnst du allein oder mit deiner Familie?",
+              "answer": "Ich wohne mit meiner Familie in einer Wohnung. Wir essen oft zusammen."
+            }
+          ]
+        },
+        {
+          "term": "Land",
+          "examples": [
+            {
+              "question": "In welchem Land möchtest du leben?",
+              "answer": "Ich möchte in Deutschland leben, weil ich dort eine Ausbildung machen möchte."
+            },
+            {
+              "question": "Warst du schon einmal in Deutschland?",
+              "answer": "Nein, noch nicht. Ich möchte nächstes Jahr dorthin reisen und mein Deutsch üben."
+            }
+          ]
+        },
+        {
+          "term": "Familie",
+          "examples": [
+            {
+              "question": "Was machst du gern mit deiner Familie?",
+              "answer": "Wir kochen gern zusammen und besuchen am Wochenende meine Großeltern."
+            },
+            {
+              "question": "Wie groß ist deine Familie?",
+              "answer": "Meine Familie besteht aus vier Personen: meinen Eltern, meiner Schwester und mir."
+            }
+          ]
+        },
+        {
+          "term": "Eltern",
+          "examples": [
+            {
+              "question": "Wo wohnen deine Eltern?",
+              "answer": "Meine Eltern wohnen in Vietnam. Ich telefoniere mehrmals pro Woche mit ihnen."
+            },
+            {
+              "question": "Was machen deine Eltern beruflich?",
+              "answer": "Mein Vater ist Fahrer und meine Mutter arbeitet in einem Geschäft. Beide arbeiten von Montag bis Samstag."
+            }
+          ]
+        },
+        {
+          "term": "Geschwister",
+          "examples": [
+            {
+              "question": "Hast du Geschwister?",
+              "answer": "Ja, ich habe eine ältere Schwester. Wir verstehen uns gut und telefonieren oft."
+            },
+            {
+              "question": "Wie alt ist deine Schwester?",
+              "answer": "Sie ist fünfundzwanzig Jahre alt und arbeitet in einem Büro. Am Wochenende treffen wir uns oft."
+            }
+          ]
+        },
+        {
+          "term": "Kinder",
+          "examples": [
+            {
+              "question": "Möchtest du später Kinder haben?",
+              "answer": "Ja, vielleicht zwei. Aber zuerst möchte ich meine Ausbildung abschließen."
+            },
+            {
+              "question": "Hast du Kinder?",
+              "answer": "Nein, ich habe noch keine Kinder. Im Moment konzentriere ich mich auf meinen Deutschkurs."
+            }
+          ]
+        },
+        {
+          "term": "Verwandte",
+          "examples": [
+            {
+              "question": "Besuchst du deine Verwandten oft?",
+              "answer": "Ja, ungefähr einmal im Monat. Wir essen zusammen und erzählen uns Neuigkeiten."
+            },
+            {
+              "question": "Wen besuchst du am Wochenende?",
+              "answer": "Ich besuche meine Großeltern."
+            }
+          ]
+        },
+        {
+          "term": "Freunde",
+          "examples": [
+            {
+              "question": "Wie oft triffst du deine Freunde?",
+              "answer": "Wir treffen uns meistens am Wochenende und gehen zusammen essen."
+            },
+            {
+              "question": "Was machst du mit deinen Freunden?",
+              "answer": "Wir gehen gern zusammen essen oder spielen Badminton. Meistens treffen wir uns am Wochenende."
+            }
+          ]
+        },
+        {
+          "term": "Eine Person beschreiben",
+          "examples": [
+            {
+              "question": "Kannst du deine Freundin beschreiben?",
+              "answer": "Ja, sie ist ziemlich klein und hat dunkle Haare. Sie ist immer sehr lustig."
+            },
+            {
+              "question": "Wie ist dein bester Freund?",
+              "answer": "Er ist freundlich und hilfsbereit. Wenn ich ein Problem habe, hört er mir zu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lernen",
+      "title": "Schule, Sprachen und Beruf",
+      "titleEn": "School, languages and work",
+      "topics": [
+        {
+          "term": "Schule",
+          "examples": [
+            {
+              "question": "Was gefällt dir gut in der Schule? Was magst du nicht?",
+              "answer": "Mir gefallen die Gruppenarbeiten, weil wir uns gegenseitig helfen. Ich mag es nicht, wenn wir viele Prüfungen in einer Woche haben."
+            },
+            {
+              "question": "Welches Fach magst du am liebsten?",
+              "answer": "Am liebsten mag ich Deutsch, weil ich gern Sprachen lerne. Besonders gern spreche ich im Unterricht."
+            }
+          ]
+        },
+        {
+          "term": "Klasse",
+          "examples": [
+            {
+              "question": "Wie viele Schüler sind in deiner Klasse?",
+              "answer": "In meiner Klasse sind zwanzig Schüler. Wir lernen oft in kleinen Gruppen."
+            },
+            {
+              "question": "Verstehst du dich gut mit deinen Mitschülern?",
+              "answer": "Ja, wir verstehen uns gut. Wir helfen uns bei den Hausaufgaben und lernen manchmal zusammen."
+            }
+          ]
+        },
+        {
+          "term": "Schulpause",
+          "examples": [
+            {
+              "question": "Was machst du in der Schulpause?",
+              "answer": "Ich esse etwas mit meinen Freunden. Danach gehen wir oft kurz nach draußen."
+            },
+            {
+              "question": "Wie lange dauert deine Pause?",
+              "answer": "Die Pause dauert zwanzig Minuten. In dieser Zeit esse ich etwas und spreche mit meinen Freunden."
+            }
+          ]
+        },
+        {
+          "term": "Schulweg",
+          "examples": [
+            {
+              "question": "Wie kommst du morgens in die Schule?",
+              "answer": "Ich fahre morgens mit dem Bus. Die Fahrt dauert ungefähr zwanzig Minuten."
+            },
+            {
+              "question": "Wie lange brauchst du zur Schule?",
+              "answer": "Ich brauche ungefähr zwanzig Minuten mit dem Bus. Bei viel Verkehr dauert es etwas länger."
+            }
+          ]
+        },
+        {
+          "term": "Sprachkenntnisse",
+          "examples": [
+            {
+              "question": "Welche Sprache möchtest du noch lernen?",
+              "answer": "Ich möchte noch Englisch lernen, weil ich die Sprache auf Reisen gut gebrauchen kann."
+            },
+            {
+              "question": "Welche Sprachen sprichst du?",
+              "answer": "Ich spreche Vietnamesisch, etwas Englisch und ein bisschen Deutsch."
+            },
+            {
+              "question": "Welche Fremdsprachen lernst du in der Schule?",
+              "answer": "Ich lerne Englisch und Deutsch. Deutsch finde ich besonders interessant."
+            }
+          ]
+        },
+        {
+          "term": "Deutsch lernen",
+          "examples": [
+            {
+              "question": "Warum lernst du Deutsch?",
+              "answer": "Ich lerne Deutsch, weil ich in Deutschland eine Ausbildung machen möchte."
+            },
+            {
+              "question": "Seit wann lernst du Deutsch?",
+              "answer": "Ich lerne seit sechs Monaten Deutsch. Ich besuche jeden Tag einen Kurs und übe auch zu Hause."
+            }
+          ]
+        },
+        {
+          "term": "Lernen",
+          "examples": [
+            {
+              "question": "Wie lernst du am besten?",
+              "answer": "Ich lerne mit kurzen Beispielsätzen und wiederhole neue Wörter jeden Tag."
+            },
+            {
+              "question": "Wann lernst du normalerweise?",
+              "answer": "Meistens lerne ich am Abend nach dem Essen. Dann ist es zu Hause ruhig."
+            }
+          ]
+        },
+        {
+          "term": "Unterricht",
+          "examples": [
+            {
+              "question": "Was findest du im Unterricht besonders interessant?",
+              "answer": "Ich finde die Gespräche besonders interessant, weil ich dabei neue Wörter benutzen kann."
+            },
+            {
+              "question": "Wie oft hast du Deutschunterricht?",
+              "answer": "Ich habe von Montag bis Freitag Unterricht. Jeden Tag lernen wir ungefähr vier Stunden."
+            }
+          ]
+        },
+        {
+          "term": "Abitur",
+          "examples": [
+            {
+              "question": "Wann machst du dein Abitur?",
+              "answer": "Ich mache nächstes Jahr mein Abitur. Danach möchte ich eine Ausbildung anfangen."
+            },
+            {
+              "question": "Was möchtest du nach dem Abitur machen?",
+              "answer": "Nach dem Abitur möchte ich für ein Jahr nach England gehen."
+            }
+          ]
+        },
+        {
+          "term": "Ausbildung",
+          "examples": [
+            {
+              "question": "Welche Ausbildung möchtest du machen?",
+              "answer": "Ich möchte eine Ausbildung zum Pflegefachmann machen. Die Arbeit ist abwechslungsreich und sinnvoll."
+            },
+            {
+              "question": "Wo möchtest du deine Ausbildung machen?",
+              "answer": "Ich möchte meine Ausbildung in Deutschland machen. Am liebsten würde ich in einem Krankenhaus arbeiten."
+            }
+          ]
+        },
+        {
+          "term": "Beruf",
+          "examples": [
+            {
+              "question": "Was möchtest du später beruflich machen?",
+              "answer": "Ich möchte als Pflegefachmann arbeiten, weil ich gern Menschen helfe."
+            },
+            {
+              "question": "Arbeitest du schon oder lernst du noch?",
+              "answer": "Im Moment lerne ich Deutsch und arbeite noch nicht. Später möchte ich eine Ausbildung machen."
+            }
+          ]
+        },
+        {
+          "term": "Kursbeginn",
+          "examples": [
+            {
+              "question": "Wann beginnt dein Deutschkurs?",
+              "answer": "Er beginnt morgens um acht Uhr."
+            },
+            {
+              "question": "Um wie viel Uhr endet dein Kurs?",
+              "answer": "Mein Kurs endet um zwölf Uhr. Danach fahre ich nach Hause und esse zu Mittag."
+            }
+          ]
+        },
+        {
+          "term": "Kursweg",
+          "examples": [
+            {
+              "question": "Wie kommst du zum Kurs?",
+              "answer": "Ich fahre mit dem Bus."
+            },
+            {
+              "question": "Wie lange dauert die Fahrt zum Kurs?",
+              "answer": "Die Fahrt dauert ungefähr eine halbe Stunde. Unterwegs höre ich oft Musik."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Wohnen und Alltag",
+      "titleEn": "Home and everyday life",
+      "topics": [
+        {
+          "term": "Zimmer",
+          "examples": [
+            {
+              "question": "Hast du ein eigenes Zimmer? Wie sieht es aus?",
+              "answer": "Ja, mein Zimmer ist klein, aber hell. Dort stehen ein Bett, ein Schreibtisch und ein Kleiderschrank."
+            },
+            {
+              "question": "Was machst du gern in deinem Zimmer?",
+              "answer": "Dort lerne ich Deutsch und höre Musik. Am Abend lese ich manchmal ein Buch."
+            }
+          ]
+        },
+        {
+          "term": "Tagesablauf",
+          "examples": [
+            {
+              "question": "Wie sieht dein Tagesablauf aus?",
+              "answer": "Ich stehe um sieben auf, frühstücke und gehe zum Deutschkurs. Abends koche ich und mache meine Hausaufgaben."
+            },
+            {
+              "question": "Wann stehst du morgens auf?",
+              "answer": "Unter der Woche stehe ich um sieben Uhr auf. Am Wochenende schlafe ich meistens etwas länger."
+            }
+          ]
+        },
+        {
+          "term": "Kleidung",
+          "examples": [
+            {
+              "question": "Welche Kleidung trägst du gern?",
+              "answer": "Ich trage gern Jeans und ein T-Shirt, weil das bequem ist."
+            },
+            {
+              "question": "Interessierst du dich für Mode? Welche Kleidung findest du gut? Was ziehst du gern an?",
+              "answer": "Ein bisschen. Mir ist wichtig, dass meine Kleidung bequem ist. Ich trage gern Jeans, T-Shirts und Turnschuhe."
+            }
+          ]
+        },
+        {
+          "term": "Taschengeld",
+          "examples": [
+            {
+              "question": "Bekommst du Taschengeld? Musst du deine Kleidung selbst bezahlen?",
+              "answer": "Ja, ich bekomme jeden Monat Taschengeld. Kleine Dinge bezahle ich selbst, aber meine Eltern bezahlen meistens meine Kleidung."
+            },
+            {
+              "question": "Was musst du von deinem Taschengeld bezahlen?",
+              "answer": "Ich muss meine Schulsachen selbst kaufen, aber nicht die Bücher. Die bezahlt mein Vater."
+            }
+          ]
+        },
+        {
+          "term": "Haustiere",
+          "examples": [
+            {
+              "question": "Hast du ein Haustier?",
+              "answer": "Ja, ich habe eine Katze. Sie heißt Luna und schläft sehr viel."
+            },
+            {
+              "question": "Welches Haustier möchtest du gern haben?",
+              "answer": "Ich möchte gern einen Hund haben, weil ich Hunde mag. Im Moment habe ich aber nicht genug Zeit dafür."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essen",
+      "title": "Essen und Trinken",
+      "titleEn": "Food and drink",
+      "topics": [
+        {
+          "term": "Essen",
+          "examples": [
+            {
+              "question": "Findest du gutes Essen wichtig? Wer kocht bei euch zu Hause?",
+              "answer": "Ja, gutes Essen ist mir wichtig. Bei uns kocht meistens meine Mutter, aber am Wochenende helfe ich ihr."
+            },
+            {
+              "question": "Isst du oft im Restaurant?",
+              "answer": "Nein, ich esse meistens zu Hause. Einmal im Monat gehe ich mit Freunden ins Restaurant."
+            }
+          ]
+        },
+        {
+          "term": "Lieblingsessen",
+          "examples": [
+            {
+              "question": "Was ist dein Lieblingsessen?",
+              "answer": "Mein Lieblingsessen ist Pho. Besonders gern esse ich die Suppe, die meine Mutter kocht.",
+              "alternatives": [
+                "Mein Lieblingsessen ist Reis mit Gemüse. Das esse ich mehrmals pro Woche."
+              ]
+            },
+            {
+              "question": "Wie oft isst du dein Lieblingsessen?",
+              "answer": "Ich esse es ungefähr zweimal pro Woche. Am Wochenende koche ich es manchmal selbst."
+            }
+          ]
+        },
+        {
+          "term": "Lieblingsgetränke",
+          "examples": [
+            {
+              "question": "Was trinkst du am liebsten?",
+              "answer": "Am liebsten trinke ich Wasser und ungesüßten Tee, weil diese Getränke keinen Zucker enthalten."
+            },
+            {
+              "question": "Was trinkst du morgens?",
+              "answer": "Morgens trinke ich meistens Tee. Manchmal trinke ich auch eine Tasse Kaffee mit Milch."
+            }
+          ]
+        },
+        {
+          "term": "Frühstück",
+          "examples": [
+            {
+              "question": "Was isst du zum Frühstück?",
+              "answer": "Zum Frühstück esse ich ein Brötchen mit Butter und Obst."
+            },
+            {
+              "question": "Wann frühstückst du normalerweise?",
+              "answer": "Ich frühstücke um halb acht, bevor ich zum Kurs gehe. Am Wochenende frühstücke ich etwas später."
+            }
+          ]
+        },
+        {
+          "term": "Kochen",
+          "examples": [
+            {
+              "question": "Wer kocht bei euch in der Familie?",
+              "answer": "Meistens kocht meine Mutter. Am Wochenende koche ich manchmal selbst."
+            },
+            {
+              "question": "Kochst du gern?",
+              "answer": "Ja, ich koche gern einfache Gerichte mit Reis und Gemüse. Manchmal probiere ich ein neues Rezept aus."
+            }
+          ]
+        },
+        {
+          "term": "Ernährung",
+          "examples": [
+            {
+              "question": "Warum willst du kein Fleisch essen?",
+              "answer": "Ich möchte weniger Fleisch essen, weil mir Tiere und die Umwelt wichtig sind."
+            },
+            {
+              "question": "Isst du oft Obst und Gemüse?",
+              "answer": "Ja, ich esse jeden Tag Obst und Gemüse. Ich finde eine gesunde Ernährung wichtig."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freizeit",
+      "title": "Freizeit, Sport und Medien",
+      "titleEn": "Free time, sports and media",
+      "topics": [
+        {
+          "term": "Freizeit",
+          "examples": [
+            {
+              "question": "Was machst du in deiner Freizeit?",
+              "answer": "Meistens spiele ich mit meinem Freund am Computer. Bei gutem Wetter gehen wir spazieren."
+            },
+            {
+              "question": "Mit wem bist du in deiner Freizeit gern zusammen?",
+              "answer": "Am liebsten bin ich mit meinen Freunden zusammen. Wir kochen oder spielen Badminton."
+            }
+          ]
+        },
+        {
+          "term": "Hobbys",
+          "examples": [
+            {
+              "question": "Hast du Hobbys? Was machst du am liebsten?",
+              "answer": "Ja, ich fahre gern Fahrrad und höre Musik. Am liebsten fahre ich am Wochenende mit Freunden Fahrrad."
+            },
+            {
+              "question": "Wie oft hast du Zeit für deine Hobbys?",
+              "answer": "Meistens habe ich am Wochenende Zeit dafür. Unter der Woche muss ich viel lernen."
+            }
+          ]
+        },
+        {
+          "term": "Sport",
+          "examples": [
+            {
+              "question": "Welchen Sport machst du gern?",
+              "answer": "Ich fahre gern Fahrrad. Das macht Spaß und hält mich fit."
+            },
+            {
+              "question": "Wie oft machst du Sport?",
+              "answer": "Ich mache dreimal pro Woche Sport."
+            },
+            {
+              "question": "Welchen Sport magst du besonders?",
+              "answer": "Ich mag besonders Badminton."
+            }
+          ]
+        },
+        {
+          "term": "Musik",
+          "examples": [
+            {
+              "question": "Welche Musik hörst du gern?",
+              "answer": "Ich höre gern Popmusik, besonders beim Kochen oder unterwegs."
+            },
+            {
+              "question": "Was für Musik hörst du gern?",
+              "answer": "Ich höre gern ruhige Popmusik."
+            }
+          ]
+        },
+        {
+          "term": "Handy",
+          "examples": [
+            {
+              "question": "Wofür benutzt du dein Handy?",
+              "answer": "Ich schreibe Nachrichten, höre Musik und lerne Deutsch mit einer App."
+            },
+            {
+              "question": "Wie oft benutzt du dein Handy?",
+              "answer": "Ich benutze es mehrmals am Tag, besonders für Nachrichten. Beim Lernen lege ich es weg."
+            }
+          ]
+        },
+        {
+          "term": "Internet",
+          "examples": [
+            {
+              "question": "Wie lange bist du täglich im Internet?",
+              "answer": "Ungefähr zwei Stunden. Ich suche Informationen und schaue Videos."
+            },
+            {
+              "question": "Wie lange bist du pro Tag im Internet? Was machst du im Internet?",
+              "answer": "Ich bin täglich ungefähr zwei Stunden online. Ich lerne Deutsch, schreibe Nachrichten und schaue Videos."
+            }
+          ]
+        },
+        {
+          "term": "Computer",
+          "examples": [
+            {
+              "question": "Wofür brauchst du den Computer?",
+              "answer": "Ich suche Informationen im Internet, schreibe Texte und mache manchmal Spiele."
+            },
+            {
+              "question": "Hast du einen eigenen Computer?",
+              "answer": "Ja, ich habe einen Laptop. Ich benutze ihn vor allem zum Lernen und für meinen Deutschkurs."
+            }
+          ]
+        },
+        {
+          "term": "Computerspiele",
+          "examples": [
+            {
+              "question": "Welche Computerspiele findest du gut?",
+              "answer": "Ich finde Strategiespiele gut, weil ich dabei nachdenken und planen muss."
+            },
+            {
+              "question": "Wie oft spielst du am Computer?",
+              "answer": "Ich spiele ein- oder zweimal pro Woche. Meistens spiele ich am Wochenende mit einem Freund."
+            }
+          ]
+        },
+        {
+          "term": "Telefonieren",
+          "examples": [
+            {
+              "question": "Wie oft telefonierst du mit dem Handy?",
+              "answer": "Ich telefoniere fast jeden Tag mit meiner Familie, meistens am Abend."
+            },
+            {
+              "question": "Mit wem telefonierst du am häufigsten?",
+              "answer": "Am häufigsten telefoniere ich mit meinen Eltern. Wir erzählen uns, wie unser Tag war."
+            }
+          ]
+        },
+        {
+          "term": "Nachrichten",
+          "examples": [
+            {
+              "question": "Wem schreibst du oft Nachrichten?",
+              "answer": "Ich schreibe meinen Freunden oft Nachrichten."
+            },
+            {
+              "question": "Schreibst du lieber Nachrichten oder telefonierst du lieber?",
+              "answer": "Ich schreibe lieber Nachrichten, weil das schnell geht. Wenn etwas wichtig ist, rufe ich an."
+            }
+          ]
+        },
+        {
+          "term": "Zeitschriften",
+          "examples": [
+            {
+              "question": "Welche Zeitschriften liest du gern?",
+              "answer": "Ich lese gern Reisezeitschriften. Dort finde ich Ideen für meinen nächsten Urlaub."
+            },
+            {
+              "question": "Wie oft liest du Zeitschriften?",
+              "answer": "Ich lese ungefähr einmal im Monat eine Zeitschrift. Meistens lese ich aber kurze Texte im Internet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plaene",
+      "title": "Feste, Reisen und Pläne",
+      "titleEn": "Celebrations, travel and plans",
+      "topics": [
+        {
+          "term": "Geburtstag",
+          "examples": [
+            {
+              "question": "Wie feierst du deinen Geburtstag?",
+              "answer": "Meistens lade ich ein paar Freunde ein. Wir essen zusammen und spielen Spiele."
+            },
+            {
+              "question": "Wann hast du Geburtstag?",
+              "answer": "Ich habe am zwölften März Geburtstag. Meistens feiere ich am nächsten Wochenende."
+            },
+            {
+              "question": "Was möchtest du gern an deinem Geburtstag machen?",
+              "answer": "Ich möchte mit meinen Freunden zusammen kochen und danach einen Film ansehen."
+            }
+          ]
+        },
+        {
+          "term": "Geschenke",
+          "examples": [
+            {
+              "question": "Was hast du zu deinem letzten Geburtstag bekommen?",
+              "answer": "Ich habe Kopfhörer von meiner Schwester bekommen. Ich benutze sie jeden Tag."
+            },
+            {
+              "question": "Was verschenkst du gern?",
+              "answer": "Ich verschenke gern Bücher. Für gute Freunde backe ich manchmal einen Kuchen."
+            }
+          ]
+        },
+        {
+          "term": "Wochenende",
+          "examples": [
+            {
+              "question": "Was macht ihr am Wochenende?",
+              "answer": "Am Sonntagnachmittag machen wir einen Ausflug mit dem Fahrrad."
+            },
+            {
+              "question": "Was möchtest du nächstes Wochenende machen?",
+              "answer": "Ich möchte Freunde treffen und mit ihnen kochen. Bei gutem Wetter gehen wir spazieren."
+            }
+          ]
+        },
+        {
+          "term": "Letztes Wochenende",
+          "examples": [
+            {
+              "question": "Was hast du am letzten Wochenende gemacht?",
+              "answer": "Am Samstag habe ich Freunde getroffen. Am Sonntag habe ich Deutsch gelernt und für meine Familie gekocht."
+            },
+            {
+              "question": "Mit wem hast du das Wochenende verbracht?",
+              "answer": "Am Samstag war ich mit meinen Freunden zusammen. Den Sonntag habe ich mit meiner Familie verbracht."
+            }
+          ]
+        },
+        {
+          "term": "Ausflug",
+          "examples": [
+            {
+              "question": "Wohin machst du gern einen Ausflug?",
+              "answer": "Ich fahre gern mit Freunden ans Meer. Dort schwimmen wir und essen zusammen."
+            },
+            {
+              "question": "Mit wem machst du gern Ausflüge?",
+              "answer": "Am liebsten mit meinen Freunden. Wir fahren oft mit dem Fahrrad und machen unterwegs eine Pause."
+            }
+          ]
+        },
+        {
+          "term": "Urlaub",
+          "examples": [
+            {
+              "question": "Wie verbringst du deinen Urlaub gern?",
+              "answer": "Ich fahre gern ans Meer. Dort kann ich schwimmen und mich entspannen."
+            },
+            {
+              "question": "Wo warst du im letzten Urlaub?",
+              "answer": "Ich war mit meiner Familie am Meer. Wir sind viel geschwommen und haben leckeren Fisch gegessen."
+            }
+          ]
+        },
+        {
+          "term": "Ferien",
+          "examples": [
+            {
+              "question": "Welche Pläne habt ihr für die Ferien?",
+              "answer": "Wir fahren auf einen Campingplatz an der Adria. Die ganze Familie kommt mit."
+            },
+            {
+              "question": "Was machst du in den Ferien, wenn du zu Hause bleibst?",
+              "answer": "Ich treffe Freunde und helfe meiner Familie. Außerdem habe ich mehr Zeit für Sport."
+            }
+          ]
+        },
+        {
+          "term": "Reiseziel",
+          "examples": [
+            {
+              "question": "Wohin möchtest du am liebsten reisen?",
+              "answer": "Am liebsten möchte ich nach Japan reisen, weil mich das Essen und die Kultur interessieren."
+            },
+            {
+              "question": "Mit wem möchtest du verreisen?",
+              "answer": "Ich möchte gern mit meiner Schwester verreisen. Wir interessieren uns beide für neue Städte und gutes Essen."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
