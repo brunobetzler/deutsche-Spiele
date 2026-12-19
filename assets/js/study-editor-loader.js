@@ -1,0 +1,14 @@
+/* Register source content before menus and tables are enhanced; load the editor on demand. */
+(() => {
+  const storageKey='deutsche-spiele:edits:v1:'+location.pathname;
+  const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return(h>>>0).toString(36);};
+  const clean=html=>{const t=document.createElement('template');t.innerHTML=html;const allowed=new Set('A ABBR ASIDE AUDIO B BLOCKQUOTE BR CAPTION CIRCLE CODE COL COLGROUP DD DEL DETAILS DIV DL DT EM FIGCAPTION FIGURE G H1 H2 H3 H4 H5 H6 HR I IMG KBD LI LINE MARK OL P PATH POLYGON POLYLINE PRE RECT S SECTION SMALL SOURCE SPAN STRONG SUB SUMMARY SUP SVG TABLE TBODY TD TFOOT TH THEAD TITLE TR U UL BUTTON'.split(' '));t.content.querySelectorAll('*').forEach(e=>{if(!allowed.has(e.tagName.toUpperCase()))e.remove();});t.content.querySelectorAll('*').forEach(e=>{for(const a of [...e.attributes]){if(/^on/i.test(a.name)||/^data-editor/.test(a.name)||['contenteditable','srcdoc','srcset','formaction','formtarget','form','action'].includes(a.name)||(['href','src','xlink:href'].includes(a.name)&&! /^(?:https?:|mailto:|tel:|#|\.?\.?\/|[^:/?#]+(?:[/?#]|$))/i.test(a.value.trim()))||(a.name==='style'&&/url\s*\(|expression|@import|behavior\s*:/i.test(a.value)))e.removeAttribute(a.name);}});return t.innerHTML;};
+  const selector='table,p,li,h1,h2,h3,h4,summary,blockquote,dt,dd';const units=[];
+  document.querySelectorAll(selector).forEach(e=>{if(e.closest('nav,script,style,button,[role="tablist"]')||e.parentElement.closest('[data-editor-unit]')||(e.tagName!=='TABLE'&&e.querySelector('table')))return;const id='u'+units.length;units.push({id,element:e,hash:hash(e.textContent.trim()),original:e.innerHTML});e.dataset.editorUnit=id;});
+  let patches=[];try{patches=JSON.parse(localStorage.getItem(storageKey)||'[]');if(!Array.isArray(patches))patches=[];}catch{}
+  const resolve=p=>units.find(u=>u.id===p.id&&u.hash===p.hash)||units.filter(u=>u.hash===p.hash).length===1&&units.find(u=>u.hash===p.hash);
+  let applied=0;for(const p of patches){if(!p||typeof p.html!=='string')continue;const u=resolve(p);if(u){u.element.innerHTML=clean(p.html);applied++;}}
+  window.StudyEditor={storageKey,units,clean,hash,resolve,applied,patches};
+  const scriptURL=document.currentScript.src;
+  document.addEventListener('DOMContentLoaded',()=>{const launch=document.createElement('button');launch.type='button';launch.className='study-editor-launch';launch.textContent='✎ Edit';launch.setAttribute('aria-label','Edit this page');launch.addEventListener('click',()=>{if(window.StudyEditor.open)return window.StudyEditor.open();launch.disabled=true;const script=document.createElement('script');script.src=new URL('study-editor.js',scriptURL).href;script.onload=()=>window.StudyEditor.open();script.onerror=()=>{launch.disabled=false;launch.textContent='Retry editor';};document.head.append(script);});document.body.append(launch);window.StudyEditor.launch=launch;});
+})();
