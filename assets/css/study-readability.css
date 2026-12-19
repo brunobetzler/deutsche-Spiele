@@ -1,0 +1,37 @@
+/* Shared reading sizes. Loaded last so legacy page styles cannot shrink lesson text. */
+@media screen {
+  :root{--reading-body:21px;--reading-table:20px;--reading-support:19px;--reading-small:16px;--reading-width:1680px;--chapter-body-size:var(--reading-body);--chapter-support-size:var(--reading-support);--chapter-table-size:var(--reading-table);--chapter-title-size:clamp(34px,3.5vw,50px);--chapter-summary-size:22px;--chapter-topic-heading-size:27px;--chapter-prompt-size:clamp(26px,2.5vw,34px)}
+  html body.study-page[class]{font-size:var(--reading-body)!important;line-height:1.7;padding-inline:clamp(16px,2.2vw,42px)}
+  html body.study-page[class]>.container,html body.study-page[class]>.page-container,html body.study-page[class] .study-nav,html body.study-page[class]>.dashboard{width:100%!important;max-width:var(--reading-width)!important}
+  html body.study-page[class] :is(p,li,blockquote,dt,dd,textarea,input,select){font-size:var(--reading-body)!important;line-height:1.7!important}
+  html body.study-page[class] :is(h1,.header h1){font-size:clamp(34px,3.5vw,50px)!important;line-height:1.2!important}
+  html body.study-page[class] h2{font-size:29px!important;line-height:1.35!important}
+  html body.study-page[class] h3{font-size:25px!important;line-height:1.4!important}
+  html body.study-page[class] h4{font-size:22px!important;line-height:1.45!important}
+  html body.study-page[class] details>summary,html body.study-page[class] details>summary[style]{font-size:22px!important;line-height:1.5!important;padding-block:18px!important}
+  html body.study-page[class] table :is(td,th){font-size:var(--reading-table)!important;line-height:1.7!important;padding:16px 18px!important}
+  html body.study-page[class] table :is(td,th) :is(p,div,span,em,strong,b,a,li){font-size:inherit!important;line-height:inherit!important}
+  html body.study-page[class] table thead :is(td,th){font-size:18px!important;line-height:1.5!important}
+  html body.study-page[class] :is(.example-translation,.conversation-translation,.vocabulary-achtung,.study-note,.subtitle,.chapter-topics,.en-text){font-size:var(--reading-support)!important;line-height:1.7!important}
+  html body.study-page[class] table :is(td,th) :is(.example-translation,.conversation-translation,[lang="en"],[data-study-translation]){font-size:var(--reading-support)!important}
+  html body.study-page[class] :is(small,.topic-title-en,.grammar-group-en,.grammar-group-description-en,.vocabulary-pattern,.vocabulary-pattern span,.badge,.genitiv-ending-badge,.speaking-level,.speaking-followup,.exam-status,.exam-eyebrow,.eyebrow,.feature-eyebrow,.conversation-kicker){font-size:var(--reading-small)!important;line-height:1.5!important}
+  html body.study-page[class] :is(button,.study-home,.study-brand,.filter-btn,.chip,.exam-primary-link,.reference-link,.level-link,.topic-switcher a,.study-navigation>a,.exam-navigation a,.exam-resource-links a,.workspace-navigation a){font-size:19px!important;line-height:1.5!important}
+  html body.study-page[class] :is(button,input,select,.study-home,.filter-btn,.chip){min-height:44px}
+  html body.study-page[class] :is(.study-navigation,.exam-navigation,.workspace-navigation,.topic-switcher) :is(small,span){font-size:var(--reading-small)!important;line-height:1.5!important}
+  html body.study-page[class] :is(.reference-link,.exam-feature-shortcuts a,.exam-speaking-paths a) strong{font-size:21px!important}
+  html body.study-page[class] :is(.exam-feature-copy p,.exam-feature-copy p [lang="en"],.exam-overview-heading [lang="en"],.exam-page-heading [lang="en"],.exam-feature-shortcuts small,.exam-speaking-paths small,.exam-part1-navigation a,.exam-next-levels .exam-level-grid span){font-size:var(--reading-support)!important;line-height:1.6!important}
+  html body.study-page[class] .speaking-map-branches>li{font-size:var(--reading-support)!important;line-height:1.6!important}
+  html body.study-page[class] :is(.table-wrap,.study-table-scroll){max-width:100%;overflow-x:auto}
+  html body.study-page[class] :is(.reference-sheet,.sheet-card,.exam-area,.conversation-words,.exercise-content,.table-card,.topic-group-page){min-width:0}
+  html body.study-page[class] .study-navigation[data-study-navigation="sticky"]>a{max-width:340px}
+  @media(min-width:1000px){html body.study-page[class] .dashboard{max-width:1760px!important}html body.study-page[class] .sheet-card{padding:30px}html body.study-page[class] .conversation-words{gap:30px}}
+  @media(max-width:750px){:root{--reading-body:18px;--reading-table:18px;--reading-support:17px;--reading-small:15px}html body.study-page[class]{padding-inline:12px}html body.study-page[class] :is(h1,.header h1){font-size:32px!important}html body.study-page[class] h2{font-size:25px!important}html body.study-page[class] h3{font-size:22px!important}html body.study-page[class] details>summary,html body.study-page[class] details>summary[style]{font-size:19px!important}html body.study-page[class] table :is(td,th){padding:13px 14px!important}html body.study-page[class] table thead :is(td,th){font-size:17px!important}html body.study-page[class] .exam-part1-navigation{grid-template-columns:1fr}html body.study-page[class] .exam-speaking-paths{grid-template-columns:1fr}}
+}
+@media screen {
+  html body.study-page.study-reference[class] table :is(td,th){font-size:var(--reading-table)!important;line-height:1.7!important}
+  html body.study-page.study-reference[class] table thead :is(td,th){font-size:18px!important}
+  html body.study-page[class] :is(.chapter-theme-links a,.chapter-theme-links li,.reference-link p,.grammar-group-description,.topic-tab-label,.tb-title){font-size:var(--reading-support)!important;line-height:1.6!important}
+  html body.study-page[class] :is(.study-example-count,.topic-count,.chapter-menu-label,.tb-sub,.en-sub,.vi-sub,.ex-en,.syntax-desc,.syntax-trans,.pill,.hero-meta,.tag,.study-table-controls){font-size:var(--reading-small)!important;line-height:1.5!important}
+  html body.study-page.study-chapter .topic-switcher::before{font-size:var(--reading-small)!important}
+  @media(max-width:750px){html body.study-page.study-reference[class] table thead :is(td,th){font-size:17px!important}}
+}
