@@ -22,6 +22,11 @@
               "question": "Was gefällt dir besonders an deinem Heimatland?",
               "answer": "Mir gefällt besonders das Essen, weil es frisch und abwechslungsreich ist. Außerdem finde ich es schön, dass meine Familie dort lebt.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was vermisst du, wenn du lange nicht zu Hause bist?",
+              "answer": "Ich vermisse vor allem meine Familie und das Essen zu Hause. Deshalb telefoniere ich oft mit meinen Eltern und besuche sie, wenn ich Zeit habe.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -42,6 +47,11 @@
               "question": "Was gefällt dir an deinem Wohnort und was gefällt dir nicht?",
               "answer": "Ich mag die vielen kleinen Geschäfte und Cafés in meiner Nähe. Der Verkehr ist aber oft laut und die Busse sind sehr voll.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du gern in deiner Nähe?",
+              "answer": "Ich gehe gern in ein kleines Café in meiner Nähe. Dort treffe ich manchmal meine Schwester, und wir erzählen uns von unserer Woche.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -62,6 +72,11 @@
               "question": "Was möchtest du zuerst machen, wenn du in Deutschland bist?",
               "answer": "Zuerst möchte ich meine neue Stadt kennenlernen und einen Deutschkurs besuchen. Ich möchte auch mit meinen Nachbarn sprechen, damit ich schnell Kontakte finde.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wen möchtest du in Deutschland kennenlernen?",
+              "answer": "Ich möchte meine zukünftigen Kollegen und meine Nachbarn kennenlernen. Wenn wir uns regelmäßig unterhalten, kann ich neue Kontakte finden und mein Deutsch üben.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -82,6 +97,11 @@
               "question": "Wie bleibt ihr in Kontakt, wenn jemand weit weg wohnt?",
               "answer": "Wir telefonieren regelmäßig und schicken uns Fotos. So wissen wir, wie es den anderen geht, auch wenn wir uns nicht oft sehen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wann habt ihr als Familie besonders viel Zeit füreinander?",
+              "answer": "Am meisten Zeit haben wir an Feiertagen, wenn meine Schwester und ich unsere Eltern besuchen. Dann kochen wir zusammen und erzählen uns, was es Neues gibt.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -102,6 +122,11 @@
               "question": "Was hast du von deinen Eltern gelernt?",
               "answer": "Von meinen Eltern habe ich gelernt, anderen Menschen zu helfen. Wenn jemand in der Familie ein Problem hat, suchen wir gemeinsam eine Lösung.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du gern, wenn du deine Eltern besuchst?",
+              "answer": "Ich esse gern mit meinen Eltern und höre zu, wenn sie von ihrem Alltag erzählen. Danach helfe ich im Haushalt, damit sie sich etwas ausruhen können.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -122,6 +147,11 @@
               "question": "Was machst du gern mit deiner Schwester und warum?",
               "answer": "Ich koche gern mit meiner Schwester, weil wir dabei Zeit zum Reden haben. Danach essen wir zusammen und sehen manchmal einen Film.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wobei helft ihr euch im Alltag?",
+              "answer": "Meine Schwester und ich helfen uns zum Beispiel beim Einkaufen oder bei wichtigen Terminen. Wenn einer von uns ein Problem hat, sprechen wir darüber und suchen gemeinsam eine Lösung.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -142,6 +172,11 @@
               "question": "Was möchtest du gern mit deinen Kindern machen, wenn du später welche hast?",
               "answer": "Ich möchte viel mit ihnen draußen spielen und ihnen Bücher vorlesen. Das finde ich wichtig, weil Kinder dabei viel lernen und Spaß haben.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Verbringst du gern Zeit mit Kindern?",
+              "answer": "Ja, ich spiele manchmal mit den Kindern meiner Verwandten, und das macht mir Spaß. Eigene Kinder möchte ich im Moment aber noch nicht haben, weil ich zuerst meine Ausbildung machen möchte.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -162,6 +197,11 @@
               "question": "Was habt ihr bei eurem letzten Familienbesuch gemacht?",
               "answer": "Wir haben meine Großeltern besucht und zusammen zu Mittag gegessen. Danach haben sie uns alte Fotos gezeigt und von früher erzählt.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Mit wem in deiner Familie hast du besonders viel Kontakt?",
+              "answer": "Mit meiner Schwester habe ich besonders viel Kontakt, weil wir beide in Ho-Chi-Minh-Stadt leben. Mit meinen Eltern in Dong Nai telefoniere ich mehrmals pro Woche.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -187,6 +227,11 @@
               "question": "Was ist dir bei einem guten Freund wichtig?",
               "answer": "Mir ist wichtig, dass ein Freund ehrlich ist und gut zuhört. Wenn ich Hilfe brauche, möchte ich mit ihm offen sprechen können.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie hast du deinen besten Freund kennengelernt?",
+              "answer": "Ich habe meinen besten Freund in der Schule kennengelernt. Wir haben oft zusammen gelernt und sind auch nach der Schulzeit in Kontakt geblieben.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -207,6 +252,11 @@
               "question": "Warum verbringst du gern Zeit mit deinem besten Freund?",
               "answer": "Ich verbringe gern Zeit mit ihm, weil wir ähnliche Hobbys haben. Er bringt mich oft zum Lachen und hilft mir, wenn ich ein Problem habe.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was gefällt dir besonders an deinem Freund?",
+              "answer": "Mir gefällt besonders, dass er freundlich ist und gut zuhört. Auch wenn ich schlechte Laune habe, bringt er mich oft zum Lachen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -227,6 +277,11 @@
               "question": "Wie möchtest du angesprochen werden, wenn du neue Leute kennenlernst?",
               "answer": "Die Leute können mich gern mit meinem Vornamen Linh ansprechen. Das finde ich freundlich und persönlich.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Hat dein Vorname eine besondere Bedeutung?",
+              "answer": "Das weiß ich nicht genau. Meine Eltern haben den Namen ausgesucht, weil er ihnen gut gefallen hat.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -248,6 +303,11 @@
               "question": "Was macht ihr, wenn ihr euch wegen des Wetters nicht draußen treffen könnt?",
               "answer": "Dann treffen wir uns bei mir zu Hause und kochen zusammen. Manchmal spielen wir Karten oder sehen einen Film.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie verabredet ihr euch normalerweise?",
+              "answer": "Wir schreiben uns meistens zuerst eine Nachricht und fragen, wer Zeit hat. Danach entscheiden wir gemeinsam, wann und wo wir uns treffen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -269,6 +329,11 @@
               "question": "Was machst du, wenn du dich mit jemandem gestritten hast?",
               "answer": "Zuerst versuche ich, ruhig zu werden. Danach spreche ich mit der Person und entschuldige mich, wenn ich einen Fehler gemacht habe.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was hilft euch, damit ihr euch weniger streitet?",
+              "answer": "Es hilft uns, Aufgaben vorher klar zu verteilen und einander zuzuhören. Wenn mich etwas stört, versuche ich, ruhig darüber zu sprechen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -290,6 +355,11 @@
               "question": "Was machst du, wenn du in einem Gespräch etwas nicht verstehst?",
               "answer": "Ich bitte die Person, den Satz noch einmal langsam zu sagen. Wenn ich ein Wort nicht kenne, frage ich nach seiner Bedeutung.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Unterhältst du dich lieber persönlich oder am Telefon?",
+              "answer": "Am liebsten spreche ich persönlich mit anderen, weil wir dann in Ruhe Zeit miteinander verbringen können. Wenn meine Familie weit weg ist, telefoniere ich aber auch gern.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -311,6 +381,11 @@
               "question": "Wie bedankst du dich, wenn dir jemand besonders geholfen hat?",
               "answer": "Ich sage der Person, warum ihre Hilfe für mich wichtig war. Manchmal lade ich sie zum Essen ein oder bringe ein kleines Geschenk mit.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wann hat sich zuletzt jemand bei dir bedankt?",
+              "answer": "Meine Schwester hat sich letzte Woche bei mir bedankt, weil ich ihr beim Einkaufen geholfen habe. Das hat mich gefreut, denn wir unterstützen uns gern.",
+              "difficulty": "conversation"
             }
           ]
         }
@@ -338,6 +413,11 @@
               "question": "Was würdest du an deiner Schule gern ändern?",
               "answer": "Ich möchte gern längere Pausen haben, weil wir uns dann besser erholen können. Außerdem wünsche ich mir mehr praktische Aufgaben im Unterricht.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welche Erinnerung an deine Schulzeit ist besonders schön?",
+              "answer": "Ich erinnere mich gern an unsere Klassenfahrt, weil wir viel zusammen unternommen haben. Besonders schön war, dass wir auch außerhalb des Unterrichts Zeit miteinander hatten.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -358,6 +438,11 @@
               "question": "Wie helft ihr euch in deiner Klasse beim Lernen?",
               "answer": "Wir erklären uns schwierige Aufgaben und üben vor Prüfungen zusammen. Ich helfe gern bei den Hausaufgaben und lerne dabei selbst etwas dazu.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was macht ihr gern zusammen außerhalb des Unterrichts?",
+              "answer": "Manchmal gehen wir nach dem Kurs zusammen etwas essen. Dabei sprechen wir über unseren Alltag und lernen uns besser kennen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -378,6 +463,11 @@
               "question": "Warum sind Pausen für dich wichtig?",
               "answer": "In den Pausen kann ich mich bewegen und mit meinen Freunden sprechen. Danach kann ich im Unterricht wieder besser aufpassen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Verbringst du die Pause lieber drinnen oder draußen?",
+              "answer": "Bei gutem Wetter gehe ich lieber nach draußen, weil mir die frische Luft guttut. Wenn es regnet, bleibe ich im Gebäude und spreche mit meinen Freunden.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -398,6 +488,11 @@
               "question": "Was machst du, wenn du deinen Bus zur Schule verpasst?",
               "answer": "Ich nehme den nächsten Bus und informiere meine Lehrerin. Wenn es sehr dringend ist, fährt mich manchmal mein Vater zur Schule.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du unterwegs zur Schule?",
+              "answer": "Im Bus höre ich oft Musik oder wiederhole deutsche Wörter. Wenn ein Freund mitfährt, unterhalten wir uns über den nächsten Unterricht.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -418,6 +513,11 @@
               "question": "Welche Fremdsprache sprichst du am besten und warum?",
               "answer": "Englisch spreche ich am besten, weil ich es schon in der Schule gelernt habe. Ich sehe auch oft englische Videos und übe dabei neue Wörter.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wann benutzt du eine Fremdsprache außerhalb des Kurses?",
+              "answer": "Ich benutze Englisch manchmal im Internet und versuche, kurze deutsche Texte zu lesen. So merke ich, welche Wörter ich schon kenne und welche ich noch lernen muss.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -438,6 +538,11 @@
               "question": "Was findest du beim Deutschlernen schwierig und wie übst du das?",
               "answer": "Ich finde die Artikel schwierig, weil ich sie oft verwechsle. Deshalb lerne ich jedes neue Nomen mit einem Beispielsatz und wiederhole es regelmäßig.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie übst du Deutsch, wenn du allein bist?",
+              "answer": "Ich höre kurze Dialoge und spreche die Sätze laut nach. Manchmal erzähle ich auch auf Deutsch, was ich an diesem Tag gemacht habe.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -458,6 +563,11 @@
               "question": "Was machst du, wenn du beim Lernen etwas nicht verstehst?",
               "answer": "Ich lese zuerst noch einmal das Beispiel und suche nach einfachen Erklärungen. Wenn das nicht hilft, frage ich meine Lehrerin oder einen Freund.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Lernst du lieber mit einem Buch oder mit einer App?",
+              "answer": "Mit einem Buch lerne ich gern Grammatik, weil ich die Regeln und Beispiele zusammen sehe. Mit einer App wiederhole ich unterwegs neue Wörter.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -478,6 +588,11 @@
               "question": "Lernst du lieber allein oder mit anderen und warum?",
               "answer": "Ich lerne neue Wörter gern allein, weil ich mich dann gut konzentrieren kann. Sprechen übe ich aber lieber mit anderen, denn dabei kann ich direkt Fragen stellen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welche Aufgabe im Unterricht macht dir besonders viel Spaß?",
+              "answer": "Mir machen kurze Rollenspiele besonders viel Spaß, zum Beispiel ein Gespräch im Restaurant. Dabei kann ich frei sprechen und Wörter aus dem Alltag benutzen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -498,6 +613,11 @@
               "question": "Warum möchtest du nach dem Abitur ins Ausland gehen?",
               "answer": "Ich möchte für ein Jahr nach England gehen, um mein Englisch zu verbessern. Außerdem möchte ich neue Menschen kennenlernen und selbstständiger werden.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wer hilft dir bei deinen Plänen nach dem Abitur?",
+              "answer": "Ich spreche mit meinen Eltern und meiner Schwester über meine Pläne. Sie hören mir zu und helfen mir, Informationen über verschiedene Möglichkeiten zu finden.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -518,6 +638,11 @@
               "question": "Was ist dir bei einem Ausbildungsplatz besonders wichtig?",
               "answer": "Mir sind freundliche Kollegen und eine gute Betreuung wichtig. Ich möchte Fragen stellen können und Schritt für Schritt neue Aufgaben lernen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie bereitest du dich auf deine Ausbildung vor?",
+              "answer": "Ich lerne jeden Tag Deutsch und informiere mich über die Aufgaben in meinem Wunschberuf. Außerdem übe ich, mich vorzustellen und Fragen im Vorstellungsgespräch zu beantworten.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -538,6 +663,11 @@
               "question": "Was ist dir bei deinem zukünftigen Beruf wichtig und warum?",
               "answer": "Ich möchte eine sinnvolle Arbeit haben und anderen Menschen helfen. Gute Arbeitszeiten sind mir auch wichtig, damit ich genug Zeit für meine Familie habe.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Möchtest du bei der Arbeit lieber allein oder im Team arbeiten?",
+              "answer": "Ich arbeite lieber im Team, weil wir uns gegenseitig helfen können. Manche Aufgaben erledige ich aber auch gern allein, wenn ich mich gut konzentrieren muss.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -558,6 +688,11 @@
               "question": "Warum passt die Uhrzeit deines Kurses gut zu deinem Alltag?",
               "answer": "Der Kurs beginnt um acht Uhr, und das passt gut zu meinem Tagesablauf. Am Nachmittag habe ich dann Zeit für Hausaufgaben und andere Termine.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du normalerweise vor dem Unterricht?",
+              "answer": "Vor dem Unterricht frühstücke ich und kontrolliere, ob ich meine Bücher und Hefte eingepackt habe. Wenn ich früh ankomme, spreche ich noch kurz mit meinen Mitschülern.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -578,6 +713,11 @@
               "question": "Warum fährst du mit dem Bus zum Kurs?",
               "answer": "Die Bushaltestelle ist direkt bei meiner Wohnung, und die Fahrt ist nicht teuer. Unterwegs kann ich Musik hören und muss keinen Parkplatz suchen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du, wenn du zu spät zum Kurs kommst?",
+              "answer": "Ich informiere meine Lehrerin und entschuldige mich, wenn ich ankomme. Danach frage ich einen Mitschüler, was wir schon gemacht haben.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -598,6 +738,11 @@
               "question": "Was machst du, wenn bei der Arbeit sehr viel los ist?",
               "answer": "Ich versuche, ruhig zu bleiben und eine Aufgabe nach der anderen zu machen. Wenn ich Hilfe brauche, frage ich meine Kollegen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welche Aufgabe bei deiner Arbeit machst du besonders gern?",
+              "answer": "Im Café spreche ich besonders gern mit den Gästen und helfe ihnen bei der Auswahl. Ich freue mich, wenn sie zufrieden sind und wiederkommen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -618,6 +763,11 @@
               "question": "Arbeitest du lieber früh oder spät und warum?",
               "answer": "Ich arbeite lieber früh, weil ich morgens viel Energie habe. Dann bin ich am Nachmittag fertig und kann noch Sport machen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du gern nach Feierabend?",
+              "answer": "Nach Feierabend esse ich zuerst etwas und ruhe mich kurz aus. Danach gehe ich gern spazieren oder telefoniere mit meiner Familie.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -638,6 +788,11 @@
               "question": "Welche Nachteile hat dein Traumberuf?",
               "answer": "Als Pflegefachmann muss man manchmal nachts und am Wochenende arbeiten. Die Arbeit kann anstrengend sein, aber es gefällt mir, Menschen zu helfen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Kennst du jemanden, der deinen Traumberuf schon macht?",
+              "answer": "Ja, ich kenne jemanden, der in der Pflege arbeitet, und ich habe mit ihm über den Beruf gesprochen. Er hat mir erzählt, dass die Arbeit anstrengend ist, aber auch viel Freude machen kann.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -658,6 +813,11 @@
               "question": "Möchtest du lieber studieren oder eine Ausbildung machen und warum?",
               "answer": "Zuerst möchte ich eine Ausbildung machen, weil ich gern praktisch lerne. Später kann ich immer noch studieren, wenn ich noch mehr lernen möchte.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wo möchtest du am liebsten studieren?",
+              "answer": "Ich möchte gern in einer Stadt mit guten Busverbindungen und bezahlbaren Wohnungen studieren. Wichtig ist mir auch, dass ich dort leicht neue Leute kennenlernen kann.",
+              "difficulty": "conversation"
             }
           ]
         }
@@ -685,6 +845,11 @@
               "question": "Was möchtest du in deinem Zimmer verändern und warum?",
               "answer": "Ich möchte einen größeren Schreibtisch haben, weil ich dort jeden Tag lerne. Eine kleine Lampe wäre auch praktisch, damit ich abends besser lesen kann.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welcher Platz in deinem Zimmer gefällt dir am besten?",
+              "answer": "Mein Lieblingsplatz ist am Fenster, weil es dort hell ist. Dort lese ich gern oder trinke am Wochenende in Ruhe eine Tasse Tee.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -705,6 +870,11 @@
               "question": "Was ist an deinem Tagesablauf am Wochenende anders?",
               "answer": "Am Wochenende stehe ich später auf und frühstücke in Ruhe. Danach treffe ich Freunde, statt zum Kurs zu gehen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welcher Teil des Tages gefällt dir am besten?",
+              "answer": "Mir gefällt der Abend am besten, weil ich dann mit den wichtigsten Aufgaben fertig bin. Ich kann etwas kochen, Musik hören oder mit meiner Familie telefonieren.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -725,6 +895,11 @@
               "question": "Was ziehst du zu einem wichtigen Termin an und warum?",
               "answer": "Zu einem wichtigen Termin trage ich ein Hemd und eine dunkle Hose. So sehe ich ordentlich aus und fühle mich trotzdem wohl.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wo kaufst du deine Kleidung normalerweise?",
+              "answer": "Ich kaufe Kleidung meistens in Geschäften in meiner Nähe, weil ich sie dort anprobieren kann. Manchmal gehe ich mit meiner Schwester einkaufen, und wir beraten uns gegenseitig.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -745,6 +920,11 @@
               "question": "Wofür sparst du gerade und warum?",
               "answer": "Ich spare gerade für einen Laptop, weil ich ihn zum Lernen brauche. Deshalb kaufe ich im Moment weniger Kleidung und lege jeden Monat etwas Geld zur Seite.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie entscheidest du, wofür du dein Geld ausgibst?",
+              "answer": "Ich bezahle zuerst wichtige Dinge wie Essen und Fahrkarten. Wenn dann noch Geld übrig ist, spare ich einen Teil und kaufe mir manchmal etwas Schönes.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -765,6 +945,11 @@
               "question": "Was muss man beachten, wenn man ein Haustier hat?",
               "answer": "Man muss jeden Tag Zeit für das Tier haben und ihm genug Futter geben. Außerdem braucht es Bewegung und manchmal einen Besuch beim Tierarzt.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wer kümmert sich um dein Haustier, wenn du verreist?",
+              "answer": "Wenn ich verreise, bitte ich jemanden aus meiner Familie, sich um das Tier zu kümmern. Vorher erkläre ich genau, wann es Futter braucht und was sonst wichtig ist.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -785,6 +970,11 @@
               "question": "Was ist dir bei einer neuen Wohnung besonders wichtig?",
               "answer": "Die Wohnung sollte hell sein und nicht zu weit von meinem Kurs entfernt liegen. Eine gute Busverbindung ist mir wichtiger als ein sehr großes Wohnzimmer.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was gefällt dir besonders an deiner Wohnung?",
+              "answer": "Mir gefällt besonders, dass meine Wohnung hell ist und eine gute Busverbindung hat. Außerdem wohne ich gern allein, weil ich meinen Alltag selbst planen kann.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -805,6 +995,11 @@
               "question": "Was machst du, wenn es am Wochenende den ganzen Tag regnet?",
               "answer": "Dann bleibe ich oft zu Hause und koche etwas mit meiner Familie. Manchmal gehe ich mit Freunden ins Kino, weil wir dort nicht nass werden.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Gibt es eine Jahreszeit, die du besonders magst?",
+              "answer": "Ich mag die Zeit, in der es nicht so heiß ist und wenig regnet. Dann kann ich viel draußen unternehmen und muss meine Pläne seltener ändern.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -825,6 +1020,11 @@
               "question": "Kaufst du lieber im Geschäft oder im Internet ein und warum?",
               "answer": "Kleidung kaufe ich lieber im Geschäft, weil ich sie dort anprobieren kann. Bücher bestelle ich manchmal im Internet, wenn ich genau weiß, welches Buch ich möchte.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Gehst du lieber allein oder mit jemandem einkaufen?",
+              "answer": "Lebensmittel kaufe ich meistens allein, weil das schnell geht. Kleidung kaufe ich aber gern mit meiner Schwester, denn ihre Meinung hilft mir bei der Auswahl.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -845,6 +1045,11 @@
               "question": "Welches Verkehrsmittel ist für deinen Alltag am praktischsten und warum?",
               "answer": "Für mich ist der Bus am praktischsten, weil er direkt vor meinem Haus hält. Ich muss nicht selbst fahren und kann unterwegs etwas lesen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du, wenn der Bus sehr voll ist?",
+              "answer": "Wenn ich genug Zeit habe, warte ich auf den nächsten Bus. Sonst steige ich ein und versuche, einen Platz zu finden, an dem ich niemanden störe.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -865,6 +1070,11 @@
               "question": "Was machst du, wenn du auf der Straße ein Tier ohne Besitzer findest?",
               "answer": "Ich frage zuerst die Leute in der Nähe, ob sie das Tier kennen. Wenn niemand helfen kann, rufe ich ein Tierheim an und frage, was ich tun soll.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wo kannst du in deiner Nähe Tiere sehen?",
+              "answer": "Ich sehe oft Hunde und Katzen in meiner Nachbarschaft. Wenn ich meine Eltern auf dem Land besuche, sehe ich auch die Tiere, um die sich mein Vater kümmert.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -886,6 +1096,11 @@
               "question": "Wie bleibst du ruhig, wenn du dich über etwas ärgerst?",
               "answer": "Ich atme tief durch und mache eine kurze Pause. Danach kann ich meistens ruhiger über das Problem sprechen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Mit wem sprichst du, wenn dich etwas ärgert?",
+              "answer": "Meistens spreche ich mit meiner Schwester oder einem guten Freund darüber. Wenn ich die Situation erklärt habe, fühle ich mich oft schon besser.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -907,6 +1122,11 @@
               "question": "Warum ist es wichtig, sich nach einem anstrengenden Tag auszuruhen?",
               "answer": "Nach einem anstrengenden Tag brauche ich eine Pause, damit ich wieder Energie habe. Wenn ich mich gut erhole, kann ich mich am nächsten Tag besser konzentrieren.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Kannst du dich zu Hause besser ausruhen als draußen?",
+              "answer": "Zum Schlafen und Lesen ruhe ich mich lieber zu Hause aus, weil es dort ruhig ist. Nach einem langen Tag am Computer hilft mir aber auch ein Spaziergang draußen.",
+              "difficulty": "conversation"
             }
           ]
         }
@@ -934,6 +1154,11 @@
               "question": "Isst du lieber zu Hause oder im Restaurant und warum?",
               "answer": "Ich esse lieber zu Hause, weil ich dort selbst auswählen kann, was ich koche. Außerdem ist es günstiger und wir können in Ruhe zusammen essen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welches Essen machst du, wenn du wenig Zeit hast?",
+              "answer": "Wenn ich wenig Zeit habe, koche ich Reis mit Gemüse oder mache mir ein einfaches Brot. Das geht schnell, und ich muss nicht viel Geld ausgeben.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -957,6 +1182,11 @@
               "question": "Warum magst du dein Lieblingsessen besonders gern?",
               "answer": "Ich mag Pho besonders gern, weil die Suppe frisch und würzig schmeckt. Sie erinnert mich auch an die gemeinsamen Mahlzeiten mit meiner Familie.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Kochst du dein Lieblingsessen selbst oder lässt du es lieber kochen?",
+              "answer": "Am liebsten esse ich Pho, wenn meine Mutter die Suppe kocht, weil sie besonders gut schmeckt. Ich versuche aber auch, das Gericht selbst zu lernen, damit ich es in meiner eigenen Wohnung machen kann.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -977,6 +1207,11 @@
               "question": "Was trinkst du an heißen Tagen und warum?",
               "answer": "An heißen Tagen trinke ich gern kühles Wasser mit Zitrone. Es schmeckt frisch und enthält keinen Zucker.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was bietest du Gästen gern zu trinken an?",
+              "answer": "Ich biete meinen Gästen meistens Wasser, Tee oder Kaffee an und frage zuerst, was sie mögen. Wenn es sehr heiß ist, mache ich manchmal auch frischen Saft.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -997,6 +1232,11 @@
               "question": "Warum ist Frühstück für dich wichtig?",
               "answer": "Wenn ich frühstücke, habe ich im Unterricht mehr Energie. Ohne Frühstück bekomme ich schnell Hunger und kann mich nicht so gut konzentrieren.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie ist dein Frühstück am Wochenende anders als unter der Woche?",
+              "answer": "Unter der Woche frühstücke ich schnell, bevor ich zum Kurs fahre. Am Wochenende habe ich mehr Zeit und mache mir manchmal ein warmes Frühstück.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1017,6 +1257,11 @@
               "question": "Was kochst du, wenn Freunde zu Besuch kommen?",
               "answer": "Ich koche gern Reis mit Gemüse und Hähnchen, weil ich das gut vorbereiten kann. Meine Freunde helfen beim Schneiden, und danach essen wir zusammen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Von wem hast du kochen gelernt?",
+              "answer": "Ich habe vor allem von meiner Mutter kochen gelernt. Wenn ich sie besuche, schaue ich ihr gern zu und frage nach Tipps für einfache Gerichte.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1037,6 +1282,11 @@
               "question": "Wie versuchst du, dich im Alltag gesund zu ernähren?",
               "answer": "Ich esse jeden Tag Obst und Gemüse und trinke viel Wasser. Wenn ich wenig Zeit habe, bereite ich mir am Abend etwas für den nächsten Tag vor.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was nimmst du zu essen mit, wenn du lange unterwegs bist?",
+              "answer": "Ich nehme meistens Obst, ein belegtes Brot und Wasser mit. So habe ich etwas dabei, wenn ich Hunger bekomme, und muss nicht immer etwas kaufen.",
+              "difficulty": "conversation"
             }
           ]
         }
@@ -1064,6 +1314,11 @@
               "question": "Was machst du, wenn du nur wenig Freizeit hast?",
               "answer": "Dann gehe ich kurz spazieren oder höre Musik, weil ich dabei schnell entspannen kann. Für lange Ausflüge nehme ich mir am Wochenende Zeit.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du lieber mit Freunden als allein?",
+              "answer": "Mit Freunden gehe ich lieber essen oder mache einen Ausflug, weil wir dabei viel reden können. Lesen und Musik hören mache ich dagegen auch gern allein.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1084,6 +1339,11 @@
               "question": "Welches neue Hobby möchtest du ausprobieren und warum?",
               "answer": "Ich möchte gern fotografieren lernen, weil ich auf Reisen schöne Bilder machen möchte. Zuerst möchte ich mit meinem Handy üben.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie bist du zu deinem Hobby gekommen?",
+              "answer": "Ein Freund hat mich einmal zu einer Fahrradtour eingeladen, und das hat mir gut gefallen. Seitdem fahre ich regelmäßig Fahrrad, besonders am Wochenende.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1104,6 +1364,11 @@
               "question": "Fährst du lieber Fahrrad oder spielst du lieber Badminton und warum?",
               "answer": "Mit Freunden spiele ich lieber Badminton, weil wir dabei viel lachen. Wenn ich allein bin, fahre ich lieber Fahrrad und genieße die frische Luft.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Mit wem machst du am liebsten Sport?",
+              "answer": "Am liebsten mache ich mit meinen Freunden Sport, weil wir uns gegenseitig motivieren. Wir verabreden uns vorher, damit wir nicht einfach zu Hause bleiben.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1124,6 +1389,11 @@
               "question": "Wann hilft dir Musik besonders und warum?",
               "answer": "Musik hilft mir besonders nach einem stressigen Tag, weil ich dabei entspannen kann. Beim Lernen höre ich aber lieber keine Musik, damit ich mich gut konzentriere.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Gibt es ein Lied, das du besonders oft hörst?",
+              "answer": "Ja, es gibt ein ruhiges Lied, das ich nach einem langen Tag besonders gern höre. Ich mag die Melodie, weil ich dabei schnell entspannen kann.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1144,6 +1414,11 @@
               "question": "Was machst du, wenn du dein Handy zu Hause vergessen hast?",
               "answer": "Wenn ich es nicht dringend brauche, hole ich es erst am Abend. Für einen wichtigen Anruf bitte ich einen Freund, mir sein Handy kurz zu leihen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wann legst du dein Handy bewusst weg?",
+              "answer": "Beim Lernen und beim Essen mit meiner Familie lege ich mein Handy weg. Dann kann ich mich besser konzentrieren und den anderen richtig zuhören.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1164,6 +1439,11 @@
               "question": "Was findest du am Internet gut und was stört dich?",
               "answer": "Ich finde gut, dass ich schnell Informationen finden und mit meiner Familie sprechen kann. Mich stört aber, dass ich manchmal zu viel Zeit mit kurzen Videos verbringe.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welche Internetseite oder App hilft dir besonders im Alltag?",
+              "answer": "Eine Karten-App hilft mir besonders, wenn ich einen neuen Ort suche oder mit dem Bus fahre. Ich kann vorher die Strecke ansehen und besser planen, wann ich losfahren muss.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1184,6 +1464,11 @@
               "question": "Warum benutzt du zum Lernen einen Computer statt nur dein Handy?",
               "answer": "Auf dem Computer kann ich längere Texte leichter lesen und schreiben. Außerdem sehe ich die Aufgaben besser, weil der Bildschirm größer ist.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du, wenn du am Computer ein Problem hast?",
+              "answer": "Zuerst starte ich das Programm noch einmal und suche nach einer einfachen Lösung. Wenn ich nicht weiterkomme, frage ich einen Freund, der sich gut mit Computern auskennt.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1204,6 +1489,11 @@
               "question": "Spielst du lieber allein oder mit Freunden und warum?",
               "answer": "Ich spiele lieber mit Freunden, weil wir uns dabei unterhalten und zusammen Aufgaben lösen können. Wir spielen meistens nur eine Stunde, damit noch Zeit für andere Dinge bleibt.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie findest du Zeit für Spiele und andere Hobbys?",
+              "answer": "Ich mache zuerst meine Hausaufgaben und erledige wichtige Dinge. Danach spiele ich manchmal eine Stunde, aber ich nehme mir auch Zeit für Freunde und Sport.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1224,6 +1514,11 @@
               "question": "Wann rufst du lieber an, statt eine Nachricht zu schreiben?",
               "answer": "Ich rufe an, wenn etwas dringend ist oder ich viel erzählen möchte. Im Gespräch kann ich direkt nachfragen und bekomme schneller eine Antwort.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wann passt ein Anruf bei deiner Familie am besten?",
+              "answer": "Am besten passt es am Abend, wenn meine Eltern mit der Arbeit fertig sind. Dann haben wir mehr Ruhe und können uns von unserem Tag erzählen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1244,6 +1539,11 @@
               "question": "Was machst du, wenn du eine Nachricht nicht richtig verstehst?",
               "answer": "Ich frage die Person, was sie genau meint. Wenn die Erklärung sehr lang ist, telefoniere ich lieber kurz mit ihr.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welche Nachricht hat dich zuletzt besonders gefreut?",
+              "answer": "Ich habe mich über eine Nachricht von meiner Schwester gefreut, weil sie mich zum Essen eingeladen hat. Wir hatten uns ein paar Tage nicht gesehen und konnten endlich wieder in Ruhe reden.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1264,6 +1564,11 @@
               "question": "Liest du lieber auf Papier oder auf dem Handy und warum?",
               "answer": "Ich lese lieber auf Papier, weil ich dann nicht ständig auf mein Handy schaue. Auf Reisen lese ich aber oft digital, damit ich weniger tragen muss.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welchen Artikel liest du in einer Zeitschrift zuerst?",
+              "answer": "Ich lese zuerst die Artikel über Reisen und interessante Orte. Besonders gern sehe ich mir die Fotos an und überlege, wohin ich selbst einmal fahren möchte.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1284,6 +1589,11 @@
               "question": "Welche Medien helfen dir beim Deutschlernen und wie benutzt du sie?",
               "answer": "Kurze Videos helfen mir, neue Wörter und die Aussprache zu üben. Ich höre einen Satz mehrmals und spreche ihn dann laut nach.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welches Video oder welche Sendung hat dir zuletzt gefallen?",
+              "answer": "Mir hat zuletzt ein kurzes Video über das Leben in Deutschland gefallen. Es hat einfache Alltagssituationen gezeigt, und ich konnte dabei neue deutsche Wörter lernen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1305,6 +1615,11 @@
               "question": "Was empfiehlst du einem Freund, der sich zu Hause langweilt?",
               "answer": "Ich empfehle ihm, ein einfaches Rezept auszuprobieren oder einen Freund anzurufen. Wenn das Wetter gut ist, können wir auch zusammen spazieren gehen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du, wenn sich jemand bei einem Treffen langweilt?",
+              "answer": "Ich frage die Person, worauf sie Lust hat, und schlage etwas vor. Wir können zum Beispiel spazieren gehen oder gemeinsam ein Spiel spielen.",
+              "difficulty": "conversation"
             }
           ]
         }
@@ -1332,6 +1647,11 @@
               "question": "Wie möchtest du deinen nächsten Geburtstag feiern und warum?",
               "answer": "Ich möchte mit ein paar Freunden zusammen kochen und danach einen Film ansehen. Das ist nicht teuer und wir haben viel Zeit zum Reden.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was war an deinem letzten Geburtstag besonders schön?",
+              "answer": "Besonders schön war, dass meine Freunde Zeit für mich hatten und wir zusammen gegessen haben. Wir haben viel gelacht, und ich habe mich über ihre Glückwünsche gefreut.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1352,6 +1672,11 @@
               "question": "Wie suchst du ein passendes Geschenk für jemanden aus?",
               "answer": "Ich überlege zuerst, was die Person gern macht und was sie braucht. Manchmal frage ich ihre Familie, damit ich etwas Passendes finde.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Freust du dich mehr über ein gekauftes oder ein selbst gemachtes Geschenk?",
+              "answer": "Ich freue mich besonders über selbst gemachte Geschenke, weil sie oft sehr persönlich sind. Aber auch ein gekauftes Geschenk finde ich schön, wenn die Person sich Gedanken gemacht hat.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1372,6 +1697,11 @@
               "question": "Wie sieht ein schönes Wochenende für dich aus?",
               "answer": "Am Samstag treffe ich gern Freunde und mache etwas draußen. Am Sonntag möchte ich Zeit für meine Familie haben und mich auf die neue Woche vorbereiten.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Planst du dein Wochenende lieber vorher oder entscheidest du spontan?",
+              "answer": "Wichtige Treffen plane ich gern vorher, damit alle Zeit haben. Ein bisschen Freizeit lasse ich aber offen, weil ich manchmal einfach zu Hause bleiben möchte.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1392,6 +1722,11 @@
               "question": "Was hat dir am letzten Wochenende besonders gefallen und warum?",
               "answer": "Mir hat das gemeinsame Kochen am Samstag besonders gefallen, weil alle mitgeholfen haben. Danach haben wir lange geredet und viel gelacht.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Möchtest du etwas vom letzten Wochenende bald wiederholen?",
+              "answer": "Ja, ich möchte bald wieder mit meinen Freunden zusammen kochen. Das Essen war lecker, und wir hatten dabei viel Zeit zum Reden.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1412,6 +1747,11 @@
               "question": "Was nimmst du für einen Tagesausflug mit und warum?",
               "answer": "Ich nehme Wasser, etwas zu essen und eine leichte Jacke mit. So muss ich unterwegs nicht alles kaufen und bin auch bei kühlem Wetter gut vorbereitet.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie entscheidet ihr, wohin ihr einen Ausflug macht?",
+              "answer": "Zuerst sammeln wir Ideen und schauen, wie weit die Orte entfernt sind. Dann wählen wir gemeinsam etwas aus, das allen gefällt und nicht zu teuer ist.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1432,6 +1772,11 @@
               "question": "Machst du lieber einen ruhigen oder einen aktiven Urlaub und warum?",
               "answer": "Ich mache lieber einen ruhigen Urlaub am Meer, weil ich mich vom Alltag erholen möchte. Ein paar Ausflüge finde ich aber auch schön, damit ich die Gegend kennenlerne.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was ist dir bei einer Unterkunft im Urlaub besonders wichtig?",
+              "answer": "Mir ist wichtig, dass die Unterkunft sauber und ruhig ist. Sie sollte auch eine gute Lage haben, damit ich nicht jeden Tag lange fahren muss.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1452,6 +1797,11 @@
               "question": "Was möchtest du in den nächsten Ferien zum ersten Mal machen?",
               "answer": "Ich möchte zum ersten Mal mit Freunden zelten gehen. Wir wollen einen Campingplatz in der Nähe suchen, damit die Fahrt nicht zu lange dauert.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Mit wem möchtest du deine nächsten Ferien verbringen?",
+              "answer": "Ich möchte einen Teil der Ferien mit meiner Familie verbringen und meine Eltern besuchen. Für ein paar Tage möchte ich aber auch mit Freunden etwas unternehmen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1472,6 +1822,11 @@
               "question": "Warum möchtest du nach Japan reisen und was möchtest du dort machen?",
               "answer": "Ich möchte nach Japan reisen, weil mich das Essen und die Kultur interessieren. Dort möchte ich Tokio besuchen und verschiedene Gerichte probieren.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie informierst du dich über ein neues Reiseziel?",
+              "answer": "Ich lese zuerst einfache Informationen im Internet und sehe mir Fotos an. Danach frage ich Freunde nach Tipps, wenn sie schon einmal dort waren.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1492,6 +1847,11 @@
               "question": "Wie unterscheidet sich Weihnachten bei dir vom Neujahrsfest?",
               "answer": "Weihnachten verbringe ich eher mit Freunden und wir machen kleine Geschenke. Beim vietnamesischen Neujahrsfest treffe ich dagegen viele Verwandte und wir feiern mehrere Tage.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Mit wem würdest du Weihnachten gern verbringen?",
+              "answer": "Ich würde Weihnachten gern mit meiner Schwester und ein paar Freunden verbringen. Wir könnten zusammen kochen, Musik hören und kleine Geschenke austauschen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1512,6 +1872,11 @@
               "question": "Warum ist dein Lieblingsfest für dich wichtig?",
               "answer": "Das vietnamesische Neujahrsfest ist mir wichtig, weil dann die ganze Familie zusammenkommt. Wir nehmen uns Zeit füreinander und wünschen uns Glück für das neue Jahr.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Welches Essen gehört für dich zu deinem Lieblingsfest?",
+              "answer": "Zum vietnamesischen Neujahrsfest gehören für mich traditionelle Gerichte mit Reis. Am schönsten finde ich, dass wir sie mit der ganzen Familie zusammen essen.",
+              "difficulty": "conversation"
             }
           ]
         },
@@ -1533,6 +1898,11 @@
               "question": "Wie bereitest du dich auf etwas vor, auf das du dich freust?",
               "answer": "Vor einem Urlaub plane ich die Fahrt und packe meinen Koffer. Ich spreche auch mit meiner Familie darüber, was wir zusammen machen möchten.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Mit wem sprichst du über etwas, auf das du dich freust?",
+              "answer": "Meistens erzähle ich meiner Schwester oder meinen Freunden davon. Wenn sie sich mit mir freuen, macht mir die Vorbereitung noch mehr Spaß.",
+              "difficulty": "conversation"
             }
           ]
         }
