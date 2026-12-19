@@ -169,6 +169,11 @@
           "term": "Freunde",
           "examples": [
             {
+              "question": "Hast du Freunde?",
+              "answer": "Ja, ich habe ein paar gute Freunde, die ich schon seit der Schule kenne. Wir treffen uns oft am Wochenende und unternehmen etwas zusammen. Wenn ich ein Problem habe, kann ich immer mit ihnen sprechen.",
+              "difficulty": "easy"
+            },
+            {
               "question": "Wie oft triffst du deine Freunde?",
               "answer": "Wir treffen uns meistens am Wochenende und gehen zusammen essen. Wenn das Wetter schön ist, spielen wir auch Badminton im Park.",
               "difficulty": "easy"
@@ -189,8 +194,8 @@
           "term": "Eine Person beschreiben",
           "examples": [
             {
-              "question": "Kannst du deine Freundin beschreiben?",
-              "answer": "Ja, sie ist ziemlich klein und hat dunkle Haare. Sie ist immer sehr lustig.",
+              "question": "Kannst du deinen Freund beschreiben?",
+              "answer": "Ja, er ist ein bisschen größer als ich und hat dunkle Haare. Er ist sehr lustig, und wir lachen oft zusammen.",
               "difficulty": "easy"
             },
             {
