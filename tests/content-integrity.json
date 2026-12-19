@@ -17,7 +17,7 @@
     "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
     "references/german_verb_conjugation_reference.html": "dad5d3b316d35c9cc7727800d98e5a92129a0ac326a67798fb0d7d1e094c032c",
     "pruefung/index.html": "eab0d64e7ba51c85d4da80f179fbac1edb8f64320bd22442dcc3ef982958afa5",
-    "pruefung/a2.html": "af4cbad6e74eae38faf9bf16cbc77d80a7f5b62b0cde47d4137fc511e5ae9203",
+    "pruefung/a2.html": "24bc3aa8374705396353117c85075347a663bc9a03b048960c34e68a42b254e2",
     "index.html": "5fe82c4a10300fc39c8c82646f07d156b9771547b45d252a8cff96bd69480ffd",
     "chapters/A2/A2_KAPITEL_3.html": "24eb366ffcb346e243b1f0e19ad7597a8aad15d418c8082cd2e5ac171f8f998f",
     "chapters/A2/A2_KAPITEL_2.html": "8ded45465e45d3e6d3208e2c063aae174d8529b69bc3aed7d365b8a103297d05",
@@ -30,8 +30,8 @@
     "chapters/A1/KAPITEL_4_Guten_Appetit.html": "c0efe1df272941e4783119ab11f8821c46f56217287fb96692a0725673078ed4",
     "chapters/A1/KAPITEL_3_In_Hamburg.html": "a84cdd52974ef9ee324b9ae59556b1393ade5cc7ba144eed588218c6b612328b",
     "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html": "dca7afe0c5147453128d44fb437935ae36efab320b22ccf741be9a5b9713bb11",
-    "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "1f6e8dbf828568e0b74c62c9a7fd00638421889922df8aae7f54d82756d2d531",
     "chapters/A1/KAPITEL_1_Guten_Tag.html": "9b1c2eafb1e3bec23fdbae6306a89e54767b7c9a6fbcb8b1c88d4bd7a097d9ba",
+    "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "1f6e8dbf828568e0b74c62c9a7fd00638421889922df8aae7f54d82756d2d531",
     "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "bcaee1e2060928ab8a343c0f1125d2f7c7554f49a19b62b502e3f8c5db7d619b",
     "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "2e6ea41b42186f0ca492824fdef7c34c50200e119ea669b8e65baeb9d80e4d44"
   },
@@ -143,8 +143,8 @@
     "chapters/A1/KAPITEL_4_Guten_Appetit.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL_3_In_Hamburg.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL_1_Guten_Tag.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
   }
