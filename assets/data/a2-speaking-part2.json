@@ -1,0 +1,130 @@
+[
+  {
+    "id": "teil2-schulzeit",
+    "title": "Wie war Ihre Schulzeit?",
+    "titleEn": "What were your school days like?",
+    "promptsDe": "Lieblingsfach · Lieblingslehrer · Noten · Freunde · Schulklub.",
+    "promptsEn": "Favourite subject · Favourite teacher · Grades · Friends · School club.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Questions and keywords for the model</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"50\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Wie war Ihre Schulzeit?</strong><span lang=\"en\">Model presentation</span></div><ol class=\"speaking-map-branches\"><li><strong>Was war Ihr Lieblingsfach?</strong><span lang=\"de\">Englisch; Sprachen lernen</span></li><li><strong>Wer war Ihr Lieblingslehrer?</strong><span lang=\"de\">Frau Weber; freundlich; gut erklärt</span></li><li><strong>Wie waren Ihre Noten?</strong><span lang=\"de\">Englisch / Deutsch gut; Mathe schwieriger</span></li><li><strong>Was machten Sie mit Freunden?</strong><span lang=\"de\">zusammen essen und lernen; heute noch Kontakt</span></li><li><strong>In welchem Schulklub waren Sie?</strong><span lang=\"de\">Theaterklub; kleine Stücke; weniger nervös</span></li></ol></div></figure>",
+    "deHtml": "Meine Schulzeit war insgesamt sehr schön. Mein Lieblingsfach war Englisch, weil ich gern Sprachen lerne. Meine Lieblingslehrerin hieß Frau Weber. Sie war freundlich und hat alles gut erklärt. In Englisch und Deutsch hatte ich gute Noten. Mathe war für mich schwieriger, deshalb habe ich oft mit einer Freundin gelernt. Ich hatte viele Freunde in meiner Klasse. In den Pausen haben wir zusammen gegessen und viel gelacht. Nach dem Unterricht war ich im Theaterklub. Dort haben wir kleine Theaterstücke gespielt. Das hat mir Spaß gemacht, und ich war danach nicht mehr so nervös vor anderen Menschen. Mit zwei Schulfreunden habe ich heute noch Kontakt.",
+    "en": "Overall, my school days were very enjoyable. My favourite subject was English because I enjoy learning languages. My favourite teacher was called Ms Weber. She was friendly and explained everything well. I had good grades in English and German. Maths was harder for me, so I often studied with a friend. I had many friends in my class. During breaks, we ate together and laughed a lot. After lessons, I was in the drama club. We performed short plays there. I enjoyed that, and afterwards I was less nervous in front of other people. I am still in touch with two school friends today.",
+    "openings": [
+      [
+        "Meine Schulzeit war insgesamt sehr schön.",
+        "Overall, my school days were very enjoyable."
+      ],
+      [
+        "Ich denke gern an meine Schulzeit zurück.",
+        "I enjoy looking back on my school days."
+      ],
+      [
+        "Ich habe viele schöne Erinnerungen an meine Schulzeit.",
+        "I have many happy memories of my school days."
+      ],
+      [
+        "In meiner Schulzeit habe ich viel gelernt und gute Freunde gefunden.",
+        "During my school days, I learned a lot and made good friends."
+      ],
+      [
+        "Ich bin meistens gern zur Schule gegangen.",
+        "I usually enjoyed going to school."
+      ]
+    ]
+  },
+  {
+    "id": "teil2-kindheit",
+    "title": "Wie war Ihre Kindheit?",
+    "titleEn": "What was your childhood like?",
+    "promptsDe": "Im Haushalt helfen · Lange am Computer spielen · Süßigkeiten essen · Viele Hausaufgaben · Mit Freunden ausgehen.",
+    "promptsEn": "Helping at home · Spending a long time playing on the computer · Eating sweets · Having lots of homework · Going out with friends.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Questions and keywords for the model</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"50\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Wie war Ihre Kindheit?</strong><span lang=\"en\">Model presentation</span></div><ol class=\"speaking-map-branches\"><li><strong>Wie halfen Sie im Haushalt?</strong><span lang=\"de\">Tisch decken; Zimmer aufräumen</span></li><li><strong>Wie lange spielten Sie am Computer?</strong><span lang=\"de\">eine halbe Stunde am Wochenende</span></li><li><strong>Durften Sie Süßigkeiten essen?</strong><span lang=\"de\">gern, aber nicht jeden Tag</span></li><li><strong>Hatten Sie viele Hausaufgaben?</strong><span lang=\"de\">oft viele; zuerst erledigen</span></li><li><strong>Durften Sie mit Freunden ausgehen?</strong><span lang=\"de\">Fahrrad; Spielplatz oder Bäume; vor Abendessen zurück</span></li></ol></div></figure>",
+    "deHtml": "Meine Kindheit war sehr schön. Ich bin in einem kleinen Dorf aufgewachsen und hatte viel Platz zum Spielen. Zu Hause musste ich im Haushalt helfen. Ich habe den Tisch gedeckt und mein Zimmer aufgeräumt. Am Computer durfte ich nicht lange spielen, meistens nur eine halbe Stunde am Wochenende. Ich habe lieber draußen gespielt. Süßigkeiten habe ich gern gegessen, aber meine Eltern haben sie mir nicht jeden Tag erlaubt. In der Schule hatte ich oft viele Hausaufgaben. Die habe ich immer zuerst gemacht. Danach durfte ich mit meinen Freunden ausgehen. Wir sind Fahrrad gefahren oder haben auf dem Spielplatz gespielt. <span lang=\"de\">(Andere Möglichkeit: Wir sind Fahrrad gefahren oder auf Bäume geklettert.)</span> Vor dem Abendessen musste ich wieder zu Hause sein.",
+    "en": "My childhood was very happy. I grew up in a small village and had plenty of space to play. At home, I had to help with the housework. I set the table and tidied my room. I was not allowed to spend a long time playing on the computer, usually only half an hour at weekends. I preferred playing outdoors. I liked eating sweets, but my parents did not allow them every day. At school, I often had lots of homework. I always did it first. Afterwards, I was allowed to go out with my friends. We rode our bikes or played at the playground. (Another possibility: We rode our bikes or climbed trees.) I had to be home again before dinner.",
+    "openings": [
+      [
+        "Meine Kindheit war sehr schön.",
+        "My childhood was very happy."
+      ],
+      [
+        "Ich erinnere mich gern an meine Kindheit.",
+        "I enjoy remembering my childhood."
+      ],
+      [
+        "Als Kind hatte ich viel Spaß mit meiner Familie und meinen Freunden.",
+        "As a child, I had a lot of fun with my family and friends."
+      ],
+      [
+        "Ich habe viele schöne Erinnerungen an meine Kindheit.",
+        "I have many happy memories of my childhood."
+      ],
+      [
+        "Wenn ich an meine Kindheit denke, denke ich an viel Zeit draußen.",
+        "When I think of my childhood, I think of spending lots of time outdoors."
+      ]
+    ]
+  },
+  {
+    "id": "teil2-sport",
+    "title": "Welche Sportarten treiben Sie?",
+    "titleEn": "What sports do you do?",
+    "promptsDe": "Warum · Wann · Wo · Mit wem · Neue Sportarten probieren.",
+    "promptsEn": "Why · When · Where · Who with · Trying new sports.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Questions and keywords for the model</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"50\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Welche Sportarten treiben Sie?</strong><span lang=\"en\">Model presentation</span></div><ol class=\"speaking-map-branches\"><li><strong>Warum machen Sie Sport?</strong><span lang=\"de\">Fußball und Schwimmen; gesund; entspannt</span></li><li><strong>Wann und wie oft?</strong><span lang=\"de\">Fußball zweimal abends; Schwimmen sonntags</span></li><li><strong>Wo machen Sie Sport?</strong><span lang=\"de\">Sportplatz nahe der Wohnung; Schwimmbad</span></li><li><strong>Mit wem trainieren Sie?</strong><span lang=\"de\">Freunde; Bruder</span></li><li><strong>Was möchten Sie neu ausprobieren?</strong><span lang=\"de\">Badminton; mit Freund; wenig Ausrüstung</span></li></ol></div></figure>",
+    "deHtml": "Ich spiele gern Fußball und gehe auch schwimmen. Sport ist mir wichtig, weil ich gesund bleiben möchte. Außerdem fühle ich mich danach entspannt. Fußball spiele ich zweimal pro Woche am Abend mit meinen Freunden. Wir treffen uns auf einem Sportplatz in der Nähe von meiner Wohnung. Am Sonntag gehe ich manchmal mit meinem Bruder ins Schwimmbad. Dort schwimmen wir ungefähr eine Stunde. Wenn ich unter der Woche wenig Zeit habe, gehe ich wenigstens zu Fuß zur Arbeit. Ich möchte auch gern eine neue Sportart ausprobieren, zum Beispiel Badminton. Das kann ich mit einem Freund spielen. Teure Geräte brauche ich dafür nicht. Am wichtigsten ist für mich, dass Sport Spaß macht.",
+    "en": "I enjoy playing football and also go swimming. Sport is important to me because I want to stay healthy. I also feel relaxed afterwards. I play football with my friends twice a week in the evenings. We meet at a sports ground near my flat. On Sundays, I sometimes go to the swimming pool with my brother. We swim there for about an hour. If I have little time during the week, I at least walk to work. I would also like to try a new sport, for example badminton. I can play it with a friend. I do not need expensive equipment for it. For me, the most important thing is that sport is enjoyable.",
+    "openings": [
+      [
+        "Ich spiele gern Fußball und gehe auch schwimmen.",
+        "I enjoy playing football and also go swimming."
+      ],
+      [
+        "In meiner Freizeit mache ich gern Sport.",
+        "I enjoy doing sport in my free time."
+      ],
+      [
+        "Sport gehört zu meinem Alltag.",
+        "Sport is part of my everyday life."
+      ],
+      [
+        "Ich bewege mich gern und mache regelmäßig Sport.",
+        "I enjoy being active and exercise regularly."
+      ],
+      [
+        "Ich mache gern Sport, weil ich dabei gut entspannen kann.",
+        "I enjoy doing sport because it helps me relax."
+      ]
+    ]
+  },
+  {
+    "id": "teil2-traumberuf",
+    "title": "Was ist Ihr Traumberuf?",
+    "titleEn": "What is your dream job?",
+    "promptsDe": "Vorteile · Nachteile · Gehalt · Freizeit · Arbeitszeit · Arbeitsplatz.",
+    "promptsEn": "Advantages · Disadvantages · Salary · Free time · Working hours · Workplace.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Questions and keywords for the model</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"50\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"50\"/></svg><div class=\"speaking-map-hub\"><strong>Was ist Ihr Traumberuf?</strong><span lang=\"en\">Model presentation</span></div><ol class=\"speaking-map-branches\"><li><strong>Welche Vorteile hat der Beruf?</strong><span lang=\"de\">Pflegefachkraft; Menschen helfen; Neues lernen</span></li><li><strong>Welche Nachteile gibt es?</strong><span lang=\"de\">anstrengend; auch am Wochenende arbeiten</span></li><li><strong>Wie wichtig ist das Gehalt?</strong><span lang=\"de\">fair; viel Geld nicht das Wichtigste</span></li><li><strong>Was machen Sie in der Freizeit?</strong><span lang=\"de\">freie Tage für Familie und Freunde</span></li><li><strong>Welche Arbeitszeiten wünschen Sie sich?</strong><span lang=\"de\">früh / spät; Schichten; Wochenende möglich</span></li><li><strong>Wo möchten Sie arbeiten?</strong><span lang=\"de\">Krankenhaus; freundliches Team; Pflegeausbildung</span></li></ol></div></figure>",
+    "deHtml": "Mein Traumberuf ist Pflegefachkraft. Ich möchte gern in einem Krankenhaus arbeiten und kranken Menschen helfen. Ein großer Vorteil ist für mich der Kontakt mit Menschen. Außerdem lernt man in diesem Beruf jeden Tag etwas Neues. Es gibt aber auch Nachteile: Die Arbeit kann anstrengend sein, und man muss manchmal früh, spät oder am Wochenende arbeiten. Ich wünsche mir ein faires Gehalt, weil die Arbeit wichtig ist. Sehr viel Geld ist für mich aber nicht das Wichtigste. An meinen freien Tagen möchte ich genug Zeit für meine Familie und meine Freunde haben. Im Krankenhaus möchte ich in einem freundlichen Team arbeiten. Deshalb möchte ich eine Ausbildung in der Pflege machen.",
+    "en": "My dream job is to work as a nursing professional. I would like to work in a hospital and help people who are ill. For me, a big advantage is contact with people. You also learn something new every day in this job. However, there are disadvantages too: the work can be tiring, and you sometimes have to work early, late or at weekends. I would like fair pay because the work is important. Earning a lot of money is not the most important thing to me, though. On my days off, I would like to have enough time for my family and friends. At the hospital, I would like to work in a friendly team. That is why I want to train in nursing.",
+    "openings": [
+      [
+        "Mein Traumberuf ist Pflegefachkraft.",
+        "My dream job is to work as a nursing professional."
+      ],
+      [
+        "Später möchte ich als Pflegefachmann arbeiten.",
+        "I would like to work as a nurse in the future."
+      ],
+      [
+        "Ich möchte später in der Pflege arbeiten.",
+        "I would like to work in nursing in the future."
+      ],
+      [
+        "Ich wünsche mir einen Beruf, bei dem ich anderen Menschen helfen kann.",
+        "I would like a job where I can help other people."
+      ],
+      [
+        "Für mich ist Pflegefachmann ein sehr interessanter Beruf.",
+        "For me, nursing is a very interesting profession."
+      ]
+    ]
+  }
+]
