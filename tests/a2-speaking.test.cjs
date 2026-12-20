@@ -9,3 +9,9 @@ for(const t of data.groups.flatMap(g=>g.topics)){assert.deepEqual(t.examples.map
 assert(data.groups.flatMap(g=>g.topics).find(t=>t.term==="Freunde").examples.some(e=>e.question==="Hast du Freunde?"),"Include basic friends question");
 
 assert.equal(data.groups.flatMap(g=>g.topics).filter(t=>t.examples.filter(e=>e.difficulty==="conversation").length===1).length,74,"One additional conversation question per keyword");assert.equal((html.match(/Gespräch vertiefen · A2/g)||[]).length,74,"Label all conversation questions");
+
+const patterns=require('../assets/data/a2-speaking-patterns.json');
+const patternTerms=new Set(patterns.flatMap(p=>p.rows.map(r=>r[0])));
+for(const term of terms)assert(patternTerms.has(term),'Reusable patterns cover keyword: '+term);
+for(const p of patterns)for(const row of p.rows){assert.equal(row.length,3);assert(row.every(s=>typeof s==='string'&&s.trim()));assert(html.includes(row[1]));assert(html.includes(row[2]));}
+assert(html.indexOf('id="teil1-fragemuster"')<html.indexOf('id="teil1-person"'),'Question patterns precede topic groups');

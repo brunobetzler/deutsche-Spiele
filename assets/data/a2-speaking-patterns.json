@@ -149,5 +149,363 @@
         "How often do you go for a walk, and with whom?"
       ]
     ]
+  },
+  {
+    "title": "Wo / Woher / Wohin …?",
+    "en": "Where / Where from / Where to …?",
+    "note": "Ask about a location, origin or destination. Choose the question word that matches the meaning.",
+    "rows": [
+      [
+        "Herkunft",
+        "Woher kommst du?",
+        "Where do you come from?"
+      ],
+      [
+        "Wohnort",
+        "Wo wohnst du?",
+        "Where do you live?"
+      ],
+      [
+        "Land",
+        "In welchem Land möchtest du leben?",
+        "Which country would you like to live in?"
+      ],
+      [
+        "Arbeit",
+        "Wo arbeitest du?",
+        "Where do you work?"
+      ],
+      [
+        "Ausflug",
+        "Wohin machst du gern einen Ausflug?",
+        "Where do you like going on a day trip?"
+      ],
+      [
+        "Reiseziel",
+        "Wohin möchtest du am liebsten reisen?",
+        "Where would you most like to travel?"
+      ]
+    ]
+  },
+  {
+    "title": "Wann …?",
+    "en": "When …?",
+    "note": "Ask about times or occasions. A short direct question works well here.",
+    "rows": [
+      [
+        "Abitur",
+        "Wann machst du dein Abitur?",
+        "When will you take your Abitur school-leaving exams?"
+      ],
+      [
+        "Kursbeginn",
+        "Wann beginnt dein Deutschkurs?",
+        "When does your German course start?"
+      ],
+      [
+        "Arbeitszeit",
+        "Wann beginnt und endet deine Arbeit?",
+        "When does your working day start and finish?"
+      ],
+      [
+        "Ausruhen",
+        "Wann ruhst du dich aus?",
+        "When do you rest?"
+      ],
+      [
+        "Langeweile",
+        "Wann langweilst du dich?",
+        "When do you get bored?"
+      ]
+    ]
+  },
+  {
+    "title": "Wie …?",
+    "en": "How …?",
+    "note": "Adapt Wie with groß, viele, lange or oft, or ask about a description, routine or method.",
+    "rows": [
+      [
+        "Familienname",
+        "Wie ist dein Familienname?",
+        "What is your surname?"
+      ],
+      [
+        "Klasse",
+        "Wie viele Schüler sind in deiner Klasse?",
+        "How many students are in your class?"
+      ],
+      [
+        "Schulweg",
+        "Wie kommst du morgens in die Schule?",
+        "How do you get to school in the morning?"
+      ],
+      [
+        "Kursweg",
+        "Wie kommst du zum Kurs?",
+        "How do you get to your course?"
+      ],
+      [
+        "Zimmer",
+        "Wie sieht dein Zimmer aus?",
+        "What does your room look like?"
+      ],
+      [
+        "Tagesablauf",
+        "Wie sieht dein Tagesablauf aus?",
+        "What is your daily routine like?"
+      ],
+      [
+        "Wohnung",
+        "Wie groß ist deine Wohnung?",
+        "How big is your apartment?"
+      ],
+      [
+        "Internet",
+        "Wie lange bist du täglich im Internet?",
+        "How much time do you spend on the internet each day?"
+      ],
+      [
+        "Telefonieren",
+        "Wie oft telefonierst du mit dem Handy?",
+        "How often do you make calls on your mobile phone?"
+      ],
+      [
+        "Medien",
+        "Wie informierst du dich über aktuelle Nachrichten?",
+        "How do you keep up with current news?"
+      ]
+    ]
+  },
+  {
+    "title": "Was / Welche …?",
+    "en": "What / Which …?",
+    "note": "Ask about a choice, preference, plan or activity. Welche changes to match the noun and case.",
+    "rows": [
+      [
+        "Schulpause",
+        "Was machst du in der Schulpause?",
+        "What do you do during your school break?"
+      ],
+      [
+        "Sprachkenntnisse",
+        "Welche Sprache möchtest du noch lernen?",
+        "Which other language would you like to learn?"
+      ],
+      [
+        "Unterricht",
+        "Was findest du im Unterricht besonders interessant?",
+        "What do you find especially interesting in class?"
+      ],
+      [
+        "Ausbildung",
+        "Welche Ausbildung möchtest du machen?",
+        "What vocational training would you like to do?"
+      ],
+      [
+        "Beruf",
+        "Was möchtest du später beruflich machen?",
+        "What would you like to do for a living in the future?"
+      ],
+      [
+        "Traumberuf",
+        "Was ist dein Traumberuf?",
+        "What is your dream job?"
+      ],
+      [
+        "Kleidung",
+        "Welche Kleidung trägst du gern?",
+        "What clothes do you like wearing?"
+      ],
+      [
+        "Tiere",
+        "Welche Tiere magst du besonders?",
+        "Which animals do you especially like?"
+      ],
+      [
+        "Lieblingsessen",
+        "Was ist dein Lieblingsessen?",
+        "What is your favourite food?"
+      ],
+      [
+        "Lieblingsgetränke",
+        "Was trinkst du am liebsten?",
+        "What do you like drinking most?"
+      ],
+      [
+        "Frühstück",
+        "Was isst du zum Frühstück?",
+        "What do you eat for breakfast?"
+      ],
+      [
+        "Hobbys",
+        "Was machst du am liebsten in deiner Freizeit?",
+        "What do you like doing most in your free time?"
+      ],
+      [
+        "Musik",
+        "Welche Musik hörst du gern?",
+        "What music do you like listening to?"
+      ],
+      [
+        "Computerspiele",
+        "Welche Computerspiele findest du gut?",
+        "Which computer games do you think are good?"
+      ],
+      [
+        "Zeitschriften",
+        "Welche Zeitschriften liest du gern?",
+        "Which magazines do you enjoy reading?"
+      ],
+      [
+        "Ferien",
+        "Welche Pläne habt ihr für die Ferien?",
+        "What plans do you have for the holidays?"
+      ],
+      [
+        "Feste / Lieblingsfest",
+        "Was ist dein Lieblingsfest?",
+        "What is your favourite celebration?"
+      ]
+    ]
+  },
+  {
+    "title": "Mit wem / Bei wem / Wem …?",
+    "en": "With whom / Who …?",
+    "note": "Ask about people. Keep the preposition required by the verb: sich treffen mit, sich bedanken bei; jemandem Nachrichten schreiben uses the dative without a preposition.",
+    "rows": [
+      [
+        "Treffen",
+        "Mit wem triffst du dich oft?",
+        "Who do you often meet up with?"
+      ],
+      [
+        "Streit",
+        "Mit wem streitest du dich manchmal?",
+        "Who do you sometimes argue with?"
+      ],
+      [
+        "Gespräche",
+        "Mit wem unterhältst du dich gern?",
+        "Who do you enjoy chatting with?"
+      ],
+      [
+        "Sich bedanken",
+        "Bei wem bedankst du dich oft?",
+        "Who do you often thank?"
+      ],
+      [
+        "Nachrichten",
+        "Wem schreibst du oft Nachrichten?",
+        "Who do you often send messages to?"
+      ]
+    ]
+  },
+  {
+    "title": "Wofür / Worüber / Worauf …?",
+    "en": "What … for / about / looking forward to?",
+    "note": "Ask about things or topics with the verb’s usual preposition: benutzen für, sich ärgern über, sich freuen auf.",
+    "rows": [
+      [
+        "Ärger",
+        "Worüber ärgerst du dich manchmal?",
+        "What do you sometimes get annoyed about?"
+      ],
+      [
+        "Handy",
+        "Wofür benutzt du dein Handy?",
+        "What do you use your mobile phone for?"
+      ],
+      [
+        "Computer",
+        "Wofür brauchst du den Computer?",
+        "What do you need your computer for?"
+      ],
+      [
+        "Vorfreude",
+        "Worauf freust du dich gerade?",
+        "What are you looking forward to at the moment?"
+      ]
+    ]
+  },
+  {
+    "title": "Hast du / Möchtest du / …?",
+    "en": "Do you have / Would you like / …?",
+    "note": "Put the conjugated verb first. These direct questions suit personal facts and wishes. Listen first; add a follow-up if useful.",
+    "rows": [
+      [
+        "Geschwister",
+        "Hast du Geschwister?",
+        "Do you have any siblings?"
+      ],
+      [
+        "Kinder",
+        "Möchtest du später Kinder haben?",
+        "Would you like to have children in the future?"
+      ],
+      [
+        "Verwandte",
+        "Besuchst du deine Verwandten oft?",
+        "Do you often visit your relatives?"
+      ],
+      [
+        "Eine Person beschreiben",
+        "Kannst du deinen Freund beschreiben?",
+        "Can you describe your friend?"
+      ],
+      [
+        "Studium",
+        "Möchtest du später studieren?",
+        "Would you like to go to university in the future?"
+      ],
+      [
+        "Taschengeld",
+        "Bekommst du Taschengeld?",
+        "Do you get pocket money?"
+      ],
+      [
+        "Haustiere",
+        "Hast du ein Haustier?",
+        "Do you have a pet?"
+      ],
+      [
+        "Ernährung",
+        "Möchtest du weniger Fleisch essen?",
+        "Would you like to eat less meat?"
+      ],
+      [
+        "Weihnachten",
+        "Feierst du Weihnachten?",
+        "Do you celebrate Christmas?"
+      ]
+    ]
+  },
+  {
+    "title": "Was hast du … gemacht / bekommen?",
+    "en": "What did you do / receive …?",
+    "note": "Use Perfekt for a past activity or gift: hast + subject + time expression + past participle.",
+    "rows": [
+      [
+        "Geschenke",
+        "Was hast du zu deinem letzten Geburtstag bekommen?",
+        "What did you get for your last birthday?"
+      ],
+      [
+        "Letztes Wochenende",
+        "Was hast du am letzten Wochenende gemacht?",
+        "What did you do last weekend?"
+      ]
+    ]
+  },
+  {
+    "title": "Warum …?",
+    "en": "Why …?",
+    "note": "Ask for a reason. It can be a complete question or a short follow-up after listening.",
+    "rows": [
+      [
+        "Deutsch lernen",
+        "Warum lernst du Deutsch?",
+        "Why are you learning German?"
+      ]
+    ]
   }
 ]
