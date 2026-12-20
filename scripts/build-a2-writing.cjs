@@ -1,0 +1,23 @@
+const fs = require('node:fs');
+const tasks = require('../assets/data/a2-writing.json');
+const esc = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const paragraphs = (list, lang) => list.map(s => `<p lang="${lang}">${esc(s)}</p>`).join('');
+const translation = content => `<details class="reading-translation"><summary>English translation</summary>${content}</details>`;
+const email = (task, side) => paragraphs([task.salutation[side], ...task.paragraphs.map(p => p[side]), task.closing[side], task.name], side ? 'en' : 'de');
+const cards = tasks.map(t => `<details class="exam-topic conversation-notes" id="${t.id}"><summary>${esc(t.title)} <span class="topic-title-en" lang="en">— ${esc(t.titleEn)}</span></summary><div class="exam-topic-body"><h3>Aufgabe <span lang="en">— Task</span></h3>${paragraphs(t.promptDe, 'de')}<p lang="de"><strong>Hier finden Sie vier Punkte. Wählen Sie drei aus.</strong></p><ol>${t.points.map(p => `<li lang="de">${esc(p[0])}</li>`).join('')}</ol>${translation(paragraphs(t.promptEn, 'en') + '<p lang="en">Choose three of the following four points.</p><ol>' + t.points.map(p => `<li lang="en">${esc(p[1])}</li>`).join('') + '</ol>')}<details data-study-examples><summary>Dein Entwurf: Rückmeldung <span lang="en">— Feedback on your draft</span></summary><div class="exercise-content"><p lang="en">${esc(t.reviewEn)}</p><div class="table-wrap"><table><thead><tr><th>Im Entwurf</th><th>Verbesserung</th><th lang="en">Explanation</th></tr></thead><tbody>${t.corrections.map(r => `<tr><td lang="de">${esc(r[0])}</td><td lang="de">${esc(r[1])}</td><td lang="en">${esc(r[2])}</td></tr>`).join('')}</tbody></table></div></div></details><h3>Überarbeitete E-Mail <span lang="en">— Revised model email</span></h3><p lang="de">Gewählte Punkte: <strong>${t.selected.join(', ')}</strong>.</p><div class="table-wrap"><table><thead><tr><th>Deutsch</th><th lang="en">English translation</th></tr></thead><tbody><tr><td><p lang="de"><strong>Betreff: ${esc(t.subject[0])}</strong></p>${email(t, 0)}</td><td>${translation(`<p lang="en"><strong>Subject: ${esc(t.subject[1])}</strong></p>${email(t, 1)}`)}</td></tr></tbody></table></div><details data-study-examples><summary>Alternative für Punkt ${t.alternative.point} <span lang="en">— Alternative point</span></summary><div class="exercise-content"><p lang="en">To practise a different set of three points, replace the paragraph for point ${t.alternative.replaces} with this sentence for point ${t.alternative.point}. Place an introduction near the start, or a return date after the request.</p><div class="table-wrap"><table><thead><tr><th>Deutsch</th><th lang="en">English translation</th></tr></thead><tbody><tr><td lang="de">${esc(t.alternative.de)}</td><td lang="en">${esc(t.alternative.en)}</td></tr></tbody></table></div></div></details></div></details>`).join('\n');
+const start = '<!-- writing-practice:start -->', end = '<!-- writing-practice:end -->';
+const content = `${start}<h2>Schreiben <span lang="en">— Writing</span></h2><p lang="de">Formelle E-Mails: Aufgabe lesen, drei Punkte wählen und die Antwort klar gliedern.</p><p lang="en">These two worksheet tasks ask you to choose three of four points and give no word limit. The revised models retain your ideas, with an alternative for the unused point. They are practice examples, not guaranteed full-mark answers. Follow the word count and instructions on your actual exam paper.</p><nav data-study-navigation="scroll" class="exam-resource-links" aria-label="Schreibaufgaben">${tasks.map(t => `<a href="#${t.id}">${esc(t.title)}</a>`).join('')}</nav>${cards}<p class="study-note" lang="en">Tasks and draft feedback are based on your uploaded worksheets. Official assessment reference: <a href="https://bfu.goethe.de/a2_mod_2MX5/schreiben.php">Goethe A2 writing tasks and criteria</a>. More examples: <a href="../chapters/A2/A2_KAPITEL_1.html">Kapitel 1 · Briefe und Nachrichten</a>.</p>${end}`;
+const file = 'pruefung/a2.html';
+let html = fs.readFileSync(file, 'utf8');
+if (html.includes(start)) {
+  const a = html.indexOf(start), b = html.indexOf(end, a);
+  if (b < 0) throw Error('Writing end marker missing');
+  html = html.slice(0, a) + content + html.slice(b + end.length);
+} else {
+  const tag = '<section class="sheet-card exam-area" id="schreiben">';
+  const a = html.indexOf(tag) + tag.length, b = html.indexOf('</section>', a);
+  if (a < tag.length || b < 0) throw Error('Writing section missing');
+  html = html.slice(0, a) + content + html.slice(b);
+}
+fs.writeFileSync(file, html);
+console.log(`Built ${tasks.length} writing tasks with model emails and draft feedback.`);

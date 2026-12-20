@@ -1,0 +1,201 @@
+[
+  {
+    "id": "schreiben-kurs-krank",
+    "title": "Wegen Krankheit im Kurs fehlen",
+    "titleEn": "Missing class because of illness",
+    "promptDe": [
+      "Sie besuchen einen Deutsch-Intensivkurs. Leider können Sie nächste Woche nicht in den Kurs kommen, weil Sie krank sind.",
+      "Ihre Kursleiterin Frau Keller hat aber gesagt, dass es nächste Woche einen Modelltest für die Prüfung gibt. Sie möchten trotzdem lernen und fragen, wie das geht.",
+      "Schreiben Sie eine E-Mail an Frau Keller."
+    ],
+    "promptEn": [
+      "You are attending an intensive German course. Unfortunately, you cannot attend next week because you are ill.",
+      "Your course teacher, Ms Keller, has said that there will be a practice test for the exam next week. You still want to study and ask how you can do so.",
+      "Write an email to Ms Keller."
+    ],
+    "points": [
+      [
+        "Warum schreiben Sie?",
+        "Why are you writing?"
+      ],
+      [
+        "Entschuldigung für Ihr Fehlen",
+        "Apologise for your absence"
+      ],
+      [
+        "Wie können Sie zu Hause lernen?",
+        "How can you study at home?"
+      ],
+      [
+        "Wann kommen Sie wieder in den Kurs?",
+        "When will you return to class?"
+      ]
+    ],
+    "selected": [
+      1,
+      2,
+      3
+    ],
+    "subject": [
+      "Krankmeldung und Modelltest",
+      "Absence due to illness and practice test"
+    ],
+    "salutation": [
+      "Sehr geehrte Frau Keller,",
+      "Dear Ms Keller,"
+    ],
+    "paragraphs": [
+      [
+        "leider kann ich nächste Woche nicht zum Kurs kommen, weil ich mich erkältet habe. Ich habe gehört, dass wir nächste Woche einen Modelltest für die Prüfung haben.",
+        "Unfortunately, I cannot attend class next week because I have caught a cold. I have heard that we have a practice test for the exam next week."
+      ],
+      [
+        "Bitte entschuldigen Sie mein Fehlen.",
+        "Please excuse my absence."
+      ],
+      [
+        "Könnten Sie mir den Modelltest per E-Mail schicken, damit ich zu Hause üben kann?",
+        "Could you send me the practice test by email so I can practise at home?"
+      ],
+      [
+        "Vielen Dank für Ihre Hilfe.",
+        "Thank you for your help."
+      ]
+    ],
+    "closing": [
+      "Mit freundlichen Grüßen",
+      "Kind regards"
+    ],
+    "name": "Vu Nguyen",
+    "alternative": {
+      "point": 4,
+      "replaces": 2,
+      "de": "Ich hoffe, dass ich am Montag in zwei Wochen wieder zum Kurs kommen kann.",
+      "en": "I hope that I can return to class on the Monday two weeks from now."
+    },
+    "reviewEn": "Your draft has the right ideas: illness, the practice test, studying at home and returning to class. The main corrections are word order, the difference between a practice test and the actual exam, and avoiding a definite promise about recovery. The model below selects three worksheet points; the alternative keeps your return-date idea.",
+    "corrections": [
+      [
+        "Prüfung / Modelltest",
+        "Modelltest für die Prüfung",
+        "The worksheet says practice test for the exam, not the actual exam."
+      ],
+      [
+        "nicht … sie schreiben",
+        "nicht zum Kurs kommen",
+        "Make the main problem clear: you cannot attend class. If you mean taking the test, say: Ich kann den Modelltest nicht mitschreiben."
+      ],
+      [
+        "weil ich … mich erkältet habe",
+        "weil ich mich erkältet habe",
+        "Reflexive sich erkälten; the conjugated verb habe ends the weil clause."
+      ],
+      [
+        "Könnten Sie … schicken?",
+        "Könnten Sie mir den Modelltest per E-Mail schicken, damit ich zu Hause üben kann?",
+        "A polite request: mir identifies the recipient; schicken stays at the end of the main question, kann at the end of the damit clause."
+      ],
+      [
+        "… bin ich wieder gesund",
+        "Ich hoffe, dass ich … wieder zum Kurs kommen kann.",
+        "Express an expected return instead of promising that you will definitely be healthy on a specific day."
+      ]
+    ]
+  },
+  {
+    "id": "schreiben-reinigungsstelle",
+    "title": "Bewerbung um eine Reinigungsstelle",
+    "titleEn": "Applying for a cleaning job",
+    "promptDe": [
+      "Am Schwarzen Brett Ihrer Sprachschule haben Sie ein Angebot für eine Reinigungsstelle gefunden. Die Schule sucht eine Person, die zweimal pro Woche die Klassenräume sauber macht.",
+      "Sie möchten sich für diese Arbeit bewerben, weil Sie Zeit haben und Erfahrung mit Reinigung haben. Schreiben Sie eine E-Mail an Herrn Berger."
+    ],
+    "promptEn": [
+      "You have found an advertisement for a cleaning job on your language school’s noticeboard. The school is looking for someone to clean the classrooms twice a week.",
+      "You want to apply because you have time and cleaning experience. Write an email to Mr Berger."
+    ],
+    "points": [
+      [
+        "Warum schreiben Sie?",
+        "Why are you writing?"
+      ],
+      [
+        "Wer sind Sie?",
+        "Who are you?"
+      ],
+      [
+        "Was können Sie?",
+        "What can you do?"
+      ],
+      [
+        "Wie kann man Sie erreichen?",
+        "How can you be contacted?"
+      ]
+    ],
+    "selected": [
+      1,
+      3,
+      4
+    ],
+    "subject": [
+      "Bewerbung um die Reinigungsstelle",
+      "Application for the cleaning job"
+    ],
+    "salutation": [
+      "Sehr geehrter Herr Berger,",
+      "Dear Mr Berger,"
+    ],
+    "paragraphs": [
+      [
+        "ich habe Ihre Anzeige am Schwarzen Brett gesehen und möchte mich gern um die Reinigungsstelle bewerben.",
+        "I saw your advertisement on the noticeboard and would like to apply for the cleaning job."
+      ],
+      [
+        "Ich habe Zeit und bereits Erfahrung in der Reinigung. Deshalb kann ich die Klassenräume zweimal pro Woche gründlich reinigen.",
+        "I have time and already have cleaning experience. I can therefore clean the classrooms thoroughly twice a week."
+      ],
+      [
+        "Sie können mich telefonisch unter 0123 12345678 oder per E-Mail an vu.nguyen@example.com erreichen.",
+        "You can contact me by phone on 0123 12345678 or by email at vu.nguyen@example.com."
+      ],
+      [
+        "Ich freue mich auf Ihre Antwort.",
+        "I look forward to your reply."
+      ]
+    ],
+    "closing": [
+      "Mit freundlichen Grüßen",
+      "Kind regards"
+    ],
+    "name": "Vu Nguyen",
+    "alternative": {
+      "point": 2,
+      "replaces": 4,
+      "de": "Ich heiße Vu Nguyen und bin Student.",
+      "en": "My name is Vu Nguyen and I am a student."
+    },
+    "reviewEn": "Your application is already clear and polite: you explain the job, your availability, your experience and how to contact you. The revision mainly improves standard job-application wording and sentence flow. The main model selects points 1, 3 and 4; your introduction as a student is preserved as an alternative for point 2. The phone number and example.com email are placeholders: replace them when practising.",
+    "corrections": [
+      [
+        "für die Reinigungsstelle bewerben",
+        "mich um die Reinigungsstelle bewerben",
+        "Sich um eine Stelle bewerben is a standard job-application pattern. Your use of für is understandable; um is the usual construction for a specific vacancy."
+      ],
+      [
+        "Erfahrung mit Reinigung",
+        "Erfahrung in der Reinigung",
+        "A natural expression for experience in this field."
+      ],
+      [
+        "Klassenräume … sauber machen",
+        "die Klassenräume zweimal pro Woche gründlich reinigen",
+        "Sauber machen is also correct. Reinigen is a concise, suitable verb in an application."
+      ],
+      [
+        "telefonisch unter … / per E-Mail an …",
+        "Sie können mich telefonisch unter … oder per E-Mail an … erreichen.",
+        "Give a clear way to contact you. Keep Sie and Ihre capitalised in a formal email."
+      ]
+    ]
+  }
+]
