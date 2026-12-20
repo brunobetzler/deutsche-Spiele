@@ -7,162 +7,226 @@
       [
         "Eltern",
         "Was machst du gern, wenn du deine Eltern besuchst?",
-        "What do you like doing when you visit your parents?"
+        "What do you like doing when you visit your parents?",
+        "Wenn ich meine Eltern besuche, esse ich gern mit ihnen zusammen. Danach helfe ich im Haushalt, damit sie sich ausruhen können.",
+        "When I visit my parents, I enjoy eating with them. Afterwards, I help with the housework so they can rest."
       ],
       [
         "Familie",
         "Was machst du gern, wenn deine Familie zusammen ist?",
-        "What do you like doing when your family is together?"
+        "What do you like doing when your family is together?",
+        "Wir kochen gern zusammen und erzählen uns von unserer Woche. Das finde ich schön, weil wir uns nicht jeden Tag sehen.",
+        "We enjoy cooking together and telling each other about our week. I like that because we do not see each other every day."
       ],
       [
         "Freunde",
         "Was machst du gern, wenn du deine Freunde triffst?",
-        "What do you like doing when you meet your friends?"
+        "What do you like doing when you meet your friends?",
+        "Wir gehen gern etwas essen oder trinken zusammen Kaffee. Dabei sprechen wir über unseren Alltag und lachen viel.",
+        "We enjoy going out for something to eat or having coffee together. We talk about our daily lives and laugh a lot."
       ],
       [
         "Freizeit",
         "Was machst du gern, wenn du frei hast?",
-        "What do you like doing when you have time off?"
+        "What do you like doing when you have time off?",
+        "Wenn ich frei habe, fahre ich gern Fahrrad oder treffe Freunde. So kann ich mich bewegen und vom Lernen ausruhen.",
+        "When I have time off, I enjoy cycling or meeting friends. That way, I can exercise and take a break from studying."
       ],
       [
         "Wochenende",
         "Was machst du gern, wenn du am Wochenende zu Hause bist?",
-        "What do you like doing when you are at home at the weekend?"
+        "What do you like doing when you are at home at the weekend?",
+        "Ich koche gern etwas und schaue danach einen Film. Manchmal telefoniere ich auch mit meinen Eltern, weil sie weit weg wohnen.",
+        "I enjoy cooking something and then watching a film. Sometimes I also call my parents because they live far away."
       ],
       [
         "Urlaub",
         "Was machst du gern, wenn du Urlaub hast?",
-        "What do you like doing when you are on holiday?"
+        "What do you like doing when you are on holiday?",
+        "Im Urlaub besuche ich gern neue Orte und probiere das Essen dort. Außerdem mache ich Fotos, damit ich schöne Erinnerungen habe.",
+        "On holiday, I enjoy visiting new places and trying the food there. I also take photos so I have happy memories."
       ],
       [
         "Wetter",
         "Was machst du gern, wenn das Wetter schön ist?",
-        "What do you like doing when the weather is nice?"
+        "What do you like doing when the weather is nice?",
+        "Wenn das Wetter schön ist, gehe ich gern im Park spazieren. Manchmal nehme ich ein Buch mit und lese dort eine Stunde.",
+        "When the weather is nice, I enjoy walking in the park. Sometimes I take a book and read there for an hour."
       ],
       [
         "Abend",
         "Was machst du gern, wenn du abends zu Hause bist?",
-        "What do you like doing when you are at home in the evening?"
+        "What do you like doing when you are at home in the evening?",
+        "Abends koche ich gern und höre dabei Musik. Danach lese ich ein bisschen, bevor ich schlafen gehe.",
+        "In the evening, I enjoy cooking and listening to music at the same time. Afterwards, I read a little before going to sleep."
       ],
       [
         "Schule",
         "Was machst du gern, wenn du eine Pause hast?",
-        "What do you like doing when you have a break?"
+        "What do you like doing when you have a break?",
+        "In der Pause spreche ich gern mit meinen Freunden. Wenn wir genug Zeit haben, essen wir zusammen etwas.",
+        "During breaks, I enjoy talking to my friends. When we have enough time, we eat something together."
       ],
       [
         "Reisen",
         "Was machst du gern, wenn du in einer neuen Stadt bist?",
-        "What do you like doing when you are in a new city?"
+        "What do you like doing when you are in a new city?",
+        "Ich gehe gern zu Fuß durch die Stadt und schaue mir interessante Orte an. Danach esse ich in einem kleinen Restaurant, weil ich gern neue Gerichte probiere.",
+        "I enjoy walking around the city and looking at interesting places. Afterwards, I eat in a small restaurant because I like trying new dishes."
       ],
       [
         "Geburtstag",
         "Was machst du gern, wenn du Geburtstag hast?",
-        "What do you like doing on your birthday?"
+        "What do you like doing on your birthday?",
+        "An meinem Geburtstag esse ich gern mit meiner Familie oder meinen Freunden zusammen. Eine große Party brauche ich nicht, denn ein schöner Abend reicht mir.",
+        "On my birthday, I enjoy having a meal with my family or friends. I do not need a big party because a nice evening is enough for me."
       ],
       [
         "Feiertage",
         "Was machst du gern, wenn du an Feiertagen frei hast?",
-        "What do you like doing when you have days off on public holidays?"
+        "What do you like doing when you have days off on public holidays?",
+        "An Feiertagen besuche ich gern meine Eltern in Dong Nai. Wir essen zusammen und haben endlich Zeit zum Reden.",
+        "On public holidays, I enjoy visiting my parents in Dong Nai. We eat together and finally have time to talk."
       ],
       [
         "Geschwister",
         "Was macht ihr gern, wenn du deine Geschwister triffst?",
-        "What do you like doing together when you meet your siblings?"
+        "What do you like doing together when you meet your siblings?",
+        "Meine Schwester und ich gehen gern zusammen essen. Manchmal kaufen wir auch ein, weil wir einen ähnlichen Geschmack haben.",
+        "My sister and I enjoy going out to eat together. Sometimes we also go shopping because we have similar tastes."
       ],
       [
         "Kinder",
         "Was machst du gern, wenn du Zeit mit Kindern verbringst?",
-        "What do you like doing when you spend time with children?"
+        "What do you like doing when you spend time with children?",
+        "Ich spiele gern mit ihnen oder lese ihnen eine Geschichte vor. Wenn das Wetter schön ist, gehen wir zusammen auf den Spielplatz.",
+        "I enjoy playing with them or reading them a story. When the weather is nice, we go to the playground together."
       ],
       [
         "Verwandte",
         "Was macht ihr zusammen, wenn du deine Verwandten besuchst?",
-        "What do you do together when you visit your relatives?"
+        "What do you do together when you visit your relatives?",
+        "Wir essen zusammen und erzählen uns, was es Neues gibt. Manchmal schauen wir alte Fotos an, weil das schöne Erinnerungen bringt.",
+        "We eat together and tell each other what is new. Sometimes we look at old photos because that brings back happy memories."
       ],
       [
         "Streit",
         "Was machst du, wenn du mit jemandem Streit hast?",
-        "What do you do when you have an argument with someone?"
+        "What do you do when you have an argument with someone?",
+        "Zuerst versuche ich, ruhig zu bleiben und der anderen Person zuzuhören. Danach sprechen wir über das Problem und suchen zusammen eine Lösung.",
+        "First, I try to stay calm and listen to the other person. Afterwards, we talk about the problem and look for a solution together."
       ],
       [
         "Klasse",
         "Was macht ihr zusammen, wenn ihr keinen Unterricht habt?",
-        "What do you do together when you have no classes?"
+        "What do you do together when you have no classes?",
+        "Wir gehen oft zusammen in ein Café oder spielen Fußball. So lernen wir uns auch außerhalb der Schule besser kennen.",
+        "We often go to a café together or play football. That way, we get to know each other better outside school too."
       ],
       [
         "Schulpause",
         "Was machst du, wenn du eine lange Schulpause hast?",
-        "What do you do when you have a long school break?"
+        "What do you do when you have a long school break?",
+        "In einer langen Schulpause esse ich etwas und gehe kurz nach draußen. Danach kann ich mich im Unterricht wieder besser konzentrieren.",
+        "During a long school break, I eat something and go outside briefly. Afterwards, I can concentrate better in class again."
       ],
       [
         "Unterricht",
         "Was machst du, wenn du im Unterricht etwas nicht verstehst?",
-        "What do you do when you do not understand something in class?"
+        "What do you do when you do not understand something in class?",
+        "Ich frage die Lehrerin oder den Lehrer und bitte um ein Beispiel. Zu Hause schaue ich mir das Thema noch einmal an.",
+        "I ask the teacher and request an example. At home, I look at the topic again."
       ],
       [
         "Abitur",
         "Was möchtest du machen, wenn du dein Abitur bestanden hast?",
-        "What would you like to do when you have passed your Abitur exams?"
+        "What would you like to do when you have passed your Abitur exams?",
+        "Wenn ich mein Abitur bestanden habe, möchte ich eine Ausbildung machen. Zuerst möchte ich mich über verschiedene Berufe informieren, damit ich gut wählen kann.",
+        "When I have passed my Abitur exams, I would like to do vocational training. First, I want to find out about different jobs so I can choose well."
       ],
       [
         "Arbeit",
         "Was machst du gern, wenn du bei der Arbeit eine Pause hast?",
-        "What do you like doing when you have a break at work?"
+        "What do you like doing when you have a break at work?",
+        "In meiner Pause gehe ich gern kurz nach draußen und trinke Wasser. Wenn ich mit Kollegen esse, sprechen wir meistens über andere Dinge als die Arbeit.",
+        "During my break, I enjoy going outside briefly and drinking water. When I eat with colleagues, we usually talk about things other than work."
       ],
       [
         "Studium",
         "Was möchtest du studieren, wenn du an die Universität gehst?",
-        "What would you like to study if you go to university?"
+        "What would you like to study if you go to university?",
+        "Ich möchte Informatik studieren, weil ich mich für Computer interessiere. Später möchte ich Programme schreiben und in einem netten Team arbeiten.",
+        "I would like to study computer science because I am interested in computers. Later, I would like to write programs and work in a friendly team."
       ],
       [
         "Kleidung",
         "Was ziehst du an, wenn du mit Freunden ausgehst?",
-        "What do you wear when you go out with friends?"
+        "What do you wear when you go out with friends?",
+        "Meistens ziehe ich eine Jeans und ein sauberes T-Shirt an. Wenn wir in ein schönes Restaurant gehen, trage ich lieber ein Hemd.",
+        "I usually put on jeans and a clean T-shirt. When we go to a nice restaurant, I prefer wearing a shirt."
       ],
       [
         "Taschengeld",
         "Was kaufst du, wenn du Taschengeld bekommst?",
-        "What do you buy when you get pocket money?"
+        "What do you buy when you get pocket money?",
+        "Ich kaufe manchmal ein Buch oder etwas zu essen. Einen Teil spare ich, weil ich später einen neuen Computer kaufen möchte.",
+        "I sometimes buy a book or something to eat. I save some of it because I would like to buy a new computer later."
       ],
       [
         "Ärger",
         "Was machst du, wenn du dich über etwas ärgerst?",
-        "What do you do when you get annoyed about something?"
+        "What do you do when you get annoyed about something?",
+        "Wenn ich mich ärgere, gehe ich zuerst kurz spazieren. Danach spreche ich mit jemandem darüber, weil mir das hilft.",
+        "When I get annoyed, I first go for a short walk. Afterwards, I talk to someone about it because that helps me."
       ],
       [
         "Frühstück",
         "Was isst du zum Frühstück, wenn du wenig Zeit hast?",
-        "What do you eat for breakfast when you have little time?"
+        "What do you eat for breakfast when you have little time?",
+        "Wenn ich wenig Zeit habe, esse ich ein Brot und eine Banane. Das geht schnell und gibt mir genug Energie für den Morgen.",
+        "When I have little time, I eat some bread and a banana. That is quick and gives me enough energy for the morning."
       ],
       [
         "Ernährung",
         "Was isst du, wenn du dich gesund ernähren möchtest?",
-        "What do you eat when you want to eat healthily?"
+        "What do you eat when you want to eat healthily?",
+        "Ich esse viel Gemüse, Obst und Reis und trinke genug Wasser. Außerdem koche ich oft selbst, damit ich weiß, was in meinem Essen ist.",
+        "I eat plenty of vegetables, fruit and rice, and drink enough water. I also often cook for myself so I know what is in my food."
       ],
       [
         "Internet",
         "Was machst du, wenn dein Internet nicht funktioniert?",
-        "What do you do when your internet does not work?"
+        "What do you do when your internet does not work?",
+        "Zuerst starte ich den Router neu und prüfe die Verbindung. Wenn das nicht hilft, benutze ich kurz mein Handy oder mache etwas ohne Internet.",
+        "First, I restart the router and check the connection. If that does not help, I briefly use my phone or do something without the internet."
       ],
       [
         "Computer",
         "Was machst du am Computer, wenn du nicht lernen musst?",
-        "What do you do on the computer when you do not have to study?"
+        "What do you do on the computer when you do not have to study?",
+        "Ich schaue gern Videos oder spiele mit Freunden ein Computerspiel. Ich mache aber regelmäßig Pausen, weil ich nicht den ganzen Tag sitzen möchte.",
+        "I enjoy watching videos or playing a computer game with friends. However, I take regular breaks because I do not want to sit all day."
       ],
       [
         "Langeweile",
         "Was machst du, wenn du dich langweilst?",
-        "What do you do when you are bored?"
+        "What do you do when you are bored?",
+        "Wenn ich mich langweile, rufe ich einen Freund an oder gehe spazieren. Manchmal probiere ich auch ein neues Rezept aus, weil ich gern koche.",
+        "When I am bored, I call a friend or go for a walk. Sometimes I also try a new recipe because I enjoy cooking."
       ],
       [
         "Ferien",
         "Was möchtest du machen, wenn du Ferien hast?",
-        "What would you like to do when you have school holidays?"
+        "What would you like to do when you have school holidays?",
+        "In den Ferien möchte ich meine Eltern besuchen und Zeit mit ihnen verbringen. Außerdem möchte ich Deutsch üben, damit ich nicht alles vergesse.",
+        "During the holidays, I would like to visit my parents and spend time with them. I would also like to practise German so I do not forget everything."
       ],
       [
         "Weihnachten",
         "Was macht ihr zusammen, wenn ihr Weihnachten feiert?",
-        "What do you do together when you celebrate Christmas?"
+        "What do you do together when you celebrate Christmas?",
+        "Wenn wir Weihnachten feiern, kochen wir zusammen und essen am Abend etwas Besonderes. Danach machen wir kleine Geschenke auf und hören Musik.",
+        "When we celebrate Christmas, we cook together and eat something special in the evening. Afterwards, we open small presents and listen to music."
       ]
     ]
   },
@@ -174,57 +238,79 @@
       [
         "Essen",
         "Isst du lieber zu Hause oder im Restaurant und warum?",
-        "Do you prefer eating at home or in a restaurant, and why?"
+        "Do you prefer eating at home or in a restaurant, and why?",
+        "Ich esse lieber zu Hause, weil es günstiger ist und ich selbst kochen kann. Am Wochenende gehe ich aber manchmal mit Freunden ins Restaurant.",
+        "I prefer eating at home because it is cheaper and I can cook for myself. At weekends, however, I sometimes go to a restaurant with friends."
       ],
       [
         "Kochen",
         "Kochst du lieber allein oder mit anderen und warum?",
-        "Do you prefer cooking alone or with others, and why?"
+        "Do you prefer cooking alone or with others, and why?",
+        "Ich koche lieber mit anderen, weil das mehr Spaß macht. Einer schneidet das Gemüse, und der andere kocht den Reis.",
+        "I prefer cooking with others because it is more fun. One person cuts the vegetables and the other cooks the rice."
       ],
       [
         "Sport",
         "Machst du lieber allein oder mit Freunden Sport und warum?",
-        "Do you prefer exercising alone or with friends, and why?"
+        "Do you prefer exercising alone or with friends, and why?",
+        "Ich mache lieber mit Freunden Sport, weil wir uns gegenseitig helfen. Wenn ich allein bin, habe ich manchmal weniger Lust.",
+        "I prefer exercising with friends because we help each other. When I am alone, I sometimes feel less like doing it."
       ],
       [
         "Lernen",
         "Lernst du lieber morgens oder abends und warum?",
-        "Do you prefer studying in the morning or in the evening, and why?"
+        "Do you prefer studying in the morning or in the evening, and why?",
+        "Ich lerne lieber morgens, weil ich dann noch nicht müde bin. Abends wiederhole ich nur kurz die neuen Wörter.",
+        "I prefer studying in the morning because I am not tired yet. In the evening, I only briefly review the new words."
       ],
       [
         "Verkehrsmittel",
         "Fährst du lieber mit dem Bus oder mit dem Fahrrad und warum?",
-        "Do you prefer travelling by bus or by bicycle, and why?"
+        "Do you prefer travelling by bus or by bicycle, and why?",
+        "Ich fahre lieber mit dem Fahrrad, weil ich mich dabei bewege. Wenn es stark regnet, nehme ich aber den Bus.",
+        "I prefer travelling by bicycle because I get exercise. When it rains heavily, however, I take the bus."
       ],
       [
         "Einkaufen",
         "Kaufst du lieber online oder im Geschäft ein und warum?",
-        "Do you prefer shopping online or in a shop, and why?"
+        "Do you prefer shopping online or in a shop, and why?",
+        "Ich kaufe lieber im Geschäft ein, weil ich die Sachen dort sehen und ausprobieren kann. Für kleine Dinge benutze ich manchmal auch das Internet.",
+        "I prefer shopping in a shop because I can see and try things there. For small things, I sometimes also use the internet."
       ],
       [
         "Wohnen",
         "Wohnst du lieber in der Stadt oder auf dem Land und warum?",
-        "Do you prefer living in the city or in the countryside, and why?"
+        "Do you prefer living in the city or in the countryside, and why?",
+        "Ich wohne lieber in der Stadt, weil ich schnell zur Arbeit und zum Deutschkurs komme. Am Wochenende besuche ich gern meine Eltern auf dem Land.",
+        "I prefer living in the city because I can get to work and my German course quickly. At weekends, I enjoy visiting my parents in the countryside."
       ],
       [
         "Urlaub",
         "Machst du lieber am Meer oder in den Bergen Urlaub und warum?",
-        "Do you prefer holidays by the sea or in the mountains, and why?"
+        "Do you prefer holidays by the sea or in the mountains, and why?",
+        "Ich mache lieber am Meer Urlaub, weil ich gern schwimme. Abends gehe ich am Strand spazieren und höre die Wellen.",
+        "I prefer holidays by the sea because I enjoy swimming. In the evening, I walk along the beach and listen to the waves."
       ],
       [
         "Lieblingsgetränke",
         "Was trinkst du lieber: Wasser oder Saft, und warum?",
-        "Which do you prefer drinking: water or juice, and why?"
+        "Which do you prefer drinking: water or juice, and why?",
+        "Ich trinke lieber Wasser, weil es keinen Zucker hat. Saft trinke ich nur manchmal zum Frühstück.",
+        "I prefer drinking water because it has no sugar. I only drink juice sometimes at breakfast."
       ],
       [
         "Computerspiele",
         "Spielst du lieber allein oder mit Freunden und warum?",
-        "Do you prefer playing alone or with friends, and why?"
+        "Do you prefer playing alone or with friends, and why?",
+        "Ich spiele lieber mit Freunden, weil wir dabei reden und lachen können. Wir spielen meistens am Wochenende, wenn alle Zeit haben.",
+        "I prefer playing with friends because we can talk and laugh while playing. We usually play at weekends when everyone has time."
       ],
       [
         "Nachrichten",
         "Schreibst du lieber Nachrichten oder telefonierst du lieber und warum?",
-        "Do you prefer sending messages or making phone calls, and why?"
+        "Do you prefer sending messages or making phone calls, and why?",
+        "Ich schreibe lieber Nachrichten, weil ich dann auch antworten kann, wenn ich wenig Zeit habe. Wenn etwas wichtig ist, telefoniere ich aber lieber.",
+        "I prefer sending messages because I can reply even when I have little time. When something is important, however, I prefer calling."
       ]
     ]
   },
@@ -236,32 +322,44 @@
       [
         "Familie",
         "Wie oft besuchst du deine Eltern und mit wem?",
-        "How often do you visit your parents, and with whom?"
+        "How often do you visit your parents, and with whom?",
+        "Ich besuche meine Eltern ein- oder zweimal im Monat mit meiner Schwester. Wir fahren meistens am Wochenende nach Dong Nai und helfen ihnen im Haushalt.",
+        "I visit my parents once or twice a month with my sister. We usually go to Dong Nai at the weekend and help them with the housework."
       ],
       [
         "Kino",
         "Wie oft gehst du ins Kino und mit wem?",
-        "How often do you go to the cinema, and with whom?"
+        "How often do you go to the cinema, and with whom?",
+        "Ich gehe ungefähr einmal im Monat mit Freunden ins Kino. Danach sprechen wir oft über den Film und essen noch etwas zusammen.",
+        "I go to the cinema with friends about once a month. Afterwards, we often talk about the film and have something to eat together."
       ],
       [
         "Sport",
         "Wie oft machst du Sport und mit wem?",
-        "How often do you exercise, and with whom?"
+        "How often do you exercise, and with whom?",
+        "Ich mache dreimal pro Woche mit einem Freund Sport. Meistens fahren wir Fahrrad oder spielen Badminton, weil uns beides Spaß macht.",
+        "I exercise with a friend three times a week. We usually cycle or play badminton because we enjoy both."
       ],
       [
         "Restaurant",
         "Wie oft gehst du ins Restaurant und mit wem?",
-        "How often do you go to a restaurant, and with whom?"
+        "How often do you go to a restaurant, and with whom?",
+        "Ich gehe etwa zweimal im Monat mit meiner Schwester ins Restaurant. Wir probieren gern neue Gerichte, aber es darf nicht zu teuer sein.",
+        "I go to a restaurant with my sister about twice a month. We enjoy trying new dishes, but it must not be too expensive."
       ],
       [
         "Deutsch",
         "Wie oft übst du Deutsch und mit wem?",
-        "How often do you practise German, and with whom?"
+        "How often do you practise German, and with whom?",
+        "Ich übe jeden Tag Deutsch, manchmal allein und manchmal mit Freunden aus dem Kurs. Zusammen stellen wir uns Fragen, damit wir sicherer sprechen können.",
+        "I practise German every day, sometimes alone and sometimes with friends from my course. Together, we ask each other questions so we can speak more confidently."
       ],
       [
         "Spazierengehen",
         "Wie oft gehst du spazieren und mit wem?",
-        "How often do you go for a walk, and with whom?"
+        "How often do you go for a walk, and with whom?",
+        "Ich gehe fast jeden Abend spazieren, oft mit einem Freund. Dabei sprechen wir über unseren Tag und können uns gut entspannen.",
+        "I go for a walk almost every evening, often with a friend. We talk about our day and can relax well."
       ]
     ]
   },
@@ -273,37 +371,51 @@
       [
         "Sich bedanken",
         "Wie bedankst du dich, wenn dir jemand hilft?",
-        "How do you thank someone when they help you?"
+        "How do you thank someone when they help you?",
+        "Ich sage freundlich Danke und zeige, dass ich mich über die Hilfe freue. Wenn mir jemand sehr geholfen hat, lade ich die Person manchmal zum Essen ein.",
+        "I say thank you warmly and show that I appreciate the help. When someone has helped me a lot, I sometimes invite them for a meal."
       ],
       [
         "Schulweg",
         "Wie kommst du zur Schule, wenn es regnet?",
-        "How do you get to school when it rains?"
+        "How do you get to school when it rains?",
+        "Wenn es regnet, fahre ich mit dem Bus zur Schule. Ich gehe dann etwas früher los, damit ich nicht zu spät komme.",
+        "When it rains, I take the bus to school. I leave a little earlier so I do not arrive late."
       ],
       [
         "Deutsch lernen",
         "Wie übst du Deutsch, wenn du allein zu Hause bist?",
-        "How do you practise German when you are at home alone?"
+        "How do you practise German when you are at home alone?",
+        "Ich höre kurze deutsche Texte und spreche die Sätze laut nach. Danach schreibe ich ein paar eigene Sätze, damit ich die neuen Wörter besser behalten kann.",
+        "I listen to short German texts and repeat the sentences aloud. Afterwards, I write a few sentences of my own so I can remember the new words better."
       ],
       [
         "Kursweg",
         "Wie kommst du zum Kurs, wenn der Bus nicht fährt?",
-        "How do you get to your course when the bus is not running?"
+        "How do you get to your course when the bus is not running?",
+        "Wenn der Bus nicht fährt, fahre ich mit dem Fahrrad zum Kurs. Falls das nicht möglich ist, frage ich meine Schwester, ob sie mich bringen kann.",
+        "When the bus is not running, I cycle to my course. If that is not possible, I ask my sister whether she can take me."
       ],
       [
         "Tagesablauf",
         "Wie sieht dein Tag aus, wenn du frei hast?",
-        "What is your day like when you have time off?"
+        "What is your day like when you have time off?",
+        "Wenn ich frei habe, stehe ich etwas später auf und frühstücke in Ruhe. Danach mache ich den Haushalt und treffe am Nachmittag Freunde.",
+        "When I have time off, I get up a little later and have a relaxed breakfast. Afterwards, I do the housework and meet friends in the afternoon."
       ],
       [
         "Ausruhen",
         "Wie ruhst du dich aus, wenn du einen langen Tag hattest?",
-        "How do you rest when you have had a long day?"
+        "How do you rest when you have had a long day?",
+        "Nach einem langen Tag dusche ich und höre ruhige Musik. Danach lege ich mein Handy weg und gehe früh schlafen.",
+        "After a long day, I shower and listen to quiet music. Afterwards, I put my phone away and go to bed early."
       ],
       [
         "Medien",
         "Welche Medien benutzt du, wenn du Nachrichten lesen möchtest?",
-        "Which media do you use when you want to read the news?"
+        "Which media do you use when you want to read the news?",
+        "Ich lese Nachrichten meistens auf den Webseiten bekannter Zeitungen. Wenn ich etwas nicht verstehe, schaue ich auch ein kurzes Video dazu an.",
+        "I usually read the news on the websites of well-known newspapers. When I do not understand something, I also watch a short video about it."
       ]
     ]
   },
@@ -315,37 +427,51 @@
       [
         "Treffen",
         "Wo trefft ihr euch, wenn du mit Freunden etwas machen möchtest?",
-        "Where do you meet when you want to do something with friends?"
+        "Where do you meet when you want to do something with friends?",
+        "Wir treffen uns meistens in einem Café in der Nähe. Von dort können wir zusammen in den Park oder ins Kino gehen.",
+        "We usually meet in a nearby café. From there, we can go to the park or the cinema together."
       ],
       [
         "Gespräche",
         "Worüber sprecht ihr gern, wenn du deine Freunde triffst?",
-        "What do you like talking about when you meet your friends?"
+        "What do you like talking about when you meet your friends?",
+        "Wir sprechen gern über unseren Alltag, Filme und unsere Pläne. Wenn jemand ein Problem hat, hören die anderen zu und helfen.",
+        "We enjoy talking about our daily lives, films and plans. When someone has a problem, the others listen and help."
       ],
       [
         "Musik",
         "Welche Musik hörst du, wenn du dich ausruhen möchtest?",
-        "What music do you listen to when you want to rest?"
+        "What music do you listen to when you want to rest?",
+        "Wenn ich mich ausruhen möchte, höre ich ruhige Musik ohne viele laute Geräusche. Dabei kann ich gut entspannen und den Stress vergessen.",
+        "When I want to rest, I listen to quiet music without many loud sounds. It helps me relax and forget the stress."
       ],
       [
         "Handy",
         "Wofür benutzt du dein Handy, wenn du unterwegs bist?",
-        "What do you use your mobile phone for when you are out?"
+        "What do you use your mobile phone for when you are out?",
+        "Unterwegs benutze ich mein Handy für Karten und Fahrpläne. Außerdem schreibe ich kurze Nachrichten, wenn ich später komme.",
+        "When I am out, I use my phone for maps and timetables. I also send short messages when I am running late."
       ],
       [
         "Telefonieren",
         "Mit wem telefonierst du, wenn du ein Problem hast?",
-        "Who do you call when you have a problem?"
+        "Who do you call when you have a problem?",
+        "Wenn ich ein Problem habe, telefoniere ich meistens mit meiner Schwester. Sie hört gut zu und gibt mir oft einen guten Rat.",
+        "When I have a problem, I usually call my sister. She listens well and often gives me good advice."
       ],
       [
         "Reiseziel",
         "Wohin möchtest du reisen, wenn du genug Zeit und Geld hast?",
-        "Where would you like to travel if you have enough time and money?"
+        "Where would you like to travel if you have enough time and money?",
+        "Wenn ich genug Zeit und Geld habe, möchte ich nach Japan reisen. Ich möchte dort das Essen probieren und verschiedene Städte besuchen.",
+        "If I have enough time and money, I would like to travel to Japan. I want to try the food there and visit different cities."
       ],
       [
         "Vorfreude",
         "Worauf freust du dich, wenn du an das nächste Wochenende denkst?",
-        "What are you looking forward to when you think about next weekend?"
+        "What are you looking forward to when you think about next weekend?",
+        "Ich freue mich darauf, meine Eltern am nächsten Wochenende zu besuchen. Wir wollen zusammen kochen und haben dann genug Zeit zum Reden.",
+        "I am looking forward to visiting my parents next weekend. We want to cook together and will have enough time to talk."
       ]
     ]
   },
@@ -357,52 +483,72 @@
       [
         "Land",
         "In welchem Land möchtest du leben und warum?",
-        "Which country would you like to live in, and why?"
+        "Which country would you like to live in, and why?",
+        "Ich möchte in Deutschland leben, weil ich dort eine Ausbildung machen möchte. Außerdem möchte ich mein Deutsch verbessern und den Alltag kennenlernen.",
+        "I would like to live in Germany because I want to do vocational training there. I also want to improve my German and get to know everyday life there."
       ],
       [
         "Sprachkenntnisse",
         "Welche Sprache möchtest du noch lernen und warum?",
-        "Which other language would you like to learn, and why?"
+        "Which other language would you like to learn, and why?",
+        "Ich möchte noch Englisch lernen, weil ich es auf Reisen gut gebrauchen kann. Außerdem möchte ich Filme ohne Übersetzung verstehen.",
+        "I would also like to learn English because it is useful when travelling. I would also like to understand films without a translation."
       ],
       [
         "Ausbildung",
         "Welche Ausbildung möchtest du machen und warum?",
-        "What vocational training would you like to do, and why?"
+        "What vocational training would you like to do, and why?",
+        "Ich möchte eine Ausbildung zum Pflegefachmann machen, weil ich gern Menschen helfe. Der Beruf ist manchmal anstrengend, aber ich finde ihn sehr wichtig.",
+        "I would like to train as a nurse because I enjoy helping people. The job is sometimes tiring, but I think it is very important."
       ],
       [
         "Beruf",
         "Welchen Beruf möchtest du später haben und warum?",
-        "What job would you like to have in the future, and why?"
+        "What job would you like to have in the future, and why?",
+        "Ich möchte später als Pflegefachmann arbeiten, weil ich Menschen unterstützen möchte. Außerdem finde ich es schön, in einem Team zu arbeiten.",
+        "I would like to work as a nurse in the future because I want to support people. I also like the idea of working in a team."
       ],
       [
         "Haustiere",
         "Welches Haustier möchtest du haben und warum?",
-        "What pet would you like to have, and why?"
+        "What pet would you like to have, and why?",
+        "Ich möchte später gern eine Katze haben, weil ich Katzen ruhig und süß finde. Im Moment habe ich aber noch kein Haustier, weil ich oft unterwegs bin.",
+        "I would like to have a cat in the future because I find cats calm and cute. At the moment, however, I do not have a pet because I am often out."
       ],
       [
         "Tiere",
         "Welche Tiere magst du besonders und warum?",
-        "Which animals do you especially like, and why?"
+        "Which animals do you especially like, and why?",
+        "Ich mag Hunde besonders, weil sie gern mit Menschen spielen. Mit einem Hund kann man jeden Tag spazieren gehen und sich bewegen.",
+        "I especially like dogs because they enjoy playing with people. With a dog, you can go for a walk and get exercise every day."
       ],
       [
         "Hobbys",
         "Welches Hobby möchtest du ausprobieren und warum?",
-        "What hobby would you like to try, and why?"
+        "What hobby would you like to try, and why?",
+        "Ich möchte gern Schwimmen als neues Hobby ausprobieren, weil es gesund ist. Außerdem möchte ich mich im Wasser sicherer fühlen.",
+        "I would like to try swimming as a new hobby because it is healthy. I also want to feel more confident in the water."
       ],
       [
         "Zeitschriften",
         "Welche Zeitschriften liest du gern und warum?",
-        "Which magazines do you like reading, and why?"
+        "Which magazines do you like reading, and why?",
+        "Ich lese gern Zeitschriften über Reisen, weil ich neue Orte kennenlernen möchte. Die Fotos geben mir oft Ideen für meinen nächsten Urlaub.",
+        "I enjoy reading travel magazines because I want to discover new places. The photos often give me ideas for my next holiday."
       ],
       [
         "Ausflug",
         "Wohin machst du gern einen Ausflug und warum?",
-        "Where do you like going on a day trip, and why?"
+        "Where do you like going on a day trip, and why?",
+        "Ich mache gern einen Ausflug ans Meer, weil ich dort schwimmen und mich ausruhen kann. Am liebsten fahre ich mit Freunden, damit wir zusammen Spaß haben.",
+        "I enjoy going on a day trip to the sea because I can swim and rest there. I prefer going with friends so we can have fun together."
       ],
       [
         "Feste / Lieblingsfest",
         "Welches Fest magst du besonders und warum?",
-        "Which celebration do you especially like, and why?"
+        "Which celebration do you especially like, and why?",
+        "Ich mag das vietnamesische Neujahrsfest besonders, weil dann die ganze Familie zusammenkommt. Wir essen besondere Gerichte und wünschen uns ein gutes neues Jahr.",
+        "I especially like Vietnamese New Year because the whole family gets together then. We eat special dishes and wish each other a happy new year."
       ]
     ]
   },
@@ -414,52 +560,72 @@
       [
         "Herkunft",
         "Woher kommst du, und was gefällt dir an deiner Heimatstadt?",
-        "Where do you come from, and what do you like about your hometown?"
+        "Where do you come from, and what do you like about your hometown?",
+        "Ich komme aus Vietnam, aus Dong Nai. An meiner Heimatstadt gefällt mir besonders, dass meine Familie dort lebt und es viele ruhige Orte gibt.",
+        "I come from Vietnam, from Dong Nai. What I especially like about my hometown is that my family lives there and there are many quiet places."
       ],
       [
         "Wohnort",
         "Wo wohnst du, und was machst du dort gern?",
-        "Where do you live, and what do you enjoy doing there?"
+        "Where do you live, and what do you enjoy doing there?",
+        "Ich wohne in Ho-Chi-Minh-Stadt. Dort gehe ich gern mit meiner Schwester essen und treffe Freunde in einem Café.",
+        "I live in Ho Chi Minh City. There, I enjoy going out to eat with my sister and meeting friends in a café."
       ],
       [
         "Eine Person beschreiben",
         "Wie sieht dein Freund aus, und was magst du an ihm?",
-        "What does your friend look like, and what do you like about him?"
+        "What does your friend look like, and what do you like about him?",
+        "Mein Freund ist ein bisschen größer als ich und hat dunkle Haare. Ich mag an ihm, dass er lustig ist und mir bei Problemen hilft.",
+        "My friend is a little taller than me and has dark hair. I like that he is funny and helps me with problems."
       ],
       [
         "Familienname",
         "Wie ist dein Familienname, und wie schreibt man ihn?",
-        "What is your surname, and how do you spell it?"
+        "What is your surname, and how do you spell it?",
+        "Mein Familienname ist Nguyen. Man schreibt ihn N-G-U-Y-E-N, und er kommt in Vietnam sehr oft vor.",
+        "My surname is Nguyen. It is spelled N-G-U-Y-E-N, and it is very common in Vietnam."
       ],
       [
         "Kursbeginn",
         "Wann beginnt dein Deutschkurs, und was machst du vorher?",
-        "When does your German course start, and what do you do beforehand?"
+        "When does your German course start, and what do you do beforehand?",
+        "Mein Deutschkurs beginnt morgens um acht Uhr. Vorher frühstücke ich und wiederhole kurz die Wörter aus der letzten Stunde.",
+        "My German course starts at eight in the morning. Before that, I have breakfast and briefly review the words from the previous lesson."
       ],
       [
         "Arbeitszeit",
         "Wann beginnt deine Arbeit, und wann hast du Feierabend?",
-        "When does your work start, and when do you finish for the day?"
+        "When does your work start, and when do you finish for the day?",
+        "Meine Arbeit beginnt um acht Uhr, und um fünf Uhr habe ich Feierabend. Danach gehe ich nach Hause und koche etwas.",
+        "My work starts at eight, and I finish at five. Afterwards, I go home and cook something."
       ],
       [
         "Traumberuf",
         "Was ist dein Traumberuf, und was gefällt dir daran?",
-        "What is your dream job, and what do you like about it?"
+        "What is your dream job, and what do you like about it?",
+        "Mein Traumberuf ist Pflegefachmann. Mir gefällt daran, dass ich Menschen helfen und jeden Tag etwas Neues lernen kann.",
+        "My dream job is to be a nurse. I like that I can help people and learn something new every day."
       ],
       [
         "Zimmer",
         "Was gefällt dir an deinem Zimmer, und was möchtest du ändern?",
-        "What do you like about your room, and what would you like to change?"
+        "What do you like about your room, and what would you like to change?",
+        "An meinem Zimmer gefällt mir, dass es hell und ruhig ist. Ich möchte aber einen größeren Schreibtisch kaufen, damit ich besser lernen kann.",
+        "I like that my room is bright and quiet. However, I would like to buy a bigger desk so I can study better."
       ],
       [
         "Wohnung",
         "Was gefällt dir an deiner Wohnung, und was gefällt dir nicht?",
-        "What do you like about your apartment, and what do you dislike?"
+        "What do you like about your apartment, and what do you dislike?",
+        "An meiner Wohnung gefällt mir die gute Lage, weil mein Deutschkurs in der Nähe ist. Leider ist sie etwas laut, wenn viele Autos auf der Straße fahren.",
+        "I like my apartment's good location because my German course is nearby. Unfortunately, it is a little noisy when there are many cars on the road."
       ],
       [
         "Lieblingsessen",
         "Was ist dein Lieblingsessen, und wie oft isst du es?",
-        "What is your favourite food, and how often do you eat it?"
+        "What is your favourite food, and how often do you eat it?",
+        "Mein Lieblingsessen ist gebratener Reis mit Gemüse. Ich esse ihn ungefähr zweimal pro Woche, weil er gut schmeckt und schnell fertig ist.",
+        "My favourite food is fried rice with vegetables. I eat it about twice a week because it tastes good and is quick to prepare."
       ]
     ]
   },
@@ -471,12 +637,16 @@
       [
         "Geschenke",
         "Was hast du zum Geburtstag bekommen, und wie findest du das Geschenk?",
-        "What did you get for your birthday, and what do you think of the gift?"
+        "What did you get for your birthday, and what do you think of the gift?",
+        "Zum Geburtstag habe ich von meiner Schwester einen Rucksack bekommen. Ich finde ihn sehr praktisch, weil ich ihn jeden Tag zum Deutschkurs mitnehmen kann.",
+        "For my birthday, I got a backpack from my sister. I find it very useful because I can take it to my German course every day."
       ],
       [
         "Letztes Wochenende",
         "Was hast du am letzten Wochenende gemacht, und mit wem warst du zusammen?",
-        "What did you do last weekend, and who were you with?"
+        "What did you do last weekend, and who were you with?",
+        "Am letzten Wochenende habe ich mit meiner Schwester unsere Eltern besucht. Wir haben zusammen gegessen und danach im Haushalt geholfen.",
+        "Last weekend, I visited our parents with my sister. We ate together and then helped with the housework."
       ]
     ]
   }
