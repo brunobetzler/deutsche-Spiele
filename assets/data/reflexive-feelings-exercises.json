@@ -1,0 +1,370 @@
+{
+  "title": "Gefühle und Alltag: weitere Übungen",
+  "titleEn": "Feelings and everyday life: more practice",
+  "noteEn": "The verb exercise and reading practise reflexive forms in context. The feelings and listening tasks are related applications; not every sentence uses a reflexive verb. Solved text exercises are shown in full. Listening answers need the audio; one reading statement cannot be checked because part of the photographed text is cut off.",
+  "groups": [
+    {
+      "id": "reflexive-brief-gefuehle",
+      "title": "Reflexive Verben im Brief",
+      "titleEn": "Reflexive verbs in a letter",
+      "instructionDe": "Aufgabe 5: Ergänzen Sie die Verben und Reflexivpronomen in der richtigen Form.",
+      "instructionEn": "Complete the verbs and reflexive pronouns. The full letter and the six completed verb forms are shown below.",
+      "wordBank": "sich ärgern · sich freuen · sich entscheiden · sich langweilen · sich treffen · sich unterhalten",
+      "passageDe": [
+        "Hi Katja,",
+        "das war echt ein super Abend gestern! Endlich habe ich auch Sascha kennengelernt. Er ist wirklich toll! Ich freue mich so für dich. Andreas und er haben sich richtig gut unterhalten.",
+        "Andreas hat gesagt, dass er sich keine Sekunde gelangweilt hat. Das sagt er sonst nie, du kennst ja Andreas.",
+        "Ich wollte dich noch etwas fragen: Wir haben für heute Abend zwei Karten für ein Violinkonzert in der Musikhalle. Sina und Karin sind beide krank und können nicht mitkommen. Ich ärgere mich ein bisschen, dass sie erst jetzt abgesagt haben. Aber habt ihr vielleicht Lust und Zeit? Bitte entscheidet euch bis 17 Uhr. Ich finde es super, wenn wir uns heute Abend noch mal treffen.",
+        "Ganz liebe Grüße",
+        "Nora"
+      ],
+      "passageEn": [
+        "Hi Katja,",
+        "Yesterday really was a great evening! I finally met Sascha too. He really is lovely! I am so happy for you. Andreas and he had a really good conversation.",
+        "Andreas said that he was not bored for a single second. He never says that otherwise; you know Andreas.",
+        "I wanted to ask you something else: we have two tickets for a violin concert at the concert hall tonight. Sina and Karin are both ill and cannot come. I am a little annoyed that they have only just cancelled. But perhaps you have the time and would like to come? Please decide by 5 p.m. I think it would be great if we met up again tonight.",
+        "Warmest wishes,",
+        "Nora"
+      ],
+      "rows": [
+        [
+          "Ich freue mich so für dich.",
+          "I am so happy for you.",
+          "Example 0: sich freuen; mich agrees with ich. Für dich identifies the person whose good news you are happy about."
+        ],
+        [
+          "Andreas und er haben sich richtig gut unterhalten.",
+          "Andreas and he had a really good conversation.",
+          "1: haben sich … unterhalten. The reflexive form is sich for a third-person plural subject."
+        ],
+        [
+          "Andreas hat gesagt, dass er sich keine Sekunde gelangweilt hat.",
+          "Andreas said that he was not bored for a single second.",
+          "2: sich … gelangweilt. In the dass clause, the auxiliary hat goes at the end."
+        ],
+        [
+          "Ich ärgere mich ein bisschen, dass sie erst jetzt abgesagt haben.",
+          "I am a little annoyed that they have only just cancelled.",
+          "3: ärgere mich. Sich ärgern means to be annoyed."
+        ],
+        [
+          "Bitte entscheidet euch bis 17 Uhr.",
+          "Please decide by 5 p.m.",
+          "4: entscheidet euch. This is the ihr imperative of sich entscheiden, not sich entschuldigen."
+        ],
+        [
+          "Ich finde es super, wenn wir uns heute Abend noch mal treffen.",
+          "I think it would be great if we met up again tonight.",
+          "5: uns … treffen. Wir takes uns; treffen goes at the end of the wenn clause."
+        ]
+      ]
+    },
+    {
+      "id": "reflexive-aupair-lesen",
+      "title": "Mein Jahr in Deutschland",
+      "titleEn": "My year in Germany",
+      "instructionDe": "Aufgabe 6: Lesen Sie den Text. Sind die Aussagen richtig oder falsch?",
+      "instructionEn": "Read the text and check each statement. The photographed passage is incomplete after Sie kommen aus; the missing information is not invented.",
+      "passageDe": [
+        "Ich heiße Arianna und komme aus Ecuador. Seit einem Jahr bin ich in Deutschland als Au-pair. Ich wohne bei einer Familie in Starnberg. Morgens bringe ich die beiden Kinder, Lucas und Rini, in den Kindergarten und fahre dann zu meinem Deutschkurs in die Sprachschule.",
+        "Meine Deutschlehrerin, Frau Schneider, wohnt auch in Starnberg und nimmt mich oft im Auto mit. Hier in Deutschland habe ich gute Freunde gefunden. Ich habe sie im Deutschkurs kennengelernt. Sie kommen aus …",
+        "… Kino und, wenn das Wetter schön ist, im See schwimmen.",
+        "In zwei Wochen fliege ich nach Ecuador zurück. Ich freue mich sehr auf meine Familie. Wir haben uns viele E-Mails geschrieben und viel telefoniert, weil ich am Anfang traurig war. Es war dunkel und kalt. Die Sonne hat mir gefehlt und die Leute. Bei uns ist es immer warm und die Leute sind immer draußen. Jetzt ist in Deutschland Sommer und die Leute sind fröhlich und ich fühle mich sehr wohl."
+      ],
+      "passageEn": [
+        "My name is Arianna and I come from Ecuador. I have been an au pair in Germany for a year. I live with a family in Starnberg. In the mornings, I take the two children, Lucas and Rini, to nursery and then go to my German course at the language school.",
+        "My German teacher, Ms Schneider, also lives in Starnberg and often gives me a lift. Here in Germany, I have made good friends. I met them on the German course. They come from …",
+        "… the cinema and, when the weather is nice, swimming in the lake.",
+        "In two weeks, I will fly back to Ecuador. I am really looking forward to seeing my family. We have written each other many emails and spoken on the phone a lot because I was sad at the beginning. It was dark and cold. I missed the sun and the people. Where I come from, it is always warm and people are always outside. Now it is summer in Germany, people are cheerful and I feel very comfortable."
+      ],
+      "noteEn": "Ellipses mark the cut-off part of the photo, not gaps for you to solve. The text does not show the countries Arianna’s friends come from, so statement 3 remains unverified.",
+      "rows": [
+        [
+          "Arianna arbeitet als Au-pair bei einer Familie. — Richtig.",
+          "Arianna works as an au pair for a family. — True.",
+          "Example 0: she explicitly says that she is an au pair and lives with a family."
+        ],
+        [
+          "Arianna bringt die Kinder in die Schule. — Falsch.",
+          "Arianna takes the children to school. — False.",
+          "1: she takes Lucas and Rini to Kindergarten, not school."
+        ],
+        [
+          "Arianna fährt jeden Morgen mit Frau Schneider zum Deutschkurs. — Falsch.",
+          "Arianna goes to the German course with Ms Schneider every morning. — False.",
+          "2: the text says oft (often), not jeden Morgen (every morning)."
+        ],
+        [
+          "Ariannas Freunde kommen nicht aus Deutschland. — Auf dem Foto nicht überprüfbar.",
+          "Arianna’s friends do not come from Germany. — Cannot be verified from the photo.",
+          "3: the sentence beginning Sie kommen aus is cut off. Meeting someone on a German course alone does not prove their nationality."
+        ],
+        [
+          "In zwei Wochen besucht sie ihre Familie. — Richtig.",
+          "In two weeks, she is visiting her family. — True.",
+          "4: she is flying back to Ecuador and looking forward to her family."
+        ],
+        [
+          "Am Anfang war Arianna nicht so glücklich in Deutschland. — Richtig.",
+          "At first, Arianna was not very happy in Germany. — True.",
+          "5: she says weil ich am Anfang traurig war."
+        ]
+      ]
+    },
+    {
+      "id": "reflexive-gefuehle-zuordnen",
+      "title": "Welches Gefühl passt?",
+      "titleEn": "Choose the matching feeling",
+      "instructionDe": "Aufgabe 3: Welches Gefühl passt? Ergänzen Sie.",
+      "instructionEn": "Complete each sentence with the appropriate feeling from the word bank.",
+      "wordBank": "fröhlich · genervt · glücklich · nervös · stolz · unglücklich",
+      "rows": [
+        [
+          "Silke hat Urlaub und die Sonne scheint. Sie ist fröhlich.",
+          "Silke is on holiday and the sun is shining. She is cheerful.",
+          "Example 0: fröhlich."
+        ],
+        [
+          "Ana Maria hat nicht viele Freunde und ist oft allein. Sie ist oft unglücklich.",
+          "Ana Maria does not have many friends and is often alone. She is often unhappy.",
+          "1: unglücklich."
+        ],
+        [
+          "Carola kommt immer zu spät. Janis muss dann warten und ist genervt.",
+          "Carola is always late. Janis then has to wait and is annoyed.",
+          "2: genervt."
+        ],
+        [
+          "Amid hat morgen seine Führerscheinprüfung. Er ist nervös.",
+          "Amid has his driving test tomorrow. He is nervous.",
+          "3: nervös, because he is waiting for an important event."
+        ],
+        [
+          "Felix und Corinna heiraten heute. Sie lachen und sind sehr glücklich.",
+          "Felix and Corinna are getting married today. They are laughing and are very happy.",
+          "4: glücklich."
+        ],
+        [
+          "Emine hat beim Marathon den dritten Platz gemacht. Sie ist sehr stolz.",
+          "Emine came third in the marathon. She is very proud.",
+          "5: stolz."
+        ]
+      ]
+    },
+    {
+      "id": "reflexive-gefuehle-wenn",
+      "title": "Gefühle mit wenn beschreiben",
+      "titleEn": "Describe feelings with wenn",
+      "instructionDe": "Aufgabe 4: Was fühlen Sie? Ergänzen Sie die Sätze.",
+      "instructionEn": "These are possible completions. Other relevant, grammatical answers are also correct. Keep the conjugated verb at the end of the wenn clause.",
+      "rows": [
+        [
+          "Ich bin nervös, wenn ich am Telefon Deutsch sprechen soll.",
+          "I am nervous when I have to speak German on the phone.",
+          "Example 0: the completion follows the handwritten example in your photo."
+        ],
+        [
+          "Ich bin gestresst, wenn ich zu viel Arbeit und wenig Zeit habe.",
+          "I am stressed when I have too much work and little time.",
+          "1: habe at the end of the wenn clause."
+        ],
+        [
+          "Ich bin traurig, wenn ich meine Familie vermisse.",
+          "I am sad when I miss my family.",
+          "2: vermisse means miss someone."
+        ],
+        [
+          "Ich bin glücklich, wenn ich Zeit mit meinen Freunden verbringe.",
+          "I am happy when I spend time with my friends.",
+          "3: Zeit mit jemandem verbringen means spend time with someone."
+        ],
+        [
+          "Ich habe Angst, wenn ich nachts allein nach Hause gehe.",
+          "I am afraid when I walk home alone at night.",
+          "4: Angst haben is a noun-and-verb expression."
+        ],
+        [
+          "Ich bin sauer, wenn der Bus wieder zu spät kommt.",
+          "I am annoyed when the bus is late again.",
+          "5: sauer here means angry or annoyed, not sour in taste."
+        ]
+      ]
+    },
+    {
+      "id": "reflexive-hoerfragen",
+      "title": "Hörverstehen: kurze Texte",
+      "titleEn": "Listening: short texts",
+      "instructionDe": "Aufgabe 1: Sie hören fünf kurze Texte. Sie hören jeden Text zweimal. Wählen Sie für die Aufgaben 1 bis 5 die richtige Lösung a, b oder c.",
+      "instructionEn": "Listen to five short texts twice and select the correct answer for items 1–5. The example and all choices are retained below, but the audio was not supplied. Handwritten ticks are not treated as a verified answer key.",
+      "pendingAudio": true,
+      "choices": [
+        [
+          "Wann hat Gregor Zeit?",
+          [
+            "Am Donnerstag.",
+            "Am Freitag.",
+            "Am Samstag."
+          ],
+          "When does Gregor have time?",
+          [
+            "On Thursday.",
+            "On Friday.",
+            "On Saturday."
+          ]
+        ],
+        [
+          "Was soll sie nicht vergessen?",
+          [
+            "Die Blumen.",
+            "Das Buch.",
+            "Den Käsekuchen."
+          ],
+          "What should she not forget?",
+          [
+            "The flowers.",
+            "The book.",
+            "The cheesecake."
+          ]
+        ],
+        [
+          "Was sollen die Hörerinnen und Hörer machen?",
+          [
+            "Den Namen von dem Lied nennen.",
+            "Anrufen, wenn sie das Lied hören.",
+            "Konzertkarten für Namika reservieren."
+          ],
+          "What should the listeners do?",
+          [
+            "Name the song.",
+            "Call when they hear the song.",
+            "Reserve concert tickets for Namika."
+          ]
+        ],
+        [
+          "Warum kann Anke nicht zur Hochzeit kommen?",
+          [
+            "Weil sie krank ist.",
+            "Weil sie arbeiten muss.",
+            "Weil sie Urlaub hat."
+          ],
+          "Why can Anke not come to the wedding?",
+          [
+            "Because she is ill.",
+            "Because she has to work.",
+            "Because she is on holiday."
+          ]
+        ],
+        [
+          "Wie wird das Wetter am Samstag?",
+          [
+            "Windig und kalt, aber sonnig.",
+            "Windig, kalt und es regnet.",
+            "Windig, kalt und es schneit."
+          ],
+          "What will the weather be like on Saturday?",
+          [
+            "Windy and cold, but sunny.",
+            "Windy and cold with rain.",
+            "Windy and cold with snow."
+          ]
+        ],
+        [
+          "Wo findet die Präsentation statt?",
+          [
+            "Im Hotel Zur Linde.",
+            "Im Rathaus.",
+            "Im Veranstaltungssaal."
+          ],
+          "Where is the presentation taking place?",
+          [
+            "At the Hotel Zur Linde.",
+            "At the town hall.",
+            "In the event hall."
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reflexive-hoerreaktionen",
+      "title": "Hörverstehen: die passende Reaktion",
+      "titleEn": "Listening: the appropriate reaction",
+      "instructionDe": "Aufgabe 2: Hören Sie die Situationen. Welche Reaktion passt? Kreuzen Sie an.",
+      "instructionEn": "Listen to each situation and choose the appropriate response. Without the situations or audio, either response may fit a different context, so the choices below are not marked correct or incorrect.",
+      "pendingAudio": true,
+      "choices": [
+        [
+          "Beispiel 0",
+          [
+            "Das macht doch nichts.",
+            "So ein Pech!"
+          ],
+          "Example 0",
+          [
+            "That is all right.",
+            "What bad luck!"
+          ]
+        ],
+        [
+          "Situation 1",
+          [
+            "Na und?",
+            "Wie schade!"
+          ],
+          "Situation 1",
+          [
+            "So what?",
+            "What a pity!"
+          ]
+        ],
+        [
+          "Situation 2",
+          [
+            "Das ist ja toll! Karla, ich freue mich riesig.",
+            "Keine Sorge, Karla. Es geht schon wieder."
+          ],
+          "Situation 2",
+          [
+            "That is wonderful! Karla, I am really happy.",
+            "Do not worry, Karla. I am feeling better again."
+          ]
+        ],
+        [
+          "Situation 3",
+          [
+            "Das gibt’s doch nicht.",
+            "Das tut mir wirklich leid."
+          ],
+          "Situation 3",
+          [
+            "I cannot believe it.",
+            "I am really sorry."
+          ]
+        ],
+        [
+          "Situation 4",
+          [
+            "Entschuldige, das darf doch nicht wahr sein!",
+            "So ein Glück!"
+          ],
+          "Situation 4",
+          [
+            "Sorry, surely that cannot be true!",
+            "How lucky!"
+          ]
+        ],
+        [
+          "Situation 5",
+          [
+            "Ja, ich freue mich riesig!",
+            "Es ist alles okay."
+          ],
+          "Situation 5",
+          [
+            "Yes, I am really happy!",
+            "Everything is all right."
+          ]
+        ]
+      ]
+    }
+  ]
+}
