@@ -57,3 +57,28 @@ body.study-page.exam-workspace .exam-navigation a{flex:1 1 0;max-width:none;colo
 .speaking-followup{display:block;margin-bottom:6px;color:#64796f;font-size:11px;font-weight:600}
 .speaking-level{display:table;margin:0 0 9px;padding:3px 8px;border-radius:5px;background:#eaf2e7;color:#315e40;font-size:10px;line-height:1.5;font-weight:700}.speaking-level-plus{background:#f5eddc;color:#78541e}
 .speaking-level-conversation{background:#e8f0f7;color:#284f6d}
+
+/* Part 1 separates topic practice, reusable grammar and conversation help. */
+.exam-part1-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0;padding:0}
+.exam-part1-modes a{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;padding:18px;border:1px solid #cbded2;border-radius:14px;background:#f5f8f1;text-decoration:none;color:#173f35}
+.exam-part1-modes .exam-mode-number{grid-row:1/3;padding:6px;border:1px solid currentColor;border-radius:7px;font-size:15px}
+.exam-part1-modes strong{font-size:21px;line-height:1.4}
+.exam-part1-modes small{grid-column:2;font-size:16px;line-height:1.5;color:#526963}
+.exam-part1-modes a:hover{border-color:#759b85;background:#eaf2e7}
+.exam-part1-modes a.is-selected{background:#174f43;color:#fff;border-color:#174f43;box-shadow:0 3px 10px #173f3514}
+.exam-part1-modes a.is-selected small{color:#e1eee7}
+.exam-part1-modes a:focus-visible{outline:3px solid #ad762b;outline-offset:3px}
+.exam-part1-panel[hidden]{display:none!important}
+.exam-part1-panel{margin:20px 0 26px}
+.exam-part1-panel-heading{padding:4px 0 16px;border-bottom:1px solid #d6e3d8;margin-bottom:18px}
+.exam-part1-panel-heading h4{margin:0;color:#174f43;font-size:24px}
+.exam-part1-panel-heading h4 span{display:block;margin-top:6px;font-size:17px;font-weight:400;color:#526963}
+.exam-part1-panel-heading p{margin:10px 0 0;color:#526963}
+.exam-topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.exam-workspace .exam-topic-grid>.exam-topic{margin:0;min-width:0}
+.exam-topic-grid>.exam-topic[open]{grid-column:1/-1}
+.exam-workspace .exam-topic-grid>.exam-topic>summary{padding:22px;background:#f5f8f1}
+.exam-topic-grid>.exam-topic>summary .topic-title-en{display:block;margin-top:8px;font-size:17px;line-height:1.5}
+.exam-topic-grid>.exam-topic>summary small{display:inline-block;margin-top:14px;padding:3px 9px;border-radius:6px;background:#e4eddf}
+.exam-pattern-panel>.exam-topic-body{padding:0}
+@media(max-width:800px){.exam-part1-modes{grid-template-columns:1fr;gap:8px}.exam-part1-modes a{padding:13px 16px}.exam-part1-modes strong{font-size:19px}.exam-topic-grid{grid-template-columns:1fr}.exam-workspace .exam-topic-grid>.exam-topic>summary{padding:18px}}

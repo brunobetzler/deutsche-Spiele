@@ -14,4 +14,7 @@ const patterns=require('../assets/data/a2-speaking-patterns.json');
 const patternTerms=new Set(patterns.flatMap(p=>p.rows.map(r=>r[0])));
 for(const term of terms)assert(patternTerms.has(term),'Reusable patterns cover keyword: '+term);
 for(const p of patterns)for(const row of p.rows){assert.equal(row.length,5);assert(row.every(s=>typeof s==='string'&&s.trim()));assert(html.includes(row[1]));assert(html.includes(row[2]));for(const answer of row.slice(3)){const count=(answer.match(/[.!?](?:\s|$)/g)||[]).length;assert(count>=2&&count<=3,'Pattern answer has 2–3 sentences: '+row[0]);assert(html.includes(answer.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')));}}
-assert(html.indexOf('id="teil1-fragemuster"')<html.indexOf('id="teil1-person"'),'Question patterns precede topic groups');
+for(const id of ['teil1-themen','teil1-fragemuster','teil1-hilfe'])assert(html.includes('href="#'+id+'"')&&html.includes('id="'+id+'"'),'Dedicated Part 1 mode: '+id);
+assert(html.includes('class="exam-topic-grid"'),'Topic groups use their own card grid');
+assert(html.indexOf('id="teil1-themen"')<html.indexOf('id="teil1-fragemuster"'),'Topic practice is the first mode');
+assert(fs.readFileSync('assets/js/exam-workspace.js','utf8').includes('navigation: speakingModes'),'Reuse shared tab controller for the modes');
