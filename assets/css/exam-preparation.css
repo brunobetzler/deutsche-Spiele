@@ -59,7 +59,7 @@ body.study-page.exam-workspace .exam-navigation a{flex:1 1 0;max-width:none;colo
 .speaking-level-conversation{background:#e8f0f7;color:#284f6d}
 
 /* Part 1 separates topic practice, reusable grammar and conversation help. */
-.exam-part1-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0;padding:0}
+.exam-part1-modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0;padding:0}
 .exam-part1-modes a{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;padding:18px;border:1px solid #cbded2;border-radius:14px;background:#f5f8f1;text-decoration:none;color:#173f35}
 .exam-part1-modes .exam-mode-number{grid-row:1/3;padding:6px;border:1px solid currentColor;border-radius:7px;font-size:15px}
 .exam-part1-modes strong{font-size:21px;line-height:1.4}
@@ -82,3 +82,5 @@ body.study-page.exam-workspace .exam-navigation a{flex:1 1 0;max-width:none;colo
 .exam-topic-grid>.exam-topic>summary small{display:inline-block;margin-top:14px;padding:3px 9px;border-radius:6px;background:#e4eddf}
 .exam-pattern-panel>.exam-topic-body{padding:0}
 @media(max-width:800px){.exam-part1-modes{grid-template-columns:1fr;gap:8px}.exam-part1-modes a{padding:13px 16px}.exam-part1-modes strong{font-size:19px}.exam-topic-grid{grid-template-columns:1fr}.exam-workspace .exam-topic-grid>.exam-topic>summary{padding:18px}}
+
+@media(min-width:801px) and (max-width:1200px){.exam-part1-modes{grid-template-columns:repeat(2,minmax(0,1fr))}}

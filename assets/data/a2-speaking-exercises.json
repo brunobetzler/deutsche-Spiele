@@ -1,0 +1,432 @@
+[
+  {
+    "id": "redemittel",
+    "title": "1 · Fragen zu Situationen zuordnen",
+    "titleEn": "Match questions to situations",
+    "instructionDe": "Was sagen die Personen? Ordnen Sie die Fragen den Situationen zu.",
+    "instructionEn": "Match each question to the situation shown in the worksheet. Context labels replace picture letters here.",
+    "inputLabel": "Situation",
+    "solutionLabel": "Passende Frage",
+    "rows": [
+      [
+        "Im Kleidungsgeschäft",
+        "In a clothes shop",
+        "Wie findest du das rote Kleid?",
+        "What do you think of the red dress?"
+      ],
+      [
+        "Beim Essen von Pommes frites",
+        "Eating chips",
+        "Magst du gern Pommes frites?",
+        "Do you like eating chips?"
+      ],
+      [
+        "Beim Frühstück",
+        "At breakfast",
+        "Was isst du gern zum Frühstück?",
+        "What do you like eating for breakfast?"
+      ],
+      [
+        "Am Computer",
+        "At the computer",
+        "Wollen wir „FarmVille“ spielen?",
+        "Shall we play FarmVille?"
+      ],
+      [
+        "Vor dem Kino",
+        "Outside the cinema",
+        "Siehst du gern Liebesfilme?",
+        "Do you enjoy watching romantic films?"
+      ],
+      [
+        "Bei den Musikregalen",
+        "By the music shelves",
+        "Welche Musik findest du gut?",
+        "What music do you like?"
+      ],
+      [
+        "Mit einem Kochbuch",
+        "With a cookbook",
+        "Glaubst du, wir können das kochen?",
+        "Do you think we can cook that?"
+      ],
+      [
+        "Beim Laufen",
+        "Going for a run",
+        "Welchen Sport machst du am liebsten?",
+        "What sport do you like doing most?"
+      ]
+    ]
+  },
+  {
+    "id": "antworten-zuordnen",
+    "title": "2 · Fragen und Antworten zuordnen",
+    "titleEn": "Match questions and answers",
+    "instructionDe": "Welche Antwort passt? Ordnen Sie zu.",
+    "instructionEn": "Match each question with the appropriate answer. The worksheet answers are retained, even where they are only one sentence.",
+    "inputLabel": "Frage",
+    "solutionLabel": "Passende Antwort",
+    "rows": [
+      [
+        "Was machst du in der Schule mit deinem Handy?",
+        "What do you do with your phone at school?",
+        "Ich lese die SMS von meinen Freunden.",
+        "I read the text messages from my friends."
+      ],
+      [
+        "Wie viele Geschwister hast du?",
+        "How many siblings do you have?",
+        "Ich habe nur eine Schwester.",
+        "I only have one sister."
+      ],
+      [
+        "Welche Musik gefällt dir?",
+        "What music do you like?",
+        "Ich mag am liebsten Techno, aber Electro finde ich auch gut.",
+        "I like techno best, but I also like electro."
+      ],
+      [
+        "Welches Haustier magst du am liebsten?",
+        "What pet do you like best?",
+        "Ich finde Katzen wunderbar.",
+        "I think cats are wonderful."
+      ],
+      [
+        "Wer kocht bei euch zu Hause?",
+        "Who cooks at your home?",
+        "Meine Mutter macht die ganze Hausarbeit.",
+        "My mother does all the housework.",
+        "This is the matching answer supplied by the worksheet; it includes cooking as part of the housework."
+      ],
+      [
+        "Wie sieht dein Zimmer aus?",
+        "What does your room look like?",
+        "Da gibt es natürlich ein Bett, dann noch einen Schreibtisch, einen Schrank und viele Regale.",
+        "Of course, there is a bed, as well as a desk, a wardrobe and lots of shelves."
+      ],
+      [
+        "Wofür brauchst du den Computer?",
+        "What do you need the computer for?",
+        "Ich mache manchmal Spiele, aber ich suche auch oft Informationen im Internet.",
+        "I sometimes play games, but I also often look for information on the internet.",
+        "The worksheet uses Spiele machen. Spiele spielen is the usual wording when you mean playing games."
+      ],
+      [
+        "Wann hast du Geburtstag?",
+        "When is your birthday?",
+        "Am 12. März.",
+        "On 12 March."
+      ]
+    ]
+  },
+  {
+    "id": "fragen-finden",
+    "title": "3 · Die passende Frage finden",
+    "titleEn": "Find the matching question",
+    "instructionDe": "Finden Sie die Fragen. Sprechen Sie zuerst die Fragen. Schreiben Sie sie danach. Achten Sie auf die richtige Form der Verben.",
+    "instructionEn": "Form the questions from the prompts, say them aloud, then write them down. Use the correct verb forms.",
+    "inputLabel": "Vorgabe und Antwort",
+    "solutionLabel": "Gelöste Frage",
+    "rows": [
+      [
+        "Sport treiben · Ja, ich spiele in der Schule Fußball.",
+        "Do sport · Yes, I play football at school.",
+        "Machst du Sport?",
+        "Do you do sport?",
+        "Worksheet example. Sport treiben is also possible: Treibst du Sport?"
+      ],
+      [
+        "Abitur machen · Ich bin in zwei Jahren mit der Schule fertig.",
+        "Take the Abitur · I will finish school in two years.",
+        "Wann machst du dein Abitur?",
+        "When will you take your Abitur school-leaving exams?"
+      ],
+      [
+        "Vom Taschengeld bezahlen · Ich muss meine Schulsachen selbst kaufen, aber nicht die Bücher. Die bezahlt mein Vater.",
+        "Pay for out of pocket money · I have to buy my school supplies myself, but not the books. My father pays for those.",
+        "Was musst du von deinem Taschengeld bezahlen?",
+        "What do you have to pay for out of your pocket money?"
+      ],
+      [
+        "In der Freizeit machen · Meistens spiele ich mit meinem Freund am Computer.",
+        "Do in your free time · I mostly play on the computer with my friend.",
+        "Was machst du in deiner Freizeit?",
+        "What do you do in your free time?"
+      ],
+      [
+        "Pläne für die Ferien haben · Wir fahren immer auf einen Campingplatz an der Adria, mit der ganzen Familie.",
+        "Have holiday plans · We always go to a campsite on the Adriatic with the whole family.",
+        "Welche Pläne habt ihr für die Ferien?",
+        "What plans do you have for the holidays?"
+      ],
+      [
+        "Am Wochenende machen · Am Sonntag machen wir einen Ausflug mit den Fahrrädern.",
+        "Do at the weekend · On Sunday, we are going on a day trip by bicycle.",
+        "Was macht ihr am Wochenende?",
+        "What are you doing at the weekend?"
+      ],
+      [
+        "Deine Freundin beschreiben · Ja, sicher. Sie ist ziemlich klein, mit dunklen Haaren. Sie ist immer sehr lustig.",
+        "Describe your friend · Yes, of course. She is quite short, with dark hair. She is always very funny.",
+        "Kannst du deine Freundin beschreiben?",
+        "Can you describe your friend?"
+      ]
+    ]
+  },
+  {
+    "id": "satzzeichen",
+    "title": "4 · Sätze ordnen und Satzzeichen setzen",
+    "titleEn": "Order sentences and add punctuation",
+    "instructionDe": "Schreiben Sie die Sätze richtig. Achten Sie auf die Satzzeichen.",
+    "instructionEn": "Put the words in order and add the appropriate punctuation. Some are questions; others are statements.",
+    "inputLabel": "Wörter",
+    "solutionLabel": "Gelöster Satz",
+    "rows": [
+      [
+        "in deiner Klasse · wie · sind · Schüler · viele",
+        "in your class · how · are · students · many",
+        "Wie viele Schüler sind in deiner Klasse?",
+        "How many students are in your class?"
+      ],
+      [
+        "lernst · in der Schule · du · Fremdsprachen · welche",
+        "learn · at school · you · foreign languages · which",
+        "Welche Fremdsprachen lernst du in der Schule?",
+        "Which foreign languages do you learn at school?"
+      ],
+      [
+        "Lieblingsessen · mein · Reis · ist · mit Gemüse",
+        "favourite food · my · rice · is · with vegetables",
+        "Mein Lieblingsessen ist Reis mit Gemüse.",
+        "My favourite food is rice with vegetables."
+      ],
+      [
+        "am liebsten · möchtest · reisen · du · wohin",
+        "most like · would like · travel · you · where to",
+        "Wohin möchtest du am liebsten reisen?",
+        "Where would you most like to travel?"
+      ],
+      [
+        "mit dem · Handy · du · viel · telefonierst",
+        "with the · mobile phone · you · a lot · make calls",
+        "Telefonierst du viel mit dem Handy?",
+        "Do you make a lot of calls on your mobile phone?"
+      ],
+      [
+        "mit Butter · Obst · und · esse · ich · ein Brötchen · zum Frühstück",
+        "with butter · fruit · and · eat · I · a bread roll · for breakfast",
+        "Zum Frühstück esse ich ein Brötchen mit Butter und Obst.",
+        "For breakfast, I eat a bread roll with butter and some fruit."
+      ],
+      [
+        "findest · welche · du · gut · Computerspiele",
+        "think · which · you · good · computer games",
+        "Welche Computerspiele findest du gut?",
+        "Which computer games do you like?"
+      ],
+      [
+        "möchte · nach dem Abitur · ich · gehen · nach England · für ein Jahr",
+        "would like · after the Abitur · I · go · to England · for a year",
+        "Ich möchte nach dem Abitur für ein Jahr nach England gehen.",
+        "I would like to go to England for a year after my Abitur."
+      ]
+    ]
+  },
+  {
+    "id": "fragewoerter",
+    "title": "5 · Fragewörter ergänzen und eigene Fragen bilden",
+    "titleEn": "Complete question words and form your own questions",
+    "instructionDe": "Welches Fragewort passt? Schreiben Sie. Schreiben Sie danach mit den anderen Fragewörtern eigene Fragen.",
+    "instructionEn": "Complete the question words, then form your own questions with the remaining question words. The second table gives possible solutions, not the only correct answers.",
+    "inputLabel": "Frage mit Lücke",
+    "solutionLabel": "Vollständige Frage",
+    "rows": [
+      [
+        "… bist du in deiner Freizeit gern zusammen?",
+        "… do you enjoy spending your free time with?",
+        "Mit wem bist du in deiner Freizeit gern zusammen?",
+        "Who do you enjoy spending your free time with?",
+        "Worksheet example."
+      ],
+      [
+        "… möchtest du am liebsten reisen?",
+        "… would you most like to travel?",
+        "Wohin möchtest du am liebsten reisen?",
+        "Where would you most like to travel?"
+      ],
+      [
+        "… bist du pro Tag im Internet?",
+        "… are you on the internet per day?",
+        "Wie lange bist du pro Tag im Internet?",
+        "How much time do you spend on the internet each day?"
+      ],
+      [
+        "… Zeitschriften liest du gern?",
+        "… magazines do you enjoy reading?",
+        "Welche Zeitschriften liest du gern?",
+        "Which magazines do you enjoy reading?"
+      ],
+      [
+        "… musst du von deinem Taschengeld bezahlen?",
+        "… do you have to pay for out of your pocket money?",
+        "Was musst du von deinem Taschengeld bezahlen?",
+        "What do you have to pay for out of your pocket money?"
+      ],
+      [
+        "… willst du kein Fleisch essen?",
+        "… do you not want to eat meat?",
+        "Warum willst du kein Fleisch essen?",
+        "Why do you not want to eat meat?"
+      ],
+      [
+        "… Kleider trägst du gern?",
+        "… clothes do you like wearing?",
+        "Welche Kleider trägst du gern?",
+        "What clothes do you like wearing?"
+      ],
+      [
+        "… findest du im Unterricht besonders interessant?",
+        "… do you find especially interesting in class?",
+        "Was findest du im Unterricht besonders interessant?",
+        "What do you find especially interesting in class?"
+      ],
+      [
+        "… kocht bei euch in der Familie?",
+        "… cooks in your family?",
+        "Wer kocht bei euch in der Familie?",
+        "Who cooks in your family?"
+      ]
+    ],
+    "extra": {
+      "title": "5b · Eigene Fragen: mögliche Lösungen",
+      "titleEn": "Your own questions: possible solutions",
+      "inputLabel": "Fragewort",
+      "solutionLabel": "Beispielfrage",
+      "rows": [
+        [
+          "Wie?",
+          "How?",
+          "Wie ist das Freizeitangebot bei euch?",
+          "What leisure activities are available where you live?"
+        ],
+        [
+          "Wo?",
+          "Where?",
+          "Wo triffst du dich gern mit deinen Freunden?",
+          "Where do you like meeting your friends?"
+        ],
+        [
+          "Wann?",
+          "When?",
+          "Wann beginnt dein Deutschkurs?",
+          "When does your German course start?"
+        ],
+        [
+          "Welchen?",
+          "Which? (masculine accusative)",
+          "Welchen Sport machst du am liebsten?",
+          "What sport do you like doing most?"
+        ],
+        [
+          "Woher?",
+          "Where from?",
+          "Woher kommt deine Familie?",
+          "Where does your family come from?"
+        ],
+        [
+          "Was für?",
+          "What kind of?",
+          "Was für Musik hörst du gern?",
+          "What kind of music do you like listening to?"
+        ],
+        [
+          "Wen?",
+          "Who? (accusative)",
+          "Wen besuchst du am Wochenende?",
+          "Who are you visiting at the weekend?"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "eigene-antworten",
+    "title": "6 · Über dich sprechen: überarbeitete Antworten",
+    "titleEn": "Talk about yourself: your revised answers",
+    "instructionDe": "Antworte auf die Fragen. Sprich zuerst die Antworten. Beschreibe deine eigene Situation. Schreibe danach.",
+    "instructionEn": "Answer the questions aloud about your own situation, then write them down. These revised models keep the ideas from your handwritten answers and have two or three sentences each. Adapt details if your current situation is different. They are practice models, not a guarantee of full marks.",
+    "inputLabel": "Frage",
+    "solutionLabel": "Überarbeitete Antwort",
+    "rows": [
+      [
+        "Hast du ein eigenes Zimmer? Wie sieht es aus?",
+        "Do you have your own room? What does it look like?",
+        "Ja, ich habe ein eigenes Zimmer. Es ist nicht sehr groß, aber hell. Dort stehen ein Bett, ein Schreibtisch und ein Kleiderschrank.",
+        "Yes, I have my own room. It is not very big, but it is bright. There is a bed, a desk and a wardrobe in it.",
+        "Use stehen, not steht: the list of a bed, a desk and a wardrobe forms a plural subject."
+      ],
+      [
+        "Wie kommst du morgens in die Schule?",
+        "How do you get to school in the morning?",
+        "Ich fahre morgens mit dem Bus in die Schule. Die Fahrt dauert ungefähr dreißig Minuten.",
+        "I take the bus to school in the morning. The journey takes about thirty minutes.",
+        "Mit dem Bus uses the dative. Die Fahrt dauert … is the natural way to give the journey time."
+      ],
+      [
+        "Hast du Hobbys? Was machst du am liebsten?",
+        "Do you have hobbies? What do you enjoy doing most?",
+        "Ja, ich fahre gern Fahrrad und höre Musik. Am liebsten fahre ich am Wochenende mit Freunden Fahrrad. Manchmal koche ich auch gern, aber ich kann es noch nicht besonders gut.",
+        "Yes, I enjoy cycling and listening to music. What I like most is cycling with friends at the weekend. Sometimes I also enjoy cooking, but I am not very good at it yet.",
+        "Keep gern Fahrrad fahren and Musik hören as parallel activities. Am liebsten directly answers what you enjoy most."
+      ],
+      [
+        "Was hast du am letzten Wochenende gemacht?",
+        "What did you do last weekend?",
+        "Am Samstag habe ich Freunde getroffen. Am Sonntag habe ich Deutsch gelernt und für meine Familie gekocht.",
+        "On Saturday, I met friends. On Sunday, I studied German and cooked for my family.",
+        "Use Perfekt for last weekend: habe … getroffen, gelernt and gekocht. The time expression comes first, followed immediately by habe."
+      ],
+      [
+        "Was gefällt dir gut in der Schule? Was magst du nicht?",
+        "What do you like at school? What do you dislike?",
+        "Mir gefällt die Gruppenarbeit, weil wir uns gegenseitig helfen. Ich mag es nicht, wenn wir viele Prüfungen in einer Woche haben.",
+        "I like group work because we help each other. I do not like it when we have many tests in one week.",
+        "Mir gefällt + subject. Put helfen at the end of the weil clause and haben at the end of the wenn clause."
+      ],
+      [
+        "Wie lange bist du pro Tag im Internet? Was machst du im Internet?",
+        "How much time do you spend online each day? What do you do online?",
+        "Ich bin täglich ungefähr zwei Stunden online. Ich lerne Deutsch, schreibe Nachrichten und schaue Videos.",
+        "I am online for about two hours each day. I study German, write messages and watch videos.",
+        "Two Stunden answers Wie lange? Use Nachrichten schreiben for sending messages; do not omit the object after schreibe here."
+      ],
+      [
+        "Was möchtest du gern an deinem Geburtstag machen?",
+        "What would you like to do on your birthday?",
+        "Ich möchte mit meinen Freunden zusammen kochen. Danach möchte ich mit ihnen einen Film anschauen.",
+        "I would like to cook together with my friends. Afterwards, I would like to watch a film with them.",
+        "After danach, the conjugated verb möchte comes immediately next. Keep the infinitive anschauen at the end."
+      ],
+      [
+        "Interessierst du dich für Mode? Welche Kleidung findest du gut? Was für Kleider oder Sachen ziehst du gerne an?",
+        "Are you interested in fashion? What clothes do you like? What kind of clothes or things do you enjoy wearing?",
+        "Ich interessiere mich ein bisschen für Mode. Mir ist wichtig, dass meine Kleidung bequem ist. Ich trage gern Jeans, T-Shirts und Turnschuhe.",
+        "I am a little interested in fashion. It is important to me that my clothes are comfortable. I like wearing jeans, T-shirts and trainers.",
+        "Sich interessieren für + accusative. Use singular ist with Kleidung, and plural T-Shirts and Turnschuhe for the clothing list."
+      ],
+      [
+        "Findest du gutes Essen wichtig? Wer kocht bei euch zu Hause?",
+        "Do you think good food is important? Who cooks at your home?",
+        "Ja, gutes Essen ist mir wichtig. Bei uns kocht meistens meine Mutter, aber am Wochenende helfe ich ihr.",
+        "Yes, good food is important to me. At our home, my mother usually cooks, but at the weekend I help her.",
+        "Essen is a noun here, so capitalise it: gutes Essen. Helfen takes the dative: ich helfe ihr."
+      ],
+      [
+        "Bekommst du Taschengeld? Musst du deine Kleidung selbst bezahlen?",
+        "Do you get pocket money? Do you have to pay for your own clothes?",
+        "Ja, ich bekomme jeden Monat Taschengeld. Kleine Dinge bezahle ich selbst. Meine Kleidung bezahlen meistens meine Eltern.",
+        "Yes, I get pocket money every month. I pay for small things myself. My parents usually pay for my clothes.",
+        "The last sentence has Kleidung as the object and meine Eltern as the plural subject, so use bezahlen. It answers the second question clearly."
+      ]
+    ]
+  }
+]
