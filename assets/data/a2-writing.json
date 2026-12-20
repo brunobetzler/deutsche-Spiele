@@ -197,5 +197,104 @@
         "Give a clear way to contact you. Keep Sie and Ihre capitalised in a formal email."
       ]
     ]
+  },
+  {
+    "id": "schreiben-vertretung-erste-hilfe",
+    "title": "Vertretung während eines Erste-Hilfe-Kurses",
+    "titleEn": "Cover during a first-aid course",
+    "promptDe": [
+      "Sie nehmen am nächsten Montag und Dienstag an einem Erste-Hilfe-Kurs in der Volkshochschule teil. Deshalb können Sie an diesen Tagen nicht im Büro arbeiten.",
+      "Ihre Kollegin Frau Becker soll Sie vertreten. Sie möchten ihr eine Nachricht schreiben, damit sie genau weiß, was sie tun muss. Schreiben Sie eine E-Mail an Frau Becker."
+    ],
+    "promptEn": [
+      "You are attending a first-aid course at the adult education centre next Monday and Tuesday. You therefore cannot work in the office on those days.",
+      "Your colleague, Ms Becker, will cover for you. You want to send her a message so she knows exactly what she needs to do. Write an email to Ms Becker."
+    ],
+    "points": [
+      [
+        "Warum schreiben Sie?",
+        "Why are you writing?"
+      ],
+      [
+        "Wie lange sind Sie nicht da?",
+        "How long will you be away?"
+      ],
+      [
+        "Was soll Frau Becker im Büro machen?",
+        "What should Ms Becker do in the office?"
+      ],
+      [
+        "Büroschlüssel: Wo ist der Schlüssel?",
+        "Office key: where is the key?"
+      ]
+    ],
+    "selected": [
+      1,
+      2,
+      3
+    ],
+    "subject": [
+      "Vertretung am Montag und Dienstag",
+      "Cover on Monday and Tuesday"
+    ],
+    "salutation": [
+      "Sehr geehrte Frau Becker,",
+      "Dear Ms Becker,"
+    ],
+    "paragraphs": [
+      [
+        "ich nehme nächste Woche an einem Erste-Hilfe-Kurs in der Volkshochschule teil. Deshalb brauche ich Ihre Hilfe im Büro.",
+        "I am attending a first-aid course at the adult education centre next week. I therefore need your help in the office."
+      ],
+      [
+        "Am nächsten Montag und Dienstag bin ich nicht da. Am Mittwoch komme ich wieder.",
+        "I will be away next Monday and Tuesday. I will return on Wednesday."
+      ],
+      [
+        "Könnten Sie bitte meine E-Mails lesen und die Kunden anrufen? Bitte schreiben Sie mir, wenn es ein Problem gibt.",
+        "Could you please read my emails and call the customers? Please write to me if there is a problem."
+      ],
+      [
+        "Vielen Dank für Ihre Hilfe.",
+        "Thank you for your help."
+      ]
+    ],
+    "closing": [
+      "Mit freundlichen Grüßen",
+      "Kind regards"
+    ],
+    "name": "Vu Nguyen",
+    "alternative": {
+      "point": 4,
+      "replaces": 2,
+      "de": "Der Büroschlüssel liegt bei Frau Müller am Empfang. Sie können ihn dort abholen.",
+      "en": "The office key is with Ms Müller at reception. You can collect it there."
+    },
+    "alternativeNoteEn": "For points 1, 3 and 4, replace the absence paragraph with the key information below. The subject still states Monday and Tuesday. The key location is an invented detail for this model; adapt it if needed.",
+    "reviewTitle": "Nützliche Formulierungen",
+    "reviewTitleEn": "Useful phrases",
+    "reviewEn": "This is a new model, not a correction of a submitted draft. It covers the reason, both days of absence and specific tasks for your colleague. The optional fourth point explains where to collect the office key. The tasks, return on Wednesday and key location are reasonable model details added to complete the scenario.",
+    "corrections": [
+      [
+        "an einem Kurs teilnehmen",
+        "Ich nehme an einem Erste-Hilfe-Kurs teil.",
+        "Teilnehmen an + dative means to attend or take part in. The prefix teil goes at the end of this main clause."
+      ],
+      [
+        "jemanden vertreten",
+        "Könnten Sie mich am Montag und Dienstag vertreten?",
+        "Jemanden vertreten means to cover for someone at work; mich is accusative."
+      ],
+      [
+        "höflich um Hilfe bitten",
+        "Könnten Sie bitte meine E-Mails lesen und die Kunden anrufen?",
+        "Könnten Sie bitte …? makes the request polite. Give concrete tasks so your colleague knows what to do."
+      ],
+      [
+        "wenn es ein Problem gibt",
+        "Bitte schreiben Sie mir, wenn es ein Problem gibt.",
+        "The wenn clause puts the conjugated verb gibt at the end."
+      ]
+    ]
   }
 ]
