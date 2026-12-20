@@ -1,0 +1,153 @@
+[
+  {
+    "title": "Was machst du gern, wenn …?",
+    "en": "What do you like doing when …?",
+    "note": "Use this for activities in a situation. Put the conjugated verb at the end of the wenn clause.",
+    "rows": [
+      [
+        "Eltern",
+        "Was machst du gern, wenn du deine Eltern besuchst?",
+        "What do you like doing when you visit your parents?"
+      ],
+      [
+        "Familie",
+        "Was machst du gern, wenn deine Familie zusammen ist?",
+        "What do you like doing when your family is together?"
+      ],
+      [
+        "Freunde",
+        "Was machst du gern, wenn du deine Freunde triffst?",
+        "What do you like doing when you meet your friends?"
+      ],
+      [
+        "Freizeit",
+        "Was machst du gern, wenn du frei hast?",
+        "What do you like doing when you have time off?"
+      ],
+      [
+        "Wochenende",
+        "Was machst du gern, wenn du am Wochenende zu Hause bist?",
+        "What do you like doing when you are at home at the weekend?"
+      ],
+      [
+        "Urlaub",
+        "Was machst du gern, wenn du Urlaub hast?",
+        "What do you like doing when you are on holiday?"
+      ],
+      [
+        "Wetter",
+        "Was machst du gern, wenn das Wetter schön ist?",
+        "What do you like doing when the weather is nice?"
+      ],
+      [
+        "Abend",
+        "Was machst du gern, wenn du abends zu Hause bist?",
+        "What do you like doing when you are at home in the evening?"
+      ],
+      [
+        "Schule",
+        "Was machst du gern, wenn du eine Pause hast?",
+        "What do you like doing when you have a break?"
+      ],
+      [
+        "Reisen",
+        "Was machst du gern, wenn du in einer neuen Stadt bist?",
+        "What do you like doing when you are in a new city?"
+      ],
+      [
+        "Geburtstag",
+        "Was machst du gern, wenn du Geburtstag hast?",
+        "What do you like doing on your birthday?"
+      ],
+      [
+        "Feiertage",
+        "Was machst du gern, wenn du an Feiertagen frei hast?",
+        "What do you like doing when you have days off on public holidays?"
+      ]
+    ]
+  },
+  {
+    "title": "… lieber … oder … und warum?",
+    "en": "Do you prefer … or …, and why?",
+    "note": "Offer two familiar choices. You can ask Warum? as a separate follow-up to keep the first question short.",
+    "rows": [
+      [
+        "Essen",
+        "Isst du lieber zu Hause oder im Restaurant und warum?",
+        "Do you prefer eating at home or in a restaurant, and why?"
+      ],
+      [
+        "Kochen",
+        "Kochst du lieber allein oder mit anderen und warum?",
+        "Do you prefer cooking alone or with others, and why?"
+      ],
+      [
+        "Sport",
+        "Machst du lieber allein oder mit Freunden Sport und warum?",
+        "Do you prefer exercising alone or with friends, and why?"
+      ],
+      [
+        "Lernen",
+        "Lernst du lieber morgens oder abends und warum?",
+        "Do you prefer studying in the morning or in the evening, and why?"
+      ],
+      [
+        "Verkehrsmittel",
+        "Fährst du lieber mit dem Bus oder mit dem Fahrrad und warum?",
+        "Do you prefer travelling by bus or by bicycle, and why?"
+      ],
+      [
+        "Einkaufen",
+        "Kaufst du lieber online oder im Geschäft ein und warum?",
+        "Do you prefer shopping online or in a shop, and why?"
+      ],
+      [
+        "Wohnen",
+        "Wohnst du lieber in der Stadt oder auf dem Land und warum?",
+        "Do you prefer living in the city or in the countryside, and why?"
+      ],
+      [
+        "Urlaub",
+        "Machst du lieber am Meer oder in den Bergen Urlaub und warum?",
+        "Do you prefer holidays by the sea or in the mountains, and why?"
+      ]
+    ]
+  },
+  {
+    "title": "Wie oft … und mit wem?",
+    "en": "How often …, and with whom?",
+    "note": "Use this for repeated activities. Ask the two parts separately if that feels easier.",
+    "rows": [
+      [
+        "Familie",
+        "Wie oft besuchst du deine Eltern und mit wem?",
+        "How often do you visit your parents, and with whom?"
+      ],
+      [
+        "Kino",
+        "Wie oft gehst du ins Kino und mit wem?",
+        "How often do you go to the cinema, and with whom?"
+      ],
+      [
+        "Sport",
+        "Wie oft machst du Sport und mit wem?",
+        "How often do you exercise, and with whom?"
+      ],
+      [
+        "Restaurant",
+        "Wie oft gehst du ins Restaurant und mit wem?",
+        "How often do you go to a restaurant, and with whom?"
+      ],
+      [
+        "Deutsch",
+        "Wie oft übst du Deutsch und mit wem?",
+        "How often do you practise German, and with whom?"
+      ],
+      [
+        "Spazierengehen",
+        "Wie oft gehst du spazieren und mit wem?",
+        "How often do you go for a walk, and with whom?"
+      ]
+    ]
+  }
+]
