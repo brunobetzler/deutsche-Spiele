@@ -296,5 +296,287 @@
         "The wenn clause puts the conjugated verb gibt at the end."
       ]
     ]
+  },
+  {
+    "selectionMode": "all",
+    "selected": [
+      1,
+      2,
+      3
+    ],
+    "name": "Vu",
+    "id": "schreiben-sms-kino",
+    "title": "SMS: Kinobesuch verschieben",
+    "titleEn": "SMS: postponing a cinema visit",
+    "format": "sms",
+    "wordRange": [
+      20,
+      30
+    ],
+    "promptDe": [
+      "Sie wollten mit Ihrer Freundin Julia ins Kino gehen, haben aber keine Zeit. Schreiben Sie eine SMS an Ihre Freundin Julia."
+    ],
+    "promptEn": [
+      "You wanted to go to the cinema with your friend Julia, but you do not have time. Write a text message to Julia."
+    ],
+    "points": [
+      [
+        "Entschuldigen Sie sich, dass Sie nicht kommen können.",
+        "Apologise for not being able to come."
+      ],
+      [
+        "Schreiben Sie, warum.",
+        "Explain why."
+      ],
+      [
+        "Machen Sie einen Vorschlag, wann Sie ins Kino gehen können.",
+        "Suggest when you can go to the cinema."
+      ]
+    ],
+    "salutation": [
+      "Liebe Julia,",
+      "Dear Julia,"
+    ],
+    "paragraphs": [
+      [
+        "es tut mir leid, dass ich heute nicht ins Kino kommen kann. Ich muss lange arbeiten.",
+        "I am sorry that I cannot come to the cinema today. I have to work late."
+      ],
+      [
+        "Können wir stattdessen am Freitag ins Kino gehen?",
+        "Can we go to the cinema on Friday instead?"
+      ]
+    ],
+    "closing": [
+      "Liebe Grüße",
+      "Best wishes"
+    ],
+    "reviewEn": "Your draft already covers all three points and uses a clear reason. Choose one final proposal rather than keeping two versions separated by a slash. The revision stays concise and explicitly proposes another cinema visit. The original is a little long if the greeting and sign-off are counted.",
+    "corrections": [
+      [
+        "Können wir am Freitag ins Kino gehen? / Können wir uns am Freitag treffen?",
+        "Können wir stattdessen am Freitag ins Kino gehen?",
+        "Both original questions are grammatical. The cinema version fulfils this specific task more clearly; use only one proposal in your final text."
+      ],
+      [
+        "Ich muss leider lange arbeiten.",
+        "Ich muss lange arbeiten.",
+        "The reason is already clear. Omitting leider saves a word after the apology without changing your meaning."
+      ]
+    ]
+  },
+  {
+    "selectionMode": "all",
+    "selected": [
+      1,
+      2,
+      3
+    ],
+    "name": "Vu",
+    "id": "schreiben-email-party",
+    "title": "E-Mail: Einladung zur Nachbarparty",
+    "titleEn": "Email: a neighbour’s party invitation",
+    "format": "email",
+    "wordRange": [
+      30,
+      40
+    ],
+    "promptDe": [
+      "In Ihrem Haus gibt es einen neuen Mieter, Herrn Franke. Herr Franke macht am Samstag eine Party. Er möchte feiern, dass er eine neue Wohnung gefunden hat. Er hat Sie und die anderen Mieter zu der Party eingeladen."
+    ],
+    "promptEn": [
+      "There is a new tenant in your building, Mr Franke. He is having a party on Saturday to celebrate finding a new apartment. He has invited you and the other tenants."
+    ],
+    "points": [
+      [
+        "Bedanken Sie sich und sagen Sie, dass Sie gern kommen.",
+        "Thank him and say that you would like to come."
+      ],
+      [
+        "Sagen Sie, dass Sie etwas zur Party mitbringen wollen.",
+        "Say that you would like to bring something to the party."
+      ],
+      [
+        "Fragen Sie nach der Uhrzeit.",
+        "Ask what time the party starts."
+      ]
+    ],
+    "salutation": [
+      "Lieber Herr Franke,",
+      "Dear Mr Franke,"
+    ],
+    "paragraphs": [
+      [
+        "vielen Dank für die nette Einladung! Ich komme sehr gern zur Party und möchte einen leckeren Salat mitbringen.",
+        "Thank you very much for the kind invitation! I would be delighted to come to the party and would like to bring a tasty salad."
+      ],
+      [
+        "Um wie viel Uhr beginnt die Party? Ich freue mich auf Samstag.",
+        "What time does the party start? I am looking forward to Saturday."
+      ]
+    ],
+    "closing": [
+      "Freundliche Grüße",
+      "Kind regards"
+    ],
+    "reviewEn": "Your draft fulfils all three points and is polite. The main correction is the spelling wie viel, written as two words. Lieber Herr Franke is suitable for a friendly message to a neighbour; Sehr geehrter Herr Franke would also be possible with a more formal tone. The revision keeps the Saturday idea without using two separate farewells.",
+    "corrections": [
+      [
+        "Um wieviel wie viel Uhr …?",
+        "Um wie viel Uhr beginnt die Party?",
+        "Write wie viel as two words and remove the duplicated version. The question itself is appropriate."
+      ],
+      [
+        "Ich komme … . Ich möchte … .",
+        "Ich komme sehr gern zur Party und möchte einen leckeren Salat mitbringen.",
+        "Combining these closely related ideas with und makes the short email flow well."
+      ],
+      [
+        "Bis Samstag! / Freundliche Grüße",
+        "Ich freue mich auf Samstag. / Freundliche Grüße",
+        "Both original closing expressions are possible. This version uses a full closing sentence and one sign-off."
+      ]
+    ]
+  },
+  {
+    "selectionMode": "all",
+    "selected": [
+      1,
+      2,
+      3
+    ],
+    "name": "Vu",
+    "id": "schreiben-sms-markt",
+    "title": "SMS: Verspätung beim Treffen auf dem Markt",
+    "titleEn": "SMS: arriving late for a market meeting",
+    "format": "sms",
+    "wordRange": [
+      20,
+      30
+    ],
+    "promptDe": [
+      "Sie sind mit Ihrer Freundin um 12 Uhr auf dem Markt verabredet. Schreiben Sie eine SMS an Ihre Freundin Lucy."
+    ],
+    "promptEn": [
+      "You have arranged to meet your friend Lucy at the market at 12 noon. Write a text message to Lucy."
+    ],
+    "points": [
+      [
+        "Entschuldigen Sie sich, dass Sie nicht pünktlich sein können.",
+        "Apologise for not being able to arrive on time."
+      ],
+      [
+        "Schreiben Sie, warum.",
+        "Explain why."
+      ],
+      [
+        "Nennen Sie eine neue Uhrzeit.",
+        "Give a new arrival time."
+      ]
+    ],
+    "salutation": [
+      "Liebe Lucy,",
+      "Dear Lucy,"
+    ],
+    "paragraphs": [
+      [
+        "entschuldige bitte, dass ich nicht pünktlich sein kann. Mein Bus hat leider Verspätung. Ich bin um 12:20 Uhr auf dem Markt.",
+        "Please excuse me for not being able to arrive on time. Unfortunately, my bus is delayed. I will be at the market at 12:20."
+      ]
+    ],
+    "closing": [
+      "Bis gleich!",
+      "See you soon!"
+    ],
+    "reviewEn": "Your answer already fits the task very well: it apologises, explains the bus delay and gives a precise new time. No grammatical rewrite is needed. This is a strong practice model, but an exact official score cannot be guaranteed.",
+    "corrections": [
+      [
+        "Mein Bus hat leider Verspätung.",
+        "Mein Bus hat leider Verspätung.",
+        "Already correct and natural: Verspätung haben means to be delayed."
+      ],
+      [
+        "Ich bin um 12:20 Uhr auf dem Markt.",
+        "Ich bin um 12:20 Uhr auf dem Markt.",
+        "Already correct. Present tense with a future time expression can describe your planned arrival."
+      ]
+    ]
+  },
+  {
+    "selectionMode": "all",
+    "selected": [
+      1,
+      2,
+      3
+    ],
+    "name": "Vu",
+    "id": "schreiben-email-heizungsreparatur",
+    "title": "E-Mail: Termin für die Heizungsreparatur ändern",
+    "titleEn": "Email: rescheduling a heating repair",
+    "format": "email",
+    "wordRange": [
+      30,
+      40
+    ],
+    "promptDe": [
+      "Die Firma Schmidt möchte am Montagvormittag in Ihre Wohnung und Ihre Heizung reparieren. Schreiben Sie eine E-Mail an die Firma."
+    ],
+    "promptEn": [
+      "The company Schmidt wants to come to your apartment on Monday morning to repair your heating. Write an email to the company."
+    ],
+    "points": [
+      [
+        "Informieren Sie die Firma, dass Sie am Montagvormittag nicht zu Hause sind.",
+        "Tell the company that you will not be at home on Monday morning."
+      ],
+      [
+        "Schlagen Sie einen neuen Termin vor.",
+        "Suggest a new appointment."
+      ],
+      [
+        "Bitten Sie um eine Antwort.",
+        "Ask for a reply."
+      ]
+    ],
+    "salutation": [
+      "Sehr geehrte Damen und Herren,",
+      "Dear Sir or Madam,"
+    ],
+    "paragraphs": [
+      [
+        "leider bin ich am Montagvormittag unterwegs, weil ich einen wichtigen Termin habe.",
+        "Unfortunately, I will be out on Monday morning because I have an important appointment."
+      ],
+      [
+        "Passt Ihnen auch der Dienstagvormittag für die Reparatur? Dann bin ich zu Hause.",
+        "Would Tuesday morning also suit you for the repair? I will be at home then."
+      ],
+      [
+        "Bitte geben Sie mir kurz Bescheid.",
+        "Please let me know."
+      ]
+    ],
+    "closing": [
+      "Mit freundlichen Grüßen",
+      "Kind regards"
+    ],
+    "reviewEn": "Your original already answers all three points clearly and uses a suitable formal tone. The revision adds a brief confirmation that you will be at home on Tuesday. This makes the proposed appointment more practical while keeping the text within the task’s word range.",
+    "corrections": [
+      [
+        "am Montagvormittag unterwegs",
+        "am Montagvormittag unterwegs, weil ich einen wichtigen Termin habe",
+        "Already correct. Unterwegs makes clear that you will be out; the weil clause gives a relevant reason."
+      ],
+      [
+        "Passt Ihnen auch der Dienstagvormittag für die Reparatur?",
+        "Passt Ihnen auch der Dienstagvormittag für die Reparatur? Dann bin ich zu Hause.",
+        "The original proposal is correct. The extra sentence confirms that the suggested time works for you."
+      ],
+      [
+        "Bitte geben Sie mir kurz Bescheid.",
+        "Bitte geben Sie mir kurz Bescheid.",
+        "Already a natural, polite request for a reply."
+      ]
+    ]
   }
 ]
