@@ -578,5 +578,143 @@
         "Already a natural, polite request for a reply."
       ]
     ]
+  },
+  {
+    "id": "schreiben-hochzeit-einladung",
+    "title": "Brief: Einladung zur Hochzeit",
+    "titleEn": "Letter: a wedding invitation",
+    "format": "letter",
+    "targetWords": 40,
+    "instructionDe": "Hier finden Sie vier Punkte. Wählen Sie drei aus. Schreiben Sie zu jedem dieser drei Punkte ein bis zwei Sätze. Vergessen Sie nicht den passenden Anfang und den Gruß am Schluss. Schreiben Sie circa 40 Wörter.",
+    "instructionEn": "Choose three of the four points. Write one or two sentences about each chosen point. Include an appropriate greeting and sign-off. Write about 40 words.",
+    "promptDe": [
+      "Ihr Bekannter Mijail heiratet am 3. März seine Freundin Viola. Die Hochzeit ist in Nürnberg. Mijail hat Sie eingeladen. Antworten Sie mit einem Brief."
+    ],
+    "promptEn": [
+      "Your acquaintance Mijail is marrying his girlfriend Viola on 3 March. The wedding is in Nuremberg. Mijail has invited you. Reply with a letter."
+    ],
+    "points": [
+      [
+        "Dank und Glückwünsche",
+        "Thanks and congratulations"
+      ],
+      [
+        "Ort und Wegbeschreibung",
+        "Venue and directions"
+      ],
+      [
+        "Geschenk",
+        "Gift"
+      ],
+      [
+        "Übernachten in Nürnberg",
+        "Staying overnight in Nuremberg"
+      ]
+    ],
+    "selected": [
+      1,
+      2,
+      3
+    ],
+    "salutation": [
+      "Liebe Viola, lieber Mijail,",
+      "Dear Viola, dear Mijail,"
+    ],
+    "paragraphs": [
+      [
+        "vielen Dank für die Einladung und alles Gute zur Hochzeit! Ich freue mich schon darauf.",
+        "Thank you very much for the invitation, and best wishes for your wedding! I am already looking forward to it."
+      ],
+      [
+        "Wo genau findet die Feier statt? Könnt ihr mir den Weg beschreiben?",
+        "Where exactly is the celebration taking place? Can you give me directions?"
+      ],
+      [
+        "Für euch habe ich ein kleines Geschenk als Überraschung.",
+        "I have a small surprise gift for you."
+      ]
+    ],
+    "closing": [
+      "Liebe Grüße",
+      "Best wishes"
+    ],
+    "name": "Vu",
+    "alternative": {
+      "point": 4,
+      "replaces": 3,
+      "de": "Ich möchte in Nürnberg übernachten. Könnt ihr mir ein günstiges Hotel empfehlen?",
+      "en": "I would like to stay overnight in Nuremberg. Can you recommend an inexpensive hotel?"
+    },
+    "alternativeNoteEn": "To choose points 1, 2 and 4, replace the gift sentence with these two sentences about accommodation. Keep the greeting and sign-off. This alternative also stays close to the worksheet’s target of about 40 words.",
+    "reviewEn": "Your draft is friendly and already includes thanks, a question about the venue and a surprise gift. To fulfil the first point more clearly, add an explicit wedding wish. For the second point, ask for directions as well as the venue. Correct the gift sentence and include a closing. The revision stays close to your ideas and uses one or two sentences per selected point.",
+    "corrections": [
+      [
+        "Wie schön, ihr heiratet!",
+        "Vielen Dank für die Einladung und alles Gute zur Hochzeit!",
+        "Your reaction is natural, but explicit congratulations or good wishes fulfil Dank und Glückwünsche more clearly."
+      ],
+      [
+        "Ich weiß aber noch nicht, wo sie genau stattfindet.",
+        "Wo genau findet die Feier statt? Könnt ihr mir den Weg beschreiben?",
+        "The original indirect question is grammatical. These direct questions cover both the location and the directions requested by the worksheet."
+      ],
+      [
+        "Für Geschenk … eine Überraschung",
+        "Für euch habe ich ein kleines Geschenk als Überraschung.",
+        "Use für euch for the recipients. Geschenk is neuter: ein kleines Geschenk; Überraschung is feminine: eine Überraschung."
+      ],
+      [
+        "Liebe Viola, lieber Mijail,",
+        "Liebe Viola, lieber Mijail, … Liebe Grüße / Vu",
+        "Use Liebe with Viola and lieber with Mijail. After the greeting comma, begin the following sentence with lowercase vielen. Add a suitable sign-off."
+      ]
+    ],
+    "phraseBank": {
+      "title": "Weitere Formulierungen zur Hochzeit",
+      "titleEn": "More wedding expressions",
+      "noteEn": "These three cards have different purposes. A thank-you card is sent by the couple after their wedding; guests use congratulations or congratulations with a refusal. Use the expressions that fit your role and the task. The refusal below is an alternative situation, not part of the accepting letter above.",
+      "rows": [
+        {
+          "type": "Dankeskarte",
+          "contextEn": "From the newlyweds to their guests, after the wedding.",
+          "de": [
+            "Blumen, Glückwünsche, Geschenke, Freunde, Spaß und Lachen – ein wunderbarer Tag!",
+            "Herzlichen Dank für die Glückwünsche und die Geschenke zu unserer Hochzeit."
+          ],
+          "en": [
+            "Flowers, congratulations, presents, friends, fun and laughter – a wonderful day!",
+            "Thank you very much for the good wishes and the presents for our wedding."
+          ]
+        },
+        {
+          "type": "Glückwunschkarte mit Absage",
+          "contextEn": "From invited guests who cannot attend.",
+          "de": [
+            "Liebe Julia, lieber Nils,",
+            "wie schön, ihr heiratet! Tausend Dank für die Einladung zu eurer Hochzeit. Leider können wir nicht kommen, weil wir im Urlaub sind. Wir gratulieren euch sehr herzlich. Alles Gute!",
+            "Herzliche Grüße"
+          ],
+          "en": [
+            "Dear Julia, dear Nils,",
+            "How lovely, you are getting married! Thank you so much for inviting us to your wedding. Unfortunately, we cannot come because we will be on holiday. Our warmest congratulations to you both. All the best!",
+            "Warm regards"
+          ]
+        },
+        {
+          "type": "Glückwunschkarte",
+          "contextEn": "Congratulations and wishes for the couple’s future.",
+          "de": [
+            "Liebes Brautpaar,",
+            "herzlichen Glückwunsch zur Hochzeit! Wir wünschen euch für die Zukunft, dass es euch immer gut geht und dass ihr immer glücklich seid!",
+            "Alles Liebe"
+          ],
+          "en": [
+            "Dear newlyweds,",
+            "Congratulations on your wedding! For the future, we wish you lasting well-being and happiness!",
+            "With love"
+          ]
+        }
+      ]
+    }
   }
 ]
