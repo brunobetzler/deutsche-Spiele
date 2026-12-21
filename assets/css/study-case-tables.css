@@ -130,7 +130,8 @@ width:100%;min-width:800px;border-collapse:collapse;}
     }
 
     .case-table .line-bestimmt,
-    .case-table .line-dies {
+    .case-table .line-dies,
+    .case-table .line-all {
       font-weight: 600;
       border: 1px solid rgba(120, 53, 15, 0.14);
     }
