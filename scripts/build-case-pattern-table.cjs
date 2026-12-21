@@ -1,0 +1,14 @@
+const fs=require('node:fs');
+const {rows}=require('../assets/data/case-patterns.json');
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const marked=s=>esc(s).replace(/\[\[(.*?)\]\]/g,'<u>$1</u>');
+const group=g=>`<div class="line-row line-${g.type==='gemischt'?'kein':g.type} case-pattern-group" data-pattern="${g.type}"><span class="article-text">${g.forms.map(f=>`<span class="case-article-form" data-determiner="${f.kind}">${marked(f.text)}</span>`).join(' · ')}</span><span class="adj-tag">-${g.ending}</span></div>`;
+const table=`<table class="case-table" aria-labelledby="kasus-endungen"><thead><tr><th>Kasus</th><th><span class="adj-tag badge-m">Mask.</span></th><th><span class="adj-tag badge-f">Fem.</span></th><th><span class="adj-tag badge-n">Neut.</span></th><th><span class="adj-tag badge-pl">Plur.</span></th></tr></thead><tbody>${rows.map(r=>`<tr class="row-${r.id}"><td class="case-label">${r.label}<span class="case-sub">${r.question}</span></td>${r.cells.map(c=>`<td class="col-cell">${c.groups.map(group).join('')}${c.nounEnding?`<div class="case-noun-hint">Nomen: ${esc(c.nounEnding)}</div>`:''}</td>`).join('')}</tr>`).join('\n')}</tbody></table>`;
+const legend='<div class="case-pattern-key" id="case-pattern-key"><span class="line-bestimmt">der- / dies- / alle (Plural)</span><span class="line-kein">ein- / kein- / mein-</span><span class="line-ohne">Ø · ohne Artikel</span></div>';
+const file='references/kasus_adjektivendungen.html';
+let html=fs.readFileSync(file,'utf8');
+html=html.replace(/<table class="case-table"[^>]*>[\s\S]*?<\/table>/,table);
+if(!html.includes('id="case-pattern-key"'))html=html.replace('<!-- Primary four-case table -->',legend+'\n    <!-- Primary four-case table -->');
+html=html.replace('Plural has no indefinite article; the dashed — row already uses the no-article ending.','Plural has no indefinite article. Use the no-article group when there is no determiner; kein- and possessives do have plural forms.');
+fs.writeFileSync(file,html);
+console.log('Built four cases with three grouped patterns per cell, including possessive forms.');

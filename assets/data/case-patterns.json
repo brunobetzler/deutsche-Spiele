@@ -1,0 +1,784 @@
+{
+  "rows": [
+    {
+      "id": "nom",
+      "label": "Nominativ",
+      "question": "wer? was?",
+      "cells": [
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "d[[er]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[er]]"
+                }
+              ],
+              "ending": "e"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein"
+                }
+              ],
+              "ending": "er"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "er"
+            }
+          ],
+          "nounEnding": ""
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "di[[e]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[e]]"
+                }
+              ],
+              "ending": "e"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein[[e]]"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein[[e]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[e]]"
+                }
+              ],
+              "ending": "e"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "e"
+            }
+          ],
+          "nounEnding": ""
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "da[[s]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[es]]"
+                }
+              ],
+              "ending": "e"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein"
+                }
+              ],
+              "ending": "es"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "es"
+            }
+          ],
+          "nounEnding": ""
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "di[[e]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[e]]"
+                },
+                {
+                  "kind": "all",
+                  "text": "all[[e]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "kein",
+                  "text": "kein[[e]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[e]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "e"
+            }
+          ],
+          "nounEnding": ""
+        }
+      ]
+    },
+    {
+      "id": "akk",
+      "label": "Akkusativ",
+      "question": "wen? was?",
+      "cells": [
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "d[[en]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[en]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein[[en]]"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein[[en]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[en]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "en"
+            }
+          ],
+          "nounEnding": ""
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "di[[e]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[e]]"
+                }
+              ],
+              "ending": "e"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein[[e]]"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein[[e]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[e]]"
+                }
+              ],
+              "ending": "e"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "e"
+            }
+          ],
+          "nounEnding": ""
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "da[[s]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[es]]"
+                }
+              ],
+              "ending": "e"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein"
+                }
+              ],
+              "ending": "es"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "es"
+            }
+          ],
+          "nounEnding": ""
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "di[[e]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[e]]"
+                },
+                {
+                  "kind": "all",
+                  "text": "all[[e]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "kein",
+                  "text": "kein[[e]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[e]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "e"
+            }
+          ],
+          "nounEnding": ""
+        }
+      ]
+    },
+    {
+      "id": "dat",
+      "label": "Dativ",
+      "question": "wem?",
+      "cells": [
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "d[[em]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[em]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein[[em]]"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein[[em]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[em]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "em"
+            }
+          ],
+          "nounEnding": ""
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "d[[er]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[er]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein[[er]]"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein[[er]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[er]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "er"
+            }
+          ],
+          "nounEnding": ""
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "d[[em]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[em]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein[[em]]"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein[[em]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[em]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "em"
+            }
+          ],
+          "nounEnding": ""
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "d[[en]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[en]]"
+                },
+                {
+                  "kind": "all",
+                  "text": "all[[en]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "kein",
+                  "text": "kein[[en]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[en]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "en"
+            }
+          ],
+          "nounEnding": "+n"
+        }
+      ]
+    },
+    {
+      "id": "gen",
+      "label": "Genitiv",
+      "question": "wessen?",
+      "cells": [
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "d[[es]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[es]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein[[es]]"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein[[es]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[es]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "en"
+            }
+          ],
+          "nounEnding": "-(e)s"
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "d[[er]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[er]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein[[er]]"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein[[er]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[er]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "er"
+            }
+          ],
+          "nounEnding": ""
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "d[[es]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[es]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "unbestimmt",
+                  "text": "ein[[es]]"
+                },
+                {
+                  "kind": "kein",
+                  "text": "kein[[es]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[es]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "en"
+            }
+          ],
+          "nounEnding": "-(e)s"
+        },
+        {
+          "groups": [
+            {
+              "type": "bestimmt",
+              "forms": [
+                {
+                  "kind": "bestimmt",
+                  "text": "d[[er]]"
+                },
+                {
+                  "kind": "dies",
+                  "text": "dies[[er]]"
+                },
+                {
+                  "kind": "all",
+                  "text": "all[[er]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "gemischt",
+              "forms": [
+                {
+                  "kind": "kein",
+                  "text": "kein[[er]]"
+                },
+                {
+                  "kind": "possessiv",
+                  "text": "mein[[er]]"
+                }
+              ],
+              "ending": "en"
+            },
+            {
+              "type": "ohne",
+              "forms": [
+                {
+                  "kind": "ohne",
+                  "text": "Ø"
+                }
+              ],
+              "ending": "er"
+            }
+          ],
+          "nounEnding": ""
+        }
+      ]
+    }
+  ]
+}

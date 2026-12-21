@@ -140,7 +140,8 @@ width:100%;min-width:800px;border-collapse:collapse;}
       border: 1px dashed rgba(120, 53, 15, 0.28);
     }
 
-    .case-table .line-kein {
+    .case-table .line-kein,
+    .case-table .line-possessiv {
       background-color: rgba(254, 243, 199, 0.55);
       border: 1px solid rgba(120, 53, 15, 0.12);
     }
@@ -177,3 +178,12 @@ width:100%;min-width:800px;border-collapse:collapse;}
 .kasus-reference .case-section-navigation a[aria-current="location"]{background:#f8e8c4;border-color:#a87838;color:#451a03}
 .kasus-reference [data-navigation-scope] h2[id]{scroll-margin-top:var(--navigation-scroll-offset,125px)}
 @media print{.kasus-reference .case-section-navigation{display:none!important}}
+.kasus-reference .case-pattern-key{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.kasus-reference .case-pattern-key>span{padding:6px 10px;border-radius:7px;font-size:17px}
+.kasus-reference .case-pattern-key .line-bestimmt{border:1px solid #d5c4b1;background:#fffdf8}
+.kasus-reference .case-pattern-key .line-kein{border:1px solid #e2c992;background:#fff3ce}
+.kasus-reference .case-pattern-key .line-ohne{border:1px solid #b9cbd4;background:#edf5f8}
+.kasus-reference .case-pattern-group{align-items:flex-start;padding:7px 8px;gap:8px}
+.kasus-reference .case-pattern-group .article-text{min-width:0;line-height:1.7}
+.kasus-reference .case-article-form{white-space:nowrap}
+.kasus-reference .case-noun-hint{margin-top:6px;font-size:16px;color:#526963}
