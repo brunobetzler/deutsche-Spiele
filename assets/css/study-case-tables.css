@@ -129,7 +129,8 @@ width:100%;min-width:800px;border-collapse:collapse;}
       margin-top: 2.5px;
     }
 
-    .case-table .line-bestimmt {
+    .case-table .line-bestimmt,
+    .case-table .line-dies {
       font-weight: 600;
       border: 1px solid rgba(120, 53, 15, 0.14);
     }
