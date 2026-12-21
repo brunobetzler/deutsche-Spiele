@@ -84,3 +84,11 @@ body.study-page.exam-workspace .exam-navigation a{flex:1 1 0;max-width:none;colo
 @media(max-width:800px){.exam-part1-modes{grid-template-columns:1fr;gap:8px}.exam-part1-modes a{padding:13px 16px}.exam-part1-modes strong{font-size:19px}.exam-topic-grid{grid-template-columns:1fr}.exam-workspace .exam-topic-grid>.exam-topic>summary{padding:18px}}
 
 @media(min-width:801px) and (max-width:1200px){.exam-part1-modes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.exam-workspace #teil1-uebungen .speaking-exercise-list{margin:12px 0;padding-left:28px}
+.exam-workspace #teil1-uebungen .speaking-exercise-list>li{padding:18px 4px;border-bottom:1px solid #d9e4dd}
+.exam-workspace #teil1-uebungen .speaking-exercise-list>li:last-child{border-bottom:0}
+.speaking-exercise-prompt{margin:0 0 10px;color:#526963;line-height:1.7}
+.speaking-exercise-prompt strong{color:#174f43}
+.speaking-exercise-answer{margin:0 0 12px;line-height:1.8;color:#173f35}
+.speaking-exercise-list .reading-translation{margin-top:8px}

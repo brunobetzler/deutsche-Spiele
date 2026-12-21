@@ -56,7 +56,9 @@
         "Welchen Sport machst du am liebsten?",
         "What sport do you like doing most?"
       ]
-    ]
+    ],
+    "layout": "table",
+    "showTranslations": false
   },
   {
     "id": "antworten-zuordnen",
@@ -117,7 +119,13 @@
         "Am 12. März.",
         "On 12 March."
       ]
-    ]
+    ],
+    "layout": "table",
+    "showTranslations": false,
+    "notesDe": {
+      "4": "Das ist die vorgegebene Antwort im Arbeitsblatt. Zur Hausarbeit gehört hier auch das Kochen.",
+      "6": "Im Arbeitsblatt steht Spiele machen. Wenn man spielt, sagt man normalerweise Spiele spielen."
+    }
   },
   {
     "id": "fragen-finden",
@@ -171,7 +179,12 @@
         "Kannst du deine Freundin beschreiben?",
         "Can you describe your friend?"
       ]
-    ]
+    ],
+    "layout": "list",
+    "showTranslations": false,
+    "notesDe": {
+      "0": "Das Beispiel im Arbeitsblatt. Auch möglich: Treibst du Sport?"
+    }
   },
   {
     "id": "satzzeichen",
@@ -230,7 +243,9 @@
         "Ich möchte nach dem Abitur für ein Jahr nach England gehen.",
         "I would like to go to England for a year after my Abitur."
       ]
-    ]
+    ],
+    "layout": "list",
+    "showTranslations": false
   },
   {
     "id": "fragewoerter",
@@ -345,7 +360,14 @@
           "Wen besuchst du am Wochenende?",
           "Who are you visiting at the weekend?"
         ]
-      ]
+      ],
+      "layout": "list",
+      "showTranslations": false
+    },
+    "layout": "list",
+    "showTranslations": false,
+    "notesDe": {
+      "0": "Beispiel im Arbeitsblatt."
     }
   },
   {
@@ -427,6 +449,20 @@
         "Yes, I get pocket money every month. I pay for small things myself. My parents usually pay for my clothes.",
         "The last sentence has Kleidung as the object and meine Eltern as the plural subject, so use bezahlen. It answers the second question clearly."
       ]
-    ]
+    ],
+    "layout": "list",
+    "showTranslations": true,
+    "notesDe": {
+      "0": "Dort stehen: Ein Bett, ein Schreibtisch und ein Kleiderschrank bilden zusammen ein Subjekt im Plural.",
+      "1": "Mit dem Bus steht im Dativ. Die Fahrt dauert … nennt die Dauer.",
+      "2": "Gern Fahrrad fahren und Musik hören sind Hobbys. Am liebsten beantwortet die Frage nach deinem Lieblingshobby.",
+      "3": "Für das letzte Wochenende: habe … getroffen, gelernt und gekocht. Nach Am Samstag steht das Verb habe.",
+      "4": "Mir gefällt + Subjekt. In den Nebensätzen mit weil und wenn steht das Verb am Ende.",
+      "5": "Zwei Stunden beantwortet Wie lange? Für Nachrichten benutzt man schreiben.",
+      "6": "Nach Danach steht das Verb möchte. Der Infinitiv anschauen steht am Ende.",
+      "7": "Sich interessieren für + Akkusativ. Kleidung ist Singular: Meine Kleidung ist bequem.",
+      "8": "Gutes Essen: Essen ist hier ein Nomen. Helfen braucht den Dativ: Ich helfe ihr.",
+      "9": "Meine Eltern ist das Subjekt im Plural: bezahlen. Meine Kleidung ist hier das Akkusativobjekt."
+    }
   }
 ]
