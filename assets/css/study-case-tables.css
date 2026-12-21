@@ -168,3 +168,10 @@ width:100%;min-width:800px;border-collapse:collapse;}
 
 
 .case-table .line-ohne{border:1px solid #b9cbd4;background:#edf5f8}.case-table .line-ohne .article-text{font-weight:600}.case-table .case-label{min-width:120px}.case-table .adj-tag{background:#e5f0e9;color:#14584d;border-color:#b9d2c6}.case-table thead th{background:#e5eddc;color:#104f47}.case-table .case-table-key{font-weight:600}
+
+.kasus-reference .case-section-navigation{margin:22px 0}
+.kasus-reference .case-section-navigation a{display:block;padding:11px 16px;border:1px solid #e6d5b8;border-radius:8px;background:#fffdf8;color:#633718;text-decoration:none;font-weight:650;line-height:1.5;white-space:nowrap}
+.kasus-reference .case-section-navigation a:hover{background:#fef3d8;border-color:#b88b4e}
+.kasus-reference .case-section-navigation a[aria-current="location"]{background:#f8e8c4;border-color:#a87838;color:#451a03}
+.kasus-reference [data-navigation-scope] h2[id]{scroll-margin-top:var(--navigation-scroll-offset,125px)}
+@media print{.kasus-reference .case-section-navigation{display:none!important}}
