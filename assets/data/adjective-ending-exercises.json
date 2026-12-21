@@ -1,0 +1,421 @@
+{
+  "groups": [
+    {
+      "id": "kleidung-kasus",
+      "title": "Kleidung: Artikel und Endungen",
+      "instruction": "Ergänzen Sie die Artikel der Nomen und dann die Adjektivendungen in 1–7.",
+      "wordBank": "[[der]] Anzug · [[die]] Jacke · [[der]] Schuh · [[der]] Pullover · [[die]] Hose · [[der]] Rock · [[das]] Halstuch",
+      "items": [
+        {
+          "text": "Diese neu[[e]] Jacke von Lisa gefällt mir."
+        },
+        {
+          "text": "Flo kann mit diesem blau[[en]] Anzug ins Theater gehen?\nUnmöglich! Warum ziehst du nicht den grau[[en]] Anzug an?\nWeil der grau[[e]] Anzug schmutzig ist."
+        },
+        {
+          "text": "Die neu[[e]] Schuhmode finde ich furchtbar.\nIch finde die neu[[en]] Schuhe für diesen Sommer toll."
+        },
+        {
+          "text": "Ist der alt[[e]] Wintermantel von meinem Vater noch da?\nDen alt[[en]] Wintermantel habe ich Max geschenkt."
+        },
+        {
+          "text": "Ich möchte diese weiß[[e]] Hose kaufen.\nMöchten Sie den rot[[en]] Pullover auch dazu?\nNein danke, nur die weiß[[e]] Hose, bitte."
+        },
+        {
+          "text": "Mit diesem lang[[en]] Rock siehst du aus wie Oma Lore.\nIch kann zum Fest von Oma Lore aber nicht den kurz[[en]] Rock anziehen. Das geht nicht!"
+        },
+        {
+          "text": "Hast du dieses blau[[e]] Halstuch schon gesehen?\nDas finde ich wunderschön."
+        }
+      ]
+    },
+    {
+      "id": "wohnung-saetze",
+      "title": "Wohnung: Sätze bilden",
+      "instruction": "Schreiben Sie die Sätze. Die vollständigen Antworten stehen auf den freien Zeilen und sind unterstrichen.",
+      "items": [
+        {
+          "prompt": "Die / neu / Wohnung / ist wunderschön / von Peter",
+          "text": "[[Die neue Wohnung von Peter ist wunderschön.]]"
+        },
+        {
+          "prompt": "Hast du / gesehen / das / blau / Sofa / ?",
+          "text": "[[Hast du das blaue Sofa gesehen?]]"
+        },
+        {
+          "prompt": "In seiner / groß / Küche / man sicher / gern / kocht",
+          "text": "[[In seiner großen Küche kocht man sicher gern.]]"
+        },
+        {
+          "prompt": "Ich finde / gemütlich / das / klein / Wohnzimmer",
+          "text": "[[Ich finde das kleine Wohnzimmer gemütlich.]]"
+        },
+        {
+          "prompt": "Den / Esstisch / in die Küche / würde ich / stellen",
+          "text": "[[Den Esstisch würde ich in die Küche stellen.]]"
+        },
+        {
+          "prompt": "Mir gefallen / die / groß / Fenster / mit den / bunt / Vorhängen",
+          "text": "[[Mir gefallen die großen Fenster mit den bunten Vorhängen.]]"
+        }
+      ]
+    },
+    {
+      "id": "familie-alltag-endungen",
+      "title": "Familie und Alltag: gemischte Endungen",
+      "instruction": "Ergänzen Sie die richtige Adjektivendung.",
+      "items": [
+        {
+          "text": "Ich will mir ein neu[[es]] Auto kaufen. Das alt[[e]] ist schon kaputt.",
+          "note": "Das alte bezieht sich auf das vorher genannte Auto. Hier bleibt alte kleingeschrieben."
+        },
+        {
+          "text": "Auf diesem alt[[en]] Foto sehen wir meine schön[[e]] Mutter, meinen alt[[en]] Vater, meine jünger[[e]] Schwester und meinen älter[[en]] Bruder."
+        },
+        {
+          "text": "Mein Bruder hat viele alt[[e]] Bücher, die er verkaufen möchte."
+        },
+        {
+          "text": "Ich möchte die alt[[en]] Bücher von deinem Bruder sehen."
+        },
+        {
+          "text": "Hast du Lust auf ein kühl[[es]] Bier?"
+        },
+        {
+          "text": "Habt ihr meinen neu[[en]] Kuli gesehen? Ich habe ihn gestern in dem neu[[en]] Schreibwarengeschäft an der Ecke [[gekauft]]. Es ist wirklich ein toll[[er]] Kuli.",
+          "note": "In der Vorlage fehlt am Ende des Satzes mit Ich habe … ein Verb. Gekauft wurde ergänzt, damit der Satz vollständig ist."
+        }
+      ]
+    },
+    {
+      "id": "pullover-kaufen",
+      "title": "Kleidung kaufen: Endungen im Gespräch",
+      "instruction": "Ergänzen Sie die richtige Adjektivendung.",
+      "note": "Der Plural lautet die Pullover, ohne -s. Das wiederholte Pullovers aus der Vorlage wurde korrigiert.",
+      "items": [
+        {
+          "text": "Hallo, haben Sie grün[[e]] Pullover?"
+        },
+        {
+          "text": "Nein, es tut mir leid, leider haben wir nur rot[[e]] und blau[[e]]. Möchten Sie vielleicht diesen schön[[en]] hellblau[[en]] Pullover anprobieren?"
+        },
+        {
+          "text": "Den blau[[en]]? Hmm, ich weiß nicht. Was kostet der blau[[e]] Pullover?"
+        },
+        {
+          "text": "Alle blau[[en]] Pullover kosten 20 Euro, aber wir haben ein Angebot: Wenn Sie zwei blau[[e]] Pullover kaufen, bezahlen Sie nur 30 Euro."
+        },
+        {
+          "text": "30 Euro für zwei blau[[e]] Pullover? Aha, und was kosten die rot[[en]] Pullover?"
+        },
+        {
+          "text": "Die rot[[en]]? Diese rot[[en]] hier kosten 15 Euro, die rot[[en]] ganz hinten kosten 20 und alle rot[[en]] Pullover da links kosten 25. Aber es gibt auch das Angebot: zwei rot[[e]] Pullover für einen besser[[en]] Preis."
+        }
+      ]
+    },
+    {
+      "id": "party-beschreiben",
+      "title": "Auf einer Party: Personen beschreiben",
+      "instruction": "Ergänzen Sie die richtige Adjektivendung.",
+      "lead": "Wow, es gibt so viele Leute auf der Party, die ich nicht kenne. Sag mir bitte: Wer ist wer?",
+      "items": [
+        {
+          "text": "Okay, die blond[[e]] Frau mit dem grün[[en]] T-Shirt ist Anna, der dick[[e]] Junge im blau[[en]] Hemd heißt Harald, das klein[[e]] Mädchen mit der rot[[en]] Mütze ist seine Tochter. Der Mann am Fenster mit der grün[[en]] Hose und dem lang[[en]] Bart ist Heinz und die schlank[[e]] Frau, die neben ihm im schwarz[[en]] Sommerkleid steht, ist seine Frau Ina."
+        },
+        {
+          "text": "Aber da ist auch eine alt[[e]] Dame in einem grün[[en]] Sportanzug. Wer ist das?"
+        },
+        {
+          "text": "Ach ja, das ist Frau Schneider, die alt[[e]] sympathisch[[e]] Vermieterin. Der grün[[e]] Sportanzug ist doch [[schön]], oder?",
+          "note": "Schön steht nach ist und bekommt hier keine Endung. Das ganze unveränderte Wort ist unterstrichen."
+        }
+      ]
+    },
+    {
+      "id": "endungen-50",
+      "title": "50 Sätze: Adjektivendungen ergänzen",
+      "instruction": "Ergänzen Sie die Endungen. Die Sätze sind in fünf Gruppen zu je zehn Sätzen aufgeteilt.",
+      "chunkSize": 10,
+      "items": [
+        {
+          "text": "Sind Ihre klein[[en]] Kinder immer artig?"
+        },
+        {
+          "text": "Hat eure neu[[e]] Wohnung viel gekostet?"
+        },
+        {
+          "text": "Kaufst du diese eng[[e]] Jeans?",
+          "note": "Jeans ist hier ein einzelnes Kleidungsstück: die Jeans, diese enge Jeans. Für mehrere Jeans wäre diese engen Jeans ebenfalls möglich."
+        },
+        {
+          "text": "Ich möchte gern ein klein[[es]] Stück Kuchen und noch eine klein[[e]] Dose Cola dazu."
+        },
+        {
+          "text": "Da drüben steht sein uralt[[er]] Sportwagen."
+        },
+        {
+          "text": "In Frankfurt wohnt meine lieb[[e]] Tante."
+        },
+        {
+          "text": "Willst du diesen neu[[en]] Schüler kennenlernen?"
+        },
+        {
+          "text": "In meinem Zimmer steht ein lang[[er]] Tisch."
+        },
+        {
+          "text": "Diese Sachen sind aus chinesisch[[er]] Seide und jene sind aus rein[[er]] Wolle."
+        },
+        {
+          "text": "Sein älter[[er]] Bruder fährt mit seinem schnell[[en]] Wagen."
+        },
+        {
+          "text": "Ein jung[[er]] Student sucht ein billig[[es]] Zimmer in einem klein[[en]] Universitätsstädtchen."
+        },
+        {
+          "text": "Gut[[e]] Menschen helfen arm[[en]] Leuten immer."
+        },
+        {
+          "text": "In diesem klein[[en]] Ort wohnen nur sehr nett[[e]] Leute."
+        },
+        {
+          "text": "Im Konzert habe ich gestern in der erst[[en]] Reihe gesessen."
+        },
+        {
+          "text": "Welche deutsch[[en]] Jungs gefallen dir am besten?"
+        },
+        {
+          "text": "Wessen schwarz[[er]] Mantel hängt in der Garderobe?",
+          "note": "Nach wessen bekommt das Adjektiv hier die starke Nominativendung: schwarzer Mantel."
+        },
+        {
+          "text": "Auf dem Küchentisch liegen: französisch[[er]] Käse, polnisch[[e]] Butter, schwarz[[er]] Tee, frisch[[e]] Eier, gekocht[[e]] Milch."
+        },
+        {
+          "text": "Das ist Klaras alt[[e]] Uhr aus rein[[em]] Gold."
+        },
+        {
+          "text": "Welch schön[[es]] Wetter ist heute!"
+        },
+        {
+          "text": "Solch herrlich[[en]] Garten habe ich noch nicht gesehen!",
+          "note": "Solch steht in dieser Vorlage ohne Endung. Deshalb trägt das Adjektiv die starke Akkusativendung -en: solch herrlichen Garten."
+        },
+        {
+          "text": "Nein, ich [[möchte]] bitte noch ein groß[[es]] Paket Servietten und fünf klein[[e]] Kerzen.",
+          "note": "In der Vorlage fehlt ein Verb. Ergänzt wurde möchte: Ich möchte bitte noch …"
+        },
+        {
+          "text": "Ich wünsche Ihrer wunderschön[[en]] Frau einen nett[[en]] Abend."
+        },
+        {
+          "text": "Stark[[er]] Kaffee ist ungesund."
+        },
+        {
+          "text": "Wo sind seine farbig[[en]] Fotos?"
+        },
+        {
+          "text": "Ein jung[[es]] und sympathisch[[es]] Mädchen ging durch den dunkl[[en]] und groß[[en]] Wald zu seiner alt[[en]] Oma, die alleine in einem alt[[en]] Haus mitten in diesem riesig[[en]] und dunkl[[en]] Wald wohnte."
+        },
+        {
+          "text": "Das Kind zeigt uns sein neu[[es]] Fahrrad."
+        },
+        {
+          "text": "Ich nehme den warm[[en]] Wintermantel mit."
+        },
+        {
+          "text": "Der Student kauft das deutsch[[e]] Wörterbuch."
+        },
+        {
+          "text": "Ich habe meine schmutzig[[en]] Lederschuhe geputzt."
+        },
+        {
+          "text": "Wie lange lernt ihr die englisch[[e]] Sprache?"
+        },
+        {
+          "text": "Wir haben einen riesig[[en]] Hunger."
+        },
+        {
+          "text": "Kauft sie sich ein rot[[es]] oder ein schwarz[[es]] Kleid?"
+        },
+        {
+          "text": "Das war ein interessant[[es]] Konzert."
+        },
+        {
+          "text": "Wir wohnen in einer modern[[en]] Siedlung."
+        },
+        {
+          "text": "Die Schüler lesen nur die gut[[en]] Hausaufgaben vor."
+        },
+        {
+          "text": "Kennt ihr die schön[[en]] Sehenswürdigkeiten in Paris?"
+        },
+        {
+          "text": "Bist du eigentlich eine gut[[e]] Schülerin?"
+        },
+        {
+          "text": "Ich möchte ein kariert[[es]] Heft und einen schwarz[[en]] Bleistift."
+        },
+        {
+          "text": "Kennt ihr dieses gemütlich[[e]] und elegant[[e]] Restaurant in Krakau?"
+        },
+        {
+          "text": "Hast du wirklich keine groß[[en]] Probleme mit den deutsch[[en]] Endungen der Adjektive?"
+        },
+        {
+          "text": "Jung[[e]] Leute suchen gut[[e]] Arbeit."
+        },
+        {
+          "text": "Mein Großvater trinkt selten hell[[es]] Bier. Er mag lieber trocken[[en]] Wein trinken."
+        },
+        {
+          "text": "Musst du die klein[[en]] Kinder betreuen?"
+        },
+        {
+          "text": "Siehst du dieses rot[[e]] Hemd im Schaufenster?"
+        },
+        {
+          "text": "Guten Tag, ich möchte ein frisch[[es]], dunkl[[es]] und knusprig[[es]] Brot."
+        },
+        {
+          "text": "Sollst du den lang[[en]] Text kopieren?"
+        },
+        {
+          "text": "Hausgemacht[[e]] Gurken schmecken uns am besten."
+        },
+        {
+          "text": "Siehst du ihre schlank[[e]] Figur?"
+        },
+        {
+          "text": "Wo liegt eure lustig[[e]] Katze?"
+        },
+        {
+          "text": "Wie heißt unser neu[[er]] Lehrer?"
+        }
+      ]
+    },
+    {
+      "id": "bestimmte-artikel-a2",
+      "title": "Bestimmte Artikel und Adjektive",
+      "instruction": "Ergänzen Sie die bestimmten Artikel und deklinieren Sie die Adjektive.",
+      "items": [
+        {
+          "text": "[[Das]] klein[[e]] Kind will [[den]] fremd[[en]] Mann nicht grüßen."
+        },
+        {
+          "text": "[[Das]] hellblau[[e]] Kleid passt nicht zu [[den]] dunkelrot[[en]] Schuhen."
+        },
+        {
+          "text": "[[Der]] streng[[e]] Vater verbietet [[dem]] ängstlich[[en]] Sohn, heute Abend ins Kino zu gehen."
+        },
+        {
+          "text": "[[Der]] breit[[e]] Sessel passt nicht durch [[die]] schmal[[e]] Tür."
+        },
+        {
+          "text": "[[Die]] grün[[en]] Bohnen schmecken [[den]] amerikanisch[[en]] Gästen nicht."
+        },
+        {
+          "text": "[[Das]] neu[[e]] Fahrrad steht unter [[dem]] groß[[en]] Baum."
+        },
+        {
+          "text": "[[Der]] krank[[e]] Vater möchte [[den]] bitter[[en]] Hustensaft nicht einnehmen."
+        },
+        {
+          "text": "[[Die]] faul[[en]] Köche wollen [[das]] schmutzig[[e]] Geschirr nicht spülen.",
+          "note": "Köche ist Plural: Die faulen Köche, nicht das faulen Köche. Geschirr ist Neutrum: das schmutzige Geschirr."
+        },
+        {
+          "text": "[[Die]] fleißig[[en]] Studenten wollen [[den]] schwierig[[en]] Mathetest bestehen."
+        },
+        {
+          "text": "[[Der]] jung[[e]] Mann will [[die]] hübsch[[e]] Frau zum Tanzen einladen."
+        }
+      ]
+    },
+    {
+      "id": "unbestimmte-artikel-a2",
+      "title": "Unbestimmte Artikel und Possessivartikel",
+      "instruction": "Deklinieren Sie die unbestimmten Artikel und die Adjektive.",
+      "note": "Die letzte Aufgabe trägt auf dem Foto die Nummer 11; diese Nummer wird beibehalten. Bei ein, mein usw. ohne zusätzliche Endung ist der ganze Artikel unterstrichen.",
+      "items": [
+        {
+          "text": "[[Ein]] hilfsbereit[[er]] Schüler bietet [[seiner]] überfordert[[en]] Mitschülerin seine Hilfe an.",
+          "note": "Jemandem etwas anbieten: seiner überforderten Mitschülerin steht im Dativ. Deshalb nicht seine überforderte Mitschülerin."
+        },
+        {
+          "text": "[[Eine]] dunkelgrün[[e]] Hose passt nicht zu [[einem]] himmelblau[[en]] Hemd."
+        },
+        {
+          "text": "[[Eine]] liebevoll[[e]] Mutter kümmert sich stets um [[ihre]] klein[[en]] Kinder."
+        },
+        {
+          "text": "[[Ein]] reich[[er]] Mann hat [[keine]] groß[[en]] Probleme."
+        },
+        {
+          "text": "Da liegt [[ein]] verletzt[[es]] Tier in [[ihrem]] gepflegt[[en]] Garten."
+        },
+        {
+          "text": "[[Ein]] jung[[er]] Mann fährt mit [[einem]] gestohlen[[en]] Fahrrad davon."
+        },
+        {
+          "text": "[[Ein]] hübsch[[es]] Mädchen hat [[meinen]] jünger[[en]] Bruder zu [[einer]] Party eingeladen."
+        },
+        {
+          "text": "[[Ein]] nett[[er]] Kollege von mir liest zurzeit [[ein]] sehr interessant[[es]] Buch.",
+          "note": "Kollege ist maskulin: Ein netter Kollege, nicht eine nette Kollege. Nach ein zeigt -er den Nominativ."
+        },
+        {
+          "text": "[[Meine]] älter[[e]] Schwester plant im Sommer [[eine]] länger[[e]] Reise durch Asien."
+        },
+        {
+          "text": "[[Mein]] groß[[er]] Hund hat gestern stundenlang mit [[einer]] klein[[en]] Katze gespielt.",
+          "number": 11
+        }
+      ]
+    },
+    {
+      "id": "negative-antworten-a2",
+      "title": "Negative Antworten und gegenteilige Adjektive",
+      "instruction": "Antworten Sie wie im Beispiel. Verneinen Sie zuerst und nennen Sie dann das gegenteilige Adjektiv.",
+      "items": [
+        {
+          "number": 0,
+          "prompt": "Ist das Auto neu?",
+          "text": "[[Nein, das ist kein neues Auto. Das ist ein altes Auto.]]"
+        },
+        {
+          "number": 11,
+          "prompt": "Ist das Zimmer hell?",
+          "text": "[[Nein, das ist kein helles Zimmer. Das ist ein dunkles Zimmer.]]"
+        },
+        {
+          "number": 12,
+          "prompt": "Ist der Tisch billig?",
+          "text": "[[Nein, das ist kein billiger Tisch. Das ist ein teurer Tisch.]]",
+          "note": "Die übliche Form ist ein teurer Tisch."
+        },
+        {
+          "number": 13,
+          "prompt": "Ist der Film interessant?",
+          "text": "[[Nein, das ist kein interessanter Film. Das ist ein langweiliger Film.]]"
+        },
+        {
+          "number": 14,
+          "prompt": "Sind die Arbeiter faul?",
+          "text": "[[Nein, das sind keine faulen Arbeiter. Das sind fleißige Arbeiter.]]",
+          "note": "Arbeiter ist hier Plural: das sind, keine faulen Arbeiter. Ohne Artikel heißt es fleißige Arbeiter."
+        },
+        {
+          "number": 15,
+          "prompt": "Sind die Ergebnisse gut?",
+          "text": "[[Nein, das sind keine guten Ergebnisse. Das sind schlechte Ergebnisse.]]",
+          "note": "Ergebnisse ist Plural: keine guten Ergebnisse und schlechte Ergebnisse, nicht kein gutes Ergebnis mit einer Pluralendung."
+        },
+        {
+          "number": 16,
+          "prompt": "Ist das Brett kurz?",
+          "text": "[[Nein, das ist kein kurzes Brett. Das ist ein langes Brett.]]"
+        }
+      ]
+    }
+  ]
+}

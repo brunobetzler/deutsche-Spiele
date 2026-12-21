@@ -11,6 +11,7 @@ body.study-page details[data-study-examples] li::marker{color:#526963;font-weigh
 body.study-page details[data-study-examples] :is(.exercise-answer,li strong){font-weight:700;color:#17483d}
 body.study-page details[data-study-examples] li strong{padding:0;background:transparent;border-radius:0}
 body.study-page details[data-study-examples] u{text-underline-offset:3px;text-decoration-thickness:1.5px}
+body.study-page #kasus-endungen-uebungen ol{list-style:decimal outside}
 @media(max-width:600px){body.study-page details[data-study-examples]>summary{padding:14px}body.study-page details[data-study-examples]>.exercise-content{padding:14px 16px}}
 
 body.study-page details[data-study-examples] .example-reference-table{width:100%;min-width:680px;border-collapse:collapse;text-align:left}
