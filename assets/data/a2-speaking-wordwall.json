@@ -1,0 +1,61 @@
+{
+  "title": "Wordwall · Sprechen A2",
+  "source": {
+    "url": "https://wordwall.net/vi/resource/67717645/sprechen-a2",
+    "title": "Sprechen A2",
+    "author": "Katerinareznik1",
+    "verifiedCardCount": 8
+  },
+  "items": [
+    {
+      "question": "Welches Land möchtest du gerne besuchen?",
+      "questionEn": "Which country would you like to visit?",
+      "answer": "Ich möchte gern Deutschland kennenlernen. Nächstes Jahr möchte ich dorthin ziehen und eine Ausbildung machen. Besonders interessieren mich die Städte und der Alltag dort.",
+      "answerEn": "I would like to get to know Germany. Next year, I would like to move there and do vocational training. I am especially interested in the cities and everyday life there."
+    },
+    {
+      "question": "Wie reist du am liebsten: mit dem Auto, Zug oder Flugzeug?",
+      "questionEn": "How do you prefer to travel: by car, train or plane?",
+      "answer": "Ich reise am liebsten mit dem Zug, weil ich unterwegs die Landschaft sehen kann. Außerdem kann ich lesen oder Musik hören. Für sehr lange Reisen nehme ich aber lieber das Flugzeug.",
+      "answerEn": "I prefer travelling by train because I can see the countryside along the way. I can also read or listen to music. For very long journeys, however, I prefer taking a plane."
+    },
+    {
+      "question": "Was kaufst du normalerweise im Supermarkt?",
+      "questionEn": "What do you normally buy at the supermarket?",
+      "answer": "Im Supermarkt kaufe ich meistens Gemüse, Obst, Reis und Milch. Ich schreibe vorher eine Einkaufsliste, damit ich nichts vergesse. Manchmal kaufe ich auch etwas für meine Schwester.",
+      "answerEn": "At the supermarket, I usually buy vegetables, fruit, rice and milk. I write a shopping list beforehand so I do not forget anything. Sometimes I also buy something for my sister."
+    },
+    {
+      "question": "Was ist dein Lieblingsfeiertag?",
+      "sourceQuestion": "Welches ist dein Lieblingsfeiertag?",
+      "questionEn": "What is your favourite public holiday?",
+      "answer": "Mein Lieblingsfeiertag ist das vietnamesische Neujahrsfest Tết. Dann besuche ich meine Eltern in Dong Nai und esse mit meiner Familie zusammen. Ich mag diese Zeit, weil wir in Ruhe miteinander sprechen können.",
+      "answerEn": "My favourite holiday is Vietnamese New Year, Tết. I visit my parents in Dong Nai then and eat together with my family. I like this time because we can talk to each other without rushing.",
+      "noteDe": "Auf Wordwall steht: „Welches ist dein Lieblingsfeiertag?“ Hier verwenden wir die natürlichere Frage „Was ist dein Lieblingsfeiertag?“ Auch möglich: „Welcher Feiertag gefällt dir am besten?“"
+    },
+    {
+      "question": "Wie fühlst du dich heute?",
+      "questionEn": "How are you feeling today?",
+      "answer": "Heute fühle ich mich gut, aber ich bin ein bisschen müde. Ich habe viel Deutsch gelernt und möchte später noch spazieren gehen.",
+      "answerEn": "Today, I feel good, but I am a little tired. I have studied a lot of German and would like to go for a walk later."
+    },
+    {
+      "question": "Was machst du, um gesund zu bleiben?",
+      "questionEn": "What do you do to stay healthy?",
+      "answer": "Um gesund zu bleiben, fahre ich regelmäßig Fahrrad und gehe oft spazieren. Außerdem esse ich viel Gemüse und trinke genug Wasser. Ich versuche auch, jede Nacht genug zu schlafen.",
+      "answerEn": "To stay healthy, I cycle regularly and often go for walks. I also eat plenty of vegetables and drink enough water. I also try to get enough sleep every night."
+    },
+    {
+      "question": "Magst du sonniges oder regnerisches Wetter?",
+      "questionEn": "Do you like sunny or rainy weather?",
+      "answer": "Ich mag sonniges Wetter lieber, weil ich dann gern draußen bin. Am liebsten fahre ich mit Freunden Fahrrad oder gehe im Park spazieren.",
+      "answerEn": "I prefer sunny weather because I enjoy being outside then. What I like most is cycling with friends or going for a walk in the park."
+    },
+    {
+      "question": "Welche Sprachen sprichst du?",
+      "questionEn": "Which languages do you speak?",
+      "answer": "Ich spreche Vietnamesisch und lerne gerade Deutsch. Zu Hause spreche ich meistens Vietnamesisch, aber im Deutschkurs übe ich jeden Tag Deutsch. Ich möchte mein Deutsch verbessern, weil ich später in Deutschland leben möchte.",
+      "answerEn": "I speak Vietnamese and am currently learning German. At home, I usually speak Vietnamese, but in my German course I practise German every day. I would like to improve my German because I want to live in Germany in the future."
+    }
+  ]
+}
