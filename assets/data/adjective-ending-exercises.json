@@ -32,31 +32,31 @@
     {
       "id": "wohnung-saetze",
       "title": "Wohnung: Sätze bilden",
-      "instruction": "Schreiben Sie die Sätze. Die vollständigen Antworten stehen auf den freien Zeilen und sind unterstrichen.",
+      "instruction": "Schreiben Sie die Sätze. Nur die ergänzten Adjektivendungen sind unterstrichen.",
       "items": [
         {
           "prompt": "Die / neu / Wohnung / ist wunderschön / von Peter",
-          "text": "[[Die neue Wohnung von Peter ist wunderschön.]]"
+          "text": "Die neu[[e]] Wohnung von Peter ist wunderschön."
         },
         {
           "prompt": "Hast du / gesehen / das / blau / Sofa / ?",
-          "text": "[[Hast du das blaue Sofa gesehen?]]"
+          "text": "Hast du das blau[[e]] Sofa gesehen?"
         },
         {
           "prompt": "In seiner / groß / Küche / man sicher / gern / kocht",
-          "text": "[[In seiner großen Küche kocht man sicher gern.]]"
+          "text": "In seiner groß[[en]] Küche kocht man sicher gern."
         },
         {
           "prompt": "Ich finde / gemütlich / das / klein / Wohnzimmer",
-          "text": "[[Ich finde das kleine Wohnzimmer gemütlich.]]"
+          "text": "Ich finde das klein[[e]] Wohnzimmer gemütlich."
         },
         {
           "prompt": "Den / Esstisch / in die Küche / würde ich / stellen",
-          "text": "[[Den Esstisch würde ich in die Küche stellen.]]"
+          "text": "Den Esstisch würde ich in die Küche stellen."
         },
         {
           "prompt": "Mir gefallen / die / groß / Fenster / mit den / bunt / Vorhängen",
-          "text": "[[Mir gefallen die großen Fenster mit den bunten Vorhängen.]]"
+          "text": "Mir gefallen die groß[[en]] Fenster mit den bunt[[en]] Vorhängen."
         }
       ]
     },
@@ -82,7 +82,7 @@
           "text": "Hast du Lust auf ein kühl[[es]] Bier?"
         },
         {
-          "text": "Habt ihr meinen neu[[en]] Kuli gesehen? Ich habe ihn gestern in dem neu[[en]] Schreibwarengeschäft an der Ecke [[gekauft]]. Es ist wirklich ein toll[[er]] Kuli.",
+          "text": "Habt ihr meinen neu[[en]] Kuli gesehen? Ich habe ihn gestern in dem neu[[en]] Schreibwarengeschäft an der Ecke gekauft. Es ist wirklich ein toll[[er]] Kuli.",
           "note": "In der Vorlage fehlt am Ende des Satzes mit Ich habe … ein Verb. Gekauft wurde ergänzt, damit der Satz vollständig ist."
         }
       ]
@@ -126,8 +126,8 @@
           "text": "Aber da ist auch eine alt[[e]] Dame in einem grün[[en]] Sportanzug. Wer ist das?"
         },
         {
-          "text": "Ach ja, das ist Frau Schneider, die alt[[e]] sympathisch[[e]] Vermieterin. Der grün[[e]] Sportanzug ist doch [[schön]], oder?",
-          "note": "Schön steht nach ist und bekommt hier keine Endung. Das ganze unveränderte Wort ist unterstrichen."
+          "text": "Ach ja, das ist Frau Schneider, die alt[[e]] sympathisch[[e]] Vermieterin. Der grün[[e]] Sportanzug ist doch schön, oder?",
+          "note": "Schön steht nach ist und bekommt hier keine Endung."
         }
       ]
     },
@@ -201,7 +201,7 @@
           "note": "Solch steht in dieser Vorlage ohne Endung. Deshalb trägt das Adjektiv die starke Akkusativendung -en: solch herrlichen Garten."
         },
         {
-          "text": "Nein, ich [[möchte]] bitte noch ein groß[[es]] Paket Servietten und fünf klein[[e]] Kerzen.",
+          "text": "Nein, ich möchte bitte noch ein groß[[es]] Paket Servietten und fünf klein[[e]] Kerzen.",
           "note": "In der Vorlage fehlt ein Verb. Ergänzt wurde möchte: Ich möchte bitte noch …"
         },
         {
@@ -380,40 +380,40 @@
         {
           "number": 0,
           "prompt": "Ist das Auto neu?",
-          "text": "[[Nein, das ist kein neues Auto. Das ist ein altes Auto.]]"
+          "text": "Nein, das ist kein neu[[es]] Auto. Das ist ein alt[[es]] Auto."
         },
         {
           "number": 11,
           "prompt": "Ist das Zimmer hell?",
-          "text": "[[Nein, das ist kein helles Zimmer. Das ist ein dunkles Zimmer.]]"
+          "text": "Nein, das ist kein hell[[es]] Zimmer. Das ist ein dunkl[[es]] Zimmer."
         },
         {
           "number": 12,
           "prompt": "Ist der Tisch billig?",
-          "text": "[[Nein, das ist kein billiger Tisch. Das ist ein teurer Tisch.]]",
+          "text": "Nein, das ist kein billig[[er]] Tisch. Das ist ein teur[[er]] Tisch.",
           "note": "Die übliche Form ist ein teurer Tisch."
         },
         {
           "number": 13,
           "prompt": "Ist der Film interessant?",
-          "text": "[[Nein, das ist kein interessanter Film. Das ist ein langweiliger Film.]]"
+          "text": "Nein, das ist kein interessant[[er]] Film. Das ist ein langweilig[[er]] Film."
         },
         {
           "number": 14,
           "prompt": "Sind die Arbeiter faul?",
-          "text": "[[Nein, das sind keine faulen Arbeiter. Das sind fleißige Arbeiter.]]",
+          "text": "Nein, das sind kein[[e]] faul[[en]] Arbeiter. Das sind fleißig[[e]] Arbeiter.",
           "note": "Arbeiter ist hier Plural: das sind, keine faulen Arbeiter. Ohne Artikel heißt es fleißige Arbeiter."
         },
         {
           "number": 15,
           "prompt": "Sind die Ergebnisse gut?",
-          "text": "[[Nein, das sind keine guten Ergebnisse. Das sind schlechte Ergebnisse.]]",
+          "text": "Nein, das sind kein[[e]] gut[[en]] Ergebnisse. Das sind schlecht[[e]] Ergebnisse.",
           "note": "Ergebnisse ist Plural: keine guten Ergebnisse und schlechte Ergebnisse, nicht kein gutes Ergebnis mit einer Pluralendung."
         },
         {
           "number": 16,
           "prompt": "Ist das Brett kurz?",
-          "text": "[[Nein, das ist kein kurzes Brett. Das ist ein langes Brett.]]"
+          "text": "Nein, das ist kein kurz[[es]] Brett. Das ist ein lang[[es]] Brett."
         }
       ]
     }
