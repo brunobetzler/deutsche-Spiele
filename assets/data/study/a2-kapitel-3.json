@@ -2068,5 +2068,141 @@
       "term": "zuletzt",
       "achtung": "Zielwörter: zuletzt"
     }
-  ]
+  ],
+  "cityWorkshop": {
+    "title": "Was ist wichtig in einer Stadt?",
+    "titleEn": "What matters in a city?",
+    "photos": [
+      [
+        "A",
+        "das Krankenhaus",
+        "Eine Ärztin betreut einen Patienten im Krankenhaus."
+      ],
+      [
+        "B",
+        "die Müllabfuhr",
+        "Zwei Mitarbeiter sammeln den Müll ein."
+      ],
+      [
+        "C",
+        "die Polizei",
+        "Zwei Polizisten sorgen für Sicherheit."
+      ],
+      [
+        "D",
+        "das Restaurant",
+        "Ein Kellner serviert den Gästen das Essen."
+      ],
+      [
+        "E",
+        "das Amt",
+        "Eine Beamtin prüft die Unterlagen einer Frau."
+      ],
+      [
+        "F",
+        "die öffentlichen Verkehrsmittel",
+        "Fahrgäste warten an einer Haltestelle auf die Straßenbahn."
+      ]
+    ],
+    "matching": [
+      [
+        "1. Patienten",
+        "c · pflegen",
+        "Patienten pflegen"
+      ],
+      [
+        "2. Gäste",
+        "e · bedienen",
+        "Gäste bedienen"
+      ],
+      [
+        "3. Mülltonnen",
+        "b · ausleeren",
+        "Mülltonnen ausleeren"
+      ],
+      [
+        "4. Menschen",
+        "f · beschützen",
+        "Menschen beschützen"
+      ],
+      [
+        "5. einen Antrag",
+        "d · bearbeiten",
+        "einen Antrag bearbeiten"
+      ],
+      [
+        "6. Fahrgäste",
+        "a · transportieren",
+        "Fahrgäste transportieren"
+      ]
+    ],
+    "sentences": [
+      [
+        "Im Krankenhaus [[arbeiten]] eine Ärztin und ein Pfleger.",
+        "A doctor and a nurse work at the hospital."
+      ],
+      [
+        "Die Müllabfuhr [[sammelt]] den Müll [[ein]].",
+        "The refuse collection service collects the rubbish."
+      ],
+      [
+        "Die Polizei [[hilft]] den Menschen.",
+        "The police help people."
+      ],
+      [
+        "Der Kellner [[serviert]] das Essen.",
+        "The waiter serves the food."
+      ],
+      [
+        "Auf dem Amt [[prüft]] eine Beamtin die Angaben.",
+        "At the government office, an official checks the details."
+      ],
+      [
+        "Die Straßenbahn [[fährt]] durch die Stadt.",
+        "The tram travels through the city."
+      ]
+    ],
+    "description": [
+      [
+        "Welcher Ort ist das?",
+        "Das ist ein Krankenhaus. Auf Foto A sehe ich ein Zimmer im Krankenhaus."
+      ],
+      [
+        "Welche Personen sehen Sie?",
+        "Ich sehe eine Ärztin und einen Patienten. Der Patient liegt im Bett."
+      ],
+      [
+        "Was machen die Personen?",
+        "Die Ärztin spricht mit dem Patienten und kümmert sich um ihn. Das ist wichtig, weil kranke Menschen Hilfe brauchen."
+      ]
+    ],
+    "interview": [
+      [
+        "Was gibt es in Ihrer Stadt? Was nutzen Sie oft?",
+        "In Ho-Chi-Minh-Stadt gibt es Krankenhäuser, Restaurants und öffentliche Verkehrsmittel. Ich nutze oft den Bus und gehe manchmal mit Freunden essen."
+      ],
+      [
+        "Was ist für Sie in einer Stadt besonders wichtig?",
+        "Für mich sind gute Krankenhäuser und öffentliche Verkehrsmittel besonders wichtig. Wenn ich krank bin, brauche ich schnell Hilfe. Mit dem Bus komme ich günstig durch die Stadt."
+      ],
+      [
+        "Wie fahren Sie zur Arbeit oder zum Deutschkurs?",
+        "Ich fahre mit dem Bus zum Deutschkurs. Die Haltestelle ist in der Nähe meiner Wohnung. Während der Fahrt wiederhole ich manchmal Vokabeln."
+      ],
+      [
+        "Was machen Sie auf dem Amt?",
+        "Auf dem Amt stelle ich einen Antrag oder gebe Unterlagen ab. Eine Beamtin prüft meine Angaben. Wenn etwas fehlt, frage ich nach."
+      ]
+    ],
+    "report": "Für meine Partnerin ist ein gutes Krankenhaus besonders wichtig, weil sie bei einer Krankheit schnell Hilfe braucht. Sie fährt mit dem Bus zum Deutschkurs. Auf dem Amt gibt sie Unterlagen ab und stellt einen Antrag.",
+    "phrases": [
+      "Auf Foto … sehe ich …",
+      "Die Person arbeitet im / auf dem …",
+      "Sie / Er …",
+      "Das ist wichtig, weil …",
+      "Für meine Partnerin / meinen Partner ist … wichtig.",
+      "Sie / Er fährt mit …",
+      "Auf dem Amt …"
+    ]
+  }
 }
