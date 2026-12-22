@@ -21,6 +21,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[er]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[er]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[er]]"
                 }
               ],
               "ending": "e"
@@ -72,6 +80,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[e]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[e]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[e]]"
                 }
               ],
               "ending": "e"
@@ -123,6 +139,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[es]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[es]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[es]]"
                 }
               ],
               "ending": "e"
@@ -178,6 +202,14 @@
                 {
                   "kind": "all",
                   "text": "all[[e]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[e]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[e]]"
                 }
               ],
               "ending": "en"
@@ -232,6 +264,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[en]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[en]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[en]]"
                 }
               ],
               "ending": "en"
@@ -283,6 +323,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[e]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[e]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[e]]"
                 }
               ],
               "ending": "e"
@@ -334,6 +382,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[es]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[es]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[es]]"
                 }
               ],
               "ending": "e"
@@ -389,6 +445,14 @@
                 {
                   "kind": "all",
                   "text": "all[[e]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[e]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[e]]"
                 }
               ],
               "ending": "en"
@@ -443,6 +507,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[em]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[em]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[em]]"
                 }
               ],
               "ending": "en"
@@ -494,6 +566,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[er]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[er]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[er]]"
                 }
               ],
               "ending": "en"
@@ -545,6 +625,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[em]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[em]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[em]]"
                 }
               ],
               "ending": "en"
@@ -600,6 +688,14 @@
                 {
                   "kind": "all",
                   "text": "all[[en]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[en]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[en]]"
                 }
               ],
               "ending": "en"
@@ -654,6 +750,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[es]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[es]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[es]]"
                 }
               ],
               "ending": "en"
@@ -705,6 +809,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[er]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[er]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[er]]"
                 }
               ],
               "ending": "en"
@@ -756,6 +868,14 @@
                 {
                   "kind": "jen",
                   "text": "jen[[es]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[es]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[es]]"
                 }
               ],
               "ending": "en"
@@ -811,6 +931,14 @@
                 {
                   "kind": "all",
                   "text": "all[[er]]"
+                },
+                {
+                  "kind": "welch",
+                  "text": "welch[[er]]"
+                },
+                {
+                  "kind": "solch",
+                  "text": "solch[[er]]"
                 }
               ],
               "ending": "en"
