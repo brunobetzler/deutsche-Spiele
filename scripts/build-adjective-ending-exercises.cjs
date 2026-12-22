@@ -1,3 +1,4 @@
+const {writeIfChanged}=require('./lib/static-html.cjs');
 const fs = require('node:fs');
 const data = require('../assets/data/adjective-ending-exercises.json');
 const esc = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -23,5 +24,5 @@ if(!html.includes('href="../assets/css/study-examples.css"')){
   if(!html.includes(readability))throw Error('Readability stylesheet missing');
   html=html.replace(readability,'<link rel="stylesheet" href="../assets/css/study-examples.css">\n'+readability);
 }
-fs.writeFileSync(file,html);
+writeIfChanged(file,html);
 console.log(`Built ${data.groups.length} adjective exercise groups with ${data.groups.reduce((n,g)=>n+g.items.length,0)} completed items.`);
