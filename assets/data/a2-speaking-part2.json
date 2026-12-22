@@ -126,5 +126,77 @@
         "For me, nursing is a very interesting profession."
       ]
     ]
+  },
+  {
+    "id": "teil2-karte1-streit",
+    "title": "Karte 1 · Streit",
+    "titleEn": "An argument",
+    "promptsDe": "Du hast dich mit deinem besten Freund / deiner besten Freundin gestritten. Warum habt ihr euch gestritten? · Wie fühlst du dich jetzt? · Wie könnt ihr euch wieder vertragen?",
+    "promptsEn": "You have argued with your best friend. Why did you argue? How do you feel now? How can you make up?",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/></svg><div class=\"speaking-map-hub\"><strong>Karte 1 · Streit</strong></div><ol class=\"speaking-map-branches\"><li><strong>Warum habt ihr euch gestritten?</strong><span lang=\"de\">Verabredung vergessen; Freund hat gewartet</span></li><li><strong>Wie fühlst du dich jetzt?</strong><span lang=\"de\">traurig; tut mir leid</span></li><li><strong>Wie könnt ihr euch wieder vertragen?</strong><span lang=\"de\">anrufen; entschuldigen; zusammen Kaffee trinken</span></li></ol></div></figure>",
+    "deHtml": "Heute möchte ich über einen Streit mit meinem besten Freund erzählen. Wir wollten uns am Samstag im Café treffen, aber ich habe unsere Verabredung vergessen. Er hat lange auf mich gewartet und war deshalb sehr ärgerlich. Am Telefon haben wir uns dann gestritten. Jetzt bin ich traurig, weil mir unsere Freundschaft wichtig ist. Es tut mir leid, dass ich ihn habe warten lassen. Ich möchte ihn anrufen und mich bei ihm entschuldigen. Ich würde sagen: „Es tut mir leid. Ich habe unsere Verabredung wirklich vergessen. Können wir uns morgen treffen?“ Dann können wir in Ruhe miteinander sprechen und zusammen einen Kaffee trinken. Beim nächsten Mal schreibe ich mir den Termin sofort auf. Ich hoffe, dass wir uns bald wieder vertragen.",
+    "en": "Today I would like to talk about an argument with my best friend. We wanted to meet at a café on Saturday, but I forgot our arrangement. He waited a long time for me and was very annoyed. We then argued on the phone. Now I am sad because our friendship matters to me. I am sorry that I kept him waiting. I would like to call him and apologise. I would say: “I am sorry. I really forgot our arrangement. Can we meet tomorrow?” Then we can talk calmly and have a coffee together. Next time, I will write down the appointment straight away. I hope we make up soon.",
+    "openings": [
+      [
+        "Heute möchte ich über einen Streit mit meinem besten Freund erzählen.",
+        "Today I would like to talk about an argument with my best friend."
+      ],
+      [
+        "Ich habe mich vor Kurzem mit meinem besten Freund gestritten.",
+        "I recently argued with my best friend."
+      ],
+      [
+        "Leider hatte ich am Wochenende Streit mit meinem besten Freund.",
+        "Unfortunately, I had an argument with my best friend at the weekend."
+      ]
+    ]
+  },
+  {
+    "id": "teil2-karte2-treffen",
+    "title": "Karte 2 · Ein Treffen",
+    "titleEn": "A meeting",
+    "promptsDe": "Du hast am Wochenende endlich Zeit. Mit wem möchtest du dich treffen? · Wo trefft ihr euch? · Was möchtet ihr zusammen machen?",
+    "promptsEn": "You finally have time at the weekend. Who would you like to meet? Where will you meet? What would you like to do together?",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/></svg><div class=\"speaking-map-hub\"><strong>Karte 2 · Ein Treffen</strong></div><ol class=\"speaking-map-branches\"><li><strong>Mit wem möchtest du dich treffen?</strong><span lang=\"de\">bester Freund; lange nicht gesehen</span></li><li><strong>Wo trefft ihr euch?</strong><span lang=\"de\">Samstag um 15 Uhr; Café im Stadtzentrum</span></li><li><strong>Was möchtet ihr zusammen machen?</strong><span lang=\"de\">Kaffee trinken; Neuigkeiten; Park; zusammen essen</span></li></ol></div></figure>",
+    "deHtml": "Am Wochenende habe ich endlich Zeit für meinen besten Freund. Wir haben uns lange nicht gesehen, weil wir beide viel zu tun hatten. Deshalb freue ich mich sehr auf unser Treffen. Wir möchten uns am Samstag um 15 Uhr in einem Café im Stadtzentrum treffen. Das Café ist in der Nähe einer Bushaltestelle und für uns beide gut zu erreichen. Zuerst möchten wir einen Kaffee trinken und uns in Ruhe unterhalten. Ich möchte wissen, wie es ihm geht und was es Neues gibt. Danach können wir im Park spazieren gehen. Wenn wir Hunger haben, essen wir zusammen in einem kleinen Restaurant. Bei Regen bleiben wir lieber im Café oder gehen ins Kino. Ich freue mich darauf, wieder Zeit mit ihm zu verbringen.",
+    "en": "At the weekend, I finally have time for my best friend. We have not seen each other for a long time because we have both been busy. That is why I am really looking forward to meeting him. We would like to meet at a café in the city centre at 3 p.m. on Saturday. The café is near a bus stop and easy for both of us to reach. First, we would like to have a coffee and chat calmly. I would like to know how he is and what is new. Afterwards, we can go for a walk in the park. If we are hungry, we will eat together at a small restaurant. If it rains, we would rather stay at the café or go to the cinema. I am looking forward to spending time with him again.",
+    "openings": [
+      [
+        "Am Wochenende habe ich endlich Zeit für meinen besten Freund.",
+        "At the weekend, I finally have time for my best friend."
+      ],
+      [
+        "Dieses Wochenende möchte ich mich mit meinem besten Freund treffen.",
+        "This weekend I would like to meet my best friend."
+      ],
+      [
+        "Ich freue mich auf ein Treffen mit meinem besten Freund am Wochenende.",
+        "I am looking forward to meeting my best friend at the weekend."
+      ]
+    ]
+  },
+  {
+    "id": "teil2-karte3-mitbewohner",
+    "title": "Karte 3 · Ärger mit meinem Mitbewohner",
+    "titleEn": "Trouble with my flatmate",
+    "promptsDe": "Dein Mitbewohner macht jeden Abend viel Lärm. Worüber ärgerst du dich? · Was sagst du zu ihm? · Wie könnt ihr das Problem lösen?",
+    "promptsEn": "Your flatmate makes a lot of noise every evening. What annoys you? What do you say to him? How can you solve the problem?",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/></svg><div class=\"speaking-map-hub\"><strong>Karte 3 · Ärger mit meinem Mitbewohner</strong></div><ol class=\"speaking-map-branches\"><li><strong>Worüber ärgerst du dich?</strong><span lang=\"de\">laute Musik; Telefonate; müde und gestresst</span></li><li><strong>Was sagst du zu ihm?</strong><span lang=\"de\">höflich bitten: abends leiser sein</span></li><li><strong>Wie könnt ihr das Problem lösen?</strong><span lang=\"de\">zusammensetzen; ab 22 Uhr Kopfhörer; Rücksicht nehmen</span></li></ol></div></figure>",
+    "deHtml": "Hallo zusammen!<br><br>Heute möchte ich über ein Problem mit meinem Mitbewohner sprechen.<br><br>Mein Mitbewohner macht jeden Abend viel Lärm. Er hört laute Musik und telefoniert oft sehr laut. Deshalb kann ich nicht in Ruhe lernen oder schlafen.<br><br>Ich ärgere mich darüber, weil ich morgens früh aufstehen muss. Außerdem fühle ich mich oft müde und gestresst.<br><br>Ich würde mit ihm sprechen und sagen: „Könntest du bitte abends etwas leiser sein? Ich muss lernen und früh schlafen. Deine Musik ist leider zu laut.“<br><br>Ich denke, wir können das Problem gemeinsam lösen. Wir sollten uns zusammensetzen und eine gute Lösung finden. Zum Beispiel kann er ab 22 Uhr leise Musik hören oder Kopfhörer benutzen.<br><br>Außerdem sollten wir uns gegenseitig respektieren und Rücksicht aufeinander nehmen.<br><br>Ich hoffe, dass wir uns einigen können und in Zukunft weniger Probleme haben.<br><br>Vielen Dank fürs Zuhören!",
+    "en": "Hello everyone! Today I would like to talk about a problem with my flatmate. My flatmate makes a lot of noise every evening. He listens to loud music and often talks very loudly on the phone. As a result, I cannot study or sleep in peace. This annoys me because I have to get up early in the morning. I also often feel tired and stressed. I would talk to him and say: “Could you please be a little quieter in the evenings? I need to study and go to sleep early. Unfortunately, your music is too loud.” I think we can solve the problem together. We should sit down together and find a good solution. For example, from 10 p.m. onwards he could listen to quiet music or use headphones. We should also respect each other and be considerate of each other. I hope we can reach an agreement and have fewer problems in the future. Thank you for listening!",
+    "openings": [
+      [
+        "Hallo zusammen!",
+        "Hello everyone!"
+      ],
+      [
+        "Guten Tag zusammen!",
+        "Good afternoon, everyone!"
+      ],
+      [
+        "Hallo, ich möchte euch heute etwas erzählen.",
+        "Hello, I would like to tell you something today."
+      ]
+    ]
   }
 ]
