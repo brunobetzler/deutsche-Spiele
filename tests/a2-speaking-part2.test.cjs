@@ -3,7 +3,7 @@ const topics=require('../assets/data/a2-speaking-part2.json'),guide=require('../
 const file='pruefung/a2.html',before=fs.readFileSync(file,'utf8');
 cp.execFileSync(process.execPath,['scripts/build-a2-speaking-part2.cjs']);
 assert.equal(fs.readFileSync(file,'utf8'),before,'Part 2 generation stays stable');
-assert.equal(topics.length,9);
+assert.equal(topics.length,10);
 for(const t of topics){assert(before.includes(t.deHtml));assert(before.includes(t.mapHtml));assert(t.openings.length>=3);}
 assert.deepEqual(guide.steps.map(s=>s[0]),['1','8','1']);
 assert(before.indexOf('id="teil2-aufbau"')>before.indexOf('id="sprechen-teil2"'));
@@ -12,12 +12,12 @@ const music=topics.find(t=>t.id==='teil2-musik');
 assert(music.deHtml.includes('Ich höre gern Rap.'));
 assert.equal(music.deHtml.replace(/<[^>]+>/g,' ').split(/[.!?]+/).filter(s=>s.trim()).length,10);
 for(const phrase of ['Welche Musik?','Wann hören Sie Musik?','Lieblingslied?','Konzerte?','beim Kochen','im Bus sitze','ab und zu','recht günstig','entspannen','Auf uns'])assert((music.mapHtml+JSON.stringify(music.alternatives)).includes(phrase),phrase);
-console.log('Part 2: English structure guide, all nine models, ten-sentence rap presentation and worksheet alternatives verified.');
+console.log('Part 2: English structure guide, all ten models, ten-sentence rap presentation and worksheet alternatives verified.');
 
 assert.equal(music.alternatives.branches.length,4);
 assert.equal(music.alternatives.frames.length,5);
 assert(before.includes('class="speaking-alternatives-grid"'));
-assert.deepEqual(topics.map(t=>t.alternatives.branches.length),[5,5,5,6,3,3,3,4,4],'Every original cue has an alternative branch');
+assert.deepEqual(topics.map(t=>t.alternatives.branches.length),[5,5,5,6,3,3,3,4,4,4],'Every original cue has an alternative branch');
 for(const t of topics){
   assert(t.speakingPlan&&before.includes(t.speakingPlan));
   assert(t.alternatives.frames.length>=3);
@@ -26,8 +26,8 @@ for(const t of topics){
     for(const [de,en] of b.items){assert(de&&en);}
   }
 }
-assert.equal((before.match(/class="speaking-alternatives"/g)||[]).length,9);
-console.log('All nine themes have tailored speaking plans and translated alternative answers for every cue.');
+assert.equal((before.match(/class="speaking-alternatives"/g)||[]).length,10);
+console.log('All ten themes have tailored speaking plans and translated alternative answers for every cue.');
 const plain=s=>s.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 for(const t of topics){
   assert(t.modelParts.length>=5,'Visible model sections for '+t.id);
@@ -37,3 +37,9 @@ for(const t of topics){
   assert(t.deHtml.includes('speaking-model-part-label'));
 }
 console.log('Every model is visibly divided into opening, individual points and closing; all original sentences remain.');
+
+const housing=topics.find(t=>t.id==='teil2-wohnen');
+assert(housing.deHtml.includes('Ich wohne allein.'));
+assert(housing.deHtml.includes('eine Art Schlafbox'));
+assert.equal(housing.modelParts.length,6);
+assert.equal(housing.originalDeHtml.split(/[.!?]+/).filter(s=>s.replace(/<[^>]+>/g,'').trim()).length,10);

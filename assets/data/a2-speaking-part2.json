@@ -1210,5 +1210,151 @@
         "html": "Musik gehört für mich einfach zum Alltag."
       }
     ]
+  },
+  {
+    "id": "teil2-wohnen",
+    "title": "Wohnen",
+    "titleEn": "Where and how I live",
+    "promptsDe": "Wo? · Mit wem? · Lieblingszimmer? · Was gefällt Ihnen?",
+    "promptsEn": "Where? · Who with? · Favourite room? · What do you like?",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four prompts, two sentences each</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"50\"/></svg><div class=\"speaking-map-hub\"><strong>Wohnen</strong><span lang=\"en\">Living alone in a small room</span></div><ol class=\"speaking-map-branches\"><li><strong>Wo?</strong><span>Ho-Chi-Minh-Stadt; kleines Zimmer; Schlafbox</span></li><li><strong>Mit wem?</strong><span>allein; Alltag selbst planen</span></li><li><strong>Lieblingszimmer?</strong><span>nur ein Zimmer; lernen und ausruhen</span></li><li><strong>Was gefällt Ihnen?</strong><span>Ruhe; Wunsch nach mehr Platz</span></li></ol></div></figure>",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich erzählen, wie ich wohne."
+      },
+      {
+        "label": "1 · Wo ich wohne",
+        "html": "Ich wohne in Ho-Chi-Minh-Stadt in einem sehr kleinen Zimmer. Es ist eine Art Schlafbox."
+      },
+      {
+        "label": "2 · Mit wem ich wohne",
+        "html": "Ich wohne allein. Deshalb kann ich meinen Alltag selbst planen."
+      },
+      {
+        "label": "3 · Lieblingszimmer",
+        "html": "Da ich nur ein Zimmer habe, ist es auch mein Lieblingszimmer. Dort lerne ich Deutsch und ruhe mich nach dem Unterricht aus."
+      },
+      {
+        "label": "4 · Was mir gefällt",
+        "html": "Mir gefällt besonders, dass ich dort meine Ruhe habe. Allerdings hätte ich gern etwas mehr Platz für meine Sachen."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Auch wenn mein Zimmer klein ist, fühle ich mich dort wohl."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich erzählen, wie ich wohne.<br><br>Ich wohne in Ho-Chi-Minh-Stadt in einem sehr kleinen Zimmer. Es ist eine Art Schlafbox.<br><br>Ich wohne allein. Deshalb kann ich meinen Alltag selbst planen.<br><br>Da ich nur ein Zimmer habe, ist es auch mein Lieblingszimmer. Dort lerne ich Deutsch und ruhe mich nach dem Unterricht aus.<br><br>Mir gefällt besonders, dass ich dort meine Ruhe habe. Allerdings hätte ich gern etwas mehr Platz für meine Sachen.<br><br>Auch wenn mein Zimmer klein ist, fühle ich mich dort wohl.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich erzählen, wie ich wohne.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Wo ich wohne</strong><span lang=\"de\">Ich wohne in Ho-Chi-Minh-Stadt in einem sehr kleinen Zimmer. Es ist eine Art Schlafbox.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Mit wem ich wohne</strong><span lang=\"de\">Ich wohne allein. Deshalb kann ich meinen Alltag selbst planen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Lieblingszimmer</strong><span lang=\"de\">Da ich nur ein Zimmer habe, ist es auch mein Lieblingszimmer. Dort lerne ich Deutsch und ruhe mich nach dem Unterricht aus.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Was mir gefällt</strong><span lang=\"de\">Mir gefällt besonders, dass ich dort meine Ruhe habe. Allerdings hätte ich gern etwas mehr Platz für meine Sachen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Auch wenn mein Zimmer klein ist, fühle ich mich dort wohl.</span></span>",
+    "en": "Today I would like to talk about how I live. I live in Ho Chi Minh City in a very small room. It is a kind of sleepbox. I live alone. That means I can plan my daily routine myself. Since I only have one room, it is also my favourite room. I study German there and rest after class. I especially like having peace and quiet there. However, I would like a little more space for my belongings. Even though my room is small, I feel comfortable there.",
+    "openings": [
+      [
+        "Heute möchte ich erzählen, wie ich wohne.",
+        "Today I would like to talk about how I live."
+      ],
+      [
+        "Ich erzähle kurz etwas über meine Wohnsituation.",
+        "I will briefly describe my living situation."
+      ],
+      [
+        "Heute möchte ich mein kleines Zimmer vorstellen.",
+        "Today I would like to introduce my small room."
+      ]
+    ],
+    "speakingPlan": "Use four branches: where you live → who you live with → your favourite room → what you like. This model describes living alone in one small sleepbox-style room. You do not need to invent a living room or other separate rooms. Give one answer and one detail for each branch, then close with your overall feeling.",
+    "alternatives": {
+      "intro": "Choose sentences that describe your actual room. All these alternatives keep the fact that you live alone.",
+      "branches": [
+        {
+          "title": "1 · Wo?",
+          "terms": [
+            [
+              "ein kleines Zimmer",
+              "a small room — the clearest general description"
+            ],
+            [
+              "eine Schlafbox",
+              "a sleepbox / small enclosed sleeping unit"
+            ],
+            [
+              "eine Schlafkapsel",
+              "a sleeping capsule / pod"
+            ]
+          ],
+          "note": "Use Schlafbox or Schlafkapsel if your accommodation is really a compact sleeping unit. For a small private room, ein kleines Zimmer is enough.",
+          "items": [
+            [
+              "Ich wohne in einem kleinen Zimmer in Ho-Chi-Minh-Stadt. Es ist eine Art Schlafbox.",
+              "I live in a small room in Ho Chi Minh City. It is a kind of sleepbox."
+            ],
+            [
+              "Mein Zimmer ist sehr klein, aber ich habe dort alles, was ich im Alltag brauche.",
+              "My room is very small, but I have everything I need for everyday life there."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Mit wem?",
+          "items": [
+            [
+              "Ich wohne allein, aber ich telefoniere oft mit meiner Familie.",
+              "I live alone, but I often talk to my family on the phone."
+            ],
+            [
+              "Ich teile mein Zimmer mit niemandem. So kann ich in Ruhe lernen.",
+              "I do not share my room with anyone. That means I can study in peace."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Lieblingszimmer?",
+          "items": [
+            [
+              "Ich habe nur ein Zimmer. Mein Lieblingsplatz darin ist mein Bett, weil ich dort entspannen kann.",
+              "I only have one room. My favourite spot in it is my bed because I can relax there."
+            ],
+            [
+              "Mein kleines Zimmer ist mein Lieblingsort. Dort kann ich mich nach einem langen Tag ausruhen.",
+              "My small room is my favourite place. I can rest there after a long day."
+            ]
+          ]
+        },
+        {
+          "title": "4 · Was gefällt Ihnen?",
+          "items": [
+            [
+              "Mir gefällt, dass ich meine Ruhe habe und selbst entscheiden kann, wann ich lerne.",
+              "I like having peace and quiet and being able to decide for myself when I study."
+            ],
+            [
+              "Ich finde mein Zimmer gemütlich, aber manchmal fehlt mir etwas Platz.",
+              "I find my room cosy, but sometimes I do not have quite enough space."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Ich wohne allein in …",
+          "I live alone in …"
+        ],
+        [
+          "Mein Zimmer ist …, aber …",
+          "My room is …, but …"
+        ],
+        [
+          "Mir gefällt besonders, dass …",
+          "I especially like that …"
+        ],
+        [
+          "Ich hätte gern etwas mehr Platz für …",
+          "I would like a little more space for …"
+        ],
+        [
+          "Auch wenn mein Zimmer klein ist, …",
+          "Even though my room is small, …"
+        ]
+      ]
+    }
   }
 ]
