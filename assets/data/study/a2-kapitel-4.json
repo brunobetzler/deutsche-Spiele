@@ -186,6 +186,18 @@
               "en": "I would like to be there at your wedding."
             }
           ]
+        },
+        {
+          "term": "die Hochzeit, die Hochzeiten",
+          "meaningEn": "wedding",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich bin so traurig, dass ich nicht zu eurer Hochzeit kommen kann.",
+              "en": "I am so sad that I cannot come to your wedding."
+            }
+          ]
         }
       ]
     },
@@ -304,14 +316,26 @@
           ]
         },
         {
-          "term": "anbieten (bietet an, hat angeboten)",
-          "meaningEn": "to offer",
+          "term": "wünschen",
+          "meaningEn": "to wish / wish someone something",
           "pos": "verben",
           "rows": [],
           "examples": [
             {
-              "de": "Ich biete meinen Gästen etwas zu trinken an.",
-              "en": "I offer my guests something to drink."
+              "de": "Ich wünsche euch ein tolles Fest und danach einen schönen Urlaub.",
+              "en": "I wish you a wonderful celebration and a lovely holiday afterwards."
+            }
+          ]
+        },
+        {
+          "term": "der Wunsch, die Wünsche",
+          "meaningEn": "wish / desire",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein größter Wunsch ist eine Reise nach Deutschland.",
+              "en": "My greatest wish is a trip to Germany."
             }
           ]
         }
@@ -1092,6 +1116,326 @@
             {
               "de": "Wenn meine Freundin wegfährt, dann bin ich traurig.",
               "en": "When my friend goes away, I am sad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-verabredungen",
+      "title": "Verabredungen und Kontakt",
+      "titleEn": "Arrangements and keeping in touch",
+      "rows": [],
+      "entries": [
+        {
+          "term": "klappen (hat geklappt)",
+          "meaningEn": "to work out / go successfully",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Echt toll, dass es geklappt hat.",
+              "en": "It is really great that it worked out."
+            }
+          ]
+        },
+        {
+          "term": "jdm. Bescheid sagen",
+          "meaningEn": "to let someone know",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Also, sag mir Bescheid.",
+              "en": "So, let me know."
+            }
+          ]
+        },
+        {
+          "term": "an jdn. / etw. denken",
+          "meaningEn": "to think of / remember someone or something",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Denk an deinen Käsekuchen!",
+              "en": "Remember your cheesecake!"
+            }
+          ]
+        },
+        {
+          "term": "jdn. abholen",
+          "meaningEn": "to pick someone up",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich hole dich um 6 ab.",
+              "en": "I will pick you up at six."
+            }
+          ]
+        },
+        {
+          "term": "jdn. erreichen",
+          "meaningEn": "to reach / get hold of someone",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Jetzt erreiche ich dich wieder nicht.",
+              "en": "Now I cannot get hold of you again."
+            }
+          ]
+        },
+        {
+          "term": "zurückrufen",
+          "meaningEn": "to call back",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich kann gerade nicht sprechen, aber ich rufe dich später zurück.",
+              "en": "I cannot talk right now, but I will call you back later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-service",
+      "title": "Angebote, Einkaufen und Service",
+      "titleEn": "Offers, shopping and services",
+      "rows": [],
+      "entries": [
+        {
+          "term": "funktionieren",
+          "meaningEn": "to work / function",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Computer funktioniert wieder.",
+              "en": "My computer is working again."
+            }
+          ]
+        },
+        {
+          "term": "der Laden, die Läden",
+          "meaningEn": "shop / store",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich gehe noch in den Blumenladen.",
+              "en": "I am also going to stop at the flower shop."
+            }
+          ]
+        },
+        {
+          "term": "das Angebot, die Angebote",
+          "meaningEn": "offer / deal; range of products or services",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Hotel hat ein günstiges Angebot für Familien.",
+              "en": "The hotel has a good-value offer for families."
+            }
+          ]
+        },
+        {
+          "term": "anbieten (bietet an, hat angeboten)",
+          "meaningEn": "to offer",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich biete meinen Gästen etwas zu trinken an.",
+              "en": "I offer my guests something to drink."
+            },
+            {
+              "de": "Das Café bietet auch vegetarisches Essen an.",
+              "en": "The café also offers vegetarian food."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-konzerte",
+      "title": "Gewinnspiele und Konzerte",
+      "titleEn": "Prize draws and concerts",
+      "rows": [],
+      "entries": [
+        {
+          "term": "etw. gewinnen (gewinnt, hat gewonnen)",
+          "meaningEn": "to win something",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die ersten zehn Anruferinnen und Anrufer können tolle Preise gewinnen.",
+              "en": "The first ten callers can win great prizes."
+            }
+          ]
+        },
+        {
+          "term": "das Gewinnspiel, die Gewinnspiele",
+          "meaningEn": "prize competition / giveaway",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Hier sind wir wieder bei unserem Sonntagmorgen-Musik-Gewinnspiel.",
+              "en": "Here we are again with our Sunday morning music giveaway."
+            }
+          ]
+        },
+        {
+          "term": "das Lied, die Lieder",
+          "meaningEn": "song",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wenn Sie in der nächsten Stunde das Lied von Namika hören, rufen Sie uns an.",
+              "en": "If you hear the song by Namika in the next hour, call us."
+            }
+          ]
+        },
+        {
+          "term": "der Preis, die Preise",
+          "meaningEn": "prize; price",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die ersten zehn Anruferinnen und Anrufer können tolle Preise gewinnen.",
+              "en": "The first ten callers can win great prizes."
+            }
+          ]
+        },
+        {
+          "term": "das Ticket, die Tickets",
+          "meaningEn": "ticket",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Es gibt Tickets für das Namika-Konzert am Samstag sowie T-Shirts und CDs.",
+              "en": "There are tickets for the Namika concert on Saturday, as well as T-shirts and CDs."
+            }
+          ]
+        },
+        {
+          "term": "die Karte, die Karten",
+          "meaningEn": "ticket (here); also card / map",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich möchte eine Karte für das Konzert kaufen.",
+              "en": "I would like to buy a ticket for the concert."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-gesundheit",
+      "title": "Gesundheit und Beschwerden",
+      "titleEn": "Health and physical complaints",
+      "rows": [],
+      "entries": [
+        {
+          "term": "jdm. wehtun (tut weh, hat wehgetan)",
+          "meaningEn": "to hurt / cause someone pain",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Fuß tut immer noch weh.",
+              "en": "My foot still hurts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-wetter",
+      "title": "Wetter und Wetterberichte",
+      "titleEn": "Weather and weather forecasts",
+      "rows": [],
+      "entries": [
+        {
+          "term": "wehen",
+          "meaningEn": "to blow (wind)",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Im Norden weht ein stürmischer Wind.",
+              "en": "A stormy wind is blowing in the north."
+            }
+          ]
+        },
+        {
+          "term": "der Sturm, die Stürme",
+          "meaningEn": "storm",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Am Samstag kommt dann der Sturm auch in den Süden.",
+              "en": "On Saturday, the storm will also reach the south."
+            }
+          ]
+        },
+        {
+          "term": "stürmisch",
+          "meaningEn": "stormy",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Im Norden weht ein stürmischer Wind.",
+              "en": "A stormy wind is blowing in the north."
+            }
+          ]
+        },
+        {
+          "term": "die Temperatur, die Temperaturen",
+          "meaningEn": "temperature",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Temperaturen liegen bei 5 Grad.",
+              "en": "Temperatures are around five degrees."
+            }
+          ]
+        },
+        {
+          "term": "schneien",
+          "meaningEn": "to snow",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Am Sonntagmorgen fallen die Temperaturen auf unter 0 Grad und es schneit den ganzen Tag.",
+              "en": "On Sunday morning, temperatures fall below zero degrees and it snows all day."
+            }
+          ]
+        },
+        {
+          "term": "der Schnee (Singular)",
+          "meaningEn": "snow",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Im Winter gibt es viel Schnee.",
+              "en": "There is a lot of snow in winter."
             }
           ]
         }
