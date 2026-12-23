@@ -222,5 +222,29 @@
         "For my birthday, I like inviting guests to my home."
       ]
     ]
+  },
+  {
+    "id": "teil2-musik",
+    "title": "Musik",
+    "titleEn": "Music",
+    "promptsDe": "Welche Musik? · Wann hören Sie Musik? · Lieblingslied? · Konzerte?",
+    "promptsEn": "What kind of music? · When do you listen? · Favourite song? · Concerts?",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four prompts, two sentences each</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"50\"/></svg><div class=\"speaking-map-hub\"><strong>Musik</strong><span lang=\"en\">Music in everyday life</span></div><ol class=\"speaking-map-branches\"><li><strong>Welche Musik?</strong><span>Rap; gute Laune</span></li><li><strong>Wann hören Sie Musik?</strong><span>auf dem Weg zur Arbeit; beim Aufräumen</span></li><li><strong>Lieblingslied?</strong><span>vietnamesisches Raplied; der Text gefällt mir</span></li><li><strong>Konzerte?</strong><span>nur selten; Karten zu teuer</span></li></ol></div></figure><details data-study-examples><summary>Andere Möglichkeiten <span class=\"topic-title-en\" lang=\"en\">— Other ways to answer</span></summary><div class=\"exercise-content\"><p lang=\"en\"><strong>Rap vocabulary:</strong> der Rap / die Rapmusik = rap music. Say <span lang=\"de\">Ich höre gern Rap.</span> or <span lang=\"de\">Ich höre gern Rapmusik.</span> More specific: <span lang=\"de\">Deutschrap</span> (German-language rap) or <span lang=\"de\">vietnamesischer Rap</span> (Vietnamese rap). Choose alternatives that fit you; keep one connected presentation.</p><h4>1 · Welche Musik? Warum?</h4><ul><li><p lang=\"de\">Ich höre gern vietnamesischen Rap, weil mir die Texte gefallen.</p><p lang=\"en\">I enjoy Vietnamese rap because I like the lyrics.</p></li><li><p lang=\"de\">Wenn ich diese Musik höre, kann ich mich gut entspannen.</p><p lang=\"en\">When I listen to this music, I can relax well.</p></li></ul><h4>2 · Wann?</h4><ul><li><p lang=\"de\">Ich höre oft beim Kochen Musik.</p><p lang=\"en\">I often listen to music while cooking.</p></li><li><p lang=\"de\">Ich höre auch gern Musik, wenn ich im Bus sitze.</p><p lang=\"en\">I also enjoy listening to music when I am sitting on the bus.</p></li><li><p lang=\"de\">Ich höre meistens auf dem Weg zum Deutschkurs Musik.</p><p lang=\"en\">I usually listen to music on the way to my German class.</p></li></ul><h4>3 · Lieblingslied?</h4><p lang=\"de\">Mein Lieblingslied heißt „[Titel]“. Ich mag es, weil die Melodie schön ist.</p><p lang=\"en\">My favourite song is called “[title]”. I like it because the melody is beautiful. Replace [Titel] with your actual favourite rap song. The worksheet uses “Auf uns” as an example title.</p><p lang=\"de\">Ich mag es, weil der Text mir gefällt.</p><p lang=\"en\">I like it because I like the lyrics. Both <span lang=\"de\">weil der Text mir gefällt</span> and <span lang=\"de\">weil mir der Text gefällt</span> are possible.</p><h4>4 · Konzerte?</h4><p lang=\"de\">Ich gehe ab und zu auf Konzerte. Das liegt daran, dass die Karten manchmal recht günstig sind.</p><p lang=\"en\">I go to concerts from time to time. That is because the tickets are sometimes quite inexpensive.</p><p lang=\"de\">Ich gehe nur selten auf Konzerte, weil die Karten oft zu teuer für mich sind.</p><p lang=\"en\">I rarely go to concerts because the tickets are often too expensive for me.</p><h4>Satzmuster · Sentence frames</h4><p lang=\"de\">Ich höre gern … · Wenn ich …, bekomme ich gute Laune. · Ich höre auch gern Musik, wenn ich … · Das liegt daran, dass … · Musik gehört für mich einfach zum Alltag.</p><p lang=\"en\">I enjoy listening to … · When I …, I get into a good mood. · I also enjoy listening to music when I … · That is because … · For me, music is simply part of everyday life.</p></div></details>",
+    "deHtml": "Ich erzähle kurz, welche Rolle Musik in meinem Alltag spielt.<br><br>Ich höre gern Rap. Wenn ich diese Musik höre, bekomme ich gute Laune.<br><br>Ich höre meistens auf dem Weg zur Arbeit Musik. Ich höre auch gern Musik, wenn ich aufräume.<br><br>Mein Lieblingslied ist ein vietnamesisches Raplied. Ich mag es, weil mir der Text gefällt.<br><br>Ich gehe nur selten auf Konzerte. Das liegt daran, dass die Karten oft zu teuer für mich sind.<br><br>Musik gehört für mich einfach zum Alltag.",
+    "en": "I will briefly explain the role music plays in my everyday life. I enjoy listening to rap. When I listen to this music, it puts me in a good mood. I usually listen to music on my way to work. I also enjoy listening to music when I tidy up. My favourite song is a Vietnamese rap song. I like it because I like the lyrics. I rarely go to concerts. That is because the tickets are often too expensive for me. For me, music is simply part of everyday life.",
+    "openings": [
+      [
+        "Ich erzähle kurz, welche Rolle Musik in meinem Alltag spielt.",
+        "I will briefly explain the role music plays in my everyday life."
+      ],
+      [
+        "Heute möchte ich über Musik in meinem Alltag sprechen.",
+        "Today I would like to talk about music in my everyday life."
+      ],
+      [
+        "Musik spielt in meinem Alltag eine wichtige Rolle.",
+        "Music plays an important role in my everyday life."
+      ]
+    ]
   }
 ]

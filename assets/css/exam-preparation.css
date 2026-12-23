@@ -92,3 +92,9 @@ body.study-page.exam-workspace .exam-navigation a{flex:1 1 0;max-width:none;colo
 .speaking-exercise-prompt strong{color:#174f43}
 .speaking-exercise-answer{margin:0 0 12px;line-height:1.8;color:#173f35}
 .speaking-exercise-list .reading-translation{margin-top:8px}
+.speaking-plan{margin:18px 0 24px;padding:18px;border:1px solid #cbded3;border-radius:14px;background:#f2f7f1}
+.speaking-plan-steps{display:grid;grid-template-columns:1fr 2fr 1fr;gap:12px;margin:16px 0}
+.speaking-plan-steps article{padding:16px;border-radius:12px;background:#fff6d9}
+.speaking-plan-count{display:block;font-size:38px;line-height:1.1;color:#164b42}
+.speaking-plan-steps h5{font-size:21px;margin:10px 0}
+@media(max-width:750px){.speaking-plan-steps{grid-template-columns:1fr}}

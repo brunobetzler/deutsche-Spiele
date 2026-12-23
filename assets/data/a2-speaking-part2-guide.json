@@ -1,0 +1,41 @@
+{
+  "title": "A simple structure for Part 2",
+  "intro": "For a card with four prompts, plan around ten sentences: one opening, two sentences for each prompt, and one closing. This is a practice scaffold, not a fixed sentence limit. Cover every prompt on your card and adapt the length when there are more cues.",
+  "steps": [
+    [
+      "1",
+      "Opening",
+      "Introduce the topic in one sentence.",
+      "Heute möchte ich über … sprechen."
+    ],
+    [
+      "8",
+      "Four prompts",
+      "For each prompt: give your answer, then add a detail, example or reason. Two sentences per prompt.",
+      "Ich höre gern Rap. Wenn ich diese Musik höre, bekomme ich gute Laune."
+    ],
+    [
+      "1",
+      "Closing",
+      "Finish with one sentence that sums up your topic.",
+      "Musik gehört für mich einfach zum Alltag."
+    ]
+  ],
+  "links": [
+    [
+      "weil",
+      "Add a reason. Put the finite verb at the end.",
+      "Ich mag Rap, weil mir die Texte gefallen."
+    ],
+    [
+      "wenn",
+      "Describe a situation. Put the finite verb at the end of the wenn-clause.",
+      "Wenn ich Musik höre, bekomme ich gute Laune."
+    ],
+    [
+      "Das liegt daran, dass …",
+      "Explain the reason. Put the finite verb at the end of the dass-clause.",
+      "Das liegt daran, dass die Karten zu teuer sind."
+    ]
+  ]
+}
