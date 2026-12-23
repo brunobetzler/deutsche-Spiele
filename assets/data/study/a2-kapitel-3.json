@@ -2240,5 +2240,47 @@
         "I have been learning German for quite some time."
       ]
     ]
+  },
+  "durationLang": {
+    "title": "Dauer mit -lang ausdrücken",
+    "titleEn": "Expressing duration with -lang",
+    "rows": [
+      [
+        "minutenlang",
+        "for minutes on end",
+        "Er hat minutenlang gewartet.",
+        "He waited for minutes on end."
+      ],
+      [
+        "stundenlang",
+        "for hours",
+        "Mein großer Hund hat gestern stundenlang mit einer kleinen Katze gespielt.",
+        "My big dog played with a small cat for hours yesterday."
+      ],
+      [
+        "tagelang",
+        "for days",
+        "Es hat tagelang geregnet.",
+        "It rained for days."
+      ],
+      [
+        "wochenlang",
+        "for weeks",
+        "Sie war wochenlang krank.",
+        "She was ill for weeks."
+      ],
+      [
+        "monatelang",
+        "for months",
+        "Ich habe monatelang Deutsch gelernt.",
+        "I studied German for months."
+      ],
+      [
+        "jahrelang",
+        "for years",
+        "Er hat jahrelang in Berlin gewohnt.",
+        "He lived in Berlin for years."
+      ]
+    ]
   }
 }
