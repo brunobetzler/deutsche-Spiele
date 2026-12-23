@@ -1894,5 +1894,101 @@
       ]
     }
   ],
-  "rows": []
+  "rows": [],
+  "readingMessages": {
+    "title": "Nachrichten, Gewinnspiel und Wetter",
+    "titleEn": "Messages, a prize draw and the weather",
+    "texts": [
+      {
+        "number": 0,
+        "title": "Eine neue Arbeit feiern",
+        "de": "Hallo Sabine, hier Gregor. Mensch, herzlichen Glückwunsch zu deiner neuen Arbeit! Echt toll, dass es geklappt hat. Das feiern wir doch, oder? Ich muss Donnerstag- und Freitagabend leider arbeiten, aber hast du am Samstag Zeit? Also, sag mir Bescheid. Ciao.",
+        "en": "Hello Sabine, Gregor here. Wow, congratulations on your new job! It is really great that it worked out. We are going to celebrate that, right? Unfortunately, I have to work on Thursday and Friday evenings, but do you have time on Saturday? So, let me know. Bye.",
+        "question": "Wann hat Gregor Zeit?",
+        "options": [
+          "Am Donnerstag.",
+          "Am Freitag.",
+          "Am Samstag."
+        ],
+        "correct": 2,
+        "answer": "Gregor hat am Samstag Zeit.",
+        "evidence": "Ich muss Donnerstag- und Freitagabend leider arbeiten, aber hast du am Samstag Zeit?"
+      },
+      {
+        "number": 1,
+        "title": "Vorbereitungen für Alinas Party",
+        "de": "Hallo Yvonna, hier ist Felipe. Ich glaube, wir haben jetzt alles für Alinas Party, oder? Ich habe gerade das Buch gekauft und nach dem Essen gehe ich noch in den Blumenladen. Denk an deinen Käsekuchen! Hast du ihn schon gebacken? Ich hole dich um 6 ab. Bis später.",
+        "en": "Hello Yvonna, Felipe here. I think we now have everything for Alina’s party, right? I have just bought the book, and after eating I will also go to the flower shop. Remember your cheesecake! Have you baked it yet? I will pick you up at six. See you later.",
+        "question": "Was soll Yvonna nicht vergessen?",
+        "options": [
+          "Das Buch.",
+          "Die Blumen.",
+          "Den Käsekuchen."
+        ],
+        "correct": 2,
+        "answer": "Yvonna soll den Käsekuchen nicht vergessen.",
+        "evidence": "Denk an deinen Käsekuchen!"
+      },
+      {
+        "number": 2,
+        "title": "Das Musik-Gewinnspiel",
+        "de": "Hier sind wir wieder bei unserem Sonntagmorgen-Musik-Gewinnspiel. Wenn Sie in der nächsten Stunde das Lied von Namika hören, rufen Sie uns an. Die ersten zehn Anruferinnen und Anrufer können tolle Preise gewinnen: Tickets für das Namika-Konzert am Samstag sowie T-Shirts und CDs. Machen Sie mit.",
+        "en": "Here we are again with our Sunday morning music giveaway. If you hear the song by Namika in the next hour, call us. The first ten callers can win great prizes: tickets for the Namika concert on Saturday, as well as T-shirts and CDs. Take part!",
+        "question": "Was sollen die Hörerinnen und Hörer machen?",
+        "options": [
+          "Ein Ticket kaufen.",
+          "Anrufen, wenn sie das Lied hören.",
+          "Eine E-Mail schreiben."
+        ],
+        "correct": 1,
+        "answer": "Sie sollen anrufen, wenn sie das Lied von Namika hören.",
+        "evidence": "Wenn Sie in der nächsten Stunde das Lied von Namika hören, rufen Sie uns an."
+      },
+      {
+        "number": 3,
+        "title": "Anke kann nicht zur Hochzeit kommen",
+        "de": "Hallo Roberta, Anke hier. Jetzt erreiche ich dich wieder nicht. Ich bin so traurig, dass ich nicht zu eurer Hochzeit kommen kann. So ein Mist mit dem Unfall. Zum Glück geht es mir jetzt etwas besser, aber mein Fuß tut immer noch weh und ich kann auch noch nicht arbeiten. Ich wünsche euch ein tolles Fest und danach einen schönen Urlaub.",
+        "en": "Hello Roberta, Anke here. I cannot get hold of you again. I am so sad that I cannot come to your wedding. What bad luck with the accident. Fortunately, I am feeling a little better now, but my foot still hurts and I still cannot work either. I wish you a wonderful celebration and a lovely holiday afterwards.",
+        "question": "Warum kann Anke nicht zur Hochzeit kommen?",
+        "options": [
+          "Weil ihr Fuß noch wehtut.",
+          "Weil sie arbeiten muss.",
+          "Weil sie Urlaub macht."
+        ],
+        "correct": 0,
+        "answer": "Anke kann nicht kommen, weil ihr Fuß nach dem Unfall immer noch wehtut.",
+        "evidence": "… aber mein Fuß tut immer noch weh und ich kann auch noch nicht arbeiten."
+      },
+      {
+        "number": 4,
+        "title": "Der Wetterbericht",
+        "de": "Und nun zum Wetter: Morgen ist es in ganz Deutschland sonnig und kalt. Im Norden weht ein stürmischer Wind, die Temperaturen liegen bei 5 Grad. Im Süden weht ein leichter Wind. Am Samstag kommt dann der Sturm auch in den Süden und in ganz Deutschland regnet es bei Temperaturen um 3 Grad. Am Sonntagmorgen fallen die Temperaturen auf unter 0 Grad und es schneit den ganzen Tag.",
+        "en": "And now the weather: tomorrow it will be sunny and cold throughout Germany. A stormy wind is blowing in the north, with temperatures at five degrees. There is a light wind in the south. On Saturday, the storm will also reach the south, and it will rain throughout Germany with temperatures around three degrees. On Sunday morning, temperatures will fall below zero degrees and it will snow all day.",
+        "question": "Wie wird das Wetter am Samstag?",
+        "options": [
+          "Sonnig und warm.",
+          "Windig, kalt und regnerisch.",
+          "Schneereich und trocken."
+        ],
+        "correct": 1,
+        "answer": "Am Samstag wird es windig, kalt und regnerisch.",
+        "evidence": "Am Samstag kommt dann der Sturm auch in den Süden und in ganz Deutschland regnet es bei Temperaturen um 3 Grad."
+      },
+      {
+        "number": 5,
+        "title": "Ein anderer Ort für die Präsentation",
+        "de": "Guten Tag Frau Peters, Alba Perez hier. Die Präsentation heute findet nicht im großen Saal statt. Da ist ein Fehler in der Einladung. Ich habe im Hotel Zur Linde einen Raum reserviert. Sie wissen ja, das Hotel neben dem Rathaus. Bitte kommen Sie um 16.00 Uhr direkt dorthin. Danke! Auf Wiederhören.",
+        "en": "Good afternoon, Ms Peters, Alba Perez here. Today’s presentation is not taking place in the large hall. There is a mistake in the invitation. I have reserved a room at the Hotel Zur Linde. You know, the hotel next to the town hall. Please come directly there at 4 p.m. Thank you! Goodbye.",
+        "question": "Wo findet die Präsentation statt?",
+        "options": [
+          "Im Hotel Zur Linde.",
+          "Im großen Saal.",
+          "Im Rathaus."
+        ],
+        "correct": 0,
+        "answer": "Die Präsentation findet im Hotel Zur Linde statt.",
+        "evidence": "Ich habe im Hotel Zur Linde einen Raum reserviert."
+      }
+    ]
+  }
 }

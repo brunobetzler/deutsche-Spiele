@@ -16,3 +16,13 @@ for(const g of d.groups){
 assert(html.includes('id="kapitel4-wenn"')&&html.includes('id="kapitel4-reaktionen"'));
 assert(fs.readFileSync('index.html','utf8').includes('href="'+d.chapter+'"'));
 console.log('A2 chapter 4: all 113 entries, ten contextual groups, German/English examples and homepage link verified.');
+
+assert.equal(d.readingMessages.texts.length,6);
+assert(html.includes('data-topic-group="texte" class="grammar-tip" id="kapitel4-nachrichten-lesen"'));
+assert.deepEqual(d.readingMessages.texts.map(t=>t.correct),[2,2,1,0,1,0]);
+for(const t of d.readingMessages.texts){
+  assert(html.includes(esc(t.de)));assert(html.includes(esc(t.en)));
+  assert.equal(t.options.length,3);assert(html.includes(esc(t.options[t.correct])+' · richtig'));
+  assert(t.de.includes(t.evidence.replace(/^… /,'')),'Answer evidence appears in the source text');
+}
+console.log('Six reading texts retain all choices, English translations and evidence for every answer.');
