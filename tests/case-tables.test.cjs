@@ -34,11 +34,12 @@ assert.deepEqual(forms('bestimmt'),['der','die','das','die','den','die','das','d
 assert.deepEqual(forms('dies'),['dieser','diese','dieses','diese','diesen','diese','dieses','diese','diesem','dieser','diesem','diesen','dieses','dieser','dieses','dieser']);
 assert.deepEqual(forms('jen'),['jener','jene','jenes','jene','jenen','jene','jenes','jene','jenem','jener','jenem','jenen','jenes','jener','jenes','jener']);
 for(const stem of ['welch','solch'])assert.deepEqual(forms(stem),forms('dies').map(f=>f.replace('dies',stem)));
-assert(html.includes('id="weitere-artikelmuster"')&&html.includes('Wessen klein'));
+assert(html.includes('id="weitere-artikelmuster"')&&html.includes('wessen kleiner Hund'));
 assert.deepEqual(forms('possessiv'),['mein','meine','mein','meine','meinen','meine','mein','meine','meinem','meiner','meinem','meinen','meines','meiner','meines','meiner']);
 assert.deepEqual(forms('kein'),['kein','keine','kein','keine','keinen','keine','kein','keine','keinem','keiner','keinem','keinen','keines','keiner','keines','keiner']);
 assert.deepEqual(forms('unbestimmt'),['ein','eine','ein',null,'einen','eine','ein',null,'einem','einer','einem',null,'eines','einer','eines',null]);
 assert.deepEqual(forms('all'),[null,null,null,'alle',null,null,null,'alle',null,null,null,'allen',null,null,null,'aller']);
+for(const stem of ['welch','solch']){assert(forms(stem+'-unflektiert').every(v=>v===stem));assert.deepEqual(forms(stem+'-ein'),forms('unbestimmt').map(v=>v?stem+' '+v:null));}
 assert(forms('wessen').every(s=>s==='wessen'));
 assert(flat.every(c=>c.groups.find(g=>g.type==='ohne').forms.some(f=>f.kind==='wessen')));
 assert(forms('ohne').every(s=>s==='Ø'));
@@ -46,10 +47,10 @@ assert.equal(flat[11].nounEnding,'+n');
 assert.equal(flat[12].nounEnding,'-(e)s');assert.equal(flat[14].nounEnding,'-(e)s');
 const table=html.match(/<table class="case-table"[^>]*>([\s\S]*?)<\/table>/)[1];
 assert.equal((table.match(/data-pattern=/g)||[]).length,48);
-assert.equal((table.match(/class="case-article-form"/g)||[]).length,160);
+assert.equal((table.match(/class="case-article-form"/g)||[]).length,216);
 assert.deepEqual([...table.matchAll(/<span class="adj-tag">-([a-z]+)<\/span>/g)].map(m=>m[1]),expected.flat(2));
 assert.equal((table.match(/class="case-noun-hint"/g)||[]).length,3);
 assert(html.includes('study-case-tables.css')&&legacy.includes('study-case-tables.css'));
 cp.execFileSync(process.execPath,['scripts/build-case-pattern-table.cjs']);
 assert.equal(fs.readFileSync(file,'utf8'),html,'Grouped table generation stays stable');
-console.log('Verified all cases, 160 determiner forms, 48 shared adjective endings and noun reminders; comparison table remains unchanged.');
+console.log('Verified all cases, 216 determiner forms, 48 shared adjective endings and noun reminders; comparison table remains unchanged.');

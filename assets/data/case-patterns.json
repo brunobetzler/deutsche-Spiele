@@ -47,6 +47,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein"
                 }
               ],
               "ending": "er"
@@ -61,6 +69,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "er"
@@ -110,6 +126,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein[[e]]"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein[[e]]"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein[[e]]"
                 }
               ],
               "ending": "e"
@@ -124,6 +148,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "e"
@@ -173,6 +205,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein"
                 }
               ],
               "ending": "es"
@@ -187,6 +227,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "es"
@@ -250,6 +298,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "e"
@@ -306,6 +362,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein[[en]]"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein[[en]]"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein[[en]]"
                 }
               ],
               "ending": "en"
@@ -320,6 +384,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "en"
@@ -369,6 +441,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein[[e]]"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein[[e]]"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein[[e]]"
                 }
               ],
               "ending": "e"
@@ -383,6 +463,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "e"
@@ -432,6 +520,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein"
                 }
               ],
               "ending": "es"
@@ -446,6 +542,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "es"
@@ -509,6 +613,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "e"
@@ -565,6 +677,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein[[em]]"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein[[em]]"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein[[em]]"
                 }
               ],
               "ending": "en"
@@ -579,6 +699,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "em"
@@ -628,6 +756,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein[[er]]"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein[[er]]"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein[[er]]"
                 }
               ],
               "ending": "en"
@@ -642,6 +778,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "er"
@@ -691,6 +835,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein[[em]]"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein[[em]]"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein[[em]]"
                 }
               ],
               "ending": "en"
@@ -705,6 +857,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "em"
@@ -768,6 +928,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "en"
@@ -824,6 +992,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein[[es]]"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein[[es]]"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein[[es]]"
                 }
               ],
               "ending": "en"
@@ -838,6 +1014,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "en"
@@ -887,6 +1071,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein[[er]]"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein[[er]]"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein[[er]]"
                 }
               ],
               "ending": "en"
@@ -901,6 +1093,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "er"
@@ -950,6 +1150,14 @@
                 {
                   "kind": "possessiv",
                   "text": "mein[[es]]"
+                },
+                {
+                  "kind": "welch-ein",
+                  "text": "welch ein[[es]]"
+                },
+                {
+                  "kind": "solch-ein",
+                  "text": "solch ein[[es]]"
                 }
               ],
               "ending": "en"
@@ -964,6 +1172,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "en"
@@ -1027,6 +1243,14 @@
                 {
                   "kind": "wessen",
                   "text": "wessen"
+                },
+                {
+                  "kind": "welch-unflektiert",
+                  "text": "welch"
+                },
+                {
+                  "kind": "solch-unflektiert",
+                  "text": "solch"
                 }
               ],
               "ending": "er"
