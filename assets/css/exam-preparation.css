@@ -98,3 +98,18 @@ body.study-page.exam-workspace .exam-navigation a{flex:1 1 0;max-width:none;colo
 .speaking-plan-count{display:block;font-size:38px;line-height:1.1;color:#164b42}
 .speaking-plan-steps h5{font-size:21px;margin:10px 0}
 @media(max-width:750px){.speaking-plan-steps{grid-template-columns:1fr}}
+.speaking-alternatives-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;margin:16px 0}
+.speaking-alternatives-grid>.speaking-alternative{margin:0!important;min-width:0}
+.speaking-alt-phrase{padding:12px 0;border-bottom:1px solid #d9e4dd}
+.speaking-alt-phrase:last-child{border-bottom:0}
+.speaking-alt-phrase p{margin:0 0 7px}
+.speaking-alt-phrase>p[lang="de"]{font-weight:600;color:#164b42}
+.speaking-alt-meaning{margin:8px 0 0;background:#f3f7fb;border-left:3px solid #8ca9bd}
+.speaking-alt-meaning p[lang="en"]{color:#405a6c}
+.speaking-alt-translation,.speaking-alt-note{color:#526963}
+.speaking-alt-note{padding:12px;border-radius:8px;background:#f2f7f1}
+.speaking-alt-terms{margin:0 0 12px;padding:12px;border-radius:8px;background:#f2f7f1}
+.speaking-alt-terms dt{font-weight:700;color:#164b42}
+.speaking-alt-terms dd{margin:2px 0 12px;color:#526963}
+.speaking-alt-terms dd:last-child{margin-bottom:0}
+@media(max-width:750px){.speaking-alternatives-grid{grid-template-columns:1fr}}

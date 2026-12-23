@@ -11,5 +11,9 @@ assert(before.indexOf('id="teil2-aufbau"')<before.indexOf('id="teil2-verbindunge
 const music=topics.find(t=>t.id==='teil2-musik');
 assert(music.deHtml.includes('Ich höre gern Rap.'));
 assert.equal(music.deHtml.replace(/<[^>]+>/g,' ').split(/[.!?]+/).filter(s=>s.trim()).length,10);
-for(const phrase of ['Welche Musik?','Wann hören Sie Musik?','Lieblingslied?','Konzerte?','beim Kochen','im Bus sitze','ab und zu','recht günstig','entspannen','Auf uns'])assert(music.mapHtml.includes(phrase),phrase);
+for(const phrase of ['Welche Musik?','Wann hören Sie Musik?','Lieblingslied?','Konzerte?','beim Kochen','im Bus sitze','ab und zu','recht günstig','entspannen','Auf uns'])assert((music.mapHtml+JSON.stringify(music.alternatives)).includes(phrase),phrase);
 console.log('Part 2: English structure guide, all nine models, ten-sentence rap presentation and worksheet alternatives verified.');
+
+assert.equal(music.alternatives.branches.length,4);
+assert.equal(music.alternatives.frames.length,5);
+assert(before.includes('class="speaking-alternatives-grid"'));
