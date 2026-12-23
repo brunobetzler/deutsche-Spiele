@@ -28,3 +28,12 @@ for(const t of topics){
 }
 assert.equal((before.match(/class="speaking-alternatives"/g)||[]).length,9);
 console.log('All nine themes have tailored speaking plans and translated alternative answers for every cue.');
+const plain=s=>s.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+for(const t of topics){
+  assert(t.modelParts.length>=5,'Visible model sections for '+t.id);
+  assert(plain(t.modelParts.map(p=>p.html).join(' ')).startsWith(plain(t.originalDeHtml)),'Preserve every original sentence: '+t.id);
+  assert(t.modelParts[0].label.includes('Opening'));
+  assert(t.modelParts.at(-1).label.includes('Closing'));
+  assert(t.deHtml.includes('speaking-model-part-label'));
+}
+console.log('Every model is visibly divided into opening, individual points and closing; all original sentences remain.');

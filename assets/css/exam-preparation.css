@@ -113,3 +113,7 @@ body.study-page.exam-workspace .exam-navigation a{flex:1 1 0;max-width:none;colo
 .speaking-alt-terms dd{margin:2px 0 12px;color:#526963}
 .speaking-alt-terms dd:last-child{margin-bottom:0}
 @media(max-width:750px){.speaking-alternatives-grid{grid-template-columns:1fr}}
+.speaking-model-part{display:block;padding:18px 0;border-bottom:1px solid #d9e4dd}
+.speaking-model-part:first-child{padding-top:0}
+.speaking-model-part:last-child{border-bottom:0;padding-bottom:0}
+.speaking-model-part-label{display:block;width:fit-content;padding:5px 10px;margin-bottom:10px;border-radius:7px;background:#e5efe6;color:#164b42;font-size:17px}
