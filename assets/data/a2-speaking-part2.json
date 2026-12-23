@@ -29,7 +29,92 @@
         "Ich bin meistens gern zur Schule gegangen.",
         "I usually enjoyed going to school."
       ]
-    ]
+    ],
+    "speakingPlan": "Look back on your school days. Cover all five cues: favourite subject, teacher, grades, friends and school club. Use war / hatte or Perfekt for memories. Give an answer plus a detail for each cue; finish with an overall impression.",
+    "alternatives": {
+      "intro": "Choose the point you want to adapt. Use the answer that fits your life, then add a detail or reason. These are alternatives, not extra sentences to say together.",
+      "branches": [
+        {
+          "title": "1 · Lieblingsfach",
+          "items": [
+            [
+              "Mein Lieblingsfach war Deutsch, weil ich gern Sprachen gelernt habe.",
+              "My favourite subject was German because I enjoyed learning languages."
+            ],
+            [
+              "Ich mochte Sport am liebsten. Besonders gern habe ich mit meiner Klasse Fußball gespielt.",
+              "I liked PE best. I especially enjoyed playing football with my class."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Lieblingslehrer",
+          "items": [
+            [
+              "Mein Lieblingslehrer hieß Herr Nguyen. Er war geduldig und hat alles verständlich erklärt.",
+              "My favourite teacher was called Mr Nguyen. He was patient and explained everything clearly."
+            ],
+            [
+              "Ich hatte keine bestimmte Lieblingslehrerin, aber die meisten Lehrkräfte waren freundlich.",
+              "I did not have one particular favourite teacher, but most teachers were friendly."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Noten",
+          "items": [
+            [
+              "Meine Noten waren meistens gut, aber in Mathe musste ich mehr üben.",
+              "My grades were usually good, but I had to practise more in maths."
+            ],
+            [
+              "Am Anfang hatte ich Schwierigkeiten. Mit der Hilfe meiner Freunde wurden meine Noten besser.",
+              "At first I had difficulties. With my friends’ help, my grades improved."
+            ]
+          ]
+        },
+        {
+          "title": "4 · Freunde",
+          "items": [
+            [
+              "In den Pausen habe ich mit meinen Freunden gegessen und über unseren Alltag gesprochen.",
+              "During breaks, I ate with my friends and talked about our everyday lives."
+            ],
+            [
+              "Mit meiner besten Schulfreundin telefoniere ich noch heute regelmäßig.",
+              "I still speak to my best school friend on the phone regularly."
+            ]
+          ]
+        },
+        {
+          "title": "5 · Schulklub",
+          "items": [
+            [
+              "Ich war im Musikklub und habe dort mit anderen Schülern gesungen.",
+              "I was in the music club and sang with other pupils there."
+            ],
+            [
+              "Ich war in keinem Schulklub, weil ich nach dem Unterricht meiner Familie geholfen habe.",
+              "I was not in a school club because I helped my family after lessons."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Mein Lieblingsfach war …, weil …",
+          "My favourite subject was … because …"
+        ],
+        [
+          "Besonders gut erinnere ich mich an …",
+          "I remember … especially well."
+        ],
+        [
+          "Insgesamt denke ich gern an meine Schulzeit zurück.",
+          "Overall, I enjoy looking back on my school days."
+        ]
+      ]
+    }
   },
   {
     "id": "teil2-kindheit",
@@ -61,7 +146,92 @@
         "Wenn ich an meine Kindheit denke, denke ich an viel Zeit draußen.",
         "When I think of my childhood, I think of spending lots of time outdoors."
       ]
-    ]
+    ],
+    "speakingPlan": "Describe your childhood using past forms. Cover helping at home, computer time, sweets, homework and going out with friends. Say what you did or were allowed to do, then add an example. Finish with a short personal memory.",
+    "alternatives": {
+      "intro": "Choose the point you want to adapt. Use the answer that fits your life, then add a detail or reason. These are alternatives, not extra sentences to say together.",
+      "branches": [
+        {
+          "title": "1 · Im Haushalt helfen",
+          "items": [
+            [
+              "Als Kind habe ich oft das Geschirr gespült und mein Zimmer aufgeräumt.",
+              "As a child, I often washed the dishes and tidied my room."
+            ],
+            [
+              "Ich musste meinen Eltern im Haushalt helfen, besonders am Wochenende.",
+              "I had to help my parents with the housework, especially at weekends."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Am Computer spielen",
+          "items": [
+            [
+              "Ich durfte nur am Wochenende am Computer spielen, meistens eine Stunde.",
+              "I was only allowed to play on the computer at weekends, usually for an hour."
+            ],
+            [
+              "Wir hatten damals keinen Computer. Deshalb habe ich lieber draußen gespielt.",
+              "We did not have a computer then. That is why I preferred playing outside."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Süßigkeiten",
+          "items": [
+            [
+              "Ich habe gern Schokolade gegessen, aber meine Eltern haben auf die Menge geachtet.",
+              "I enjoyed eating chocolate, but my parents watched how much I ate."
+            ],
+            [
+              "Süßigkeiten durfte ich nicht jeden Tag essen. Zum Geburtstag gab es aber Kuchen.",
+              "I was not allowed to eat sweets every day. But there was cake on birthdays."
+            ]
+          ]
+        },
+        {
+          "title": "4 · Hausaufgaben",
+          "items": [
+            [
+              "Nach der Schule habe ich zuerst meine Hausaufgaben gemacht und danach Freunde getroffen.",
+              "After school, I did my homework first and then met friends."
+            ],
+            [
+              "Wenn die Aufgaben schwierig waren, hat mir meine ältere Schwester geholfen.",
+              "When the homework was difficult, my older sister helped me."
+            ]
+          ]
+        },
+        {
+          "title": "5 · Mit Freunden ausgehen",
+          "items": [
+            [
+              "Meine Freunde und ich sind auf Bäume geklettert und Fahrrad gefahren.",
+              "My friends and I climbed trees and rode bicycles."
+            ],
+            [
+              "Ich durfte mit Freunden auf den Spielplatz gehen, musste aber vor dem Abendessen zu Hause sein.",
+              "I was allowed to go to the playground with friends, but had to be home before dinner."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Als Kind habe ich oft …",
+          "As a child, I often …"
+        ],
+        [
+          "Ich durfte …, aber ich musste …",
+          "I was allowed to …, but I had to …"
+        ],
+        [
+          "An diese Zeit erinnere ich mich gern.",
+          "I remember that time fondly."
+        ]
+      ]
+    }
   },
   {
     "id": "teil2-sport",
@@ -93,7 +263,92 @@
         "Ich mache gern Sport, weil ich dabei gut entspannen kann.",
         "I enjoy doing sport because it helps me relax."
       ]
-    ]
+    ],
+    "speakingPlan": "Describe your current habits and one future wish. Cover why, when, where, with whom and a new sport you would like to try. Pair each answer with a reason or detail; finish with what matters most to you.",
+    "alternatives": {
+      "intro": "Choose the point you want to adapt. Use the answer that fits your life, then add a detail or reason. These are alternatives, not extra sentences to say together.",
+      "branches": [
+        {
+          "title": "1 · Warum?",
+          "items": [
+            [
+              "Ich mache Sport, weil ich fit bleiben und nach der Arbeit entspannen möchte.",
+              "I do sport because I want to stay fit and relax after work."
+            ],
+            [
+              "Beim Sport vergesse ich meinen Stress und bekomme bessere Laune.",
+              "When I do sport, I forget my stress and feel happier."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Wann?",
+          "items": [
+            [
+              "Ich gehe zweimal pro Woche nach dem Unterricht joggen.",
+              "I go jogging twice a week after class."
+            ],
+            [
+              "Unter der Woche habe ich wenig Zeit. Deshalb mache ich meistens am Wochenende Sport.",
+              "I have little time during the week. That is why I mostly do sport at weekends."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Wo?",
+          "items": [
+            [
+              "Ich trainiere im Park in der Nähe meiner Wohnung, weil es dort kostenlos ist.",
+              "I exercise in the park near my flat because it is free there."
+            ],
+            [
+              "Wenn es regnet, mache ich zu Hause ein paar Übungen.",
+              "When it rains, I do a few exercises at home."
+            ]
+          ]
+        },
+        {
+          "title": "4 · Mit wem?",
+          "items": [
+            [
+              "Meistens spiele ich mit meinen Freunden Badminton. Zusammen macht es mehr Spaß.",
+              "I usually play badminton with my friends. It is more fun together."
+            ],
+            [
+              "Ich trainiere lieber allein, weil ich dann meine Zeit selbst planen kann.",
+              "I prefer exercising alone because I can then plan my own time."
+            ]
+          ]
+        },
+        {
+          "title": "5 · Neue Sportarten",
+          "items": [
+            [
+              "Ich möchte gern schwimmen lernen, weil ich mich im Wasser sicherer fühlen möchte.",
+              "I would like to learn to swim because I want to feel safer in the water."
+            ],
+            [
+              "Ich würde gern Volleyball ausprobieren. Ein Freund könnte mir die Regeln erklären.",
+              "I would like to try volleyball. A friend could explain the rules to me."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Ich mache …, weil …",
+          "I do … because …"
+        ],
+        [
+          "Meistens trainiere ich … mit …",
+          "I usually train … with …"
+        ],
+        [
+          "Für mich ist wichtig, dass Sport Spaß macht.",
+          "For me, it is important that sport is enjoyable."
+        ]
+      ]
+    }
   },
   {
     "id": "teil2-traumberuf",
@@ -125,7 +380,105 @@
         "Für mich ist Pflegefachmann ein sehr interessanter Beruf.",
         "For me, nursing is a very interesting profession."
       ]
-    ]
+    ],
+    "speakingPlan": "Explain your dream job and why it suits you. Cover all six cues: advantages, disadvantages, salary, free time, working hours and workplace. Related cues can share one sentence. Use möchte / würde gern for wishes, then close with your next step.",
+    "alternatives": {
+      "intro": "Choose the point you want to adapt. Use the answer that fits your life, then add a detail or reason. These are alternatives, not extra sentences to say together.",
+      "branches": [
+        {
+          "title": "1 · Vorteile",
+          "items": [
+            [
+              "Ich möchte als Pflegefachkraft arbeiten, weil ich gern Menschen helfe.",
+              "I would like to work as a nursing professional because I enjoy helping people."
+            ],
+            [
+              "Mein Traumberuf ist Koch. Ich finde es schön, kreativ zu sein und im Team zu arbeiten.",
+              "My dream job is to be a cook. I like being creative and working in a team."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Nachteile",
+          "items": [
+            [
+              "Die Arbeit kann anstrengend sein, und man muss manchmal am Wochenende arbeiten.",
+              "The work can be tiring, and you sometimes have to work at weekends."
+            ],
+            [
+              "Ein Nachteil ist, dass man oft lange stehen muss und wenig Pausen hat.",
+              "One disadvantage is that you often have to stand for a long time and have few breaks."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Gehalt",
+          "items": [
+            [
+              "Das Gehalt sollte fair sein, damit ich meine Miete bezahlen und etwas sparen kann.",
+              "The pay should be fair so that I can pay my rent and save a little."
+            ],
+            [
+              "Viel Geld ist für mich nicht das Wichtigste, aber ich möchte finanziell selbstständig sein.",
+              "A lot of money is not the most important thing to me, but I want to be financially independent."
+            ]
+          ]
+        },
+        {
+          "title": "4 · Freizeit",
+          "items": [
+            [
+              "An meinen freien Tagen möchte ich Zeit mit meiner Familie und meinen Freunden verbringen.",
+              "On my days off, I would like to spend time with my family and friends."
+            ],
+            [
+              "Ich wünsche mir genug Freizeit, weil ich auch Sport machen und Deutsch lernen möchte.",
+              "I would like enough free time because I also want to do sport and learn German."
+            ]
+          ]
+        },
+        {
+          "title": "5 · Arbeitszeit",
+          "items": [
+            [
+              "Ich könnte im Schichtdienst arbeiten, aber ein klarer Dienstplan wäre mir wichtig.",
+              "I could work shifts, but a clear work schedule would be important to me."
+            ],
+            [
+              "Ich würde lieber tagsüber arbeiten, damit ich abends Zeit für meine Familie habe.",
+              "I would prefer to work during the day so that I have time for my family in the evenings."
+            ]
+          ]
+        },
+        {
+          "title": "6 · Arbeitsplatz",
+          "items": [
+            [
+              "Ich möchte in einem Krankenhaus arbeiten, in dem die Kollegen freundlich miteinander umgehen.",
+              "I would like to work in a hospital where colleagues treat each other kindly."
+            ],
+            [
+              "Am liebsten würde ich in der Nähe meiner Wohnung arbeiten, damit der Arbeitsweg nicht zu lang ist.",
+              "I would most like to work near my flat so that the journey to work is not too long."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Mein Traumberuf ist …, weil …",
+          "My dream job is … because …"
+        ],
+        [
+          "Ein Vorteil ist …, aber ein Nachteil ist …",
+          "One advantage is …, but one disadvantage is …"
+        ],
+        [
+          "Deshalb möchte ich zuerst eine passende Ausbildung machen.",
+          "That is why I would first like to do suitable vocational training."
+        ]
+      ]
+    }
   },
   {
     "id": "teil2-karte1-streit",
@@ -149,7 +502,66 @@
         "Leider hatte ich am Wochenende Streit mit meinem besten Freund.",
         "Unfortunately, I had an argument with my best friend at the weekend."
       ]
-    ]
+    ],
+    "speakingPlan": "Tell the story in three stages: cause of the argument → how you feel now → how you can make up. Use Perfekt for what happened and present forms for feelings and proposed solutions. Start with the situation and end with a hope.",
+    "alternatives": {
+      "intro": "Choose the point you want to adapt. Use the answer that fits your life, then add a detail or reason. These are alternatives, not extra sentences to say together.",
+      "branches": [
+        {
+          "title": "1 · Warum habt ihr euch gestritten?",
+          "items": [
+            [
+              "Wir haben uns gestritten, weil mein Freund unsere Verabredung kurzfristig abgesagt hat.",
+              "We argued because my friend cancelled our arrangement at short notice."
+            ],
+            [
+              "Ich habe etwas gesagt, das ihn verletzt hat. Das war nicht meine Absicht.",
+              "I said something that hurt him. That was not my intention."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Wie fühlst du dich jetzt?",
+          "items": [
+            [
+              "Jetzt bin ich traurig, weil mir unsere Freundschaft sehr wichtig ist.",
+              "Now I am sad because our friendship is very important to me."
+            ],
+            [
+              "Ich ärgere mich über mich selbst und möchte den Streit nicht länger haben.",
+              "I am annoyed with myself and do not want the argument to continue."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Wie könnt ihr euch wieder vertragen?",
+          "items": [
+            [
+              "Ich möchte mich entschuldigen und ihm in Ruhe erklären, warum ich so reagiert habe.",
+              "I would like to apologise and calmly explain to him why I reacted that way."
+            ],
+            [
+              "Wir könnten uns morgen treffen und gemeinsam überlegen, wie wir solche Probleme vermeiden können.",
+              "We could meet tomorrow and think together about how to avoid problems like this."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Wir haben uns gestritten, weil …",
+          "We argued because …"
+        ],
+        [
+          "Es tut mir leid, dass …",
+          "I am sorry that …"
+        ],
+        [
+          "Ich hoffe, dass wir uns bald wieder vertragen.",
+          "I hope we make up soon."
+        ]
+      ]
+    }
   },
   {
     "id": "teil2-karte2-treffen",
@@ -173,7 +585,66 @@
         "Ich freue mich auf ein Treffen mit meinem besten Freund am Wochenende.",
         "I am looking forward to meeting my best friend at the weekend."
       ]
-    ]
+    ],
+    "speakingPlan": "Make a clear plan: whom you want to meet → where you will meet → what you will do. Add a time, a reason for the place or a bad-weather alternative. Use möchten / können for plans and end by saying what you look forward to.",
+    "alternatives": {
+      "intro": "Choose the point you want to adapt. Use the answer that fits your life, then add a detail or reason. These are alternatives, not extra sentences to say together.",
+      "branches": [
+        {
+          "title": "1 · Mit wem?",
+          "items": [
+            [
+              "Ich möchte mich mit meiner besten Freundin treffen, weil wir uns lange nicht gesehen haben.",
+              "I would like to meet my best friend because we have not seen each other for a long time."
+            ],
+            [
+              "Am Wochenende habe ich endlich Zeit für meine Schwester. Wir möchten etwas zusammen machen.",
+              "At the weekend, I finally have time for my sister. We would like to do something together."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Wo?",
+          "items": [
+            [
+              "Wir treffen uns am Samstag um drei Uhr vor einem Café im Stadtzentrum.",
+              "We are meeting outside a café in the city centre at three on Saturday."
+            ],
+            [
+              "Wir könnten uns bei mir zu Hause treffen, weil es dort ruhig und gemütlich ist.",
+              "We could meet at my home because it is quiet and cosy there."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Was machen?",
+          "items": [
+            [
+              "Zuerst möchten wir zusammen kochen und danach einen Film anschauen.",
+              "First, we would like to cook together and then watch a film."
+            ],
+            [
+              "Bei schönem Wetter gehen wir spazieren. Wenn es regnet, bleiben wir lieber im Café.",
+              "In good weather, we will go for a walk. If it rains, we would rather stay at the café."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Ich möchte mich mit … treffen, weil …",
+          "I would like to meet … because …"
+        ],
+        [
+          "Zuerst möchten wir … und danach …",
+          "First we would like to … and afterwards …"
+        ],
+        [
+          "Ich freue mich darauf, wieder Zeit mit … zu verbringen.",
+          "I look forward to spending time with … again."
+        ]
+      ]
+    }
   },
   {
     "id": "teil2-karte3-mitbewohner",
@@ -197,7 +668,66 @@
         "Hallo, ich möchte euch heute etwas erzählen.",
         "Hello, I would like to tell you something today."
       ]
-    ]
+    ],
+    "speakingPlan": "Describe the problem → explain its effect on you → make a polite request and suggest a solution. Cover all three questions. Use könnte / sollte for requests and advice; finish with a hope that you can agree.",
+    "alternatives": {
+      "intro": "Choose the point you want to adapt. Use the answer that fits your life, then add a detail or reason. These are alternatives, not extra sentences to say together.",
+      "branches": [
+        {
+          "title": "1 · Worüber ärgerst du dich?",
+          "items": [
+            [
+              "Ich ärgere mich darüber, dass mein Mitbewohner nachts laut Musik hört. Deshalb schlafe ich schlecht.",
+              "I am annoyed that my flatmate listens to loud music at night. That is why I sleep badly."
+            ],
+            [
+              "Er lässt oft schmutziges Geschirr in der Küche stehen, obwohl wir die Aufgaben aufgeteilt haben.",
+              "He often leaves dirty dishes in the kitchen even though we divided up the tasks."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Was sagst du zu ihm?",
+          "items": [
+            [
+              "Könntest du bitte ab zehn Uhr Kopfhörer benutzen? Ich muss morgens früh aufstehen.",
+              "Could you please use headphones after ten? I have to get up early in the morning."
+            ],
+            [
+              "Könnten wir bitte über die Hausarbeit sprechen? Ich möchte eine faire Lösung finden.",
+              "Could we please talk about the housework? I would like to find a fair solution."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Wie könnt ihr das Problem lösen?",
+          "items": [
+            [
+              "Wir sollten feste Ruhezeiten vereinbaren, damit wir beide genug schlafen können.",
+              "We should agree on fixed quiet hours so that we can both get enough sleep."
+            ],
+            [
+              "Wir könnten einen Plan für die Hausarbeit machen und uns jede Woche abwechseln.",
+              "We could make a housework plan and take turns every week."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Ich ärgere mich darüber, dass …",
+          "I am annoyed that …"
+        ],
+        [
+          "Könntest du bitte …?",
+          "Could you please …?"
+        ],
+        [
+          "Ich hoffe, dass wir gemeinsam eine Lösung finden.",
+          "I hope we find a solution together."
+        ]
+      ]
+    }
   },
   {
     "id": "teil2-geburtstag",
@@ -221,7 +751,79 @@
         "Zu meinem Geburtstag lade ich gern Gäste zu mir nach Hause ein.",
         "For my birthday, I like inviting guests to my home."
       ]
-    ]
+    ],
+    "speakingPlan": "Use four branches: where → when → with whom → what you do. For each branch, add a detail or reason. Mention what guests can bring as part of the activities, then close with what makes a good celebration for you.",
+    "alternatives": {
+      "intro": "Choose the point you want to adapt. Use the answer that fits your life, then add a detail or reason. These are alternatives, not extra sentences to say together.",
+      "branches": [
+        {
+          "title": "1 · Wo?",
+          "items": [
+            [
+              "Ich feiere am liebsten zu Hause, weil ich dort mit meinen Gästen in Ruhe reden kann.",
+              "I prefer celebrating at home because I can talk to my guests in peace there."
+            ],
+            [
+              "Bei schönem Wetter feiern wir im Park. Manchmal gehen wir auch in ein Restaurant oder in einen Club.",
+              "In good weather, we celebrate in the park. Sometimes we also go to a restaurant or a club."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Wann?",
+          "items": [
+            [
+              "Meistens feiere ich am Wochenende nach meinem Geburtstag, weil dann mehr Freunde Zeit haben.",
+              "I usually celebrate at the weekend after my birthday because more friends have time then."
+            ],
+            [
+              "An meinem Geburtstag lade ich meine Familie am Nachmittag ein. Mit Freunden feiere ich lieber am Abend.",
+              "On my birthday, I invite my family in the afternoon. I prefer celebrating with friends in the evening."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Mit wem?",
+          "items": [
+            [
+              "Ich feiere mit meiner Familie und meinen Freunden, weil ich mich bei ihnen wohlfühle.",
+              "I celebrate with my family and friends because I feel comfortable with them."
+            ],
+            [
+              "Manchmal lade ich auch meine Kollegen oder Nachbarn ein, damit wir uns besser kennenlernen.",
+              "Sometimes I also invite my colleagues or neighbours so that we can get to know each other better."
+            ]
+          ]
+        },
+        {
+          "title": "4 · Was machen Sie?",
+          "items": [
+            [
+              "Wir kochen zusammen oder bestellen Essen. Danach hören wir Musik, tanzen oder spielen Spiele.",
+              "We cook together or order food. Afterwards, we listen to music, dance or play games."
+            ],
+            [
+              "Meine Gäste können Getränke oder etwas zu essen mitbringen. Das Wichtigste ist, dass wir viel miteinander reden.",
+              "My guests can bring drinks or something to eat. The most important thing is that we talk a lot with each other."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Ich feiere am liebsten …, weil …",
+          "I prefer celebrating … because …"
+        ],
+        [
+          "Meine Gäste können … mitbringen.",
+          "My guests can bring …"
+        ],
+        [
+          "Das Wichtigste ist, dass wir eine schöne Zeit zusammen haben.",
+          "The most important thing is that we have a lovely time together."
+        ]
+      ]
+    }
   },
   {
     "id": "teil2-musik",
@@ -347,6 +949,7 @@
           "For me, music is simply part of everyday life."
         ]
       ]
-    }
+    },
+    "speakingPlan": "Use the four prompts in order: music style → listening times → favourite song → concerts. Answer each prompt, then add a detail or reason. This model uses ten sentences: one opening, eight sentences for the four prompts, and one closing."
   }
 ]

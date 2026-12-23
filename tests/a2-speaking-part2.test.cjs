@@ -17,3 +17,14 @@ console.log('Part 2: English structure guide, all nine models, ten-sentence rap 
 assert.equal(music.alternatives.branches.length,4);
 assert.equal(music.alternatives.frames.length,5);
 assert(before.includes('class="speaking-alternatives-grid"'));
+assert.deepEqual(topics.map(t=>t.alternatives.branches.length),[5,5,5,6,3,3,3,4,4],'Every original cue has an alternative branch');
+for(const t of topics){
+  assert(t.speakingPlan&&before.includes(t.speakingPlan));
+  assert(t.alternatives.frames.length>=3);
+  for(const b of t.alternatives.branches){
+    assert(b.items.length>=2);
+    for(const [de,en] of b.items){assert(de&&en);}
+  }
+}
+assert.equal((before.match(/class="speaking-alternatives"/g)||[]).length,9);
+console.log('All nine themes have tailored speaking plans and translated alternative answers for every cue.');
