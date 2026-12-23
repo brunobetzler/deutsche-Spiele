@@ -8,7 +8,7 @@ for(const g of d.groups){
   assert.equal(new Set(g.entries.map(e=>e.term)).size,g.entries.length,'Unique entries in '+g.title);
   assert(html.includes(esc(g.title)));
   for(const e of g.entries){
-    assert(e.pos&&e.meaningEn&&e.examples.length);
+    assert(e.pos&&e.meaningEn&&e.examples.length>=2,'Keep a basic and a more challenging example for '+e.term);
     assert(html.includes(esc(e.term)));
     for(const x of e.examples){assert(html.includes(esc(x.de)));assert(html.includes(esc(x.en)));}
   }
