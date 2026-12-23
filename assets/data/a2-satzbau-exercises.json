@@ -103,9 +103,9 @@
     {
       "number": 15,
       "prompt": "können / du / mir / erklären / wie / ich / mit / diese neu- App / einen Termin / vereinbaren können",
-      "hint": "Präsens; Frage mit können",
-      "answer": "Kannst du mir erklären, wie ich mit dieser neuen App einen Termin vereinbaren kann?",
-      "en": "Can you explain how I can arrange an appointment using this new app?"
+      "hint": "Präsens; erste Frage mit könnte",
+      "answer": "Könntest du mir erklären, wie ich mit dieser neuen App einen Termin vereinbaren kann?",
+      "en": "Could you explain how I can arrange an appointment using this new app?"
     },
     {
       "number": 16,
