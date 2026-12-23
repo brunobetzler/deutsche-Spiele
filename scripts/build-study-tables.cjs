@@ -1,3 +1,4 @@
+const {writeIfChanged}=require('./lib/static-html.cjs');
 /** Rebuild grouped, static vocabulary tables from canonical chapter sources. */
 const fs=require('fs'),path=require('path');
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -48,7 +49,7 @@ for(const source of fs.readdirSync('assets/data/study').filter(f=>f.endsWith('.j
  const position=closing?badge+closing.index+closing[0].length:-1;
  if(position<6)throw Error(data.chapter);
  html=html.slice(0,position)+'\n'+newBlocks.join('\n')+(newBlocks.length?'\n':'')+html.slice(position).replace(/^\s*/,'');
- fs.writeFileSync(data.chapter,html);
+ writeIfChanged(data.chapter,html);
 }
-fs.writeFileSync('assets/data/topic-translations.json',JSON.stringify(translations,null,2)+'\n');
+writeIfChanged('assets/data/topic-translations.json',JSON.stringify(translations,null,2)+'\n');
 console.log(`Built ${count} grouped examples, including all Achtung notes and alternatives.`);

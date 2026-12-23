@@ -28,3 +28,10 @@ for(const [script,file] of [
   assert.equal(fs.statSync(file).mtimeMs,mtime,script+' skips unchanged output');
 }
 console.log('Static builders preserve output, skip unchanged writes and reject malformed generated blocks.');
+
+const chapters=fs.readdirSync('assets/data/study').filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync('assets/data/study/'+f,'utf8')).chapter);
+const files=[...chapters,'index.html','assets/data/topic-translations.json','assets/data/chapter-topics.js'];
+const snapshots=files.map(file=>({file,text:fs.readFileSync(file,'utf8'),mtime:fs.statSync(file).mtimeMs}));
+for(const script of ['scripts/build-study-tables.cjs','sync-topics.cjs'])cp.execFileSync(process.execPath,[script]);
+for(const {file,text,mtime} of snapshots){assert.equal(fs.readFileSync(file,'utf8'),text);assert.equal(fs.statSync(file).mtimeMs,mtime,'Global builds leave unchanged files untouched: '+file);}
+console.log('Global vocabulary and topic builds skip all unchanged chapter, homepage and index writes.');

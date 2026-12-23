@@ -26,7 +26,12 @@
   const available = row => !row.hidden && !row.classList.contains('is-hidden') && row.style.display !== 'none';
   function matching(groups, query) {
     const words = norm(query).trim().split(/\s+/).filter(Boolean);
-    return groups.filter(g => g.rows.some(available) && words.every(w => norm([...g.headers, ...g.rows].map(r => r.textContent).join(' ')).includes(w)));
+    return groups.filter(g => {
+      if (!g.rows.some(available)) return false;
+      if (!words.length) return true;
+      const text = norm([...g.headers, ...g.rows].map(r => r.textContent).join(' '));
+      return words.every(word => text.includes(word));
+    });
   }
   const slicePage = (groups, page, size) => groups.slice((page - 1) * size, page * size);
   function enhance(table, frame) {

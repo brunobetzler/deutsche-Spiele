@@ -1,3 +1,4 @@
+const {writeIfChanged}=require('./scripts/lib/static-html.cjs');
 const fs = require('node:fs');
 const path = require('node:path');
 const { extract, render, escape } = require('./assets/js/topic-groups.js');
@@ -16,7 +17,7 @@ for (const level of ['A1', 'A2', 'B1', 'B2']) {
     const paragraph = `<p class="chapter-topics">${names.map(escape).join(' · ')}</p>`;
     if (/<p class="chapter-topics">[^<]*<\/p>/.test(html)) html = html.replace(/<p class="chapter-topics">[^<]*<\/p>/, () => paragraph);
     else html = html.replace(/(<span class="chapter-badge">[^<]*<\/span>)/, (_, badge) => `${badge}\n        ${paragraph}`);
-    fs.writeFileSync(path.join(levelDir, file), html);
+    writeIfChanged(path.join(levelDir, file), html);
   }
 }
 const indexPath = path.join(root, 'index.html');
@@ -27,6 +28,6 @@ index = index.replace(/(<article class="chapter-tile"><a class="chapter-link" hr
   if (!groups.grammar.length && !groups.reference.length) return `${link}${end}`;
   return `${link}<details class="tile-topics"><summary>Themen</summary>${render(groups)}</details>${end}`;
 });
-fs.writeFileSync(indexPath, index);
-fs.writeFileSync(path.join(root, 'assets/data/chapter-topics.js'), 'window.CHAPTER_TOPIC_INDEX=' + JSON.stringify(chapterIndex) + ';\n');
+writeIfChanged(indexPath, index);
+writeIfChanged(path.join(root, 'assets/data/chapter-topics.js'), 'window.CHAPTER_TOPIC_INDEX=' + JSON.stringify(chapterIndex) + ';\n');
 console.log('Synchronized both topic categories for all chapters.');

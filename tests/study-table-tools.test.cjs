@@ -21,3 +21,9 @@ rows[0].textContent='unique filtered';rows[0].classList.add('is-hidden');assert.
 const count=frame.controls.children.length;window.StudyTableTools.enhance(table,frame);assert.equal(frame.controls.children.length,count,'No duplicate controls');
 console.log('Table tools: all-page search, paging, clear, external filters, notes, rowspans, verb groups and anchor reveal passed.');
 
+let reads=0;
+const probe=row('');Object.defineProperty(probe,'textContent',{get(){reads++;return 'Größer test';}});
+const probeGroups=groupRows([probe]);
+assert.equal(matching(probeGroups,'').length,1);assert.equal(reads,0,'Empty searches do not read row text');
+assert.equal(matching(probeGroups,'grosser test').length,1);assert.equal(reads,1,'Multiword searches normalize each group once');
+

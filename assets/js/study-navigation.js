@@ -31,14 +31,16 @@
     }
   }
   function updateOffsets() {
-    const sidebar = [...bars].find(nav => nav.dataset.studyNavigation === 'sidebar' && nav.getBoundingClientRect().height > 0);
-    const stackedHeight = sidebar && getComputedStyle(sidebar).display === 'flex' ? sidebar.getBoundingClientRect().height + 14 : 12;
-    bars.forEach(nav => {
+    // Read layout first, then write offsets: avoid alternating layout reads/writes.
+    const heights = [...bars].map(nav => ({ nav, height: nav.getBoundingClientRect().height }));
+    const sidebar = heights.find(item => item.nav.dataset.studyNavigation === 'sidebar' && item.height > 0);
+    const stackedHeight = sidebar && getComputedStyle(sidebar.nav).display === 'flex' ? sidebar.height + 14 : 12;
+    heights.forEach(({ nav, height }) => {
       if (nav.dataset.studyNavigation !== 'sticky') return;
       const top = nav.closest('.topic-workshop, [data-navigation-stacked]') ? stackedHeight : 8;
       nav.style.setProperty('--navigation-top', `${top}px`);
       const scope = nav.closest('[data-navigation-scope]') || nav.parentElement;
-      scope.style.setProperty('--navigation-scroll-offset', `${top + (nav.getBoundingClientRect().height || 90) + 16}px`);
+      scope.style.setProperty('--navigation-scroll-offset', `${top + (height || 90) + 16}px`);
     });
   }
   // Anchor shortcuts follow the document, including bars created dynamically.
