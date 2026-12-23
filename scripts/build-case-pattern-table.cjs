@@ -11,6 +11,5 @@ let html=fs.readFileSync(file,'utf8');
 html=html.replace(/<table class="case-table"[^>]*>[\s\S]*?<\/table>/,table);
 html=html.replace(/<div class="case-pattern-key" id="case-pattern-key">[\s\S]*?<\/div>/,legend);
 if(!html.includes('id="case-pattern-key"'))html=html.replace('<!-- Primary four-case table -->',legend+'\n    <!-- Primary four-case table -->');
-html=html.replace('Plural has no indefinite article; the dashed — row already uses the no-article ending.','Plural has no indefinite article. Use the no-article group when there is no determiner; kein- and possessives do have plural forms.');
 writeIfChanged(file,html);
 console.log('Built four cases with three grouped patterns per cell, including possessive forms.');

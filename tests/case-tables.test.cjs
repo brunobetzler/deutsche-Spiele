@@ -34,7 +34,7 @@ assert.deepEqual(forms('bestimmt'),['der','die','das','die','den','die','das','d
 assert.deepEqual(forms('dies'),['dieser','diese','dieses','diese','diesen','diese','dieses','diese','diesem','dieser','diesem','diesen','dieses','dieser','dieses','dieser']);
 assert.deepEqual(forms('jen'),['jener','jene','jenes','jene','jenen','jene','jenes','jene','jenem','jener','jenem','jenen','jenes','jener','jenes','jener']);
 for(const stem of ['welch','solch'])assert.deepEqual(forms(stem),forms('dies').map(f=>f.replace('dies',stem)));
-assert(html.includes('id="weitere-artikelmuster"')&&html.includes('wessen kleiner Hund'));
+assert(!html.includes('id="weitere-artikelmuster"'),'Removed supplementary explanation stays absent');
 assert.deepEqual(forms('possessiv'),['mein','meine','mein','meine','meinen','meine','mein','meine','meinem','meiner','meinem','meinen','meines','meiner','meines','meiner']);
 assert.deepEqual(forms('kein'),['kein','keine','kein','keine','keinen','keine','kein','keine','keinem','keiner','keinem','keinen','keines','keiner','keines','keiner']);
 assert.deepEqual(forms('unbestimmt'),['ein','eine','ein',null,'einen','eine','ein',null,'einem','einer','einem',null,'eines','einer','eines',null]);
