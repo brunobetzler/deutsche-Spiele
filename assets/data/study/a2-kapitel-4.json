@@ -1,0 +1,1102 @@
+{
+  "chapter": "chapters/A2/A2_KAPITEL_4.html",
+  "groups": [
+    {
+      "id": "a2-4-ereignisse",
+      "title": "Besondere Ereignisse und Erfolge",
+      "titleEn": "Special events and achievements",
+      "rows": [],
+      "entries": [
+        {
+          "term": "die Geburt, die Geburten",
+          "meaningEn": "birth",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir feiern die Geburt unserer Tochter.",
+              "en": "We are celebrating the birth of our daughter."
+            }
+          ]
+        },
+        {
+          "term": "schmücken",
+          "meaningEn": "to decorate",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir schmücken das Zimmer für die Party.",
+              "en": "We decorate the room for the party."
+            }
+          ]
+        },
+        {
+          "term": "die Geburtstagsparty, die Geburtstagspartys",
+          "meaningEn": "birthday party",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Meine Geburtstagsparty beginnt um sechs Uhr.",
+              "en": "My birthday party starts at six."
+            }
+          ]
+        },
+        {
+          "term": "der Schultag, die Schultage",
+          "meaningEn": "school day",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der erste Schultag war aufregend.",
+              "en": "The first day of school was exciting."
+            }
+          ]
+        },
+        {
+          "term": "der Führerschein, die Führerscheine",
+          "meaningEn": "driving licence",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Bruder hat endlich seinen Führerschein.",
+              "en": "My brother finally has his driving licence."
+            }
+          ]
+        },
+        {
+          "term": "die Führerscheinprüfung, die Führerscheinprüfungen",
+          "meaningEn": "driving test",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Morgen habe ich meine Führerscheinprüfung.",
+              "en": "My driving test is tomorrow."
+            }
+          ]
+        },
+        {
+          "term": "bestehen (besteht, hat bestanden)",
+          "meaningEn": "to pass an exam",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe die Führerscheinprüfung bestanden.",
+              "en": "I passed the driving test."
+            }
+          ]
+        },
+        {
+          "term": "der Club, die Clubs",
+          "meaningEn": "club",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir feiern heute Abend in einem Club.",
+              "en": "We are celebrating at a club tonight."
+            }
+          ]
+        },
+        {
+          "term": "das Brautpaar, die Brautpaare",
+          "meaningEn": "bridal couple / newlyweds",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Brautpaar ist sehr glücklich.",
+              "en": "The newlyweds are very happy."
+            }
+          ]
+        },
+        {
+          "term": "der Ring, die Ringe",
+          "meaningEn": "ring",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Brautpaar trägt schöne Ringe.",
+              "en": "The newlyweds are wearing beautiful rings."
+            }
+          ]
+        },
+        {
+          "term": "der Platz, die Plätze",
+          "meaningEn": "place / position in a competition",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Erster Platz! Ich habe gewonnen.",
+              "en": "First place! I won."
+            }
+          ]
+        },
+        {
+          "term": "der Sieg, die Siege",
+          "meaningEn": "victory",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir freuen uns über den Sieg.",
+              "en": "We are happy about the victory."
+            }
+          ]
+        },
+        {
+          "term": "die Medaille, die Medaillen",
+          "meaningEn": "medal",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Sie hat beim Sport eine Medaille gewonnen.",
+              "en": "She won a medal in sport."
+            }
+          ]
+        },
+        {
+          "term": "das Feuerwerk, die Feuerwerke",
+          "meaningEn": "fireworks / fireworks display",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Feuerwerk beginnt um Mitternacht.",
+              "en": "The fireworks display starts at midnight."
+            }
+          ]
+        },
+        {
+          "term": "dabei sein",
+          "meaningEn": "to be there / take part",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Bei deiner Hochzeit möchte ich dabei sein.",
+              "en": "I would like to be there at your wedding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-glueckwuensche",
+      "title": "Glückwünsche, Einladungen und Dank",
+      "titleEn": "Congratulations, invitations and thanks",
+      "rows": [],
+      "entries": [
+        {
+          "term": "die Glückwunschkarte, die Glückwunschkarten",
+          "meaningEn": "greetings / congratulatory card",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich schreibe eine Glückwunschkarte zur Hochzeit.",
+              "en": "I am writing a wedding congratulations card."
+            }
+          ]
+        },
+        {
+          "term": "die Karte, die Karten",
+          "meaningEn": "card",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Auf der Karte stehen unsere Namen.",
+              "en": "Our names are on the card."
+            }
+          ]
+        },
+        {
+          "term": "gratulieren",
+          "meaningEn": "to congratulate",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir gratulieren euch herzlich zur Hochzeit.",
+              "en": "We warmly congratulate you on your wedding."
+            }
+          ]
+        },
+        {
+          "term": "wie (im Ausruf)",
+          "meaningEn": "how (in an exclamation)",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wie schön, ihr heiratet!",
+              "en": "How lovely, you are getting married!"
+            }
+          ]
+        },
+        {
+          "term": "Alles Gute!",
+          "meaningEn": "All the best!",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Alles Gute zum Geburtstag!",
+              "en": "All the best for your birthday!"
+            }
+          ]
+        },
+        {
+          "term": "sich bedanken",
+          "meaningEn": "to thank someone",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir möchten uns für die Geschenke bedanken.",
+              "en": "We would like to thank you for the gifts."
+            }
+          ]
+        },
+        {
+          "term": "tausend Dank",
+          "meaningEn": "many thanks / a thousand thanks",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Tausend Dank für die Einladung!",
+              "en": "Many thanks for the invitation!"
+            }
+          ]
+        },
+        {
+          "term": "die Absage, die Absagen",
+          "meaningEn": "cancellation / refusal",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Leider muss ich eine Absage schreiben.",
+              "en": "Unfortunately, I have to write a message declining."
+            }
+          ]
+        },
+        {
+          "term": "stehen (steht, hat gestanden)",
+          "meaningEn": "to be written / stated",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Was steht auf der Karte?",
+              "en": "What does the card say?"
+            }
+          ]
+        },
+        {
+          "term": "anbieten (bietet an, hat angeboten)",
+          "meaningEn": "to offer",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich biete meinen Gästen etwas zu trinken an.",
+              "en": "I offer my guests something to drink."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-gefuehle",
+      "title": "Gefühle und Reaktionen",
+      "titleEn": "Feelings and reactions",
+      "rows": [],
+      "entries": [
+        {
+          "term": "das Gefühl, die Gefühle",
+          "meaningEn": "feeling",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich kann meine Gefühle gut beschreiben.",
+              "en": "I can describe my feelings well."
+            }
+          ]
+        },
+        {
+          "term": "die Emotion, die Emotionen",
+          "meaningEn": "emotion",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Freude und Angst sind Emotionen.",
+              "en": "Joy and fear are emotions."
+            }
+          ]
+        },
+        {
+          "term": "Angst haben",
+          "meaningEn": "to be afraid",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe Angst vor der Prüfung.",
+              "en": "I am afraid of the exam."
+            }
+          ]
+        },
+        {
+          "term": "keine Ahnung haben",
+          "meaningEn": "to have no idea",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe keine Ahnung, wann die Party beginnt.",
+              "en": "I have no idea when the party starts."
+            }
+          ]
+        },
+        {
+          "term": "die Laune, die Launen",
+          "meaningEn": "mood",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe heute schlechte Laune.",
+              "en": "I am in a bad mood today."
+            }
+          ]
+        },
+        {
+          "term": "die Liebe (Singular)",
+          "meaningEn": "love",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Liebe ist mir wichtig.",
+              "en": "Love is important to me."
+            }
+          ]
+        },
+        {
+          "term": "sich wohlfühlen",
+          "meaningEn": "to feel comfortable / at ease",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Bei meinen Freunden fühle ich mich wohl.",
+              "en": "I feel at ease with my friends."
+            }
+          ]
+        },
+        {
+          "term": "die Freude, die Freuden",
+          "meaningEn": "joy",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Nachricht macht mir große Freude.",
+              "en": "The news brings me great joy."
+            }
+          ]
+        },
+        {
+          "term": "Das ist ja toll!",
+          "meaningEn": "That is wonderful!",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Du hast bestanden? Das ist ja toll!",
+              "en": "You passed? That is wonderful!"
+            }
+          ]
+        },
+        {
+          "term": "Ich freue mich riesig.",
+          "meaningEn": "I am delighted.",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Du kommst zur Feier? Ich freue mich riesig.",
+              "en": "You are coming to the party? I am delighted."
+            }
+          ]
+        },
+        {
+          "term": "So ein Glück!",
+          "meaningEn": "What luck!",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe meinen Schlüssel gefunden. So ein Glück!",
+              "en": "I found my key. What luck!"
+            }
+          ]
+        },
+        {
+          "term": "sich ärgern",
+          "meaningEn": "to be annoyed / angry",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich ärgere mich über meinen Bruder.",
+              "en": "I am annoyed with my brother."
+            }
+          ]
+        },
+        {
+          "term": "sich streiten (streitet sich, hat sich gestritten)",
+          "meaningEn": "to argue",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir haben uns gestern über die Musik gestritten.",
+              "en": "We argued about the music yesterday."
+            }
+          ]
+        },
+        {
+          "term": "das Bedauern (Singular)",
+          "meaningEn": "regret",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mit großem Bedauern sage ich die Feier ab.",
+              "en": "With great regret, I am cancelling the party."
+            }
+          ]
+        },
+        {
+          "term": "Das tut mir (wirklich) leid.",
+          "meaningEn": "I am (really) sorry.",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Du bist krank? Das tut mir wirklich leid.",
+              "en": "You are ill? I am really sorry."
+            }
+          ]
+        },
+        {
+          "term": "Schade!",
+          "meaningEn": "What a pity!",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Du kannst nicht kommen? Schade!",
+              "en": "You cannot come? What a pity!"
+            }
+          ]
+        },
+        {
+          "term": "beruhigen",
+          "meaningEn": "to calm / reassure",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Meine Freundin beruhigt mich vor der Prüfung.",
+              "en": "My friend reassures me before the exam."
+            }
+          ]
+        },
+        {
+          "term": "Das macht (doch) nichts.",
+          "meaningEn": "That is all right / never mind.",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Du bist etwas spät. Das macht doch nichts.",
+              "en": "You are a little late. That is all right."
+            }
+          ]
+        },
+        {
+          "term": "Es geht schon wieder.",
+          "meaningEn": "I am feeling better now / things are improving.",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Danke für deine Hilfe. Es geht schon wieder.",
+              "en": "Thank you for your help. I am feeling better now."
+            }
+          ]
+        },
+        {
+          "term": "Es ist alles okay.",
+          "meaningEn": "Everything is okay.",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mach dir keine Sorgen. Es ist alles okay.",
+              "en": "Do not worry. Everything is okay."
+            }
+          ]
+        },
+        {
+          "term": "hoffen",
+          "meaningEn": "to hope",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich hoffe, dass du bald wieder gesund bist.",
+              "en": "I hope you get well again soon."
+            }
+          ]
+        },
+        {
+          "term": "sich langweilen",
+          "meaningEn": "to be bored",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ohne meine Freunde langweile ich mich.",
+              "en": "I am bored without my friends."
+            }
+          ]
+        },
+        {
+          "term": "aufregend",
+          "meaningEn": "exciting",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Reise war sehr aufregend.",
+              "en": "The trip was very exciting."
+            }
+          ]
+        },
+        {
+          "term": "aufgeregt sein",
+          "meaningEn": "to be excited / nervous",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Vor der Prüfung bin ich aufgeregt.",
+              "en": "I am nervous before the exam."
+            }
+          ]
+        },
+        {
+          "term": "ärgerlich",
+          "meaningEn": "annoyed; annoying",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Er ist ärgerlich, weil der Bus zu spät kommt.",
+              "en": "He is annoyed because the bus is late."
+            }
+          ]
+        },
+        {
+          "term": "genervt",
+          "meaningEn": "annoyed / irritated",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich bin von der lauten Musik genervt.",
+              "en": "I am annoyed by the loud music."
+            }
+          ]
+        },
+        {
+          "term": "gestresst",
+          "meaningEn": "stressed",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Nach einem langen Arbeitstag bin ich gestresst.",
+              "en": "I am stressed after a long day at work."
+            }
+          ]
+        },
+        {
+          "term": "nervös",
+          "meaningEn": "nervous",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Vor der Präsentation bin ich nervös.",
+              "en": "I am nervous before the presentation."
+            }
+          ]
+        },
+        {
+          "term": "sauer",
+          "meaningEn": "angry (here)",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Er kommt schon wieder zu spät. Ich bin richtig sauer!",
+              "en": "He is late again. I am really angry!"
+            }
+          ]
+        },
+        {
+          "term": "schlimm",
+          "meaningEn": "bad / serious / awful",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Nachricht ist schlimm.",
+              "en": "The news is awful."
+            }
+          ]
+        },
+        {
+          "term": "stolz",
+          "meaningEn": "proud",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich bin stolz auf meine Schwester.",
+              "en": "I am proud of my sister."
+            }
+          ]
+        },
+        {
+          "term": "traurig",
+          "meaningEn": "sad",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich bin traurig, weil meine Freundin wegfährt.",
+              "en": "I am sad because my friend is going away."
+            }
+          ]
+        },
+        {
+          "term": "unangenehm",
+          "meaningEn": "unpleasant / awkward",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Gespräch war mir unangenehm.",
+              "en": "The conversation was awkward for me."
+            }
+          ]
+        },
+        {
+          "term": "unglücklich",
+          "meaningEn": "unhappy",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Er fühlt sich allein und unglücklich.",
+              "en": "He feels lonely and unhappy."
+            }
+          ]
+        },
+        {
+          "term": "sich ausruhen",
+          "meaningEn": "to rest",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Nach der Arbeit ruhe ich mich aus.",
+              "en": "I rest after work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-austausch",
+      "title": "Erfahrungen austauschen und Entscheidungen treffen",
+      "titleEn": "Sharing experiences and making decisions",
+      "rows": [],
+      "entries": [
+        {
+          "term": "sich erinnern",
+          "meaningEn": "to remember",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Erinnerst du dich an Tims Party?",
+              "en": "Do you remember Tim’s party?"
+            }
+          ]
+        },
+        {
+          "term": "sich gewöhnen",
+          "meaningEn": "to get used to",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich bin an die andere Wohnung gewöhnt.",
+              "en": "I am used to the other flat."
+            }
+          ]
+        },
+        {
+          "term": "sich austauschen",
+          "meaningEn": "to exchange ideas / experiences",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir tauschen uns über unsere Erfahrungen aus.",
+              "en": "We share our experiences with each other."
+            }
+          ]
+        },
+        {
+          "term": "fallen (fällt, ist gefallen)",
+          "meaningEn": "to fall",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Glas ist auf den Teppich gefallen.",
+              "en": "The glass fell onto the carpet."
+            }
+          ]
+        },
+        {
+          "term": "sich unterhalten (unterhält sich, hat sich unterhalten)",
+          "meaningEn": "to talk / have a conversation",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Auf der Party habe ich mich mit Tim unterhalten.",
+              "en": "I talked to Tim at the party."
+            }
+          ]
+        },
+        {
+          "term": "aussprechen (spricht aus, hat ausgesprochen)",
+          "meaningEn": "to pronounce; to express",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wie spricht man dieses Wort aus?",
+              "en": "How do you pronounce this word?"
+            }
+          ]
+        },
+        {
+          "term": "bewundern",
+          "meaningEn": "to admire",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich bewundere meine Schwester für ihren Mut.",
+              "en": "I admire my sister for her courage."
+            }
+          ]
+        },
+        {
+          "term": "sich entscheiden (entscheidet sich, hat sich entschieden)",
+          "meaningEn": "to decide",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe mich für eine Ausbildung entschieden.",
+              "en": "I decided to do vocational training."
+            }
+          ]
+        },
+        {
+          "term": "unterrichten",
+          "meaningEn": "to teach",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Unsere Lehrerin unterrichtet Deutsch.",
+              "en": "Our teacher teaches German."
+            }
+          ]
+        },
+        {
+          "term": "das Gegenteil, die Gegenteile",
+          "meaningEn": "opposite",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Gegenteil von traurig ist fröhlich.",
+              "en": "The opposite of sad is cheerful."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-umgebung",
+      "title": "Unterwegs und in einer neuen Umgebung",
+      "titleEn": "Travelling and settling into a new environment",
+      "rows": [],
+      "entries": [
+        {
+          "term": "wegfahren (fährt weg, ist weggefahren)",
+          "meaningEn": "to leave / go away",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Meine Freundin fährt morgen weg.",
+              "en": "My friend is going away tomorrow."
+            }
+          ]
+        },
+        {
+          "term": "außerdem",
+          "meaningEn": "also / in addition",
+          "pos": "adverbien",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Wohnheim ist günstig. Außerdem liegt es in der Nähe der Schule.",
+              "en": "The residence is inexpensive. It is also close to the school."
+            }
+          ]
+        },
+        {
+          "term": "inzwischen",
+          "meaningEn": "meanwhile / by now",
+          "pos": "adverbien",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Am Anfang war alles fremd. Inzwischen fühle ich mich wohl.",
+              "en": "At first, everything was unfamiliar. By now, I feel at home."
+            }
+          ]
+        },
+        {
+          "term": "das Frühjahr, die Frühjahre",
+          "meaningEn": "spring",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Im Frühjahr fahre ich nach Deutschland.",
+              "en": "I am going to Germany in spring."
+            }
+          ]
+        },
+        {
+          "term": "die Zukunft (Singular)",
+          "meaningEn": "future",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "In Zukunft möchte ich in Deutschland leben.",
+              "en": "In the future, I would like to live in Germany."
+            }
+          ]
+        },
+        {
+          "term": "das Wohnheim, die Wohnheime",
+          "meaningEn": "residence hall / hostel",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Während des Kurses wohne ich in einem Wohnheim.",
+              "en": "I am staying in a residence hall during the course."
+            }
+          ]
+        },
+        {
+          "term": "der Verkehr (Singular)",
+          "meaningEn": "traffic",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Morgens gibt es viel Verkehr.",
+              "en": "There is a lot of traffic in the mornings."
+            }
+          ]
+        },
+        {
+          "term": "verspätet",
+          "meaningEn": "late / delayed",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Zug ist verspätet.",
+              "en": "The train is delayed."
+            }
+          ]
+        },
+        {
+          "term": "die Währung, die Währungen",
+          "meaningEn": "currency",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Welche Währung benutzt man hier?",
+              "en": "What currency is used here?"
+            }
+          ]
+        },
+        {
+          "term": "kostenlos",
+          "meaningEn": "free of charge",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Eintritt ist kostenlos.",
+              "en": "Admission is free."
+            }
+          ]
+        },
+        {
+          "term": "niemand",
+          "meaningEn": "nobody / no one",
+          "pos": "pronomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Am Bahnhof wartet niemand auf mich.",
+              "en": "Nobody is waiting for me at the station."
+            }
+          ]
+        },
+        {
+          "term": "nirgends",
+          "meaningEn": "nowhere",
+          "pos": "adverbien",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich finde meinen Schlüssel nirgends.",
+              "en": "I cannot find my key anywhere."
+            }
+          ]
+        },
+        {
+          "term": "fremd",
+          "meaningEn": "unfamiliar / foreign",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "In der neuen Stadt ist mir vieles fremd.",
+              "en": "Many things are unfamiliar to me in the new city."
+            }
+          ]
+        },
+        {
+          "term": "hilfsbereit",
+          "meaningEn": "helpful / willing to help",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Meine neuen Nachbarn sind sehr hilfsbereit.",
+              "en": "My new neighbours are very helpful."
+            }
+          ]
+        },
+        {
+          "term": "ordentlich",
+          "meaningEn": "tidy / orderly",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Zimmer im Wohnheim ist ordentlich.",
+              "en": "My room in the residence hall is tidy."
+            }
+          ]
+        },
+        {
+          "term": "wahr",
+          "meaningEn": "true",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ist die Geschichte wirklich wahr?",
+              "en": "Is the story really true?"
+            }
+          ]
+        },
+        {
+          "term": "weltweit",
+          "meaningEn": "worldwide",
+          "pos": "adverbien",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Viele Menschen lernen weltweit Deutsch.",
+              "en": "Many people around the world learn German."
+            }
+          ]
+        },
+        {
+          "term": "wenn …, dann …",
+          "meaningEn": "if / when …, then …",
+          "pos": "verknuepfungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wenn meine Freundin wegfährt, dann bin ich traurig.",
+              "en": "When my friend goes away, I am sad."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rows": []
+}

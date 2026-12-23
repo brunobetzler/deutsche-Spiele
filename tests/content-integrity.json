@@ -18,7 +18,8 @@
     "references/german_verb_conjugation_reference.html": "f3f263660b1904e0b00db2fbe08242d5f928f792f6189df6010686312c78a9b5",
     "pruefung/index.html": "eab0d64e7ba51c85d4da80f179fbac1edb8f64320bd22442dcc3ef982958afa5",
     "pruefung/a2.html": "504ce552b00cb84f212948475c0391ddc618ecf6ac190299f6da23c8e0ccd47f",
-    "index.html": "fb8861eb28716e268936974ba39741a8a3420c7016c3f8a7690e3b1be0ae7e90",
+    "index.html": "f89c97f861690df8d75c90d8037fbfe157c50ac0ead1deb5d090cd6b2f931670",
+    "chapters/A2/A2_KAPITEL_4.html": "12ff42767796c21e1b5196715806be3ef262a0567d783d887a5ee3982e46b03a",
     "chapters/A2/A2_KAPITEL_3.html": "79a6569ee179025691478f2b8f8b22ed60e88e2306263b494dc8e991dd5e7451",
     "chapters/A2/A2_KAPITEL_2.html": "8ded45465e45d3e6d3208e2c063aae174d8529b69bc3aed7d365b8a103297d05",
     "chapters/A2/A2_KAPITEL_1.html": "9f5f1d55efb5568045150650dd632c454f273642a8237e01eeeca1b8df2d9450",
@@ -110,6 +111,11 @@
       "source": "a2-kapitel-3.json",
       "count": 71,
       "hash": "c1c18c65b746e76518884227815441b39cf203b728715c5cfd7542f32f20ae60"
+    },
+    "chapters/A2/A2_KAPITEL_4.html": {
+      "source": "a2-kapitel-4.json",
+      "count": 0,
+      "hash": "604b66013960308a5d34444ee131ee6b517f72d34d3df8510bcb319f2e8c4204"
     }
   },
   "annotations": {
@@ -132,6 +138,7 @@
     "pruefung/index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "chapters/A2/A2_KAPITEL_4.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A2/A2_KAPITEL_3.html": "c5bdc841d13c37557fd8b6ab264c6e304381bb64c8dbd47b71dc359025e2e0aa",
     "chapters/A2/A2_KAPITEL_2.html": "edfe93a791f40b5bd19c666b0a9ffeae3713455ad3a167b7299dce7553a96f62",
     "chapters/A2/A2_KAPITEL_1.html": "62bfd8626d5b5f40176bf7d6b94d1b3cd431e2270dcec564538c50496c9c793e",
