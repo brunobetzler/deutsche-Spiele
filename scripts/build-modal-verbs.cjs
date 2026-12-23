@@ -1,0 +1,13 @@
+const fs=require('node:fs');
+const {writeIfChanged}=require('./lib/static-html.cjs');
+const {contentHtml}=require('../assets/data/modal-verbs.json');
+const file='references/german_verb_conjugation_reference.html';
+let h=fs.readFileSync(file,'utf8');
+const start='<!-- modal-verbs:start -->',end='<!-- modal-verbs:end -->';
+const panel=`<section id="modalverben" class="reference-topic-panel" data-topic-panel data-navigation-scope hidden><section class="card table-card"><h2>Modalverben <span lang="en">— Modal verbs</span></h2>${contentHtml}<p><a href="#konjunktiv-ii">Konjunktiv II: könnte, sollte und höfliche Fragen</a></p></section></section>`;
+if(h.includes(start))h=h.slice(0,h.indexOf(start))+start+panel+end+h.slice(h.indexOf(end)+end.length);
+else h=h.replace('<!-- konjunktiv-ii:end -->','<!-- konjunktiv-ii:end -->'+start+panel+end);
+if(!h.includes('href="#modalverben"'))h=h.replace('</nav><section id="verb-zeitformen"','<a href="#modalverben"><span class="study-topic-number" aria-hidden="true">04</span><span><strong>Modalverben</strong><small lang="en">Modal verbs</small><span class="study-topic-hint">Bedeutung · Formen · Stolperfallen</span></span></a></nav><section id="verb-zeitformen"');
+h=h.replace('3 Themen &middot; 3 Zeitformen','4 Themen &middot; 3 Zeitformen').replace('Wähle <strong>Zeitformen</strong>, <strong>Reflexive Verben</strong> oder <strong>Konjunktiv II</strong>.','Wähle <strong>Zeitformen</strong>, <strong>Reflexive Verben</strong>, <strong>Konjunktiv II</strong> oder <strong>Modalverben</strong>.');
+writeIfChanged(file,h);
+console.log('Merged all modal-verb conjugations, six distinctions and notes into Verbkonjugation.');
