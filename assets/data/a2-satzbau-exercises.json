@@ -1,0 +1,132 @@
+{
+  "title": "Satzbau A2.1",
+  "instruction": "Bilden Sie vollständige Sätze. Verwenden Sie alle Bausteine. Passen Sie Verben, Artikel und Adjektivendungen an. Ergänzen Sie Hilfsverben und Satzzeichen. Beachten Sie die Hinweise in Klammern. Mehrere Wortstellungen sind möglich.",
+  "items": [
+    {
+      "number": 1,
+      "prompt": "weil / meine Schwester / sich / auf die Prüfung / vorbereiten müssen / sie / heute / nicht / mitkommen können",
+      "hint": "Präsens",
+      "answer": "Weil meine Schwester sich auf die Prüfung vorbereiten muss, kann sie heute nicht mitkommen.",
+      "en": "Because my sister has to prepare for the exam, she cannot come along today."
+    },
+    {
+      "number": 2,
+      "prompt": "nach dem Unterricht / ich / mich / mit / mein neu- Nachbar / im Park / treffen",
+      "hint": "Perfekt",
+      "answer": "Nach dem Unterricht habe ich mich mit meinem neuen Nachbarn im Park getroffen.",
+      "en": "After class, I met my new neighbour in the park."
+    },
+    {
+      "number": 3,
+      "prompt": "wenn / ihr / morgen / früh / aufstehen müssen / ihr / heute / rechtzeitig / ins Bett / gehen sollen",
+      "hint": "Präsens; sollen im Konjunktiv II",
+      "answer": "Wenn ihr morgen früh aufstehen müsst, solltet ihr heute rechtzeitig ins Bett gehen.",
+      "en": "If you have to get up early tomorrow, you should go to bed in good time today."
+    },
+    {
+      "number": 4,
+      "prompt": "als Kind / mein Bruder / wegen / sein- Allergie / keine Katzen / streicheln dürfen",
+      "hint": "Präteritum",
+      "answer": "Als Kind durfte mein Bruder wegen seiner Allergie keine Katzen streicheln.",
+      "en": "As a child, my brother was not allowed to stroke cats because of his allergy."
+    },
+    {
+      "number": 5,
+      "prompt": "können / Sie / mir / bitte / sagen / ob / ich / hier / mit / mein- Kreditkarte / bezahlen können",
+      "hint": "Präsens; Frage",
+      "answer": "Können Sie mir bitte sagen, ob ich hier mit meiner Kreditkarte bezahlen kann?",
+      "en": "Could you please tell me whether I can pay with my credit card here?"
+    },
+    {
+      "number": 6,
+      "prompt": "meine Eltern / sich / freuen / dass / ich / die schwierig- Prüfung / bestehen",
+      "hint": "Präsens im Hauptsatz; Perfekt im Nebensatz",
+      "answer": "Meine Eltern freuen sich, dass ich die schwierige Prüfung bestanden habe.",
+      "en": "My parents are pleased that I passed the difficult exam."
+    },
+    {
+      "number": 7,
+      "prompt": "weil / der Bus / zu spät / kommen / wir / ein Taxi / nehmen",
+      "hint": "Perfekt im Hauptsatz; Präteritum im Nebensatz",
+      "answer": "Weil der Bus zu spät kam, haben wir ein Taxi genommen.",
+      "en": "Because the bus arrived late, we took a taxi."
+    },
+    {
+      "number": 8,
+      "prompt": "gestern / er / sich / bei / seine neu- Kollegin / für die Hilfe / bedanken",
+      "hint": "Perfekt",
+      "answer": "Gestern hat er sich bei seiner neuen Kollegin für die Hilfe bedankt.",
+      "en": "Yesterday, he thanked his new colleague for her help."
+    },
+    {
+      "number": 9,
+      "prompt": "wenn / du / dich / am Abend / müde / fühlen / du / dich / ein bisschen / ausruhen sollen",
+      "hint": "Präsens; sollen im Konjunktiv II",
+      "answer": "Wenn du dich am Abend müde fühlst, solltest du dich ein bisschen ausruhen.",
+      "en": "If you feel tired in the evening, you should rest a little."
+    },
+    {
+      "number": 10,
+      "prompt": "ich / möchten / wissen / warum / du / dich / über / der neu- Stundenplan / ärgern",
+      "hint": "Präsens",
+      "answer": "Ich möchte wissen, warum du dich über den neuen Stundenplan ärgerst.",
+      "en": "I would like to know why you are annoyed about the new timetable."
+    },
+    {
+      "number": 11,
+      "prompt": "letzten Sommer / wir / jeden Morgen / früh / aufstehen müssen / weil / unser Deutschkurs / um acht Uhr / anfangen",
+      "hint": "Präteritum",
+      "answer": "Letzten Sommer mussten wir jeden Morgen früh aufstehen, weil unser Deutschkurs um acht Uhr anfing.",
+      "en": "Last summer, we had to get up early every morning because our German course started at eight."
+    },
+    {
+      "number": 12,
+      "prompt": "nach / das lang- Gespräch / sie (Singular) / sich / für / eine Ausbildung / im Krankenhaus / entscheiden",
+      "hint": "Perfekt",
+      "answer": "Nach dem langen Gespräch hat sie sich für eine Ausbildung im Krankenhaus entschieden.",
+      "en": "After the long conversation, she decided to train at a hospital."
+    },
+    {
+      "number": 13,
+      "prompt": "dass / wir / am Wochenende / unsere Großeltern / besuchen können / ich / hoffen",
+      "hint": "Präsens; mit ich beginnen",
+      "answer": "Ich hoffe, dass wir am Wochenende unsere Großeltern besuchen können.",
+      "en": "I hope we can visit our grandparents at the weekend."
+    },
+    {
+      "number": 14,
+      "prompt": "vor dem Abendessen / die Kinder / sich / die Hände / waschen müssen / weil / sie / im Garten / spielen",
+      "hint": "Präsens im Hauptsatz; Perfekt im Nebensatz",
+      "answer": "Vor dem Abendessen müssen sich die Kinder die Hände waschen, weil sie im Garten gespielt haben.",
+      "en": "Before dinner, the children have to wash their hands because they have been playing in the garden."
+    },
+    {
+      "number": 15,
+      "prompt": "können / du / mir / erklären / wie / ich / mit / diese neu- App / einen Termin / vereinbaren können",
+      "hint": "Präsens; Frage mit können",
+      "answer": "Kannst du mir erklären, wie ich mit dieser neuen App einen Termin vereinbaren kann?",
+      "en": "Can you explain how I can arrange an appointment using this new app?"
+    },
+    {
+      "number": 16,
+      "prompt": "wenn / meine Mutter / am Samstag / arbeiten müssen / mein Vater / sich / um / mein klein- Bruder / kümmern",
+      "hint": "Präsens",
+      "answer": "Wenn meine Mutter am Samstag arbeiten muss, kümmert sich mein Vater um meinen kleinen Bruder.",
+      "en": "When my mother has to work on Saturday, my father looks after my little brother."
+    },
+    {
+      "number": 17,
+      "prompt": "letzte Woche / ich / nicht / zum Unterricht / kommen können / weil / ich / hohes Fieber / haben",
+      "hint": "Präteritum",
+      "answer": "Letzte Woche konnte ich nicht zum Unterricht kommen, weil ich hohes Fieber hatte.",
+      "en": "Last week, I could not come to class because I had a high fever."
+    },
+    {
+      "number": 18,
+      "prompt": "wir / uns / darüber / freuen / dass / unser neu- Lehrer / uns / die Grammatik / so gut / erklären",
+      "hint": "Präsens",
+      "answer": "Wir freuen uns darüber, dass unser neuer Lehrer uns die Grammatik so gut erklärt.",
+      "en": "We are pleased that our new teacher explains grammar to us so well."
+    }
+  ]
+}
