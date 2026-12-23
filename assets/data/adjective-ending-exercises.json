@@ -414,6 +414,26 @@
           "number": 16,
           "prompt": "Ist das Brett kurz?",
           "text": "Nein, das ist kein kurz[[es]] Brett. Das ist ein lang[[es]] Brett."
+        },
+        {
+          "number": 17,
+          "prompt": "Ist die Bluse sauber?",
+          "text": "Nein, das ist kein[[e]] sauber[[e]] Bluse. Das ist eine schmutzig[[e]] Bluse."
+        },
+        {
+          "number": 18,
+          "prompt": "Sind die Kinder laut?",
+          "text": "Nein, das sind kein[[e]] laut[[en]] Kinder. Das sind leis[[e]] Kinder."
+        },
+        {
+          "number": 19,
+          "prompt": "Ist der Junge ängstlich?",
+          "text": "Nein, das ist kein ängstlich[[er]] Junge. Das ist ein mutig[[er]] Junge."
+        },
+        {
+          "number": 20,
+          "prompt": "Ist das Wasser warm?",
+          "text": "Nein, das ist kein warm[[es]] Wasser. Das ist kalt[[es]] Wasser."
         }
       ]
     }
