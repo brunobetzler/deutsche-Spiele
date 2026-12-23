@@ -2204,5 +2204,41 @@
       "Sie / Er fährt mit …",
       "Auf dem Amt …"
     ]
+  },
+  "absoluteComparative": {
+    "title": "Komparativ ohne direkten Vergleich",
+    "titleEn": "Comparatives without a direct comparison",
+    "examples": [
+      [
+        "ein älterer Herr",
+        "a man who is no longer young; a softer description than an old man",
+        "Ein älterer Herr wartet vor der Tür.",
+        "An older gentleman is waiting outside the door."
+      ],
+      [
+        "eine jüngere Frau",
+        "a fairly young woman; no specific second person is named",
+        "Eine jüngere Frau arbeitet an der Rezeption.",
+        "A fairly young woman works at reception."
+      ],
+      [
+        "eine größere Wohnung",
+        "a fairly large / spacious flat",
+        "Sie wohnen in einer größeren Wohnung.",
+        "They live in a fairly spacious flat."
+      ],
+      [
+        "ein kleineres Problem",
+        "a relatively small / minor problem",
+        "Wir haben ein kleineres Problem.",
+        "We have a minor problem."
+      ],
+      [
+        "seit längerer Zeit",
+        "for quite some time",
+        "Ich lerne seit längerer Zeit Deutsch.",
+        "I have been learning German for quite some time."
+      ]
+    ]
   }
 }
