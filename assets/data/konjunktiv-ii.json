@@ -1,0 +1,102 @@
+{
+  "uses": [
+    [
+      "hätte",
+      "haben",
+      "Wishes; polite requests",
+      "Ich hätte gern mehr Zeit.",
+      "I would like to have more time."
+    ],
+    [
+      "wäre",
+      "sein",
+      "Wishes; imagined situations",
+      "Ich wäre gern zu Hause.",
+      "I wish I were at home."
+    ],
+    [
+      "könnte",
+      "können",
+      "Polite requests; possibilities",
+      "Könntest du mir helfen?",
+      "Could you help me?"
+    ],
+    [
+      "sollte",
+      "sollen",
+      "Advice",
+      "Du solltest mehr schlafen.",
+      "You should sleep more."
+    ],
+    [
+      "würde + Infinitiv",
+      "werden",
+      "Imagined actions; wishes",
+      "Ich würde gern in Deutschland leben.",
+      "I would like to live in Germany."
+    ],
+    [
+      "möchte",
+      "mögen",
+      "Polite wishes; requests",
+      "Ich möchte einen Kaffee.",
+      "I would like a coffee."
+    ]
+  ],
+  "forms": [
+    [
+      "ich",
+      "hätte",
+      "wäre",
+      "könnte",
+      "sollte",
+      "würde",
+      "möchte"
+    ],
+    [
+      "du",
+      "hättest",
+      "wärst",
+      "könntest",
+      "solltest",
+      "würdest",
+      "möchtest"
+    ],
+    [
+      "er / sie / es",
+      "hätte",
+      "wäre",
+      "könnte",
+      "sollte",
+      "würde",
+      "möchte"
+    ],
+    [
+      "wir",
+      "hätten",
+      "wären",
+      "könnten",
+      "sollten",
+      "würden",
+      "möchten"
+    ],
+    [
+      "ihr",
+      "hättet",
+      "wärt",
+      "könntet",
+      "solltet",
+      "würdet",
+      "möchtet"
+    ],
+    [
+      "sie / Sie",
+      "hätten",
+      "wären",
+      "könnten",
+      "sollten",
+      "würden",
+      "möchten"
+    ]
+  ]
+}
