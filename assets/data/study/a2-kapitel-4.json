@@ -1014,6 +1014,22 @@
               "en": "After the night shift, I should rest first before taking care of the housework."
             }
           ]
+        },
+        {
+          "term": "nerven",
+          "meaningEn": "to annoy / get on someone’s nerves",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das laute Handyspiel meines Bruders nervt mich.",
+              "en": "My brother’s loud phone game annoys me."
+            },
+            {
+              "de": "Es nervt mich, dass mein Mitbewohner das Geschirr nicht abwäscht, obwohl wir die Hausarbeit aufgeteilt haben.",
+              "en": "It annoys me that my flatmate does not wash the dishes even though we divided up the housework."
+            }
+          ]
         }
       ]
     },
@@ -1478,6 +1494,26 @@
               "en": "If I receive acceptance for my vocational training place, I will immediately look into accommodation."
             }
           ]
+        },
+        {
+          "term": "der Platz, die Plätze · Platz (Singular)",
+          "meaningEn": "seat / place; space / room (uncountable)",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Im Bus gibt es noch einen freien Platz.",
+              "en": "There is still a free seat on the bus."
+            },
+            {
+              "de": "Die Kinder haben im Garten viel Platz zum Spielen.",
+              "en": "The children have plenty of space to play in the garden."
+            },
+            {
+              "de": "Ich habe für dich einen Platz reserviert, weil der Zug am Wochenende meistens voll ist.",
+              "en": "I reserved a seat for you because the train is usually full at weekends."
+            }
+          ]
         }
       ]
     },
@@ -1580,6 +1616,22 @@
             {
               "de": "Könnten Sie mich bitte zurückrufen, sobald Sie wissen, ob der Termin noch frei ist?",
               "en": "Could you please call me back as soon as you know whether the appointment is still available?"
+            }
+          ]
+        },
+        {
+          "term": "jdm. etw. schicken",
+          "meaningEn": "to send someone something",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich schicke meiner Freundin heute die Urlaubsfotos.",
+              "en": "I am sending my friend the holiday photos today."
+            },
+            {
+              "de": "Könnten Sie mir die Bestätigung bitte per E-Mail schicken, damit ich sie vor dem Termin ausdrucken kann?",
+              "en": "Could you please send me the confirmation by email so that I can print it before the appointment?"
             }
           ]
         }
@@ -1786,6 +1838,38 @@
               "en": "Since I carried the heavy boxes, my back has been hurting, so I should not lift anything heavy today."
             }
           ]
+        },
+        {
+          "term": "sich bewegen",
+          "meaningEn": "to move / be physically active",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Du solltest dich jeden Tag viel bewegen.",
+              "en": "You should be physically active every day."
+            },
+            {
+              "de": "Seit ich im Büro arbeite, bewege ich mich weniger, deshalb gehe ich nach Feierabend oft zu Fuß nach Hause.",
+              "en": "Since I started working in an office, I have been less physically active, so I often walk home after work."
+            }
+          ]
+        },
+        {
+          "term": "die Bewegung, die Bewegungen",
+          "meaningEn": "movement; physical activity (usually singular in this meaning)",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Bewegung ist wichtig für unsere Gesundheit.",
+              "en": "Physical activity is important for our health."
+            },
+            {
+              "de": "Mein Arzt hat mir mehr Bewegung empfohlen, weil ich bei der Arbeit den ganzen Tag sitze.",
+              "en": "My doctor recommended more physical activity because I sit all day at work."
+            }
+          ]
         }
       ]
     },
@@ -1890,6 +1974,166 @@
               "en": "Because there was so much snow in front of our house, it took me almost an hour to clear the path."
             }
           ]
+        },
+        {
+          "term": "der Herbst (Singular)",
+          "meaningEn": "autumn / fall",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Im Herbst ist das Wetter oft kühl.",
+              "en": "The weather is often cool in autumn."
+            },
+            {
+              "de": "Im Herbst nehme ich immer eine Jacke mit, weil sich das Wetter in den Bergen schnell ändern kann.",
+              "en": "In autumn, I always take a jacket because the weather in the mountains can change quickly."
+            }
+          ]
+        },
+        {
+          "term": "die Jahreszeit, die Jahreszeiten",
+          "meaningEn": "season",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der Herbst ist meine Lieblingsjahreszeit.",
+              "en": "Autumn is my favourite season."
+            },
+            {
+              "de": "Welche Jahreszeit eignet sich am besten für eine Reise in die Berge, wenn man nicht im Schnee wandern möchte?",
+              "en": "Which season is best for a trip to the mountains if you do not want to hike in the snow?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-landleben",
+      "title": "Natur, Tiere und das Leben auf dem Land",
+      "titleEn": "Nature, animals and life in the countryside",
+      "rows": [],
+      "entries": [
+        {
+          "term": "die Kuh, die Kühe",
+          "meaningEn": "cow",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Im Sommer sind viele Kühe in den Bergen.",
+              "en": "In summer, there are many cows in the mountains."
+            },
+            {
+              "de": "Bevor die Kühe im Herbst ins Dorf zurückkommen, verbringen sie mehrere Monate oben auf der Alm.",
+              "en": "Before the cows return to the village in autumn, they spend several months up on the alpine pasture."
+            }
+          ]
+        },
+        {
+          "term": "das Dorf, die Dörfer",
+          "meaningEn": "village",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "In diesem Dorf gibt es viele Kühe.",
+              "en": "There are many cows in this village."
+            },
+            {
+              "de": "In dem Dorf, in dem meine Eltern wohnen, gibt es kein Krankenhaus, deshalb müssen sie manchmal in die Stadt fahren.",
+              "en": "There is no hospital in the village where my parents live, so they sometimes have to travel to the city."
+            }
+          ]
+        },
+        {
+          "term": "der Stall, die Ställe",
+          "meaningEn": "stable / barn for livestock",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Im Winter bleiben die Kühe im Stall.",
+              "en": "In winter, the cows stay in the barn."
+            },
+            {
+              "de": "Wenn es draußen zu kalt wird, bringt der Bauer die Tiere in den Stall und kümmert sich um ihr Futter.",
+              "en": "When it becomes too cold outside, the farmer brings the animals into the barn and takes care of their feed."
+            }
+          ]
+        },
+        {
+          "term": "der Berg, die Berge",
+          "meaningEn": "mountain",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Im Sommer sind viele Kühe oben in den Bergen.",
+              "en": "In summer, there are many cows up in the mountains."
+            },
+            {
+              "de": "Wir wollten auf den Berg steigen, aber wegen des schlechten Wetters mussten wir unsere Wanderung verschieben.",
+              "en": "We wanted to climb the mountain, but we had to postpone our hike because of the bad weather."
+            }
+          ]
+        },
+        {
+          "term": "die Natur (Singular)",
+          "meaningEn": "nature",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich verbringe am Wochenende gern Zeit in der Natur.",
+              "en": "I enjoy spending time in nature at weekends."
+            },
+            {
+              "de": "Wenn ich nach einer stressigen Woche Zeit in der Natur verbringe, kann ich mich besser entspannen.",
+              "en": "When I spend time in nature after a stressful week, I can relax better."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-essen",
+      "title": "Essen und Geschmack",
+      "titleEn": "Food and taste",
+      "rows": [],
+      "entries": [
+        {
+          "term": "schmecken",
+          "meaningEn": "to taste; to taste good to someone",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Omas Suppe schmeckt mir am besten.",
+              "en": "I like the taste of Grandma’s soup best."
+            },
+            {
+              "de": "Das Essen hat mir gut geschmeckt, obwohl ich dieses Gericht vorher noch nie probiert hatte.",
+              "en": "I enjoyed the food even though I had never tried this dish before."
+            }
+          ]
+        },
+        {
+          "term": "echt",
+          "meaningEn": "really / genuinely (informal)",
+          "pos": "adverbien",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Das Essen im neuen Restaurant war echt gut.",
+              "en": "The food at the new restaurant was really good."
+            },
+            {
+              "de": "Ich war echt überrascht, dass das Essen so gut geschmeckt hat, obwohl das Restaurant ziemlich günstig ist.",
+              "en": "I was really surprised that the food tasted so good even though the restaurant is quite inexpensive."
+            }
+          ]
         }
       ]
     }
@@ -1988,6 +2232,76 @@
         "correct": 0,
         "answer": "Die Präsentation findet im Hotel Zur Linde statt.",
         "evidence": "Ich habe im Hotel Zur Linde einen Raum reserviert."
+      }
+    ]
+  },
+  "alpineReading": {
+    "title": "Herbst in den Bergen!",
+    "titleEn": "Autumn in the mountains!",
+    "paragraphs": [
+      [
+        "In den Dörfern in Deutschland, Österreich und der Schweiz feiern die Menschen jedes Jahr im September den Almabtrieb.",
+        "In villages in Germany, Austria and Switzerland, people celebrate the return of the cattle from the alpine pastures every year in September."
+      ],
+      [
+        "Im Sommer sind viele Kühe nicht im Dorf im Stall, sondern oben in den Bergen auf der Alm.",
+        "In summer, many cows are not in the barn in the village but up in the mountains on the alpine pasture."
+      ],
+      [
+        "Dort haben sie viel Platz und können sich mehr bewegen.",
+        "There, they have plenty of space and can move around more."
+      ],
+      [
+        "Die Natur ist gut für die Kühe und die Milch schmeckt dann viel besser.",
+        "Nature is good for the cows, and their milk then tastes much better."
+      ],
+      [
+        "Vor dem Winter und dem Schnee müssen die Kühe wieder zurück ins Dorf.",
+        "Before winter and the snow, the cows have to return to the village."
+      ],
+      [
+        "Wenn der Sommer gut war und alle Kühe gesund aus den Bergen zurückkommen, tragen die Kühe Blumen und Glocken.",
+        "If the summer went well and all the cows return from the mountains healthy, the cows wear flowers and bells."
+      ],
+      [
+        "Besuchen Sie uns!",
+        "Come and visit us!"
+      ],
+      [
+        "Der Almabtrieb ist ein Erlebnis für die ganze Familie.",
+        "The cattle drive down from the alpine pastures is an experience for the whole family."
+      ]
+    ],
+    "questions": [
+      {
+        "statement": "Die Menschen feiern den Almabtrieb jedes Jahr im September.",
+        "correct": true,
+        "evidence": 0,
+        "answer": "Richtig. Im Text steht, dass die Menschen den Almabtrieb jedes Jahr im September feiern."
+      },
+      {
+        "statement": "Im Sommer sind viele Kühe im Dorf im Stall.",
+        "correct": false,
+        "evidence": 1,
+        "answer": "Falsch. Im Sommer sind viele Kühe oben in den Bergen auf der Alm."
+      },
+      {
+        "statement": "Die Milch von den Kühen schmeckt durch die Natur viel besser.",
+        "correct": true,
+        "evidence": 3,
+        "answer": "Richtig. Laut Text ist die Natur gut für die Kühe und die Milch schmeckt dann viel besser."
+      },
+      {
+        "statement": "Nach dem Winter müssen die Kühe wieder zurück ins Dorf.",
+        "correct": false,
+        "evidence": 4,
+        "answer": "Falsch. Sie kommen vor dem Winter und dem Schnee ins Dorf zurück."
+      },
+      {
+        "statement": "Die gesunden Kühe tragen Blumen und Glocken.",
+        "correct": true,
+        "evidence": 5,
+        "answer": "Richtig. Wenn der Sommer gut war und alle Kühe gesund zurückkommen, tragen sie Blumen und Glocken."
       }
     ]
   }
