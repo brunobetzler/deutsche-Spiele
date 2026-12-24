@@ -10,155 +10,164 @@
           "examples": [
             {
               "question": "Woher kommst du?",
-              "answer": "Ich komme aus Vietnam. Meine Eltern wohnen in Dong Nai, aber ich lebe jetzt in Ho-Chi-Minh-Stadt.",
+              "answer": "Ich komme aus Vietnam. Meine Eltern wohnen in Dong Nai, und ich besuche sie, wenn ich Zeit habe.",
               "difficulty": "easy"
             },
             {
               "question": "Was gefällt dir besonders an deinem Heimatland?",
-              "answer": "Mir gefällt besonders das Essen, weil es frisch und abwechslungsreich ist. Außerdem finde ich es schön, dass meine Familie dort lebt.",
+              "answer": "Mir gefällt besonders das Essen, weil es frisch und abwechslungsreich ist. Meine Eltern wohnen in Dong Nai, und ich besuche sie, wenn ich Zeit habe.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Meine Eltern wohnen in Dong Nai, und ich besuche sie, wenn ich Zeit habe."
         },
         {
           "term": "Wohnort",
           "examples": [
             {
               "question": "Wo wohnst du?",
-              "answer": "Ich wohne allein in Ho-Chi-Minh-Stadt. Mein Zimmer ist sehr klein, aber ich habe dort meine Ruhe.",
+              "answer": "Ich wohne allein in einem sehr kleinen Zimmer in Ho-Chi-Minh-Stadt. In meiner Nähe gibt es viele Geschäfte und Cafés, aber der Verkehr ist oft laut.",
               "difficulty": "easy"
             },
             {
               "question": "Was gefällt dir an deinem Wohnort und was gefällt dir nicht?",
-              "answer": "Ich mag die vielen kleinen Geschäfte und Cafés in meiner Nähe. Der Verkehr ist aber oft laut und die Busse sind sehr voll.",
+              "answer": "Ich mag es, dass ich viele Dinge in meiner Nähe erledigen kann. In meiner Nähe gibt es viele Geschäfte und Cafés, aber der Verkehr ist oft laut.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "In meiner Nähe gibt es viele Geschäfte und Cafés, aber der Verkehr ist oft laut."
         },
         {
           "term": "Land",
           "examples": [
             {
               "question": "Warst du schon einmal in Deutschland?",
-              "answer": "Nein, ich war noch nicht in Deutschland. Nächstes Jahr möchte ich dorthin ziehen. Ich möchte dort leben und mein Deutsch weiter verbessern.",
+              "answer": "Nein, ich war noch nicht in Deutschland, aber nächstes Jahr möchte ich dorthinziehen. Ich möchte dort eine Ausbildung machen und mein Deutsch im Alltag verbessern.",
               "difficulty": "easy"
             },
             {
               "question": "Was möchtest du zuerst machen, wenn du in Deutschland bist?",
-              "answer": "Zuerst möchte ich meine neue Stadt kennenlernen und einen Deutschkurs besuchen. Ich möchte auch mit meinen Nachbarn sprechen, damit ich schnell Kontakte finde.",
+              "answer": "Zuerst möchte ich meine neue Stadt kennenlernen und einen Deutschkurs besuchen. Ich möchte dort eine Ausbildung machen und mein Deutsch im Alltag verbessern.",
               "difficulty": "a2-plus"
             },
             {
               "question": "In welchem Land möchtest du leben?",
-              "answer": "Ich möchte in Deutschland leben, weil ich dort eine Ausbildung machen möchte. Deshalb lerne ich jeden Tag Deutsch und übe besonders das Sprechen. Nächstes Jahr möchte ich dorthinziehen und mein Deutsch im Alltag weiter verbessern.",
+              "answer": "Ich möchte in Deutschland leben und nächstes Jahr dorthinziehen. Ich möchte dort eine Ausbildung machen und mein Deutsch im Alltag verbessern.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich möchte dort eine Ausbildung machen und mein Deutsch im Alltag verbessern."
         },
         {
           "term": "Familie",
           "examples": [
             {
               "question": "Wie groß ist deine Familie?",
-              "answer": "Meine Familie besteht aus vier Personen: meinen Eltern, meiner Schwester und mir. Meine Schwester und ich leben in Ho-Chi-Minh-Stadt, aber unsere Eltern wohnen auf dem Land. Wir telefonieren oft miteinander und besuchen unsere Eltern, wenn wir Zeit haben.",
+              "answer": "Meine Familie besteht aus vier Personen: meinen Eltern, meiner Schwester und mir. Wir kochen gern zusammen und erzählen uns beim Essen von unserem Alltag.",
               "difficulty": "easy"
             },
             {
               "question": "Wie bleibt ihr in Kontakt, wenn jemand weit weg wohnt?",
-              "answer": "Wir telefonieren regelmäßig und schicken uns Fotos. So wissen wir, wie es den anderen geht, auch wenn wir uns nicht oft sehen.",
+              "answer": "Wir telefonieren mehrmals pro Woche, und wenn ich Zeit habe, besuche ich meine Eltern in Dong Nai. Wir kochen gern zusammen und erzählen uns beim Essen von unserem Alltag.",
               "difficulty": "a2-plus"
             },
             {
               "question": "Was machst du gern mit deiner Familie?",
-              "answer": "Ich koche und esse gern mit meiner Familie. Dabei erzählen wir uns von unserem Alltag und haben viel Zeit zum Reden.",
+              "answer": "Ich verbringe gern Zeit mit meiner Familie, besonders am Wochenende. Wir kochen gern zusammen und erzählen uns beim Essen von unserem Alltag.",
               "difficulty": "easy"
             },
             {
               "question": "Besuchst du oft deine Familie?",
-              "answer": "Ja, ich besuche meine Eltern in Dong Nai, wenn ich Zeit habe. Dann koche ich gern etwas Leckeres für sie und helfe im Haushalt. Wenn ich sie nicht besuchen kann, telefoniere ich mehrmals pro Woche mit ihnen.",
+              "answer": "Ja, ich besuche meine Eltern in Dong Nai so oft wie möglich, wenn ich Zeit habe. Wir kochen gern zusammen und erzählen uns beim Essen von unserem Alltag.",
               "difficulty": "a2-plus"
             },
             {
               "question": "Wie oft treffen Sie Ihre Familie, und was machen Sie gern zusammen?",
-              "answer": "Ich treffe meine Familie so oft wie möglich, meistens am Wochenende, wenn ich Zeit habe. Wir kochen gern zusammen und erzählen uns beim Essen von unserem Alltag. Besonders schön finde ich diese Treffen, weil wir dabei viel Zeit füreinander haben.",
+              "answer": "Ich treffe meine Familie so oft wie möglich, meistens am Wochenende, wenn ich Zeit habe. Wir kochen gern zusammen und erzählen uns beim Essen von unserem Alltag.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wir kochen gern zusammen und erzählen uns beim Essen von unserem Alltag."
         },
         {
           "term": "Eltern",
           "examples": [
             {
               "question": "Wo wohnen deine Eltern?",
-              "answer": "Meine Eltern wohnen in Dong Nai. Ich telefoniere mehrmals pro Woche mit ihnen.",
+              "answer": "Meine Eltern wohnen in Dong Nai. Wir telefonieren mehrmals pro Woche und helfen einander, wenn jemand ein Problem hat.",
               "difficulty": "easy"
             },
             {
               "question": "Was hast du von deinen Eltern gelernt?",
-              "answer": "Von meinen Eltern habe ich gelernt, anderen Menschen zu helfen. Wenn jemand in der Familie ein Problem hat, suchen wir gemeinsam eine Lösung.",
+              "answer": "Von meinen Eltern habe ich gelernt, anderen Menschen zu helfen. Wir telefonieren mehrmals pro Woche und helfen einander, wenn jemand ein Problem hat.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wir telefonieren mehrmals pro Woche und helfen einander, wenn jemand ein Problem hat."
         },
         {
           "term": "Geschwister",
           "examples": [
             {
               "question": "Hast du Geschwister?",
-              "answer": "Ja, ich habe eine ältere Schwester. Wir verstehen uns gut und telefonieren oft.",
+              "answer": "Ja, ich habe eine ältere Schwester. Wir kochen gern zusammen, weil wir dabei Zeit zum Reden haben.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du gern mit deiner Schwester und warum?",
-              "answer": "Ich koche gern mit meiner Schwester, weil wir dabei Zeit zum Reden haben. Danach essen wir zusammen und sehen manchmal einen Film.",
+              "answer": "Mit meiner Schwester verbringe ich gern einen ruhigen Abend zu Hause. Wir kochen gern zusammen, weil wir dabei Zeit zum Reden haben.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wir kochen gern zusammen, weil wir dabei Zeit zum Reden haben."
         },
         {
           "term": "Kinder",
           "examples": [
             {
               "question": "Möchtest du später Kinder haben?",
-              "answer": "Nein, im Moment möchte ich keine Kinder haben. Zuerst möchte ich meine Ausbildung abschließen und eine Arbeit finden.",
+              "answer": "Im Moment möchte ich keine Kinder haben, weil ich mich auf meine Zukunft vorbereiten möchte. Zuerst möchte ich meine Ausbildung abschließen und eine Arbeit finden.",
               "difficulty": "easy"
             },
             {
               "question": "Warum möchtest du im Moment keine Kinder haben?",
-              "answer": "Zuerst möchte ich meine Ausbildung abschließen und eine Arbeit finden. Danach kann ich in Ruhe überlegen, ob ich Kinder haben möchte.",
+              "answer": "Ich möchte im Moment keine Kinder haben, weil ich zuerst beruflich weiterkommen möchte. Zuerst möchte ich meine Ausbildung abschließen und eine Arbeit finden.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Zuerst möchte ich meine Ausbildung abschließen und eine Arbeit finden."
         },
         {
           "term": "Verwandte",
           "examples": [
             {
               "question": "Besuchst du deine Verwandten oft?",
-              "answer": "Ja, ich besuche meine Verwandten ungefähr einmal im Monat. Wir essen zusammen und erzählen uns Neuigkeiten.",
+              "answer": "Ja, ich besuche meine Verwandten ungefähr einmal im Monat. Bei unseren Treffen essen wir zusammen und erzählen uns Neuigkeiten.",
               "difficulty": "easy"
             },
             {
               "question": "Was habt ihr bei eurem letzten Familienbesuch gemacht?",
-              "answer": "Wir haben meine Großeltern besucht und zusammen zu Mittag gegessen. Danach haben sie uns alte Fotos gezeigt und von früher erzählt.",
+              "answer": "Beim letzten Besuch haben wir zusammen zu Mittag gegessen und uns alte Fotos angesehen. Bei unseren Treffen essen wir zusammen und erzählen uns Neuigkeiten.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Bei unseren Treffen essen wir zusammen und erzählen uns Neuigkeiten."
         },
         {
           "term": "Freunde",
           "examples": [
             {
               "question": "Hast du Freunde?",
-              "answer": "Ja, ich habe ein paar gute Freunde, die ich schon seit der Schule kenne. Wir treffen uns oft am Wochenende und unternehmen etwas zusammen. Wenn ich ein Problem habe, kann ich immer mit ihnen sprechen.",
+              "answer": "Ja, ich habe ein paar gute Freunde, die ich schon seit der Schule kenne. Wenn ich ein Problem habe, kann ich offen mit meinen Freunden sprechen.",
               "difficulty": "easy"
             },
             {
               "question": "Was ist dir bei einem guten Freund wichtig?",
-              "answer": "Mir ist wichtig, dass ein Freund ehrlich ist und gut zuhört. Wenn ich Hilfe brauche, möchte ich mit ihm offen sprechen können.",
+              "answer": "Mir ist wichtig, dass ein Freund ehrlich ist und gut zuhört. Wenn ich ein Problem habe, kann ich offen mit meinen Freunden sprechen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wenn ich ein Problem habe, kann ich offen mit meinen Freunden sprechen."
         },
         {
           "term": "Aussehen",
@@ -170,85 +179,91 @@
             },
             {
               "question": "Warum verbringst du gern Zeit mit deinem besten Freund?",
-              "answer": "Ich verbringe gern Zeit mit ihm, weil wir ähnliche Hobbys haben. Er bringt mich oft zum Lachen und hilft mir, wenn ich ein Problem habe.",
+              "answer": "Ich verbringe gern Zeit mit ihm, weil wir ähnliche Hobbys haben. Er ist sehr lustig, und wir lachen oft zusammen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Er ist sehr lustig, und wir lachen oft zusammen."
         },
         {
           "term": "Familienname",
           "examples": [
             {
               "question": "Wie ist dein Familienname?",
-              "answer": "Mein Familienname ist Nguyen. Mein Vorname ist Vu.",
+              "answer": "Mein Familienname ist Nguyen, und mein Vorname ist Vu. Mit meinem Vornamen Vu können mich die Leute gern ansprechen.",
               "difficulty": "easy"
             },
             {
               "question": "Wie möchtest du angesprochen werden, wenn du neue Leute kennenlernst?",
-              "answer": "Die Leute können mich gern mit meinem Vornamen Vu ansprechen. Das finde ich freundlich und persönlich.",
+              "answer": "Mein Familienname ist Nguyen, aber im Alltag benutze ich lieber meinen Vornamen. Mit meinem Vornamen Vu können mich die Leute gern ansprechen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Mit meinem Vornamen Vu können mich die Leute gern ansprechen."
         },
         {
           "term": "Treffen",
           "examples": [
             {
               "question": "Mit wem triffst du dich oft?",
-              "answer": "Ich treffe mich oft mit meinem besten Freund. Wir kennen uns seit der Schule und verstehen uns sehr gut.",
+              "answer": "Ich treffe mich oft mit meinem besten Freund. Wir unterhalten uns gern und kochen manchmal etwas zusammen.",
               "difficulty": "easy"
             },
             {
               "question": "Was macht ihr, wenn ihr euch wegen des Wetters nicht draußen treffen könnt?",
-              "answer": "Dann treffen wir uns bei mir zu Hause und kochen zusammen. Manchmal spielen wir Karten oder sehen einen Film.",
+              "answer": "Dann treffen wir uns bei mir zu Hause und kochen zusammen. Wir unterhalten uns gern und kochen manchmal etwas zusammen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wir unterhalten uns gern und kochen manchmal etwas zusammen."
         },
         {
           "term": "Streit",
           "examples": [
             {
               "question": "Mit wem streitest du dich manchmal?",
-              "answer": "Ich streite mich manchmal mit meiner Schwester. Meistens verstehen wir uns aber gut.",
+              "answer": "Ich streite mich manchmal mit meiner Schwester, aber meistens verstehen wir uns gut. Danach sprechen wir ruhig miteinander und suchen gemeinsam eine Lösung.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du dich mit jemandem gestritten hast?",
-              "answer": "Zuerst versuche ich, ruhig zu werden. Danach spreche ich mit der Person und entschuldige mich, wenn ich einen Fehler gemacht habe.",
+              "answer": "Wenn ich mich mit jemandem gestritten habe, versuche ich zuerst, ruhig zu werden. Danach sprechen wir ruhig miteinander und suchen gemeinsam eine Lösung.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Danach sprechen wir ruhig miteinander und suchen gemeinsam eine Lösung."
         },
         {
           "term": "Gespräche",
           "examples": [
             {
               "question": "Mit wem unterhältst du dich gern?",
-              "answer": "Ich unterhalte mich gern mit meiner besten Freundin. Sie hört gut zu und wir lachen viel zusammen.",
+              "answer": "Ich unterhalte mich gern mit meiner besten Freundin. Mir ist wichtig, dass wir einander gut zuhören und offen Fragen stellen können.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du in einem Gespräch etwas nicht verstehst?",
-              "answer": "Ich bitte die Person, den Satz noch einmal langsam zu sagen. Wenn ich ein Wort nicht kenne, frage ich nach seiner Bedeutung.",
+              "answer": "Ich bitte die Person, den Satz noch einmal langsam zu sagen. Mir ist wichtig, dass wir einander gut zuhören und offen Fragen stellen können.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Mir ist wichtig, dass wir einander gut zuhören und offen Fragen stellen können."
         },
         {
           "term": "Sich bedanken",
           "examples": [
             {
               "question": "Bei wem bedankst du dich oft?",
-              "answer": "Ich bedanke mich oft bei meiner Mutter. Sie hilft mir viel und unterstützt mich beim Deutschlernen.",
+              "answer": "Ich bedanke mich oft bei meiner Mutter. Manchmal lade ich die Person zum Essen ein, um mich für ihre Hilfe zu bedanken.",
               "difficulty": "easy"
             },
             {
               "question": "Wie bedankst du dich, wenn dir jemand besonders geholfen hat?",
-              "answer": "Ich sage der Person, warum ihre Hilfe für mich wichtig war. Manchmal lade ich sie zum Essen ein oder bringe ein kleines Geschenk mit.",
+              "answer": "Ich sage der Person, warum ihre Hilfe für mich wichtig war. Manchmal lade ich die Person zum Essen ein, um mich für ihre Hilfe zu bedanken.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Manchmal lade ich die Person zum Essen ein, um mich für ihre Hilfe zu bedanken."
         }
       ]
     },
@@ -262,127 +277,135 @@
           "examples": [
             {
               "question": "Was gefällt dir gut in der Schule?",
-              "answer": "Mir gefallen die Gruppenarbeiten, weil wir uns gegenseitig helfen. Ich mag es nicht, wenn wir viele Prüfungen in einer Woche haben.",
+              "answer": "Mir gefallen Gruppenarbeiten besonders gut, weil ich gern mit anderen lerne. Ich wünsche mir genug Zeit für Gruppenarbeiten, weil wir uns dabei gegenseitig helfen.",
               "difficulty": "easy"
             },
             {
               "question": "Was würdest du an deiner Schule gern ändern?",
-              "answer": "Ich möchte gern längere Pausen haben, weil wir uns dann besser erholen können. Außerdem wünsche ich mir mehr praktische Aufgaben im Unterricht.",
+              "answer": "Ich hätte gern längere Pausen und mehr praktische Aufgaben im Unterricht. Ich wünsche mir genug Zeit für Gruppenarbeiten, weil wir uns dabei gegenseitig helfen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich wünsche mir genug Zeit für Gruppenarbeiten, weil wir uns dabei gegenseitig helfen."
         },
         {
           "term": "Klasse",
           "examples": [
             {
               "question": "Wie viele Schüler sind in deiner Klasse?",
-              "answer": "In meiner Klasse sind zwanzig Schüler. Wir lernen oft in kleinen Gruppen.",
+              "answer": "In meiner Klasse sind zwanzig Schüler. Wir lernen oft in kleinen Gruppen und erklären uns schwierige Aufgaben.",
               "difficulty": "easy"
             },
             {
               "question": "Wie helft ihr euch in deiner Klasse beim Lernen?",
-              "answer": "Wir erklären uns schwierige Aufgaben und üben vor Prüfungen zusammen. Ich helfe gern bei den Hausaufgaben und lerne dabei selbst etwas dazu.",
+              "answer": "Vor Prüfungen verabreden wir uns oft zum Lernen. Wir lernen oft in kleinen Gruppen und erklären uns schwierige Aufgaben.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wir lernen oft in kleinen Gruppen und erklären uns schwierige Aufgaben."
         },
         {
           "term": "Schulpause",
           "examples": [
             {
               "question": "Was machst du in der Schulpause?",
-              "answer": "Ich esse etwas mit meinen Freunden. Danach gehen wir oft kurz nach draußen.",
+              "answer": "In der Schulpause esse ich etwas mit meinen Freunden und gehe kurz nach draußen. Dabei kann ich mich erholen und danach im Unterricht wieder besser aufpassen.",
               "difficulty": "easy"
             },
             {
               "question": "Warum sind Pausen für dich wichtig?",
-              "answer": "In den Pausen kann ich mich bewegen und mit meinen Freunden sprechen. Danach kann ich im Unterricht wieder besser aufpassen.",
+              "answer": "Pausen sind wichtig, weil ich mich bewegen und mit meinen Freunden sprechen kann. Dabei kann ich mich erholen und danach im Unterricht wieder besser aufpassen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Dabei kann ich mich erholen und danach im Unterricht wieder besser aufpassen."
         },
         {
           "term": "Schulweg",
           "examples": [
             {
               "question": "Wie kommst du morgens in die Schule?",
-              "answer": "Ich fahre morgens mit dem Bus. Die Fahrt dauert ungefähr zwanzig Minuten.",
+              "answer": "Ich fahre morgens mit dem Bus zur Schule. Normalerweise dauert die Busfahrt ungefähr zwanzig Minuten.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du deinen Bus zur Schule verpasst?",
-              "answer": "Ich nehme den nächsten Bus und informiere meine Lehrerin. Wenn ich sonst zu spät komme, nehme ich ein Taxi.",
+              "answer": "Wenn ich den Bus verpasse, nehme ich den nächsten und informiere meine Lehrerin. Normalerweise dauert die Busfahrt ungefähr zwanzig Minuten.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Normalerweise dauert die Busfahrt ungefähr zwanzig Minuten."
         },
         {
           "term": "Sprachkenntnisse",
           "examples": [
             {
               "question": "Welche Sprache möchtest du noch lernen?",
-              "answer": "Ich möchte noch Englisch lernen, weil ich die Sprache auf Reisen gut gebrauchen kann. Ich möchte zum Beispiel im Hotel selbst nach Informationen fragen können.",
+              "answer": "Ich möchte noch Englisch lernen, weil ich die Sprache auf Reisen gut gebrauchen kann. Ich sehe oft englische Videos, um neue Wörter zu lernen und die Aussprache zu üben.",
               "difficulty": "easy"
             },
             {
               "question": "Welche Fremdsprache sprichst du am besten und warum?",
-              "answer": "Englisch spreche ich am besten, weil ich es schon in der Schule gelernt habe. Ich sehe auch oft englische Videos und übe dabei neue Wörter.",
+              "answer": "Englisch spreche ich am besten, weil ich es schon in der Schule gelernt habe. Ich sehe oft englische Videos, um neue Wörter zu lernen und die Aussprache zu üben.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich sehe oft englische Videos, um neue Wörter zu lernen und die Aussprache zu üben."
         },
         {
           "term": "Deutsch lernen",
           "examples": [
             {
               "question": "Warum lernst du Deutsch?",
-              "answer": "Ich lerne Deutsch, weil ich in Deutschland eine Ausbildung machen möchte. Besonders gern übe ich Gespräche, die ich später bei der Arbeit brauche.",
+              "answer": "Ich lerne Deutsch, weil ich in Deutschland eine Ausbildung machen möchte. Ich lerne neue Wörter mit Beispielsätzen und wiederhole sie jeden Tag.",
               "difficulty": "easy"
             },
             {
               "question": "Was findest du beim Deutschlernen schwierig und wie übst du das?",
-              "answer": "Ich finde die Artikel schwierig, weil ich sie oft verwechsle. Deshalb lerne ich jedes neue Nomen mit einem Beispielsatz und wiederhole es regelmäßig.",
+              "answer": "Ich finde die Artikel schwierig, weil ich sie oft verwechsle. Ich lerne neue Wörter mit Beispielsätzen und wiederhole sie jeden Tag.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich lerne neue Wörter mit Beispielsätzen und wiederhole sie jeden Tag."
         },
         {
           "term": "Lernen",
           "examples": [
             {
               "question": "Wie lernst du am besten?",
-              "answer": "Ich lerne mit kurzen Beispielsätzen und wiederhole neue Wörter jeden Tag. Neue Wörter schreibe ich auf kleine Karten, die ich auch im Bus lesen kann.",
+              "answer": "Ich lerne mit kurzen Beispielsätzen und wiederhole neue Wörter jeden Tag. Beispielsätze helfen mir, neue Wörter und die Grammatik besser zu verstehen.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du beim Lernen etwas nicht verstehst?",
-              "answer": "Ich lese zuerst noch einmal das Beispiel und suche nach einfachen Erklärungen. Wenn das nicht hilft, frage ich meine Lehrerin oder einen Freund.",
+              "answer": "Ich lese zuerst das Beispiel noch einmal und frage meine Lehrerin, wenn ich es immer noch nicht verstehe. Beispielsätze helfen mir, neue Wörter und die Grammatik besser zu verstehen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Beispielsätze helfen mir, neue Wörter und die Grammatik besser zu verstehen."
         },
         {
           "term": "Unterricht",
           "examples": [
             {
               "question": "Was findest du im Unterricht besonders interessant?",
-              "answer": "Ich finde die Gespräche besonders interessant, weil ich dabei neue Wörter benutzen kann. Wenn ich einen Fehler mache, hilft mir meine Lehrerin mit einem Beispiel.",
+              "answer": "Ich finde die Gespräche besonders interessant, weil ich dabei neue Wörter benutzen kann. Sprechen übe ich gern mit anderen, weil wir uns dabei gegenseitig helfen können.",
               "difficulty": "easy"
             },
             {
               "question": "Lernst du lieber allein oder mit anderen und warum?",
-              "answer": "Ich lerne neue Wörter gern allein, weil ich mich dann gut konzentrieren kann. Sprechen übe ich aber lieber mit anderen, denn dabei kann ich direkt Fragen stellen.",
+              "answer": "Neue Wörter lerne ich lieber allein, aber Gespräche übe ich lieber mit anderen. Sprechen übe ich gern mit anderen, weil wir uns dabei gegenseitig helfen können.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Sprechen übe ich gern mit anderen, weil wir uns dabei gegenseitig helfen können."
         },
         {
           "term": "Abitur",
           "examples": [
             {
               "question": "Hast du dein Abitur schon gemacht?",
-              "answer": "Ja, ich habe meinen Schulabschluss schon gemacht. Jetzt lerne ich Deutsch, weil ich in Deutschland eine Ausbildung machen möchte.",
+              "answer": "Ja, ich habe meinen Schulabschluss schon gemacht und möchte jetzt in Deutschland eine Ausbildung machen. Deshalb besuche ich jetzt einen Deutschkurs und übe jeden Tag.",
               "difficulty": "easy"
             },
             {
@@ -390,29 +413,31 @@
               "answer": "Ich möchte in Deutschland eine Ausbildung machen, weil ich gern praktisch lerne. Deshalb besuche ich jetzt einen Deutschkurs und übe jeden Tag.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Deshalb besuche ich jetzt einen Deutschkurs und übe jeden Tag."
         },
         {
           "term": "Ausbildung",
           "examples": [
             {
               "question": "Welche Ausbildung möchtest du machen?",
-              "answer": "Ich möchte eine Ausbildung zum Pflegefachmann machen. Die Arbeit ist abwechslungsreich und sinnvoll.",
+              "answer": "Ich möchte eine Ausbildung zum Pflegefachmann machen. Ich möchte Schritt für Schritt lernen, wie ich Menschen im Alltag helfen kann.",
               "difficulty": "easy"
             },
             {
               "question": "Was ist dir bei einem Ausbildungsplatz besonders wichtig?",
-              "answer": "Mir sind freundliche Kollegen und eine gute Betreuung wichtig. Ich möchte Fragen stellen können und Schritt für Schritt neue Aufgaben lernen.",
+              "answer": "Mir sind freundliche Kollegen und eine gute Betreuung wichtig. Ich möchte Schritt für Schritt lernen, wie ich Menschen im Alltag helfen kann.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich möchte Schritt für Schritt lernen, wie ich Menschen im Alltag helfen kann."
         },
         {
           "term": "Beruf",
           "examples": [
             {
               "question": "Was möchtest du später beruflich machen?",
-              "answer": "Ich möchte als Pflegefachmann arbeiten, weil ich gern Menschen helfe. Am liebsten würde ich in einem Krankenhaus arbeiten und jeden Tag etwas Neues lernen.",
+              "answer": "Ich möchte als Pflegefachmann arbeiten, weil ich gern Menschen helfe. Gute Arbeitszeiten sind mir auch wichtig, damit ich genug Zeit für meine Familie habe.",
               "difficulty": "easy"
             },
             {
@@ -420,14 +445,15 @@
               "answer": "Ich möchte eine sinnvolle Arbeit haben und anderen Menschen helfen. Gute Arbeitszeiten sind mir auch wichtig, damit ich genug Zeit für meine Familie habe.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Gute Arbeitszeiten sind mir auch wichtig, damit ich genug Zeit für meine Familie habe."
         },
         {
           "term": "Kursbeginn",
           "examples": [
             {
               "question": "Wann beginnt dein Deutschkurs?",
-              "answer": "Er beginnt morgens um acht Uhr. Ich bin meistens zehn Minuten früher da, damit ich meine Sachen in Ruhe vorbereiten kann.",
+              "answer": "Er beginnt morgens um acht Uhr. Am Nachmittag habe ich dann Zeit für Hausaufgaben und andere Termine.",
               "difficulty": "easy"
             },
             {
@@ -435,127 +461,136 @@
               "answer": "Der Kurs beginnt um acht Uhr, und das passt gut zu meinem Tagesablauf. Am Nachmittag habe ich dann Zeit für Hausaufgaben und andere Termine.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Am Nachmittag habe ich dann Zeit für Hausaufgaben und andere Termine."
         },
         {
           "term": "Kursweg",
           "examples": [
             {
               "question": "Wie kommst du zum Kurs?",
-              "answer": "Ich fahre mit dem Bus. Die Haltestelle ist nur fünf Minuten von meiner Wohnung entfernt, deshalb ist das für mich sehr praktisch.",
+              "answer": "Ich fahre mit dem Bus. Die Haltestelle ist in meiner Nähe, und die Fahrt ist nicht teuer.",
               "difficulty": "easy"
             },
             {
               "question": "Warum fährst du mit dem Bus zum Kurs?",
-              "answer": "Die Bushaltestelle ist direkt bei meiner Wohnung, und die Fahrt ist nicht teuer. Unterwegs kann ich Musik hören und muss keinen Parkplatz suchen.",
+              "answer": "Mit dem Bus komme ich ohne großen Stress zum Kurs. Die Haltestelle ist in meiner Nähe, und die Fahrt ist nicht teuer.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Die Haltestelle ist in meiner Nähe, und die Fahrt ist nicht teuer."
         },
         {
           "term": "Arbeit",
           "examples": [
             {
               "question": "Wo arbeitest du?",
-              "answer": "Ich arbeite in einem kleinen Café im Stadtzentrum. Dort bediene ich die Gäste und bereite Getränke zu.",
+              "answer": "Ich arbeite in einem kleinen Café im Stadtzentrum. Meine Kollegen und ich helfen einander, damit die Gäste nicht lange warten müssen.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn bei der Arbeit sehr viel los ist?",
-              "answer": "Ich versuche, ruhig zu bleiben und eine Aufgabe nach der anderen zu machen. Wenn ich Hilfe brauche, frage ich meine Kollegen.",
+              "answer": "Ich versuche, ruhig zu bleiben und eine Aufgabe nach der anderen zu machen. Meine Kollegen und ich helfen einander, damit die Gäste nicht lange warten müssen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Meine Kollegen und ich helfen einander, damit die Gäste nicht lange warten müssen."
         },
         {
           "term": "Arbeitszeit",
           "examples": [
             {
               "question": "Wann beginnt und endet deine Arbeit?",
-              "answer": "Ich arbeite normalerweise von acht bis sechzehn Uhr. Mittags habe ich eine halbe Stunde Pause.",
+              "answer": "Ich arbeite normalerweise von acht bis sechzehn Uhr und habe mittags eine halbe Stunde Pause. So habe ich am Nachmittag noch Zeit für Sport und meine Familie.",
               "difficulty": "easy"
             },
             {
               "question": "Arbeitest du lieber früh oder spät und warum?",
-              "answer": "Ich arbeite lieber früh, weil ich morgens viel Energie habe. Dann bin ich am Nachmittag fertig und kann noch Sport machen.",
+              "answer": "Ich arbeite lieber früh, weil ich morgens viel Energie habe. So habe ich am Nachmittag noch Zeit für Sport und meine Familie.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "So habe ich am Nachmittag noch Zeit für Sport und meine Familie."
         },
         {
           "term": "Traumberuf",
           "examples": [
             {
               "question": "Was ist dein Traumberuf?",
-              "answer": "Mein Traumberuf ist Pflegefachmann. Ich möchte Menschen helfen und in einem Krankenhaus arbeiten.",
+              "answer": "Mein Traumberuf ist Pflegefachmann. Die Arbeit passt zu mir, weil ich gern Menschen helfe.",
               "difficulty": "easy"
             },
             {
               "question": "Welche Nachteile hat dein Traumberuf?",
-              "answer": "Als Pflegefachmann muss man manchmal nachts und am Wochenende arbeiten. Die Arbeit kann anstrengend sein, aber es gefällt mir, Menschen zu helfen.",
+              "answer": "Als Pflegefachmann muss man manchmal nachts und am Wochenende arbeiten. Die Arbeit passt zu mir, weil ich gern Menschen helfe.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Die Arbeit passt zu mir, weil ich gern Menschen helfe."
         },
         {
           "term": "Studium",
           "examples": [
             {
               "question": "Möchtest du später studieren?",
-              "answer": "Im Moment möchte ich lieber eine Ausbildung machen. Vielleicht studiere ich später noch, wenn ich mehr Erfahrung habe.",
+              "answer": "Im Moment möchte ich lieber eine Ausbildung machen. Später kann ich immer noch studieren, wenn ich mehr Erfahrung habe.",
               "difficulty": "easy"
             },
             {
               "question": "Möchtest du lieber studieren oder eine Ausbildung machen und warum?",
-              "answer": "Zuerst möchte ich eine Ausbildung machen, weil ich gern praktisch lerne. Später kann ich immer noch studieren, wenn ich noch mehr lernen möchte.",
+              "answer": "Zuerst möchte ich eine Ausbildung machen, weil ich gern praktisch lerne. Später kann ich immer noch studieren, wenn ich mehr Erfahrung habe.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Später kann ich immer noch studieren, wenn ich mehr Erfahrung habe."
         },
         {
           "term": "Prüfungen",
           "examples": [
             {
               "question": "Wie bereitest du dich auf Prüfungen vor?",
-              "answer": "Ich wiederhole jeden Tag ein bisschen und mache Übungsaufgaben. Manchmal lerne ich zusammen mit einem Freund.",
+              "answer": "Ich wiederhole jeden Tag ein bisschen und mache Übungsaufgaben. Ich konzentriere mich auf eine Aufgabe nach der anderen, damit ich weniger Fehler mache.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du vor einer Prüfung nervös bist?",
-              "answer": "Ich atme ruhig und mache eine kurze Pause. Danach konzentriere ich mich auf eine Aufgabe nach der anderen, damit ich weniger Fehler mache.",
+              "answer": "Wenn ich vor einer Prüfung nervös bin, atme ich ruhig und mache eine kurze Pause. Ich konzentriere mich auf eine Aufgabe nach der anderen, damit ich weniger Fehler mache.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich konzentriere mich auf eine Aufgabe nach der anderen, damit ich weniger Fehler mache."
         },
         {
           "term": "Mittagspause",
           "examples": [
             {
               "question": "Was machst du in der Mittagspause?",
-              "answer": "In der Mittagspause esse ich etwas und ruhe mich kurz aus. Manchmal höre ich auch Musik.",
+              "answer": "In der Mittagspause treffe ich gern meine Mitschüler. In der Pause möchte ich etwas essen und mich kurz ausruhen.",
               "difficulty": "easy"
             },
             {
               "question": "Verbringst du deine Mittagspause lieber allein oder mit anderen und warum?",
-              "answer": "Ich esse gern mit meinen Mitschülern, weil wir uns dabei unterhalten können. Wenn ich sehr müde bin, habe ich aber lieber etwas Ruhe.",
+              "answer": "Ich bin gern mit meinen Mitschülern zusammen, weil wir uns unterhalten können. In der Pause möchte ich etwas essen und mich kurz ausruhen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "In der Pause möchte ich etwas essen und mich kurz ausruhen."
         },
         {
           "term": "Lehrer",
           "examples": [
             {
               "question": "Wie ist deine Deutschlehrerin?",
-              "answer": "Meine Deutschlehrerin ist freundlich und geduldig. Wenn ich eine Frage habe, hilft sie mir.",
+              "answer": "Meine Deutschlehrerin ist freundlich und geduldig. Wenn ich etwas nicht verstehe, möchte ich ohne Angst Fragen stellen können.",
               "difficulty": "easy"
             },
             {
               "question": "Was ist dir bei einem guten Lehrer wichtig und warum?",
-              "answer": "Mir ist wichtig, dass er verständlich erklärt und Fragen erlaubt. Wenn ich Fehler machen darf, traue ich mich eher, Deutsch zu sprechen.",
+              "answer": "Ein guter Lehrer sollte freundlich und geduldig sein und verständlich erklären. Wenn ich etwas nicht verstehe, möchte ich ohne Angst Fragen stellen können.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wenn ich etwas nicht verstehe, möchte ich ohne Angst Fragen stellen können."
         }
       ]
     },
@@ -569,240 +604,256 @@
           "examples": [
             {
               "question": "Wie sieht dein Zimmer aus?",
-              "answer": "Mein Zimmer ist sehr klein und eine Art Schlafbox. Dort schlafe ich und lerne Deutsch.",
+              "answer": "Mein Zimmer ist sehr klein und eine Art Schlafbox. Weil ich dort auch Deutsch lerne, hätte ich gern mehr Platz für einen kleinen Tisch.",
               "difficulty": "easy"
             },
             {
               "question": "Was möchtest du in deinem Zimmer verändern und warum?",
-              "answer": "Ich hätte gern mehr Platz für meine Sachen, weil mein Zimmer sehr klein ist. Ein kleiner Tisch zum Lernen wäre auch praktisch.",
+              "answer": "Ich möchte mein Zimmer praktischer einrichten. Weil ich dort auch Deutsch lerne, hätte ich gern mehr Platz für einen kleinen Tisch.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Weil ich dort auch Deutsch lerne, hätte ich gern mehr Platz für einen kleinen Tisch."
         },
         {
           "term": "Tagesablauf",
           "examples": [
             {
               "question": "Wie sieht dein Tagesablauf aus?",
-              "answer": "Ich stehe um sieben auf, frühstücke und gehe zum Deutschkurs. Abends koche ich und mache meine Hausaufgaben.",
+              "answer": "Ich stehe um sieben auf, frühstücke und gehe zum Deutschkurs. Am Abend koche ich und nehme mir etwas Zeit zum Deutschlernen.",
               "difficulty": "easy"
             },
             {
               "question": "Was ist an deinem Tagesablauf am Wochenende anders?",
-              "answer": "Am Wochenende stehe ich später auf und frühstücke in Ruhe. Danach treffe ich Freunde, statt zum Kurs zu gehen.",
+              "answer": "Am Wochenende stehe ich später auf und frühstücke in Ruhe. Am Abend koche ich und nehme mir etwas Zeit zum Deutschlernen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Am Abend koche ich und nehme mir etwas Zeit zum Deutschlernen."
         },
         {
           "term": "Kleidung",
           "examples": [
             {
               "question": "Welche Kleidung trägst du gern?",
-              "answer": "Ich trage gern Jeans und ein T-Shirt, weil das bequem ist. Dazu ziehe ich meistens Turnschuhe an, besonders wenn ich viel zu Fuß unterwegs bin.",
+              "answer": "Ich trage gern Jeans und ein T-Shirt, weil das bequem ist. Mir ist wichtig, dass meine Kleidung bequem ist und ordentlich aussieht.",
               "difficulty": "easy"
             },
             {
               "question": "Was ziehst du zu einem wichtigen Termin an und warum?",
-              "answer": "Zu einem wichtigen Termin trage ich ein Hemd und eine dunkle Hose. So sehe ich ordentlich aus und fühle mich trotzdem wohl.",
+              "answer": "Zu einem wichtigen Termin trage ich ein Hemd und eine dunkle Hose. Mir ist wichtig, dass meine Kleidung bequem ist und ordentlich aussieht.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Mir ist wichtig, dass meine Kleidung bequem ist und ordentlich aussieht."
         },
         {
           "term": "Taschengeld",
           "examples": [
             {
               "question": "Bekommst du Taschengeld?",
-              "answer": "Ja, ich bekomme jeden Monat Taschengeld. Kleine Dinge bezahle ich selbst, aber meine Eltern bezahlen meistens meine Kleidung.",
+              "answer": "Ja, ich bekomme jeden Monat Taschengeld. Ich lege jeden Monat etwas Geld für einen Laptop zum Lernen zur Seite.",
               "difficulty": "easy"
             },
             {
               "question": "Wofür sparst du gerade und warum?",
-              "answer": "Ich spare gerade für einen Laptop, weil ich ihn zum Lernen brauche. Deshalb kaufe ich im Moment weniger Kleidung und lege jeden Monat etwas Geld zur Seite.",
+              "answer": "Im Moment kaufe ich weniger Kleidung und achte auf meine Ausgaben. Ich lege jeden Monat etwas Geld für einen Laptop zum Lernen zur Seite.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich lege jeden Monat etwas Geld für einen Laptop zum Lernen zur Seite."
         },
         {
           "term": "Haustiere",
           "examples": [
             {
               "question": "Hast du ein Haustier?",
-              "answer": "Ja, ich habe eine Katze. Sie heißt Luna und schläft sehr viel.",
+              "answer": "Ja, ich habe eine Katze, die Luna heißt. Ein Haustier braucht jeden Tag Zeit, genug Futter und eine gute Pflege.",
               "difficulty": "easy"
             },
             {
               "question": "Was muss man beachten, wenn man ein Haustier hat?",
-              "answer": "Man muss jeden Tag Zeit für das Tier haben und ihm genug Futter geben. Außerdem braucht es Bewegung und manchmal einen Besuch beim Tierarzt.",
+              "answer": "Wenn man ein Haustier hat, muss man sich regelmäßig darum kümmern. Ein Haustier braucht jeden Tag Zeit, genug Futter und eine gute Pflege.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ein Haustier braucht jeden Tag Zeit, genug Futter und eine gute Pflege."
         },
         {
           "term": "Wohnung",
           "examples": [
             {
               "question": "Wohnst du in einer Wohnung oder in einem Haus?",
-              "answer": "Ich wohne allein in einem sehr kleinen Zimmer. Es ist eine Art Schlafbox, und die Klimaanlage läuft rund um die Uhr.",
+              "answer": "Ich wohne allein in einer sehr kleinen Schlafbox, in der die Klimaanlage rund um die Uhr läuft. Für mich sind Ruhe und eine gute Verbindung zu meinem Deutschkurs besonders wichtig.",
               "difficulty": "easy"
             },
             {
               "question": "Was ist dir bei einer neuen Wohnung besonders wichtig?",
-              "answer": "Die Wohnung sollte hell sein und nicht zu weit von meinem Kurs entfernt liegen. Eine gute Busverbindung ist mir wichtiger als ein sehr großes Wohnzimmer.",
+              "answer": "Eine neue Wohnung sollte nicht zu weit von meinem Kurs entfernt liegen. Für mich sind Ruhe und eine gute Verbindung zu meinem Deutschkurs besonders wichtig.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Für mich sind Ruhe und eine gute Verbindung zu meinem Deutschkurs besonders wichtig."
         },
         {
           "term": "Wetter",
           "examples": [
             {
               "question": "Wie ist das Wetter heute bei dir?",
-              "answer": "Heute ist es warm und sonnig. Deshalb möchte ich nach dem Kurs spazieren gehen.",
+              "answer": "Heute ist es warm und sonnig. Wenn das Wetter gut ist, gehe ich gern nach dem Kurs spazieren.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn es am Wochenende den ganzen Tag regnet?",
-              "answer": "Dann bleibe ich oft zu Hause und koche etwas mit meiner Familie. Manchmal gehe ich mit Freunden ins Kino, weil wir dort nicht nass werden.",
+              "answer": "Wenn es den ganzen Tag regnet, bleibe ich zu Hause und koche etwas oder sehe einen Film. Wenn das Wetter gut ist, gehe ich gern nach dem Kurs spazieren.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wenn das Wetter gut ist, gehe ich gern nach dem Kurs spazieren."
         },
         {
           "term": "Einkaufen",
           "examples": [
             {
               "question": "Wo kaufst du normalerweise ein?",
-              "answer": "Lebensmittel kaufe ich meistens im Supermarkt in der Nähe. Obst kaufe ich auch gern auf dem Markt.",
+              "answer": "Lebensmittel kaufe ich meistens im Supermarkt in der Nähe. Mir ist wichtig, dass die Sachen gut sind und nicht zu viel kosten.",
               "difficulty": "easy"
             },
             {
               "question": "Kaufst du lieber im Geschäft oder im Internet ein und warum?",
-              "answer": "Kleidung kaufe ich lieber im Geschäft, weil ich sie dort anprobieren kann. Bücher bestelle ich manchmal im Internet, wenn ich genau weiß, welches Buch ich möchte.",
+              "answer": "Kleidung kaufe ich lieber im Geschäft, weil ich sie dort anprobieren kann. Mir ist wichtig, dass die Sachen gut sind und nicht zu viel kosten.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Mir ist wichtig, dass die Sachen gut sind und nicht zu viel kosten."
         },
         {
           "term": "Verkehrsmittel",
           "examples": [
             {
               "question": "Welche Verkehrsmittel benutzt du oft?",
-              "answer": "Ich fahre meistens mit dem Bus zum Kurs. Kurze Wege gehe ich zu Fuß.",
+              "answer": "Ich fahre meistens mit dem Bus zum Kurs und gehe kurze Wege zu Fuß. Unterwegs kann ich etwas lesen oder Musik hören und muss nicht selbst fahren.",
               "difficulty": "easy"
             },
             {
               "question": "Welches Verkehrsmittel ist für deinen Alltag am praktischsten und warum?",
-              "answer": "Für mich ist der Bus am praktischsten, weil er direkt vor meinem Haus hält. Ich muss nicht selbst fahren und kann unterwegs etwas lesen.",
+              "answer": "Für mich ist der Bus am praktischsten, weil die Haltestelle in meiner Nähe ist. Unterwegs kann ich etwas lesen oder Musik hören und muss nicht selbst fahren.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Unterwegs kann ich etwas lesen oder Musik hören und muss nicht selbst fahren."
         },
         {
           "term": "Tiere",
           "examples": [
             {
               "question": "Welche Tiere magst du besonders?",
-              "answer": "Ich mag besonders Hunde, weil sie freundlich und aktiv sind. Ich gehe gern mit dem Hund meiner Schwester spazieren.",
+              "answer": "Ich mag besonders Hunde, weil sie freundlich und aktiv sind. Mir ist wichtig, dass Tiere genug Futter bekommen und gut behandelt werden.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du auf der Straße ein Tier ohne Besitzer findest?",
-              "answer": "Ich frage zuerst die Leute in der Nähe, ob sie das Tier kennen. Wenn niemand helfen kann, rufe ich ein Tierheim an und frage, was ich tun soll.",
+              "answer": "Ich frage zuerst die Leute in der Nähe und rufe ein Tierheim an, wenn niemand das Tier kennt. Mir ist wichtig, dass Tiere genug Futter bekommen und gut behandelt werden.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Mir ist wichtig, dass Tiere genug Futter bekommen und gut behandelt werden."
         },
         {
           "term": "Ärger",
           "examples": [
             {
               "question": "Worüber ärgerst du dich manchmal?",
-              "answer": "Ich ärgere mich manchmal über laute Musik in der Nacht. Dann kann ich nicht gut schlafen.",
+              "answer": "Ich ärgere mich über laute Musik in der Nacht, weil ich dann nicht gut schlafen kann. Ich mache eine kurze Pause, damit ich danach ruhiger über das Problem sprechen kann.",
               "difficulty": "easy"
             },
             {
               "question": "Wie bleibst du ruhig, wenn du dich über etwas ärgerst?",
-              "answer": "Ich atme tief durch und mache eine kurze Pause. Danach kann ich meistens ruhiger über das Problem sprechen.",
+              "answer": "Wenn ich mich ärgere, atme ich zuerst tief durch. Ich mache eine kurze Pause, damit ich danach ruhiger über das Problem sprechen kann.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich mache eine kurze Pause, damit ich danach ruhiger über das Problem sprechen kann."
         },
         {
           "term": "Ausruhen",
           "examples": [
             {
               "question": "Wann ruhst du dich aus?",
-              "answer": "Ich ruhe mich meistens am Abend aus, wenn ich mit meinen Hausaufgaben fertig bin. Dann höre ich Musik oder liege auf dem Sofa.",
+              "answer": "Ich ruhe mich meistens am Abend aus, wenn ich mit meinen Hausaufgaben fertig bin. Dabei höre ich gern Musik, weil ich mich dann gut entspannen kann.",
               "difficulty": "easy"
             },
             {
               "question": "Warum ist es wichtig, sich nach einem anstrengenden Tag auszuruhen?",
-              "answer": "Nach einem anstrengenden Tag brauche ich eine Pause, damit ich wieder Energie habe. Wenn ich mich gut erhole, kann ich mich am nächsten Tag besser konzentrieren.",
+              "answer": "Nach einem anstrengenden Tag brauche ich eine Pause, damit ich wieder Energie habe. Dabei höre ich gern Musik, weil ich mich dann gut entspannen kann.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Dabei höre ich gern Musik, weil ich mich dann gut entspannen kann."
         },
         {
           "term": "Garten",
           "examples": [
             {
               "question": "Hast du einen Garten?",
-              "answer": "Nein, ich habe keinen Garten, weil ich in einem kleinen Zimmer wohne. Deshalb gehe ich gern im Park spazieren.",
+              "answer": "Nein, ich habe keinen Garten, weil ich in einem kleinen Zimmer wohne. Ich verbringe gern Zeit draußen, weil ich mich dort gut entspannen kann.",
               "difficulty": "easy"
             },
             {
               "question": "Was würdest du gern machen, wenn du einen Garten hättest?",
-              "answer": "Ich würde gern Gemüse und Blumen pflanzen. Außerdem würde ich dort mit meiner Familie essen, weil wir gern Zeit zusammen verbringen.",
+              "answer": "Ich würde gern Gemüse und Blumen pflanzen. Ich verbringe gern Zeit draußen, weil ich mich dort gut entspannen kann.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich verbringe gern Zeit draußen, weil ich mich dort gut entspannen kann."
         },
         {
           "term": "Haushalt",
           "examples": [
             {
               "question": "Welche Aufgaben machst du im Haushalt?",
-              "answer": "Ich räume mein Zimmer auf und wasche meine Kleidung. Außerdem putze ich regelmäßig, weil ich allein wohne.",
+              "answer": "Ich räume mein Zimmer auf und wasche meine Kleidung. Ich wohne allein und finde es wichtig, dass mein Zimmer sauber und ordentlich ist.",
               "difficulty": "easy"
             },
             {
               "question": "Welche Aufgaben im Haushalt machst du gern und welche nicht?",
-              "answer": "Ich koche gern, weil ich dabei neue Gerichte ausprobieren kann. Putzen mache ich nicht so gern, aber ich finde ein sauberes Zimmer wichtig.",
+              "answer": "Ich koche gern, aber Putzen mache ich nicht so gern. Ich wohne allein und finde es wichtig, dass mein Zimmer sauber und ordentlich ist.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich wohne allein und finde es wichtig, dass mein Zimmer sauber und ordentlich ist."
         },
         {
           "term": "Feierabend",
           "examples": [
             {
               "question": "Was machst du nach Feierabend?",
-              "answer": "Nach Feierabend möchte ich mich zuerst etwas ausruhen. Danach koche ich und höre Musik.",
+              "answer": "Nach Feierabend möchte ich mich zuerst etwas ausruhen. Danach koche ich etwas und höre Musik, damit ich mich gut entspannen kann.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du nach Feierabend, wenn du einen anstrengenden Tag hattest?",
-              "answer": "Dann gehe ich gern kurz spazieren, weil mir frische Luft guttut. Danach esse ich etwas und gehe früh ins Bett.",
+              "answer": "Dann gehe ich gern kurz spazieren, weil mir frische Luft guttut. Danach koche ich etwas und höre Musik, damit ich mich gut entspannen kann.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Danach koche ich etwas und höre Musik, damit ich mich gut entspannen kann."
         },
         {
           "term": "Stadt",
           "examples": [
             {
               "question": "In welcher Stadt wohnst du?",
-              "answer": "Ich wohne in Ho-Chi-Minh-Stadt. Hier gibt es viele Geschäfte und Cafés.",
+              "answer": "Ich wohne in Ho-Chi-Minh-Stadt. Es gibt viele Geschäfte und Cafés in meiner Nähe, aber ich wünsche mir weniger Verkehr.",
               "difficulty": "easy"
             },
             {
               "question": "Was gefällt dir an deiner Stadt und was würdest du gern ändern?",
-              "answer": "Mir gefällt, dass ich viele Dinge in der Nähe erledigen kann. Ich wünsche mir aber weniger Verkehr, weil es auf den Straßen oft laut und voll ist.",
+              "answer": "Mir gefällt, dass ich viele Dinge in meiner Nähe erledigen kann. Es gibt viele Geschäfte und Cafés in meiner Nähe, aber ich wünsche mir weniger Verkehr.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Es gibt viele Geschäfte und Cafés in meiner Nähe, aber ich wünsche mir weniger Verkehr."
         }
       ]
     },
@@ -816,105 +867,112 @@
           "examples": [
             {
               "question": "Wer kocht bei dir zu Hause?",
-              "answer": "Ich wohne allein und koche oft selbst. Wenn ich meine Eltern besuche, koche ich gern mit meiner Familie.",
+              "answer": "Ich wohne allein und koche oft selbst. Wenn ich meine Eltern besuche, koche und esse ich gern mit meiner Familie.",
               "difficulty": "easy"
             },
             {
               "question": "Isst du lieber zu Hause oder im Restaurant und warum?",
-              "answer": "Ich esse lieber zu Hause, weil ich dort selbst auswählen kann, was ich koche. Außerdem ist es günstiger und wir können in Ruhe zusammen essen.",
+              "answer": "Ich esse lieber zu Hause, weil ich selbst kochen kann und es günstiger ist. Wenn ich meine Eltern besuche, koche und esse ich gern mit meiner Familie.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wenn ich meine Eltern besuche, koche und esse ich gern mit meiner Familie."
         },
         {
           "term": "Lieblingsessen",
           "examples": [
             {
               "question": "Was ist dein Lieblingsessen?",
-              "answer": "Mein Lieblingsessen ist Pho. Besonders gern esse ich die Suppe, die meine Mutter kocht.",
+              "answer": "Mein Lieblingsessen ist Pho, eine Suppe, die meine Mutter besonders gut kocht. Sie erinnert mich an die gemeinsamen Mahlzeiten mit meiner Familie.",
               "difficulty": "easy"
             },
             {
               "question": "Warum magst du dein Lieblingsessen besonders gern?",
-              "answer": "Ich mag Pho besonders gern, weil die Suppe frisch und würzig schmeckt. Sie erinnert mich auch an die gemeinsamen Mahlzeiten mit meiner Familie.",
+              "answer": "Ich mag Pho besonders gern, weil die Suppe frisch und würzig schmeckt. Sie erinnert mich an die gemeinsamen Mahlzeiten mit meiner Familie.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Sie erinnert mich an die gemeinsamen Mahlzeiten mit meiner Familie."
         },
         {
           "term": "Lieblingsgetränke",
           "examples": [
             {
               "question": "Was trinkst du am liebsten?",
-              "answer": "Am liebsten trinke ich Wasser und ungesüßten Tee, weil diese Getränke keinen Zucker enthalten. Im Sommer nehme ich immer eine Flasche Wasser mit zum Kurs.",
+              "answer": "Am liebsten trinke ich Wasser und ungesüßten Tee. Ich mag Getränke ohne Zucker und nehme immer eine Flasche Wasser mit zum Kurs.",
               "difficulty": "easy"
             },
             {
               "question": "Was trinkst du an heißen Tagen und warum?",
-              "answer": "An heißen Tagen trinke ich gern kühles Wasser mit Zitrone. Es schmeckt frisch und enthält keinen Zucker.",
+              "answer": "An heißen Tagen trinke ich gern kühles Wasser mit Zitrone. Ich mag Getränke ohne Zucker und nehme immer eine Flasche Wasser mit zum Kurs.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich mag Getränke ohne Zucker und nehme immer eine Flasche Wasser mit zum Kurs."
         },
         {
           "term": "Frühstück",
           "examples": [
             {
               "question": "Was isst du zum Frühstück?",
-              "answer": "Zum Frühstück esse ich ein Brötchen mit Butter und Obst. Dazu trinke ich eine Tasse Tee, bevor ich zum Deutschkurs fahre.",
+              "answer": "Zum Frühstück esse ich ein Brötchen mit Butter und Obst und trinke eine Tasse Tee. So habe ich im Unterricht mehr Energie und kann mich besser konzentrieren.",
               "difficulty": "easy"
             },
             {
               "question": "Warum ist Frühstück für dich wichtig?",
-              "answer": "Wenn ich frühstücke, habe ich im Unterricht mehr Energie. Ohne Frühstück bekomme ich schnell Hunger und kann mich nicht so gut konzentrieren.",
+              "answer": "Frühstück ist mir wichtig, deshalb esse ich morgens ein Brötchen mit Butter und Obst. So habe ich im Unterricht mehr Energie und kann mich besser konzentrieren.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "So habe ich im Unterricht mehr Energie und kann mich besser konzentrieren."
         },
         {
           "term": "Kochen",
           "examples": [
             {
               "question": "Kochst du gern?",
-              "answer": "Ja, ich koche gern Reis mit Gemüse und Hähnchen. Wenn ich meine Eltern besuche, bereite ich gern etwas Leckeres für sie zu.",
+              "answer": "Ja, ich koche gern Reis mit Gemüse und Hähnchen, besonders für meine Familie. Wenn wir zusammen kochen, helfen alle mit, und danach essen wir in Ruhe.",
               "difficulty": "easy"
             },
             {
               "question": "Was kochst du, wenn Freunde zu Besuch kommen?",
-              "answer": "Ich koche gern Reis mit Gemüse und Hähnchen, weil ich das gut vorbereiten kann. Meine Freunde helfen beim Schneiden, und danach essen wir zusammen.",
+              "answer": "Wenn Freunde kommen, koche ich gern Reis mit Gemüse und Hähnchen, weil ich das gut vorbereiten kann. Wenn wir zusammen kochen, helfen alle mit, und danach essen wir in Ruhe.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wenn wir zusammen kochen, helfen alle mit, und danach essen wir in Ruhe."
         },
         {
           "term": "Ernährung",
           "examples": [
             {
               "question": "Möchtest du weniger Fleisch essen?",
-              "answer": "Ich möchte weniger Fleisch essen, weil mir Tiere und die Umwelt wichtig sind. Deshalb koche ich oft mit Gemüse und probiere neue Gerichte ohne Fleisch aus.",
+              "answer": "Ja, ich möchte weniger Fleisch essen, weil mir Tiere und die Umwelt wichtig sind. Deshalb esse ich oft Obst und Gemüse und trinke viel Wasser.",
               "difficulty": "easy"
             },
             {
               "question": "Wie versuchst du, dich im Alltag gesund zu ernähren?",
-              "answer": "Ich esse jeden Tag Obst und Gemüse und trinke viel Wasser. Wenn ich wenig Zeit habe, bereite ich mir am Abend etwas für den nächsten Tag vor.",
+              "answer": "Ich versuche, mich gesund zu ernähren, und bereite mir oft selbst etwas zu. Deshalb esse ich oft Obst und Gemüse und trinke viel Wasser.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Deshalb esse ich oft Obst und Gemüse und trinke viel Wasser."
         },
         {
           "term": "Abendessen",
           "examples": [
             {
               "question": "Was isst du meistens zum Abendessen?",
-              "answer": "Meistens esse ich Reis mit Gemüse und Hähnchen. Dazu trinke ich Wasser.",
+              "answer": "Meistens esse ich Reis mit Gemüse und Hähnchen. Dazu trinke ich Wasser, und wenn etwas übrig bleibt, esse ich es am nächsten Tag.",
               "difficulty": "easy"
             },
             {
               "question": "Was kochst du zum Abendessen, wenn du wenig Zeit hast?",
-              "answer": "Dann bereite ich Reis mit Eiern und Gemüse zu, weil das schnell geht. Wenn ich noch etwas vom Mittagessen übrig habe, wärme ich es auf.",
+              "answer": "Dann bereite ich Reis mit Eiern und Gemüse zu, weil das schnell geht. Dazu trinke ich Wasser, und wenn etwas übrig bleibt, esse ich es am nächsten Tag.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Dazu trinke ich Wasser, und wenn etwas übrig bleibt, esse ich es am nächsten Tag."
         }
       ]
     },
@@ -928,255 +986,272 @@
           "examples": [
             {
               "question": "Was machst du in deiner Freizeit?",
-              "answer": "In meiner Freizeit ruhe ich mich gern zu Hause aus. Dabei höre ich Musik oder sehe einen Film.",
+              "answer": "In meiner Freizeit ruhe ich mich gern zu Hause aus. Dabei höre ich gern Musik, weil ich mich dann schnell entspannen kann.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du nur wenig Freizeit hast?",
-              "answer": "Dann gehe ich kurz spazieren oder höre Musik, weil ich dabei schnell entspannen kann. Für lange Ausflüge nehme ich mir am Wochenende Zeit.",
+              "answer": "Wenn ich nur wenig Freizeit habe, mache ich eine kurze Pause zu Hause. Dabei höre ich gern Musik, weil ich mich dann schnell entspannen kann.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Dabei höre ich gern Musik, weil ich mich dann schnell entspannen kann."
         },
         {
           "term": "Hobbys",
           "examples": [
             {
               "question": "Was machst du am liebsten in deiner Freizeit?",
-              "answer": "Am liebsten fahre ich am Wochenende mit Freunden Fahrrad. Ich höre auch gern Musik, besonders wenn ich mich zu Hause entspannen möchte.",
+              "answer": "Am liebsten fahre ich am Wochenende mit Freunden Fahrrad. In meiner Freizeit möchte ich mich entspannen und auch etwas Neues ausprobieren.",
               "difficulty": "easy"
             },
             {
               "question": "Welches neue Hobby möchtest du ausprobieren und warum?",
-              "answer": "Ich möchte gern fotografieren lernen, weil ich auf Reisen schöne Bilder machen möchte. Zuerst möchte ich mit meinem Handy üben.",
+              "answer": "Ich möchte gern fotografieren lernen, weil ich auf Reisen schöne Bilder machen möchte. In meiner Freizeit möchte ich mich entspannen und auch etwas Neues ausprobieren.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "In meiner Freizeit möchte ich mich entspannen und auch etwas Neues ausprobieren."
         },
         {
           "term": "Sport",
           "examples": [
             {
               "question": "Welchen Sport machst du gern?",
-              "answer": "Ich spiele gern Badminton und gehe oft spazieren. Zweimal pro Woche mache ich Sport, weil Bewegung gesund ist.",
+              "answer": "Ich spiele gern Badminton und gehe oft spazieren. Zweimal pro Woche mache ich Sport, weil Bewegung gesund ist und Spaß macht.",
               "difficulty": "easy"
             },
             {
               "question": "Fährst du lieber Fahrrad oder spielst du lieber Badminton und warum?",
-              "answer": "Mit Freunden spiele ich lieber Badminton, weil wir dabei viel lachen. Wenn ich allein bin, fahre ich lieber Fahrrad und genieße die frische Luft.",
+              "answer": "Mit Freunden spiele ich lieber Badminton, weil wir dabei viel lachen. Zweimal pro Woche mache ich Sport, weil Bewegung gesund ist und Spaß macht.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Zweimal pro Woche mache ich Sport, weil Bewegung gesund ist und Spaß macht."
         },
         {
           "term": "Musik",
           "examples": [
             {
               "question": "Welche Musik hörst du gern?",
-              "answer": "Ich höre gern Rap, besonders deutschen Rap. Wenn ich diese Musik höre, bekomme ich gute Laune.",
+              "answer": "Ich höre gern Rap, besonders auf dem Weg zum Deutschkurs. Am liebsten höre ich deutschen Rap, weil ich dabei gute Laune bekomme und mich entspannen kann.",
               "difficulty": "easy"
             },
             {
               "question": "Wann hilft dir Musik besonders und warum?",
-              "answer": "Musik hilft mir besonders nach einem stressigen Tag, weil ich dabei entspannen kann. Beim Lernen höre ich aber lieber keine Musik, damit ich mich gut konzentriere.",
+              "answer": "Musik hilft mir besonders nach einem stressigen Tag. Am liebsten höre ich deutschen Rap, weil ich dabei gute Laune bekomme und mich entspannen kann.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Am liebsten höre ich deutschen Rap, weil ich dabei gute Laune bekomme und mich entspannen kann."
         },
         {
           "term": "Handy",
           "examples": [
             {
               "question": "Wofür benutzt du dein Handy?",
-              "answer": "Ich schreibe Nachrichten, höre Musik und lerne Deutsch mit einer App. Beim Warten auf den Bus wiederhole ich oft ein paar neue Wörter.",
+              "answer": "Ich benutze mein Handy mehrmals am Tag, besonders unterwegs. Mein Handy ist besonders praktisch, weil ich damit Nachrichten schreiben und Deutsch üben kann.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du dein Handy zu Hause vergessen hast?",
-              "answer": "Wenn ich es nicht dringend brauche, hole ich es erst am Abend. Für einen wichtigen Anruf bitte ich einen Freund, mir sein Handy kurz zu leihen.",
+              "answer": "Wenn ich mein Handy vergessen habe, hole ich es erst am Abend oder leihe mir für einen wichtigen Anruf kurz eins. Mein Handy ist besonders praktisch, weil ich damit Nachrichten schreiben und Deutsch üben kann.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Mein Handy ist besonders praktisch, weil ich damit Nachrichten schreiben und Deutsch üben kann."
         },
         {
           "term": "Internet",
           "examples": [
             {
               "question": "Wie lange bist du täglich im Internet?",
-              "answer": "Ich bin täglich ungefähr zwei Stunden im Internet. Meistens suche ich Informationen und schaue Videos, manchmal telefoniere ich auch mit meiner Familie.",
+              "answer": "Ich bin täglich ungefähr zwei Stunden im Internet. Ich möchte es vor allem zum Lernen und für den Kontakt mit meiner Familie nutzen.",
               "difficulty": "easy"
             },
             {
               "question": "Was findest du am Internet gut und was stört dich?",
-              "answer": "Ich finde gut, dass ich schnell Informationen finden und mit meiner Familie sprechen kann. Mich stört aber, dass ich manchmal zu viel Zeit mit kurzen Videos verbringe.",
+              "answer": "Ich finde gut, dass ich schnell Informationen finde, aber kurze Videos kosten mich manchmal zu viel Zeit. Ich möchte es vor allem zum Lernen und für den Kontakt mit meiner Familie nutzen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich möchte es vor allem zum Lernen und für den Kontakt mit meiner Familie nutzen."
         },
         {
           "term": "Computer",
           "examples": [
             {
               "question": "Wofür brauchst du den Computer?",
-              "answer": "Ich suche Informationen im Internet, schreibe Texte und spiele manchmal Computerspiele. Für längere Hausaufgaben benutze ich lieber den Computer als mein Handy.",
+              "answer": "Ich suche Informationen im Internet, schreibe Texte und spiele manchmal Computerspiele. Auf dem großen Bildschirm kann ich meine Aufgaben besser lesen und bearbeiten.",
               "difficulty": "easy"
             },
             {
               "question": "Warum benutzt du zum Lernen einen Computer statt nur dein Handy?",
-              "answer": "Auf dem Computer kann ich längere Texte leichter lesen und schreiben. Außerdem sehe ich die Aufgaben besser, weil der Bildschirm größer ist.",
+              "answer": "Zum Lernen benutze ich lieber einen Computer als mein Handy. Auf dem großen Bildschirm kann ich meine Aufgaben besser lesen und bearbeiten.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Auf dem großen Bildschirm kann ich meine Aufgaben besser lesen und bearbeiten."
         },
         {
           "term": "Computerspiele",
           "examples": [
             {
               "question": "Welche Computerspiele findest du gut?",
-              "answer": "Ich finde Strategiespiele gut, weil ich dabei nachdenken und planen muss. Am Wochenende spiele ich manchmal mit einem Freund, aber wir machen auch regelmäßig Pausen.",
+              "answer": "Ich finde Strategiespiele gut, weil ich dabei nachdenken und planen muss. Ich spiele gern mit einem Freund, weil wir dabei zusammen Aufgaben lösen können.",
               "difficulty": "easy"
             },
             {
               "question": "Spielst du lieber allein oder mit Freunden und warum?",
-              "answer": "Ich spiele lieber mit Freunden, weil wir uns dabei unterhalten und zusammen Aufgaben lösen können. Wir spielen meistens nur eine Stunde, damit noch Zeit für andere Dinge bleibt.",
+              "answer": "Ich spiele lieber mit Freunden als allein, damit wir uns dabei unterhalten können. Ich spiele gern mit einem Freund, weil wir dabei zusammen Aufgaben lösen können.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich spiele gern mit einem Freund, weil wir dabei zusammen Aufgaben lösen können."
         },
         {
           "term": "Telefonieren",
           "examples": [
             {
               "question": "Wie oft telefonierst du mit dem Handy?",
-              "answer": "Ich telefoniere fast jeden Tag mit meiner Familie, meistens am Abend. So kann ich erzählen, wie mein Tag war, und höre auch die Neuigkeiten von zu Hause.",
+              "answer": "Ich telefoniere fast jeden Tag mit meiner Familie, meistens am Abend. Im Gespräch kann ich direkt nachfragen und von meinem Alltag erzählen.",
               "difficulty": "easy"
             },
             {
               "question": "Wann rufst du lieber an, statt eine Nachricht zu schreiben?",
-              "answer": "Ich rufe an, wenn etwas dringend ist oder ich viel erzählen möchte. Im Gespräch kann ich direkt nachfragen und bekomme schneller eine Antwort.",
+              "answer": "Ich rufe an, wenn etwas dringend ist oder ich viel erzählen möchte. Im Gespräch kann ich direkt nachfragen und von meinem Alltag erzählen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Im Gespräch kann ich direkt nachfragen und von meinem Alltag erzählen."
         },
         {
           "term": "Nachrichten",
           "examples": [
             {
               "question": "Wem schreibst du oft Nachrichten?",
-              "answer": "Ich schreibe meinen Freunden oft Nachrichten. Wir planen damit unsere Treffen und schicken uns manchmal lustige Fotos.",
+              "answer": "Ich schreibe meinen Freunden oft Nachrichten. Mir ist wichtig, dass wir einander gut verstehen und unsere Treffen klar planen.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du eine Nachricht nicht richtig verstehst?",
-              "answer": "Ich frage die Person, was sie genau meint. Wenn die Erklärung sehr lang ist, telefoniere ich lieber kurz mit ihr.",
+              "answer": "Wenn ich eine Nachricht nicht verstehe, frage ich nach oder rufe die Person kurz an. Mir ist wichtig, dass wir einander gut verstehen und unsere Treffen klar planen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Mir ist wichtig, dass wir einander gut verstehen und unsere Treffen klar planen."
         },
         {
           "term": "Zeitschriften",
           "examples": [
             {
               "question": "Welche Zeitschriften liest du gern?",
-              "answer": "Ich lese gern Reisezeitschriften. Dort finde ich Ideen für meinen nächsten Urlaub.",
+              "answer": "Ich lese gern Reisezeitschriften. Darin finde ich interessante Orte und Ideen für meinen nächsten Urlaub.",
               "difficulty": "easy"
             },
             {
               "question": "Liest du lieber auf Papier oder auf dem Handy und warum?",
-              "answer": "Ich lese lieber auf Papier, weil ich dann nicht ständig auf mein Handy schaue. Auf Reisen lese ich aber oft digital, damit ich weniger tragen muss.",
+              "answer": "Reisezeitschriften lese ich lieber auf Papier, weil ich dann nicht ständig auf mein Handy schaue. Darin finde ich interessante Orte und Ideen für meinen nächsten Urlaub.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Darin finde ich interessante Orte und Ideen für meinen nächsten Urlaub."
         },
         {
           "term": "Medien",
           "examples": [
             {
               "question": "Wie informierst du dich über aktuelle Nachrichten?",
-              "answer": "Ich lese meistens kurze Nachrichten im Internet. Manchmal sehe ich auch Nachrichten im Fernsehen.",
+              "answer": "Ich lese meistens kurze Nachrichten im Internet. Besonders kurze Videos finde ich praktisch, weil ich sie mehrmals ansehen kann.",
               "difficulty": "easy"
             },
             {
               "question": "Welche Medien helfen dir beim Deutschlernen und wie benutzt du sie?",
-              "answer": "Kurze Videos helfen mir, neue Wörter und die Aussprache zu üben. Ich höre einen Satz mehrmals und spreche ihn dann laut nach.",
+              "answer": "Ich benutze kurze Videos zum Deutschlernen und spreche nützliche Sätze laut nach. Besonders kurze Videos finde ich praktisch, weil ich sie mehrmals ansehen kann.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Besonders kurze Videos finde ich praktisch, weil ich sie mehrmals ansehen kann."
         },
         {
           "term": "Langeweile",
           "examples": [
             {
               "question": "Wann langweilst du dich?",
-              "answer": "Ich langweile mich manchmal, wenn ich lange auf den Bus warten muss. Besonders langweilig ist es, wenn ich allein bin.",
+              "answer": "Ich langweile mich manchmal, wenn ich lange auf den Bus warten muss. Ein kurzer Spaziergang oder ein Gespräch mit Freunden hilft mir gegen Langeweile.",
               "difficulty": "easy"
             },
             {
               "question": "Was empfiehlst du einem Freund, der sich zu Hause langweilt?",
-              "answer": "Ich empfehle ihm, ein einfaches Rezept auszuprobieren oder einen Freund anzurufen. Wenn das Wetter gut ist, können wir auch zusammen spazieren gehen.",
+              "answer": "Ich empfehle einem Freund, kurz nach draußen zu gehen oder jemanden anzurufen. Ein kurzer Spaziergang oder ein Gespräch mit Freunden hilft mir gegen Langeweile.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ein kurzer Spaziergang oder ein Gespräch mit Freunden hilft mir gegen Langeweile."
         },
         {
           "term": "Bücher",
           "examples": [
             {
               "question": "Welche Bücher liest du gern?",
-              "answer": "Ich lese gern einfache Bücher auf Deutsch. Dabei lerne ich neue Wörter und übe das Lesen.",
+              "answer": "Ich lese gern einfache Bücher auf Deutsch. Nützliche neue Wörter schreibe ich mit einem Beispielsatz auf und wiederhole sie später.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du in einem Buch viele Wörter nicht verstehst?",
-              "answer": "Zuerst versuche ich, den Inhalt ohne Wörterbuch zu verstehen. Wichtige Wörter schlage ich nach und schreibe sie mit einem Beispielsatz auf.",
+              "answer": "Wenn ich viele Wörter nicht verstehe, versuche ich zuerst, den Inhalt zu verstehen, und schlage dann wichtige Wörter nach. Nützliche neue Wörter schreibe ich mit einem Beispielsatz auf und wiederhole sie später.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Nützliche neue Wörter schreibe ich mit einem Beispielsatz auf und wiederhole sie später."
         },
         {
           "term": "Fernsehen",
           "examples": [
             {
               "question": "Siehst du oft fern?",
-              "answer": "Ich sehe nur selten fern. Meistens schaue ich kurze Videos auf meinem Handy.",
+              "answer": "Ich sehe nur selten fern und schaue meistens Videos auf meinem Handy. Am liebsten schaue ich kurze Sendungen auf Deutsch, um die Sprache im Alltag besser zu verstehen.",
               "difficulty": "easy"
             },
             {
               "question": "Welche Sendungen helfen dir beim Deutschlernen und wie benutzt du sie?",
-              "answer": "Ich schaue gern einfache Sendungen mit deutschen Untertiteln. Wenn ich einen nützlichen Satz höre, halte ich das Video an und spreche ihn nach.",
+              "answer": "Sendungen mit deutschen Untertiteln helfen mir, und nützliche Sätze spreche ich laut nach. Am liebsten schaue ich kurze Sendungen auf Deutsch, um die Sprache im Alltag besser zu verstehen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Am liebsten schaue ich kurze Sendungen auf Deutsch, um die Sprache im Alltag besser zu verstehen."
         },
         {
           "term": "Café",
           "examples": [
             {
               "question": "Gehst du gern ins Café?",
-              "answer": "Ja, ich treffe mich manchmal mit einem Freund in einem Café. Dort trinken wir etwas und lernen zusammen Deutsch.",
+              "answer": "Ja, ich treffe mich manchmal mit einem Freund in einem ruhigen Café. Wir trinken etwas und üben zusammen Deutsch, weil wir uns dabei gegenseitig helfen können.",
               "difficulty": "easy"
             },
             {
               "question": "Warum lernst du manchmal lieber im Café als zu Hause?",
-              "answer": "Im Café kann ich zusammen mit meinem Freund üben und ihm Fragen stellen. Wir suchen uns einen ruhigen Platz, damit wir uns gut konzentrieren können.",
+              "answer": "Im Café kann ich mit meinem Freund lernen und ihm Fragen stellen. Wir trinken etwas und üben zusammen Deutsch, weil wir uns dabei gegenseitig helfen können.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wir trinken etwas und üben zusammen Deutsch, weil wir uns dabei gegenseitig helfen können."
         },
         {
           "term": "Filme",
           "examples": [
             {
               "question": "Welche Filme siehst du gern?",
-              "answer": "Ich sehe gern lustige Filme. Dabei kann ich lachen und mich entspannen.",
+              "answer": "Ich sehe gern Filme zu Hause, besonders am Abend. Am liebsten schaue ich lustige Filme, weil ich dabei lachen und mich entspannen kann.",
               "difficulty": "easy"
             },
             {
               "question": "Siehst du Filme lieber im Kino oder zu Hause und warum?",
-              "answer": "Ich sehe Filme lieber zu Hause, weil das günstiger ist. Außerdem kann ich eine Pause machen, wenn ich etwas nicht verstehe oder müde bin.",
+              "answer": "Ich sehe Filme lieber zu Hause, weil das günstiger ist und ich jederzeit eine Pause machen kann. Am liebsten schaue ich lustige Filme, weil ich dabei lachen und mich entspannen kann.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Am liebsten schaue ich lustige Filme, weil ich dabei lachen und mich entspannen kann."
         }
       ]
     },
@@ -1190,112 +1265,119 @@
           "examples": [
             {
               "question": "Wie feierst du deinen Geburtstag?",
-              "answer": "Meistens lade ich ein paar Freunde ein. Wir essen zusammen und spielen Spiele.",
+              "answer": "An meinem Geburtstag lade ich gern ein paar Freunde ein. Wir kochen zusammen und haben viel Zeit zum Reden, ohne viel Geld auszugeben.",
               "difficulty": "easy"
             },
             {
               "question": "Wie möchtest du deinen nächsten Geburtstag feiern und warum?",
-              "answer": "Ich möchte mit ein paar Freunden zusammen kochen und danach einen Film ansehen. Das ist nicht teuer und wir haben viel Zeit zum Reden.",
+              "answer": "Meinen nächsten Geburtstag möchte ich mit ein paar Freunden zu Hause feiern. Wir kochen zusammen und haben viel Zeit zum Reden, ohne viel Geld auszugeben.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wir kochen zusammen und haben viel Zeit zum Reden, ohne viel Geld auszugeben."
         },
         {
           "term": "Geschenke",
           "examples": [
             {
               "question": "Was hast du zu deinem letzten Geburtstag bekommen?",
-              "answer": "Ich habe Kopfhörer von meiner Schwester bekommen. Ich benutze sie jeden Tag.",
+              "answer": "Ich habe Kopfhörer von meiner Schwester bekommen. Ich finde Geschenke besonders schön, wenn sie im Alltag nützlich sind.",
               "difficulty": "easy"
             },
             {
               "question": "Wie suchst du ein passendes Geschenk für jemanden aus?",
-              "answer": "Ich überlege zuerst, was die Person gern macht und was sie braucht. Manchmal frage ich ihre Familie, damit ich etwas Passendes finde.",
+              "answer": "Ich überlege zuerst, was die Person gern macht und was sie braucht. Ich finde Geschenke besonders schön, wenn sie im Alltag nützlich sind.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich finde Geschenke besonders schön, wenn sie im Alltag nützlich sind."
         },
         {
           "term": "Wochenende",
           "examples": [
             {
               "question": "Was machst du am Wochenende?",
-              "answer": "Am Wochenende gehe ich gern aus. Manchmal treffe ich einen Freund in einem Café, und wir lernen zusammen Deutsch.",
+              "answer": "Am Wochenende gehe ich gern aus und treffe einen Freund. Wir treffen uns gern in einem Café und lernen dort zusammen Deutsch.",
               "difficulty": "easy"
             },
             {
               "question": "Wie sieht ein schönes Wochenende für dich aus?",
-              "answer": "Am Samstag treffe ich gern Freunde und mache etwas draußen. Am Sonntag möchte ich Zeit für meine Familie haben und mich auf die neue Woche vorbereiten.",
+              "answer": "Ein schönes Wochenende bedeutet für mich Zeit mit Freunden und meiner Familie. Wir treffen uns gern in einem Café und lernen dort zusammen Deutsch.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wir treffen uns gern in einem Café und lernen dort zusammen Deutsch."
         },
         {
           "term": "Letztes Wochenende",
           "examples": [
             {
               "question": "Was hast du am letzten Wochenende gemacht?",
-              "answer": "Am Samstag habe ich Freunde getroffen. Am Sonntag habe ich Deutsch gelernt und für meine Familie gekocht.",
+              "answer": "Am letzten Wochenende habe ich mit einem Freund Deutsch gelernt und für meine Familie gekocht. Besonders schön fand ich das gemeinsame Lernen, weil wir uns gegenseitig geholfen haben.",
               "difficulty": "easy"
             },
             {
               "question": "Was hat dir am letzten Wochenende besonders gefallen und warum?",
-              "answer": "Mir hat das gemeinsame Lernen mit meinem Freund besonders gefallen, weil wir uns gegenseitig geholfen haben. Danach haben wir noch einen Kaffee getrunken und uns unterhalten.",
+              "answer": "Mir hat besonders gefallen, dass ich mich mit meinem Freund im Café getroffen habe. Besonders schön fand ich das gemeinsame Lernen, weil wir uns gegenseitig geholfen haben.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Besonders schön fand ich das gemeinsame Lernen, weil wir uns gegenseitig geholfen haben."
         },
         {
           "term": "Ausflug",
           "examples": [
             {
               "question": "Wohin machst du gern einen Ausflug?",
-              "answer": "Ich fahre gern mit Freunden ans Meer. Dort schwimmen wir und essen zusammen.",
+              "answer": "Ich fahre gern mit Freunden ans Meer. Bei einem Ausflug ans Meer gehe ich gern schwimmen und esse etwas mit meinen Freunden.",
               "difficulty": "easy"
             },
             {
               "question": "Was nimmst du für einen Tagesausflug mit und warum?",
-              "answer": "Ich nehme Wasser, etwas zu essen und eine leichte Jacke mit. So muss ich unterwegs nicht alles kaufen und bin auch bei kühlem Wetter gut vorbereitet.",
+              "answer": "Für einen Ausflug nehme ich Wasser, etwas zu essen und eine leichte Jacke mit, damit ich gut vorbereitet bin. Bei einem Ausflug ans Meer gehe ich gern schwimmen und esse etwas mit meinen Freunden.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Bei einem Ausflug ans Meer gehe ich gern schwimmen und esse etwas mit meinen Freunden."
         },
         {
           "term": "Urlaub",
           "examples": [
             {
               "question": "Wie verbringst du deinen Urlaub gern?",
-              "answer": "Ich fahre gern ans Meer. Dort kann ich schwimmen und mich entspannen.",
+              "answer": "Ich fahre gern ans Meer. Am Meer kann ich schwimmen und mich gut vom Alltag erholen.",
               "difficulty": "easy"
             },
             {
               "question": "Machst du lieber einen ruhigen oder einen aktiven Urlaub und warum?",
-              "answer": "Ich mache lieber einen ruhigen Urlaub am Meer, weil ich mich vom Alltag erholen möchte. Ein paar Ausflüge finde ich aber auch schön, damit ich die Gegend kennenlerne.",
+              "answer": "Ich mache lieber einen ruhigen Urlaub, weil mein Alltag oft stressig ist. Am Meer kann ich schwimmen und mich gut vom Alltag erholen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Am Meer kann ich schwimmen und mich gut vom Alltag erholen."
         },
         {
           "term": "Ferien",
           "examples": [
             {
               "question": "Was machst du in den Ferien?",
-              "answer": "In den Ferien besuche ich gern meine Eltern. Wir kochen zusammen und haben viel Zeit zum Reden.",
+              "answer": "In den Ferien besuche ich gern meine Eltern. Mir ist wichtig, dass ich mich erhole und Zeit mit Menschen verbringe, die ich mag.",
               "difficulty": "easy"
             },
             {
               "question": "Was möchtest du in den nächsten Ferien zum ersten Mal machen?",
-              "answer": "Ich möchte zum ersten Mal mit Freunden zelten gehen. Wir wollen einen Campingplatz in der Nähe suchen, damit die Fahrt nicht zu lange dauert.",
+              "answer": "Ich möchte zum ersten Mal mit Freunden zelten gehen. Mir ist wichtig, dass ich mich erhole und Zeit mit Menschen verbringe, die ich mag.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Mir ist wichtig, dass ich mich erhole und Zeit mit Menschen verbringe, die ich mag."
         },
         {
           "term": "Reiseziel",
           "examples": [
             {
               "question": "Wohin möchtest du am liebsten reisen?",
-              "answer": "Am liebsten möchte ich nach Japan reisen, weil mich das Essen und die Kultur interessieren. Ich spare gerade Geld dafür und lese über interessante Orte in Tokio.",
+              "answer": "Am liebsten möchte ich nach Japan reisen, weil mich das Essen und die Kultur interessieren. Dort möchte ich Tokio besuchen und verschiedene Gerichte probieren.",
               "difficulty": "easy"
             },
             {
@@ -1303,82 +1385,88 @@
               "answer": "Ich möchte nach Japan reisen, weil mich das Essen und die Kultur interessieren. Dort möchte ich Tokio besuchen und verschiedene Gerichte probieren.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Dort möchte ich Tokio besuchen und verschiedene Gerichte probieren."
         },
         {
           "term": "Weihnachten",
           "examples": [
             {
               "question": "Wie feierst du Weihnachten?",
-              "answer": "An Weihnachten fahre ich mit meiner Schwester zu unseren Eltern. Dort feiern und kochen wir zusammen.",
+              "answer": "An Weihnachten fahre ich mit meiner Schwester zu unseren Eltern. Wir kochen zusammen und schauen uns am Abend manchmal die großen Weihnachtsbäume in unserem Dorf an.",
               "difficulty": "easy"
             },
             {
               "question": "Warum magst du Weihnachten besonders gern?",
-              "answer": "Ich mag Weihnachten besonders gern, weil ich dann viel Zeit mit meiner Familie verbringe. Wir kochen zusammen und schauen uns am Abend manchmal die großen Weihnachtsbäume in unserem Dorf an.",
+              "answer": "Ich mag Weihnachten besonders gern, weil ich viel Zeit mit meiner Familie verbringe. Wir kochen zusammen und schauen uns am Abend manchmal die großen Weihnachtsbäume in unserem Dorf an.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Wir kochen zusammen und schauen uns am Abend manchmal die großen Weihnachtsbäume in unserem Dorf an."
         },
         {
           "term": "Feste / Lieblingsfest",
           "examples": [
             {
               "question": "Was ist dein Lieblingsfest?",
-              "answer": "Mein Lieblingsfest ist das vietnamesische Neujahrsfest. Dann trifft sich die ganze Familie und wir essen besondere Gerichte.",
+              "answer": "Mein Lieblingsfest ist das vietnamesische Neujahrsfest. Dann kommt die ganze Familie zusammen, und wir essen besondere Gerichte.",
               "difficulty": "easy"
             },
             {
               "question": "Warum ist dein Lieblingsfest für dich wichtig?",
-              "answer": "Das vietnamesische Neujahrsfest ist mir wichtig, weil dann die ganze Familie zusammenkommt. Wir nehmen uns Zeit füreinander und wünschen uns Glück für das neue Jahr.",
+              "answer": "Mein Lieblingsfest ist mir wichtig, weil wir nicht jeden Tag Zeit füreinander haben. Dann kommt die ganze Familie zusammen, und wir essen besondere Gerichte.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Dann kommt die ganze Familie zusammen, und wir essen besondere Gerichte."
         },
         {
           "term": "Vorfreude",
           "examples": [
             {
               "question": "Worauf freust du dich gerade?",
-              "answer": "Ich freue mich gerade auf meinen nächsten Urlaub. Ich möchte mit meiner Familie ans Meer fahren.",
+              "answer": "Ich freue mich gerade auf meinen nächsten Urlaub. Ich möchte mit meiner Familie ans Meer fahren und dort eine schöne Zeit verbringen.",
               "difficulty": "easy"
             },
             {
               "question": "Wie bereitest du dich auf etwas vor, auf das du dich freust?",
-              "answer": "Vor einem Urlaub plane ich die Fahrt und packe meinen Koffer. Ich spreche auch mit meiner Familie darüber, was wir zusammen machen möchten.",
+              "answer": "Vor meinem nächsten Urlaub plane ich die Fahrt und packe meinen Koffer. Ich möchte mit meiner Familie ans Meer fahren und dort eine schöne Zeit verbringen.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Ich möchte mit meiner Familie ans Meer fahren und dort eine schöne Zeit verbringen."
         },
         {
           "term": "Sonntag",
           "examples": [
             {
               "question": "Was machst du gern am Sonntag?",
-              "answer": "Am Sonntag schlafe ich gern etwas länger. Danach besuche ich meine Eltern oder treffe einen Freund.",
+              "answer": "Am Sonntag schlafe ich gern etwas länger und besuche meine Eltern oder treffe einen Freund. Am Abend wiederhole ich neue Wörter und bereite mich auf die nächste Woche vor.",
               "difficulty": "easy"
             },
             {
               "question": "Was machst du, wenn du am Sonntag zu Hause bleibst?",
-              "answer": "Dann ruhe ich mich aus und bereite etwas für die nächste Woche vor. Am Abend wiederhole ich neue Wörter, damit ich am Montag gut im Kurs mitarbeiten kann.",
+              "answer": "Wenn ich am Sonntag zu Hause bleibe, ruhe ich mich aus. Am Abend wiederhole ich neue Wörter und bereite mich auf die nächste Woche vor.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Am Abend wiederhole ich neue Wörter und bereite mich auf die nächste Woche vor."
         },
         {
           "term": "Reisen",
           "examples": [
             {
               "question": "Mit welchem Verkehrsmittel reist du gern?",
-              "answer": "Ich reise gern mit dem Zug. Unterwegs kann ich aus dem Fenster schauen und Musik hören.",
+              "answer": "Ich reise gern mit dem Zug. Mir ist wichtig, dass ich unterwegs genug Zeit zum Entspannen und für neue Orte habe.",
               "difficulty": "easy"
             },
             {
               "question": "Was ist dir beim Reisen wichtig und warum?",
-              "answer": "Ich möchte genug Zeit haben, um neue Orte zu entdecken. Deshalb plane ich nicht zu viele Aktivitäten an einem Tag und mache auch Pausen.",
+              "answer": "Ich plane nicht zu viele Aktivitäten an einem Tag, weil ich im Urlaub keinen Stress haben möchte. Mir ist wichtig, dass ich unterwegs genug Zeit zum Entspannen und für neue Orte habe.",
               "difficulty": "a2-plus"
             }
-          ]
+          ],
+          "memorySentence": "Mir ist wichtig, dass ich unterwegs genug Zeit zum Entspannen und für neue Orte habe."
         }
       ]
     }

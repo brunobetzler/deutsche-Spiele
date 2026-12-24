@@ -21,3 +21,5 @@ for(const term of ["Sonntag","Garten","Bücher","Abendessen","Haushalt","Reisen"
 for(const q of ['Was machst du gern mit deiner Familie?','Besuchst du oft deine Familie?'])assert(data.groups.flatMap(g=>g.topics).find(t=>t.term==='Familie').examples.some(e=>e.question===q));
 
 assert(data.groups.flatMap(g=>g.topics).find(t=>t.term==='Familie').examples.some(e=>e.question==="Wie oft treffen Sie Ihre Familie, und was machen Sie gern zusammen?"),"Formal family frequency and shared activities question");
+
+for(const t of data.groups.flatMap(g=>g.topics)){assert(t.memorySentence?.trim(),"Reusable sentence: "+t.term);for(const e of t.examples)assert(e.answer.endsWith(t.memorySentence),"Answers reuse the same topic sentence: "+t.term);}
