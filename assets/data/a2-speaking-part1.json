@@ -77,6 +77,11 @@
               "question": "Besuchst du oft deine Familie?",
               "answer": "Ja, ich besuche meine Eltern in Dong Nai, wenn ich Zeit habe. Dann koche ich gern etwas Leckeres für sie und helfe im Haushalt. Wenn ich sie nicht besuchen kann, telefoniere ich mehrmals pro Woche mit ihnen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Wie oft treffen Sie Ihre Familie, und was machen Sie gern zusammen?",
+              "answer": "Ich treffe meine Familie so oft wie möglich, meistens am Wochenende, wenn ich Zeit habe. Wir kochen gern zusammen und erzählen uns beim Essen von unserem Alltag. Besonders schön finde ich diese Treffen, weil wir dabei viel Zeit füreinander haben.",
+              "difficulty": "a2-plus"
             }
           ]
         },
