@@ -47,6 +47,11 @@
               "question": "Was möchtest du zuerst machen, wenn du in Deutschland bist?",
               "answer": "Zuerst möchte ich meine neue Stadt kennenlernen und einen Deutschkurs besuchen. Ich möchte auch mit meinen Nachbarn sprechen, damit ich schnell Kontakte finde.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "In welchem Land möchtest du leben?",
+              "answer": "Ich möchte in Deutschland leben, weil ich dort eine Ausbildung machen möchte. Deshalb lerne ich jeden Tag Deutsch und übe besonders das Sprechen. Nächstes Jahr möchte ich dorthinziehen und mein Deutsch im Alltag weiter verbessern.",
+              "difficulty": "a2-plus"
             }
           ]
         },
