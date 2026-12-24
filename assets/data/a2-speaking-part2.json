@@ -1374,5 +1374,503 @@
         ]
       ]
     }
+  },
+  {
+    "id": "teil2-gesundheit",
+    "title": "Gesundheit",
+    "titleEn": "Health",
+    "promptsDe": "Sport? · Arztbesuche? · Ernährung? · Erholung: Wann?",
+    "promptsEn": "Sport · Doctor visits · Diet · Rest: when?",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Your answer in four parts</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"50\"/></svg><div class=\"speaking-map-hub\"><strong>Gesundheit</strong></div><ol class=\"speaking-map-branches\"><li><strong>Sport?</strong><span>spazieren gehen; Badminton; zweimal pro Woche</span></li><li><strong>Arztbesuche?</strong><span>einmal im Jahr; bei Beschwerden sofort</span></li><li><strong>Ernährung?</strong><span>Obst; Gemüse; Wasser; wenig Zucker</span></li><li><strong>Erholung: Wann?</strong><span>abends; Musik; früh ins Bett</span></li></ol></div></figure>",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich darüber sprechen, was ich für meine Gesundheit tue."
+      },
+      {
+        "label": "1 · Sport",
+        "html": "Für meine Gesundheit gehe ich gern spazieren und spiele Badminton. Ich mache zweimal pro Woche Sport, weil Bewegung gesund ist."
+      },
+      {
+        "label": "2 · Arztbesuche",
+        "html": "Ich gehe einmal im Jahr zur Vorsorgeuntersuchung. Wenn ich Beschwerden habe, gehe ich sofort zum Arzt."
+      },
+      {
+        "label": "3 · Ernährung",
+        "html": "Ich esse oft Obst und Gemüse und trinke viel Wasser. Ich versuche auch, nicht zu viel Zucker zu essen."
+      },
+      {
+        "label": "4 · Erholung",
+        "html": "Ich ruhe mich am Abend aus, wenn ich müde bin. Dann höre ich gern Musik oder gehe früh ins Bett."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Deshalb versuche ich jeden Tag, gesund zu leben."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich darüber sprechen, was ich für meine Gesundheit tue.<br>Für meine Gesundheit gehe ich gern spazieren und spiele Badminton.<br>Ich mache zweimal pro Woche Sport, weil Bewegung gesund ist.<br>Ich gehe einmal im Jahr zur Vorsorgeuntersuchung.<br>Wenn ich Beschwerden habe, gehe ich sofort zum Arzt.<br>Ich esse oft Obst und Gemüse und trinke viel Wasser.<br>Ich versuche auch, nicht zu viel Zucker zu essen.<br>Ich ruhe mich am Abend aus, wenn ich müde bin.<br>Dann höre ich gern Musik oder gehe früh ins Bett.<br>Deshalb versuche ich jeden Tag, gesund zu leben.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich darüber sprechen, was ich für meine Gesundheit tue.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Sport</strong><span lang=\"de\">Für meine Gesundheit gehe ich gern spazieren und spiele Badminton. Ich mache zweimal pro Woche Sport, weil Bewegung gesund ist.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Arztbesuche</strong><span lang=\"de\">Ich gehe einmal im Jahr zur Vorsorgeuntersuchung. Wenn ich Beschwerden habe, gehe ich sofort zum Arzt.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Ernährung</strong><span lang=\"de\">Ich esse oft Obst und Gemüse und trinke viel Wasser. Ich versuche auch, nicht zu viel Zucker zu essen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Erholung</strong><span lang=\"de\">Ich ruhe mich am Abend aus, wenn ich müde bin. Dann höre ich gern Musik oder gehe früh ins Bett.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Deshalb versuche ich jeden Tag, gesund zu leben.</span></span>",
+    "en": "Today I would like to talk about what I do for my health. For my health, I enjoy going for walks and playing badminton. I do sport twice a week because physical activity is healthy. I go for a preventive medical check-up once a year. If I have any symptoms, I go to the doctor straight away. I often eat fruit and vegetables and drink plenty of water. I also try not to eat too much sugar. I rest in the evening when I am tired. Then I enjoy listening to music or go to bed early. That is why I try to live healthily every day.",
+    "openings": [
+      [
+        "Heute möchte ich darüber sprechen, was ich für meine Gesundheit tue.",
+        "Today I would like to talk about what I do for my health."
+      ],
+      [
+        "Heute möchte ich über das Thema Gesundheit sprechen.",
+        "Today I would like to talk about health."
+      ],
+      [
+        "Ich erzähle kurz etwas zum Thema Gesundheit.",
+        "I will briefly say something about health."
+      ]
+    ],
+    "speakingPlan": "This model merges your handwritten beginning with your typed continuation. Use one opening, two sentences for each of the four points, and one closing. The model keeps your ideas; the alternatives below are optional.",
+    "alternatives": {
+      "intro": "Your own answer is the main model above. These optional sentences offer other ways to express the four points.",
+      "branches": [
+        {
+          "title": "1 · Sport",
+          "items": [
+            [
+              "Ich bewege mich gern an der frischen Luft.",
+              "I enjoy being active outdoors."
+            ],
+            [
+              "Zweimal pro Woche spiele ich mit Freunden Badminton.",
+              "I play badminton with friends twice a week."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Arztbesuche",
+          "items": [
+            [
+              "Bei Beschwerden vereinbare ich einen Termin in der Praxis.",
+              "If I have symptoms, I make an appointment at the medical practice."
+            ],
+            [
+              "Wenn ich krank bin, lasse ich mich untersuchen.",
+              "When I am ill, I have a medical examination."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Ernährung",
+          "items": [
+            [
+              "Ich achte darauf, genug Wasser zu trinken.",
+              "I make sure I drink enough water."
+            ],
+            [
+              "Süßigkeiten esse ich gern, aber nicht zu viel davon.",
+              "I like sweets, but I do not eat too many of them."
+            ]
+          ]
+        },
+        {
+          "title": "4 · Erholung",
+          "items": [
+            [
+              "Nach einem langen Tag brauche ich etwas Ruhe.",
+              "After a long day, I need some peace and quiet."
+            ],
+            [
+              "Wenn ich gestresst bin, höre ich ruhige Musik.",
+              "When I am stressed, I listen to calm music."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Heute möchte ich darüber sprechen, was ich für meine Gesundheit tue.",
+          "Today I would like to talk about what I do for my health."
+        ],
+        [
+          "Ich mache zweimal pro Woche Sport, weil Bewegung gesund ist.",
+          "I do sport twice a week because physical activity is healthy."
+        ],
+        [
+          "Deshalb versuche ich jeden Tag, gesund zu leben.",
+          "That is why I try to live healthily every day."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "teil2-freizeit",
+    "title": "Freizeit",
+    "titleEn": "Free time",
+    "promptsDe": "Sich ausruhen? · Ausgehen? · Mit wem? · Sport?",
+    "promptsEn": "Resting · Going out · Who with? · Sport",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Your answer in four parts</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"50\"/></svg><div class=\"speaking-map-hub\"><strong>Freizeit</strong></div><ol class=\"speaking-map-branches\"><li><strong>Sich ausruhen?</strong><span>zu Hause; Musik; Film</span></li><li><strong>Ausgehen?</strong><span>am Wochenende; Café; Deutsch lernen</span></li><li><strong>Mit wem?</strong><span>Eltern besuchen; bleiben; für sie kochen</span></li><li><strong>Sport?</strong><span>neue Städte zu Fuß; neue Orte entdecken</span></li></ol></div></figure>",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich darüber sprechen, was ich gern in meiner Freizeit mache."
+      },
+      {
+        "label": "1 · Sich ausruhen",
+        "html": "In meiner Freizeit ruhe ich mich gern zu Hause aus. Dabei höre ich Musik oder sehe einen Film."
+      },
+      {
+        "label": "2 · Ausgehen",
+        "html": "Am Wochenende gehe ich gern aus. Manchmal treffe ich mich mit einem Freund in einem Café in der Nähe meiner Wohnung und dort lernen wir zusammen Deutsch."
+      },
+      {
+        "label": "3 · Mit wem",
+        "html": "Wenn ich etwas Zeit habe, besuche ich meine Eltern und bleibe gern bei ihnen. Dann koche ich gern etwas Leckeres für sie."
+      },
+      {
+        "label": "4 · Sport und Bewegung",
+        "html": "In meiner Freizeit erkunde ich gern neue Städte zu Fuß. So bewege ich mich viel und entdecke gleichzeitig neue Orte."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Ich finde meine Freizeit sehr wichtig, weil ich mich dann entspannen kann."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich darüber sprechen, was ich gern in meiner Freizeit mache.<br>In meiner Freizeit ruhe ich mich gern zu Hause aus.<br>Dabei höre ich Musik oder sehe einen Film.<br>Am Wochenende gehe ich gern aus.<br>Manchmal treffe ich mich mit einem Freund in einem Café in der Nähe meiner Wohnung und dort lernen wir zusammen Deutsch.<br>Wenn ich etwas Zeit habe, besuche ich meine Eltern und bleibe gern bei ihnen.<br>Dann koche ich gern etwas Leckeres für sie.<br>In meiner Freizeit erkunde ich gern neue Städte zu Fuß.<br>So bewege ich mich viel und entdecke gleichzeitig neue Orte.<br>Ich finde meine Freizeit sehr wichtig, weil ich mich dann entspannen kann.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich darüber sprechen, was ich gern in meiner Freizeit mache.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Sich ausruhen</strong><span lang=\"de\">In meiner Freizeit ruhe ich mich gern zu Hause aus. Dabei höre ich Musik oder sehe einen Film.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Ausgehen</strong><span lang=\"de\">Am Wochenende gehe ich gern aus. Manchmal treffe ich mich mit einem Freund in einem Café in der Nähe meiner Wohnung und dort lernen wir zusammen Deutsch.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Mit wem</strong><span lang=\"de\">Wenn ich etwas Zeit habe, besuche ich meine Eltern und bleibe gern bei ihnen. Dann koche ich gern etwas Leckeres für sie.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Sport und Bewegung</strong><span lang=\"de\">In meiner Freizeit erkunde ich gern neue Städte zu Fuß. So bewege ich mich viel und entdecke gleichzeitig neue Orte.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Ich finde meine Freizeit sehr wichtig, weil ich mich dann entspannen kann.</span></span>",
+    "en": "Today I would like to talk about what I enjoy doing in my free time. I enjoy resting at home in my free time. While doing so, I listen to music or watch a film. I enjoy going out at weekends. Sometimes I meet a friend at a café near my flat, and we study German together there. When I have a little time, I visit my parents and enjoy staying with them. Then I enjoy cooking something delicious for them. I enjoy exploring new cities on foot in my free time. This way, I get plenty of exercise and discover new places at the same time. I find my free time very important because it allows me to relax.",
+    "openings": [
+      [
+        "Heute möchte ich darüber sprechen, was ich gern in meiner Freizeit mache.",
+        "Today I would like to talk about what I enjoy doing in my free time."
+      ],
+      [
+        "Heute möchte ich über das Thema Freizeit sprechen.",
+        "Today I would like to talk about free time."
+      ],
+      [
+        "Ich erzähle kurz etwas zum Thema Freizeit.",
+        "I will briefly say something about free time."
+      ]
+    ],
+    "speakingPlan": "This model merges your handwritten beginning with your typed continuation. Use one opening, two sentences for each of the four points, and one closing. The model keeps your ideas; the alternatives below are optional.",
+    "alternatives": {
+      "intro": "Your own answer is the main model above. These optional sentences offer other ways to express the four points.",
+      "branches": [
+        {
+          "title": "1 · Sich ausruhen",
+          "items": [
+            [
+              "Nach dem Unterricht bleibe ich gern zu Hause und entspanne mich.",
+              "After class, I enjoy staying at home and relaxing."
+            ],
+            [
+              "Wenn ich müde bin, sehe ich lieber einen Film.",
+              "When I am tired, I would rather watch a film."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Ausgehen",
+          "items": [
+            [
+              "Am Wochenende treffe ich mich gern in einem Café mit Freunden.",
+              "At weekends, I enjoy meeting friends at a café."
+            ],
+            [
+              "Wir unterhalten uns und helfen uns beim Deutschlernen.",
+              "We chat and help each other learn German."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Mit wem",
+          "items": [
+            [
+              "Meine freie Zeit verbringe ich gern mit meinen Eltern.",
+              "I enjoy spending my free time with my parents."
+            ],
+            [
+              "Wenn ich sie besuche, koche ich oft für sie.",
+              "When I visit them, I often cook for them."
+            ]
+          ]
+        },
+        {
+          "title": "4 · Sport und Bewegung",
+          "items": [
+            [
+              "Ich gehe gern zu Fuß durch eine Stadt, die ich noch nicht kenne.",
+              "I enjoy walking through a city I do not know yet."
+            ],
+            [
+              "Beim Spazierengehen bewege ich mich und entdecke interessante Orte.",
+              "When I go for a walk, I get exercise and discover interesting places."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Heute möchte ich darüber sprechen, was ich gern in meiner Freizeit mache.",
+          "Today I would like to talk about what I enjoy doing in my free time."
+        ],
+        [
+          "Dabei höre ich Musik oder sehe einen Film.",
+          "While doing so, I listen to music or watch a film."
+        ],
+        [
+          "Ich finde meine Freizeit sehr wichtig, weil ich mich dann entspannen kann.",
+          "I find my free time very important because it allows me to relax."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "teil2-weihnachten",
+    "title": "Weihnachten",
+    "titleEn": "Christmas",
+    "promptsDe": "Reisen? · Wen einladen? / Mit wem feiern? · Geschenke? · Essen und Aktivitäten?",
+    "promptsEn": "Travel · Whom do you invite / celebrate with? · Presents · Food and activities",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Your answer in four parts</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"50\"/></svg><div class=\"speaking-map-hub\"><strong>Weihnachten</strong></div><ol class=\"speaking-map-branches\"><li><strong>Reisen?</strong><span>kein Urlaub; in der Nähe der Familie</span></li><li><strong>Wen einladen? / Mit wem feiern?</strong><span>mit meiner Schwester zu unseren Eltern</span></li><li><strong>Geschenke?</strong><span>kleine Geschenke; Schokolade; Kerzen</span></li><li><strong>Essen und Aktivitäten?</strong><span>Brathähnchen mit Reis; Weihnachtsbäume ansehen</span></li></ol></div></figure>",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich darüber sprechen, wie ich Weihnachten feiere."
+      },
+      {
+        "label": "1 · Reisen",
+        "html": "An Weihnachten reise ich normalerweise nicht in den Urlaub. Ich bleibe lieber in der Nähe meiner Familie."
+      },
+      {
+        "label": "2 · Mit wem feiern",
+        "html": "An Weihnachten fahre ich zusammen mit meiner Schwester zu unseren Eltern. Dort feiern wir alle zusammen."
+      },
+      {
+        "label": "3 · Geschenke",
+        "html": "Vor Weihnachten kaufe ich gern kleine Geschenke für meine Familie. Ich schenke ihnen gern Schokolade oder Kerzen."
+      },
+      {
+        "label": "4 · Essen und Aktivitäten",
+        "html": "An Weihnachten koche ich gern mit meiner Familie, zum Beispiel Brathähnchen mit Reis. Am Abend fahren wir manchmal durch unser Dorf und schauen uns die großen Weihnachtsbäume an."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Ich mag Weihnachten besonders gern, weil ich dann viel Zeit mit meiner Familie verbringe."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich darüber sprechen, wie ich Weihnachten feiere.<br>An Weihnachten reise ich normalerweise nicht in den Urlaub.<br>Ich bleibe lieber in der Nähe meiner Familie.<br>An Weihnachten fahre ich zusammen mit meiner Schwester zu unseren Eltern.<br>Dort feiern wir alle zusammen.<br>Vor Weihnachten kaufe ich gern kleine Geschenke für meine Familie.<br>Ich schenke ihnen gern Schokolade oder Kerzen.<br>An Weihnachten koche ich gern mit meiner Familie, zum Beispiel Brathähnchen mit Reis.<br>Am Abend fahren wir manchmal durch unser Dorf und schauen uns die großen Weihnachtsbäume an.<br>Ich mag Weihnachten besonders gern, weil ich dann viel Zeit mit meiner Familie verbringe.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich darüber sprechen, wie ich Weihnachten feiere.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Reisen</strong><span lang=\"de\">An Weihnachten reise ich normalerweise nicht in den Urlaub. Ich bleibe lieber in der Nähe meiner Familie.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Mit wem feiern</strong><span lang=\"de\">An Weihnachten fahre ich zusammen mit meiner Schwester zu unseren Eltern. Dort feiern wir alle zusammen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Geschenke</strong><span lang=\"de\">Vor Weihnachten kaufe ich gern kleine Geschenke für meine Familie. Ich schenke ihnen gern Schokolade oder Kerzen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Essen und Aktivitäten</strong><span lang=\"de\">An Weihnachten koche ich gern mit meiner Familie, zum Beispiel Brathähnchen mit Reis. Am Abend fahren wir manchmal durch unser Dorf und schauen uns die großen Weihnachtsbäume an.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Ich mag Weihnachten besonders gern, weil ich dann viel Zeit mit meiner Familie verbringe.</span></span>",
+    "en": "Today I would like to talk about how I celebrate Christmas. I do not normally go away on holiday at Christmas. I prefer to stay close to my family. At Christmas, I travel with my sister to our parents’ home. We all celebrate together there. Before Christmas, I enjoy buying small presents for my family. I like giving them chocolate or candles. At Christmas, I enjoy cooking with my family, for example roast chicken with rice. In the evening, we sometimes drive around our village and look at the large Christmas trees. I especially like Christmas because I get to spend a lot of time with my family.",
+    "openings": [
+      [
+        "Heute möchte ich darüber sprechen, wie ich Weihnachten feiere.",
+        "Today I would like to talk about how I celebrate Christmas."
+      ],
+      [
+        "Heute möchte ich über das Thema Weihnachten sprechen.",
+        "Today I would like to talk about christmas."
+      ],
+      [
+        "Ich erzähle kurz etwas zum Thema Weihnachten.",
+        "I will briefly say something about christmas."
+      ]
+    ],
+    "speakingPlan": "This model merges your handwritten beginning with your typed continuation. Use one opening, two sentences for each of the four points, and one closing. The model keeps your ideas; the alternatives below are optional.",
+    "alternatives": {
+      "intro": "Your own answer is the main model above. These optional sentences offer other ways to express the four points.",
+      "branches": [
+        {
+          "title": "1 · Reisen",
+          "items": [
+            [
+              "Über Weihnachten bleibe ich lieber bei meiner Familie.",
+              "I prefer staying with my family over Christmas."
+            ],
+            [
+              "Ich fahre nicht weit weg, weil wir das Fest zusammen verbringen möchten.",
+              "I do not travel far away because we want to spend the holiday together."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Mit wem feiern",
+          "items": [
+            [
+              "Ich feiere mit meiner Schwester und meinen Eltern.",
+              "I celebrate with my sister and my parents."
+            ],
+            [
+              "Ich lade keine Gäste zu mir ein, sondern besuche meine Eltern.",
+              "I do not invite guests to my place; I visit my parents instead."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Geschenke",
+          "items": [
+            [
+              "Ich schenke meiner Familie gern Kleinigkeiten.",
+              "I enjoy giving my family small gifts."
+            ],
+            [
+              "Zum Beispiel kaufe ich Schokolade oder schöne Kerzen.",
+              "For example, I buy chocolate or pretty candles."
+            ]
+          ]
+        },
+        {
+          "title": "4 · Essen und Aktivitäten",
+          "items": [
+            [
+              "Wir bereiten das Essen zusammen vor und unterhalten uns dabei.",
+              "We prepare the food together and chat while doing so."
+            ],
+            [
+              "Nach dem Essen schauen wir uns die Weihnachtsbäume im Dorf an.",
+              "After eating, we look at the Christmas trees in the village."
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Heute möchte ich darüber sprechen, wie ich Weihnachten feiere.",
+          "Today I would like to talk about how I celebrate Christmas."
+        ],
+        [
+          "Ich bleibe lieber in der Nähe meiner Familie.",
+          "I prefer to stay close to my family."
+        ],
+        [
+          "Ich mag Weihnachten besonders gern, weil ich dann viel Zeit mit meiner Familie verbringe.",
+          "I especially like Christmas because I get to spend a lot of time with my family."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "teil2-deutschunterricht",
+    "title": "Deutschunterricht",
+    "titleEn": "German classes",
+    "promptsDe": "Gruppen- oder Partnerarbeit? · Wie lange? · Mitschülerinnen und Mitschüler? · Hausaufgaben?",
+    "promptsEn": "Group or pair work? · How long? · Classmates · Homework?",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Your answer in four parts</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"50\"/></svg><div class=\"speaking-map-hub\"><strong>Deutschunterricht</strong></div><ol class=\"speaking-map-branches\"><li><strong>Gruppen- oder Partnerarbeit?</strong><span>Montag bis Freitag; zu zweit; Gespräche</span></li><li><strong>Wie lange?</strong><span>zwei oder vier Stunden; vier Fertigkeiten</span></li><li><strong>Mitschülerinnen und Mitschüler?</strong><span>nett; Hilfe bei Fragen</span></li><li><strong>Hausaufgaben?</strong><span>Hausaufgaben; Wörter; mit einer KI sprechen</span></li></ol></div></figure>",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich darüber sprechen, was ich im Deutschunterricht mache."
+      },
+      {
+        "label": "1 · Kurszeiten und Partnerarbeit",
+        "html": "Mein Deutschkurs findet von Montag bis Freitag statt. Wir arbeiten oft zu zweit und üben zusammen Gespräche."
+      },
+      {
+        "label": "2 · Dauer und Fertigkeiten",
+        "html": "Der Unterricht dauert jeden Tag zwei oder vier Stunden. Wir üben alle vier Fertigkeiten, aber der Schwerpunkt ist jeden Tag anders."
+      },
+      {
+        "label": "3 · Mitschülerinnen und Mitschüler",
+        "html": "Ich habe nette Mitschülerinnen und Mitschüler. Wenn ich etwas nicht verstehe, kann ich sie oder meine Lehrerin fragen."
+      },
+      {
+        "label": "4 · Zu Hause lernen",
+        "html": "Zu Hause mache ich meine Hausaufgaben und wiederhole die neuen Wörter. Manchmal übe ich auch das Sprechen mit einer KI."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Der Deutschunterricht gefällt mir gut, weil ich jeden Tag etwas Neues lerne."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich darüber sprechen, was ich im Deutschunterricht mache.<br>Mein Deutschkurs findet von Montag bis Freitag statt.<br>Wir arbeiten oft zu zweit und üben zusammen Gespräche.<br>Der Unterricht dauert jeden Tag zwei oder vier Stunden.<br>Wir üben alle vier Fertigkeiten, aber der Schwerpunkt ist jeden Tag anders.<br>Ich habe nette Mitschülerinnen und Mitschüler.<br>Wenn ich etwas nicht verstehe, kann ich sie oder meine Lehrerin fragen.<br>Zu Hause mache ich meine Hausaufgaben und wiederhole die neuen Wörter.<br>Manchmal übe ich auch das Sprechen mit einer KI.<br>Der Deutschunterricht gefällt mir gut, weil ich jeden Tag etwas Neues lerne.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich darüber sprechen, was ich im Deutschunterricht mache.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Kurszeiten und Partnerarbeit</strong><span lang=\"de\">Mein Deutschkurs findet von Montag bis Freitag statt. Wir arbeiten oft zu zweit und üben zusammen Gespräche.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Dauer und Fertigkeiten</strong><span lang=\"de\">Der Unterricht dauert jeden Tag zwei oder vier Stunden. Wir üben alle vier Fertigkeiten, aber der Schwerpunkt ist jeden Tag anders.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Mitschülerinnen und Mitschüler</strong><span lang=\"de\">Ich habe nette Mitschülerinnen und Mitschüler. Wenn ich etwas nicht verstehe, kann ich sie oder meine Lehrerin fragen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Zu Hause lernen</strong><span lang=\"de\">Zu Hause mache ich meine Hausaufgaben und wiederhole die neuen Wörter. Manchmal übe ich auch das Sprechen mit einer KI.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Der Deutschunterricht gefällt mir gut, weil ich jeden Tag etwas Neues lerne.</span></span>",
+    "en": "Today I would like to talk about what I do in German class. My German course takes place from Monday to Friday. We often work in pairs and practise conversations together. Classes last two or four hours each day. We practise all four skills, but the focus is different every day. I have nice classmates. If I do not understand something, I can ask them or my teacher. At home, I do my homework and revise the new words. Sometimes I also practise speaking with an AI. I enjoy German class because I learn something new every day.",
+    "openings": [
+      [
+        "Heute möchte ich darüber sprechen, was ich im Deutschunterricht mache.",
+        "Today I would like to talk about what I do in German class."
+      ],
+      [
+        "Heute möchte ich über das Thema Deutschunterricht sprechen.",
+        "Today I would like to talk about german classes."
+      ],
+      [
+        "Ich erzähle kurz etwas zum Thema Deutschunterricht.",
+        "I will briefly say something about german classes."
+      ]
+    ],
+    "speakingPlan": "This model merges your handwritten beginning with your typed continuation. Use one opening, two sentences for each of the four points, and one closing. The model keeps your ideas; the alternatives below are optional.",
+    "alternatives": {
+      "intro": "Your own answer is the main model above. These optional sentences offer other ways to express the four points.",
+      "branches": [
+        {
+          "title": "1 · Kurszeiten und Partnerarbeit",
+          "items": [
+            [
+              "Im Kurs arbeiten wir oft zu zweit oder in kleinen Gruppen.",
+              "In class, we often work in pairs or small groups."
+            ],
+            [
+              "Dabei stellen wir Fragen und üben Gespräche aus dem Alltag.",
+              "We ask questions and practise everyday conversations."
+            ]
+          ]
+        },
+        {
+          "title": "2 · Dauer und Fertigkeiten",
+          "items": [
+            [
+              "Wir üben Lesen, Hören, Schreiben und Sprechen.",
+              "We practise reading, listening, writing and speaking."
+            ],
+            [
+              "Nicht jeden Tag üben wir die gleichen Aufgaben.",
+              "We do not practise the same tasks every day."
+            ]
+          ]
+        },
+        {
+          "title": "3 · Mitschülerinnen und Mitschüler",
+          "items": [
+            [
+              "Meine Mitschüler helfen mir, wenn ich eine Aufgabe nicht verstehe.",
+              "My classmates help me when I do not understand a task."
+            ],
+            [
+              "Wenn wir nicht weiterwissen, fragen wir unsere Lehrerin.",
+              "When we do not know how to continue, we ask our teacher."
+            ]
+          ]
+        },
+        {
+          "title": "4 · Zu Hause lernen",
+          "items": [
+            [
+              "Zu Hause wiederhole ich die Wörter, die wir im Kurs gelernt haben.",
+              "At home, I revise the words we learned in class."
+            ],
+            [
+              "Mit einer KI kann ich zusätzliche Gespräche auf Deutsch üben.",
+              "I can practise extra conversations in German with an AI."
+            ]
+          ],
+          "terms": [
+            [
+              "die KI · die künstliche Intelligenz",
+              "AI · artificial intelligence"
+            ]
+          ]
+        }
+      ],
+      "frames": [
+        [
+          "Heute möchte ich darüber sprechen, was ich im Deutschunterricht mache.",
+          "Today I would like to talk about what I do in German class."
+        ],
+        [
+          "Wir arbeiten oft zu zweit und üben zusammen Gespräche.",
+          "We often work in pairs and practise conversations together."
+        ],
+        [
+          "Der Deutschunterricht gefällt mir gut, weil ich jeden Tag etwas Neues lerne.",
+          "I enjoy German class because I learn something new every day."
+        ]
+      ]
+    }
   }
 ]
