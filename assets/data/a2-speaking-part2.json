@@ -1237,16 +1237,16 @@
       },
       {
         "label": "4 · Was mir gefällt",
-        "html": "Mir gefällt besonders, dass ich dort meine Ruhe habe. Allerdings hätte ich gern etwas mehr Platz für meine Sachen."
+        "html": "Mir gefällt besonders, dass ich dort meine Ruhe habe und die Klimaanlage rund um die Uhr läuft. Allerdings hätte ich gern etwas mehr Platz für meine Sachen."
       },
       {
         "label": "Schluss · Closing",
         "html": "Auch wenn mein Zimmer klein ist, fühle ich mich dort wohl."
       }
     ],
-    "originalDeHtml": "Heute möchte ich erzählen, wie ich wohne.<br><br>Ich wohne in Ho-Chi-Minh-Stadt in einem sehr kleinen Zimmer. Es ist eine Art Schlafbox.<br><br>Ich wohne allein. Deshalb kann ich meinen Alltag selbst planen.<br><br>Da ich nur ein Zimmer habe, ist es auch mein Lieblingszimmer. Dort lerne ich Deutsch und ruhe mich nach dem Unterricht aus.<br><br>Mir gefällt besonders, dass ich dort meine Ruhe habe. Allerdings hätte ich gern etwas mehr Platz für meine Sachen.<br><br>Auch wenn mein Zimmer klein ist, fühle ich mich dort wohl.",
-    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich erzählen, wie ich wohne.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Wo ich wohne</strong><span lang=\"de\">Ich wohne in Ho-Chi-Minh-Stadt in einem sehr kleinen Zimmer. Es ist eine Art Schlafbox.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Mit wem ich wohne</strong><span lang=\"de\">Ich wohne allein. Deshalb kann ich meinen Alltag selbst planen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Lieblingszimmer</strong><span lang=\"de\">Da ich nur ein Zimmer habe, ist es auch mein Lieblingszimmer. Dort lerne ich Deutsch und ruhe mich nach dem Unterricht aus.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Was mir gefällt</strong><span lang=\"de\">Mir gefällt besonders, dass ich dort meine Ruhe habe. Allerdings hätte ich gern etwas mehr Platz für meine Sachen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Auch wenn mein Zimmer klein ist, fühle ich mich dort wohl.</span></span>",
-    "en": "Today I would like to talk about how I live. I live in Ho Chi Minh City in a very small room. It is a kind of sleepbox. I live alone. That means I can plan my daily routine myself. Since I only have one room, it is also my favourite room. I study German there and rest after class. I especially like having peace and quiet there. However, I would like a little more space for my belongings. Even though my room is small, I feel comfortable there.",
+    "originalDeHtml": "Heute möchte ich erzählen, wie ich wohne.<br><br>Ich wohne in Ho-Chi-Minh-Stadt in einem sehr kleinen Zimmer. Es ist eine Art Schlafbox.<br><br>Ich wohne allein. Deshalb kann ich meinen Alltag selbst planen.<br><br>Da ich nur ein Zimmer habe, ist es auch mein Lieblingszimmer. Dort lerne ich Deutsch und ruhe mich nach dem Unterricht aus.<br><br>Mir gefällt besonders, dass ich dort meine Ruhe habe und die Klimaanlage rund um die Uhr läuft. Allerdings hätte ich gern etwas mehr Platz für meine Sachen.<br><br>Auch wenn mein Zimmer klein ist, fühle ich mich dort wohl.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich erzählen, wie ich wohne.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Wo ich wohne</strong><span lang=\"de\">Ich wohne in Ho-Chi-Minh-Stadt in einem sehr kleinen Zimmer. Es ist eine Art Schlafbox.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Mit wem ich wohne</strong><span lang=\"de\">Ich wohne allein. Deshalb kann ich meinen Alltag selbst planen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Lieblingszimmer</strong><span lang=\"de\">Da ich nur ein Zimmer habe, ist es auch mein Lieblingszimmer. Dort lerne ich Deutsch und ruhe mich nach dem Unterricht aus.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Was mir gefällt</strong><span lang=\"de\">Mir gefällt besonders, dass ich dort meine Ruhe habe und die Klimaanlage rund um die Uhr läuft. Allerdings hätte ich gern etwas mehr Platz für meine Sachen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Auch wenn mein Zimmer klein ist, fühle ich mich dort wohl.</span></span>",
+    "en": "Today I would like to talk about how I live. I live in Ho Chi Minh City in a very small room. It is a kind of sleepbox. I live alone. That means I can plan my daily routine myself. Since I only have one room, it is also my favourite room. I study German there and rest after class. I especially like having peace and quiet there and the fact that the air conditioning runs around the clock. However, I would like a little more space for my belongings. Even though my room is small, I feel comfortable there.",
     "openings": [
       [
         "Heute möchte ich erzählen, wie ich wohne.",
@@ -1329,6 +1329,24 @@
             [
               "Ich finde mein Zimmer gemütlich, aber manchmal fehlt mir etwas Platz.",
               "I find my room cosy, but sometimes I do not have quite enough space."
+            ],
+            [
+              "In meinem Zimmer läuft die Klimaanlage rund um die Uhr. Deshalb ist es dort immer kühl.",
+              "The air conditioning in my room runs around the clock. That is why it is always cool there."
+            ]
+          ],
+          "terms": [
+            [
+              "rund um die Uhr",
+              "around the clock / 24/7"
+            ],
+            [
+              "kühl",
+              "cool"
+            ],
+            [
+              "kalt",
+              "cold — stronger than kühl"
             ]
           ]
         }
