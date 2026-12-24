@@ -62,6 +62,16 @@
               "question": "Wie bleibt ihr in Kontakt, wenn jemand weit weg wohnt?",
               "answer": "Wir telefonieren regelmäßig und schicken uns Fotos. So wissen wir, wie es den anderen geht, auch wenn wir uns nicht oft sehen.",
               "difficulty": "a2-plus"
+            },
+            {
+              "question": "Was machst du gern mit deiner Familie?",
+              "answer": "Ich koche und esse gern mit meiner Familie. Dabei erzählen wir uns von unserem Alltag und haben viel Zeit zum Reden.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Besuchst du oft deine Familie?",
+              "answer": "Ja, ich besuche meine Eltern in Dong Nai, wenn ich Zeit habe. Dann koche ich gern etwas Leckeres für sie und helfe im Haushalt. Wenn ich sie nicht besuchen kann, telefoniere ich mehrmals pro Woche mit ihnen.",
+              "difficulty": "a2-plus"
             }
           ]
         },
