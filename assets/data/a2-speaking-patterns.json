@@ -68,13 +68,6 @@
         "During breaks, I enjoy talking to my friends. When we have enough time, we eat something together."
       ],
       [
-        "Reisen",
-        "Was machst du gern, wenn du in einer neuen Stadt bist?",
-        "What do you like doing when you are in a new city?",
-        "Ich gehe gern zu Fuß durch die Stadt und schaue mir interessante Orte an. Danach esse ich in einem kleinen Restaurant, weil ich gern neue Gerichte probiere.",
-        "I enjoy walking around the city and looking at interesting places. Afterwards, I eat in a small restaurant because I like trying new dishes."
-      ],
-      [
         "Geburtstag",
         "Was machst du gern, wenn du Geburtstag hast?",
         "What do you like doing on your birthday?",
@@ -227,6 +220,41 @@
         "What do you do together when you celebrate Christmas?",
         "Wenn wir Weihnachten feiern, kochen wir zusammen und essen am Abend etwas Besonderes. Danach machen wir kleine Geschenke auf und hören Musik.",
         "When we celebrate Christmas, we cook together and eat something special in the evening. Afterwards, we open small presents and listen to music."
+      ],
+      [
+        "Sonntag",
+        "Was machst du, wenn du am Sonntag zu Hause bleibst?",
+        "What do you do when you stay at home on Sunday?",
+        "Dann ruhe ich mich aus und bereite etwas für die nächste Woche vor. Am Abend wiederhole ich neue Wörter, damit ich am Montag gut im Kurs mitarbeiten kann.",
+        "Then I rest and prepare a few things for the next week. In the evening, I review new words so that I can participate well in class on Monday."
+      ],
+      [
+        "Bücher",
+        "Was machst du, wenn du in einem Buch viele Wörter nicht verstehst?",
+        "What do you do when you do not understand many words in a book?",
+        "Zuerst versuche ich, den Inhalt ohne Wörterbuch zu verstehen. Wichtige Wörter schlage ich nach und schreibe sie mit einem Beispielsatz auf.",
+        "First, I try to understand the content without a dictionary. I look up important words and write them down with an example sentence."
+      ],
+      [
+        "Prüfungen",
+        "Was machst du, wenn du vor einer Prüfung nervös bist?",
+        "What do you do when you are nervous before an exam?",
+        "Ich atme ruhig und mache eine kurze Pause. Danach konzentriere ich mich auf eine Aufgabe nach der anderen, damit ich weniger Fehler mache.",
+        "I breathe calmly and take a short break. Afterwards, I focus on one task at a time so that I make fewer mistakes."
+      ],
+      [
+        "Abendessen",
+        "Was kochst du zum Abendessen, wenn du wenig Zeit hast?",
+        "What do you cook for dinner when you have little time?",
+        "Dann bereite ich Reis mit Eiern und Gemüse zu, weil das schnell geht. Wenn ich noch etwas vom Mittagessen übrig habe, wärme ich es auf.",
+        "Then I make rice with eggs and vegetables because it is quick. If I have anything left from lunch, I heat it up."
+      ],
+      [
+        "Feierabend",
+        "Was machst du nach Feierabend, wenn du einen anstrengenden Tag hattest?",
+        "What do you do after work when you have had a tiring day?",
+        "Dann gehe ich gern kurz spazieren, weil mir frische Luft guttut. Danach esse ich etwas und gehe früh ins Bett.",
+        "Then I like going for a short walk because fresh air does me good. Afterwards, I eat something and go to bed early."
       ]
     ]
   },
@@ -311,6 +339,20 @@
         "Do you prefer sending messages or making phone calls, and why?",
         "Ich schreibe lieber Nachrichten, weil ich dann auch antworten kann, wenn ich wenig Zeit habe. Wenn etwas wichtig ist, telefoniere ich aber lieber.",
         "I prefer sending messages because I can reply even when I have little time. When something is important, however, I prefer calling."
+      ],
+      [
+        "Mittagspause",
+        "Verbringst du deine Mittagspause lieber allein oder mit anderen und warum?",
+        "Do you prefer spending your lunch break alone or with others and why?",
+        "Ich esse gern mit meinen Mitschülern, weil wir uns dabei unterhalten können. Wenn ich sehr müde bin, habe ich aber lieber etwas Ruhe.",
+        "I enjoy eating with my classmates because we can talk. However, when I am very tired, I prefer some peace and quiet."
+      ],
+      [
+        "Filme",
+        "Siehst du Filme lieber im Kino oder zu Hause und warum?",
+        "Do you prefer watching films at the cinema or at home and why?",
+        "Ich sehe Filme lieber zu Hause, weil das günstiger ist. Außerdem kann ich eine Pause machen, wenn ich etwas nicht verstehe oder müde bin.",
+        "I prefer watching films at home because it is cheaper. I can also take a break when I do not understand something or feel tired."
       ]
     ]
   },
@@ -572,7 +614,7 @@
         "I live in Ho Chi Minh City. There, I enjoy going out to eat with my sister and meeting friends in a café."
       ],
       [
-        "Eine Person beschreiben",
+        "Aussehen",
         "Wie sieht dein Freund aus, und was magst du an ihm?",
         "What does your friend look like, and what do you like about him?",
         "Mein Freund ist ein bisschen größer als ich und hat dunkle Haare. Ich mag an ihm, dass er lustig ist und mir bei Problemen hilft.",
@@ -626,6 +668,27 @@
         "What is your favourite food, and how often do you eat it?",
         "Mein Lieblingsessen ist gebratener Reis mit Gemüse. Ich esse ihn ungefähr zweimal pro Woche, weil er gut schmeckt und schnell fertig ist.",
         "My favourite food is fried rice with vegetables. I eat it about twice a week because it tastes good and is quick to prepare."
+      ],
+      [
+        "Haushalt",
+        "Welche Aufgaben im Haushalt machst du gern und welche nicht?",
+        "Which household tasks do you enjoy and which do you dislike?",
+        "Ich koche gern, weil ich dabei neue Gerichte ausprobieren kann. Putzen mache ich nicht so gern, aber ich finde ein sauberes Zimmer wichtig.",
+        "I enjoy cooking because I can try new dishes. I do not enjoy cleaning very much, but I think a clean room is important."
+      ],
+      [
+        "Fernsehen",
+        "Welche Sendungen helfen dir beim Deutschlernen und wie benutzt du sie?",
+        "Which programmes help you learn German and how do you use them?",
+        "Ich schaue gern einfache Sendungen mit deutschen Untertiteln. Wenn ich einen nützlichen Satz höre, halte ich das Video an und spreche ihn nach.",
+        "I enjoy watching simple programmes with German subtitles. When I hear a useful sentence, I pause the video and repeat it."
+      ],
+      [
+        "Stadt",
+        "Was gefällt dir an deiner Stadt und was würdest du gern ändern?",
+        "What do you like about your city and what would you like to change?",
+        "Mir gefällt, dass ich viele Dinge in der Nähe erledigen kann. Ich wünsche mir aber weniger Verkehr, weil es auf den Straßen oft laut und voll ist.",
+        "I like being able to do many things nearby. However, I wish there were less traffic because the streets are often noisy and crowded."
       ]
     ]
   },
@@ -647,6 +710,62 @@
         "What did you do last weekend, and who were you with?",
         "Am letzten Wochenende habe ich mit meiner Schwester unsere Eltern besucht. Wir haben zusammen gegessen und danach im Haushalt geholfen.",
         "Last weekend, I visited our parents with my sister. We ate together and then helped with the housework."
+      ]
+    ]
+  },
+  {
+    "title": "Was würdest du …, wenn …?",
+    "en": "What would you … if …?",
+    "note": "Use würde + infinitive for an imagined situation. In the wenn clause, put hättest at the end.",
+    "rows": [
+      [
+        "Garten",
+        "Was würdest du gern machen, wenn du einen Garten hättest?",
+        "What would you like to do if you had a garden?",
+        "Ich würde gern Gemüse und Blumen pflanzen. Außerdem würde ich dort mit meiner Familie essen, weil wir gern Zeit zusammen verbringen.",
+        "I would like to plant vegetables and flowers. I would also eat there with my family because we enjoy spending time together."
+      ]
+    ]
+  },
+  {
+    "title": "Was ist dir … wichtig und warum?",
+    "en": "What matters to you … and why?",
+    "note": "Ask about a personal priority. In the answer, give a concrete detail and a reason.",
+    "rows": [
+      [
+        "Reisen",
+        "Was machst du gern, wenn du in einer neuen Stadt bist?",
+        "What do you like doing when you are in a new city?",
+        "Ich gehe gern zu Fuß durch die Stadt und schaue mir interessante Orte an. Danach esse ich in einem kleinen Restaurant, weil ich gern neue Gerichte probiere.",
+        "I enjoy walking around the city and looking at interesting places. Afterwards, I eat in a small restaurant because I like trying new dishes."
+      ],
+      [
+        "Reisen",
+        "Was ist dir beim Reisen wichtig und warum?",
+        "What is important to you when travelling and why?",
+        "Ich möchte genug Zeit haben, um neue Orte zu entdecken. Deshalb plane ich nicht zu viele Aktivitäten an einem Tag und mache auch Pausen.",
+        "I want to have enough time to discover new places. That is why I do not plan too many activities in one day and also take breaks."
+      ],
+      [
+        "Lehrer",
+        "Was ist dir bei einem guten Lehrer wichtig und warum?",
+        "What is important to you in a good teacher and why?",
+        "Mir ist wichtig, dass er verständlich erklärt und Fragen erlaubt. Wenn ich Fehler machen darf, traue ich mich eher, Deutsch zu sprechen.",
+        "It is important to me that he explains clearly and allows questions. When I am allowed to make mistakes, I feel more confident about speaking German."
+      ]
+    ]
+  },
+  {
+    "title": "Warum …?",
+    "en": "Why …?",
+    "note": "Ask for a reason. Answer with a complete sentence; a weil clause places the conjugated verb at the end.",
+    "rows": [
+      [
+        "Café",
+        "Warum lernst du manchmal lieber im Café als zu Hause?",
+        "Why do you sometimes prefer studying in a café to studying at home?",
+        "Im Café kann ich zusammen mit meinem Freund üben und ihm Fragen stellen. Wir suchen uns einen ruhigen Platz, damit wir uns gut konzentrieren können.",
+        "In the café, I can practise with my friend and ask him questions. We choose a quiet place so that we can concentrate well."
       ]
     ]
   }
