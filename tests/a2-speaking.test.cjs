@@ -3,9 +3,9 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),cp=require('nod
 for(const term of ["Familienname","Wohnung","Arbeit","Arbeitszeit","Traumberuf","Studium","Wetter","Einkaufen","Verkehrsmittel","Tiere","Medien","Weihnachten","Feste / Lieblingsfest"])assert(terms.has(term),"Missing Wordwall topic: "+term);assert(html.includes("https://wordwall.net/de/resource/60215009/goethe-zertifikat-a2-sprechen-teil-1"),"Credit topic source");
 
 for(const t of data.groups.flatMap(g=>g.topics)){assert.deepEqual(t.examples.map(e=>e.difficulty),t.term==='Familie'?['easy','a2-plus','easy','a2-plus','a2-plus']:t.term==='Land'?['easy','a2-plus','a2-plus']:['easy','a2-plus'],t.term+' difficulty order');for(const e of t.examples){assert(!e.alternatives?.length,'Exactly one answer per question');const count=(e.answer.match(/[.!?](?:\s|$)/g)||[]).length;assert(count>=2&&count<=3,t.term+' answers have 2–3 sentences');}}
-assert.equal(terms.size,88);assert.equal(data.groups.flatMap(g=>g.topics).flatMap(t=>t.examples).length,180);
-assert.equal((html.match(/Starke A2-Antwort/g)||[]).length,91,'Stronger answer per keyword');
-assert(html.includes('180 Fragen'),'Show reduced total');
+assert.equal(terms.size,103);assert.equal(data.groups.flatMap(g=>g.topics).flatMap(t=>t.examples).length,210);
+assert.equal((html.match(/Starke A2-Antwort/g)||[]).length,106,'Stronger answer per keyword');
+assert(html.includes('210 Fragen'),'Show reduced total');
 
 const patterns=require('../assets/data/a2-speaking-patterns.json');
 const patternTerms=new Set(patterns.flatMap(p=>p.rows.map(r=>r[0])));
@@ -23,3 +23,5 @@ for(const q of ['Was machst du gern mit deiner Familie?','Besuchst du oft deine 
 assert(data.groups.flatMap(g=>g.topics).find(t=>t.term==='Familie').examples.some(e=>e.question==="Wie oft treffen Sie Ihre Familie, und was machen Sie gern zusammen?"),"Formal family frequency and shared activities question");
 
 for(const t of data.groups.flatMap(g=>g.topics)){assert(t.memorySentence?.trim(),"Reusable sentence: "+t.term);for(const e of t.examples)assert(e.answer.endsWith(t.memorySentence),"Answers reuse the same topic sentence: "+t.term);}
+
+const newSource=data.sources.find(s=>s.url.includes("58278190"));assert.equal(newSource.keywordMap.length,60,"All linked worksheet words covered");for(const entry of newSource.keywordMap)for(const topic of entry.topics)assert(terms.has(topic),"Source keyword mapped: "+entry.sourceTerm);

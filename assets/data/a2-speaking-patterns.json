@@ -255,6 +255,20 @@
         "What do you do after work when you have had a tiring day?",
         "Dann gehe ich gern kurz spazieren, weil mir frische Luft guttut. Danach esse ich etwas und gehe früh ins Bett.",
         "Then I like going for a short walk because fresh air does me good. Afterwards, I eat something and go to bed early."
+      ],
+      [
+        "Stress",
+        "Was machst du, wenn du vor einer Prüfung Stress hast?",
+        "What do you do when you feel stressed before an exam?",
+        "Dann teile ich die Aufgaben in kleine Schritte ein und lerne nicht alles auf einmal. Zwischendurch mache ich eine kurze Pause und höre Musik, damit ich mich wieder besser konzentrieren kann.",
+        "Then I divide the tasks into small steps and do not study everything at once. In between, I take a short break and listen to music so that I can concentrate better again."
+      ],
+      [
+        "Probleme",
+        "Was machst du, wenn du ein Problem nicht allein lösen kannst?",
+        "What do you do when you cannot solve a problem on your own?",
+        "Dann bitte ich meine Familie oder einen Freund um Hilfe und erkläre, was passiert ist. Wenn wir ruhig darüber sprechen, finden wir meistens gemeinsam eine Lösung.",
+        "Then I ask my family or a friend for help and explain what happened. When we talk about it calmly, we usually find a solution together."
       ]
     ]
   },
@@ -353,6 +367,27 @@
         "Do you prefer watching films at the cinema or at home and why?",
         "Ich sehe Filme lieber zu Hause, weil das günstiger ist. Außerdem kann ich eine Pause machen, wenn ich etwas nicht verstehe oder müde bin.",
         "I prefer watching films at home because it is cheaper. I can also take a break when I do not understand something or feel tired."
+      ],
+      [
+        "Haus",
+        "Möchtest du später lieber in einem Haus oder in einer Wohnung wohnen und warum?",
+        "Would you prefer to live in a house or a flat later and why?",
+        "Später möchte ich lieber in einer Wohnung wohnen, weil sie leichter sauber zu halten ist. Wichtig sind mir genug Platz zum Lernen und eine ruhige Umgebung.",
+        "Later, I would prefer to live in a flat because it is easier to keep clean. Enough space to study and a quiet environment are important to me."
+      ],
+      [
+        "Kino",
+        "Siehst du Filme lieber im Kino oder zu Hause und warum?",
+        "Do you prefer watching films at the cinema or at home and why?",
+        "Meistens sehe ich Filme lieber zu Hause, weil das günstiger ist. Besonders gern schaue ich lustige Filme, weil ich dabei lachen und mich entspannen kann.",
+        "I usually prefer watching films at home because it is cheaper. I especially enjoy funny films because I can laugh and relax."
+      ],
+      [
+        "Tanzen",
+        "Tanzt du lieber zu Hause oder auf einer Party und warum?",
+        "Do you prefer dancing at home or at a party and why?",
+        "Ich tanze lieber auf einer Party, weil ich dort mit meinen Freunden zusammen bin. Dabei ist mir gute Musik wichtiger als perfekte Schritte, denn ich möchte einfach Spaß haben.",
+        "I prefer dancing at a party because I am with my friends there. Good music matters more to me than perfect steps because I simply want to have fun."
       ]
     ]
   },
@@ -591,6 +626,41 @@
         "Which celebration do you especially like, and why?",
         "Ich mag das vietnamesische Neujahrsfest besonders, weil dann die ganze Familie zusammenkommt. Wir essen besondere Gerichte und wünschen uns ein gutes neues Jahr.",
         "I especially like Vietnamese New Year because the whole family gets together then. We eat special dishes and wish each other a happy new year."
+      ],
+      [
+        "Musikinstrument",
+        "Welches Instrument möchtest du lernen und warum?",
+        "Which instrument would you like to learn and why?",
+        "Ich möchte gern Gitarre spielen lernen, weil ich Musik mag. Mit einer Gitarre könnte ich zu Hause üben und später mit Freunden Musik machen.",
+        "I would like to learn to play the guitar because I like music. With a guitar, I could practise at home and later make music with friends."
+      ],
+      [
+        "Verein",
+        "Würdest du gern in einen Sportverein gehen und warum?",
+        "Would you like to join a sports club and why?",
+        "Ja, ich würde gern in einen Sportverein gehen, um regelmäßig Sport zu machen. Am liebsten würde ich mit anderen Badminton spielen und dabei neue Leute kennenlernen.",
+        "Yes, I would like to join a sports club to exercise regularly. I would most like to play badminton with others and meet new people."
+      ],
+      [
+        "Ausgehen",
+        "Wohin gehst du gern aus und warum?",
+        "Where do you enjoy going out and why?",
+        "Ich gehe gern in ein ruhiges Café, weil ich mich dort gut unterhalten kann. Wir trinken etwas und erzählen uns von unserer Woche, ohne viel Geld auszugeben.",
+        "I enjoy going to a quiet café because I can have a good conversation there. We have a drink and tell each other about our week without spending much money."
+      ],
+      [
+        "Kultur",
+        "Was möchtest du über die deutsche Kultur erfahren und warum?",
+        "What would you like to learn about German culture and why?",
+        "Ich möchte wissen, wie die Menschen Feste feiern und ihren Alltag gestalten, weil ich dort leben möchte. Deshalb lerne ich Deutsch und spreche gern mit Menschen über ihre Erfahrungen.",
+        "I want to know how people celebrate festivals and organise their everyday lives because I want to live there. That is why I am learning German and enjoy talking to people about their experiences."
+      ],
+      [
+        "Spaß",
+        "Was macht dir zusammen mit Freunden besonders viel Spaß und warum?",
+        "What do you especially enjoy doing with friends and why?",
+        "Besonders gern spiele ich mit Freunden Badminton, weil wir dabei viel lachen. Gemeinsame Aktivitäten machen mir gute Laune und helfen mir, mich zu entspannen.",
+        "I especially enjoy playing badminton with friends because we laugh a lot. Activities together put me in a good mood and help me relax."
       ]
     ]
   },
@@ -689,6 +759,13 @@
         "What do you like about your city and what would you like to change?",
         "Mir gefällt, dass ich viele Dinge in der Nähe erledigen kann. Ich wünsche mir aber weniger Verkehr, weil es auf den Straßen oft laut und voll ist.",
         "I like being able to do many things nearby. However, I wish there were less traffic because the streets are often noisy and crowded."
+      ],
+      [
+        "Lieblingsfach",
+        "Warum hat dir dein Lieblingsfach gefallen und wie hast du dafür gelernt?",
+        "Why did you like your favourite subject and how did you study for it?",
+        "Englisch hat mir gefallen, weil ich damit mit Menschen aus anderen Ländern sprechen konnte. Ich habe neue Wörter mit Beispielsätzen gelernt und kurze Videos zum Üben angesehen.",
+        "I liked English because it allowed me to speak to people from other countries. I learned new words with example sentences and watched short videos to practise."
       ]
     ]
   },
@@ -752,6 +829,27 @@
         "What is important to you in a good teacher and why?",
         "Mir ist wichtig, dass er verständlich erklärt und Fragen erlaubt. Wenn ich Fehler machen darf, traue ich mich eher, Deutsch zu sprechen.",
         "It is important to me that he explains clearly and allows questions. When I am allowed to make mistakes, I feel more confident about speaking German."
+      ],
+      [
+        "Kollegen",
+        "Was ist dir bei deinen Kollegen wichtig und warum?",
+        "What is important to you in your colleagues and why?",
+        "Mir ist wichtig, dass meine Kollegen freundlich und hilfsbereit sind, weil wir viel Zeit miteinander verbringen. Wenn jemand eine Frage hat, sollten wir ruhig zuhören und einander helfen.",
+        "It is important to me that my colleagues are friendly and helpful because we spend a lot of time together. When someone has a question, we should listen calmly and help one another."
+      ],
+      [
+        "Gehalt",
+        "Was ist dir bei einer Arbeit außer dem Gehalt wichtig und warum?",
+        "What matters to you in a job apart from the salary and why?",
+        "Neben dem Gehalt sind mir freundliche Kollegen und gute Arbeitszeiten wichtig, weil ich mich bei der Arbeit wohlfühlen möchte. Später möchte ich genug verdienen, um meine Miete zu bezahlen und etwas Geld zu sparen.",
+        "Apart from the salary, friendly colleagues and good working hours matter to me because I want to feel comfortable at work. Later, I would like to earn enough to pay my rent and save some money."
+      ],
+      [
+        "Einrichtung",
+        "Was ist dir bei der Einrichtung wichtig und warum?",
+        "What is important to you in your furnishings and why?",
+        "Mir sind praktische Möbel wichtig, weil mein Zimmer sehr klein ist. Ich möchte meine Sachen ordentlich aufbewahren und genug Platz zum Deutschlernen haben.",
+        "Practical furniture matters to me because my room is very small. I want to keep my things tidy and have enough space to study German."
       ]
     ]
   },
@@ -766,6 +864,13 @@
         "Why do you sometimes prefer studying in a café to studying at home?",
         "Im Café kann ich zusammen mit meinem Freund üben und ihm Fragen stellen. Wir suchen uns einen ruhigen Platz, damit wir uns gut konzentrieren können.",
         "In the café, I can practise with my friend and ask him questions. We choose a quiet place so that we can concentrate well."
+      ],
+      [
+        "Lieblingsort",
+        "Warum ist dieses Café dein Lieblingsort?",
+        "Why is this café your favourite place?",
+        "Ich mag dieses Café, weil es ruhig ist und ich mich dort wohlfühle. Dort treffe ich einen Freund, trinke etwas und übe mit ihm Deutsch.",
+        "I like this café because it is quiet and I feel comfortable there. I meet a friend there, have a drink and practise German with him."
       ]
     ]
   }

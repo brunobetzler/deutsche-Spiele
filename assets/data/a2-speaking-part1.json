@@ -591,6 +591,54 @@
             }
           ],
           "memorySentence": "Wenn ich etwas nicht verstehe, möchte ich ohne Angst Fragen stellen können."
+        },
+        {
+          "term": "Kollegen",
+          "memorySentence": "Wenn jemand eine Frage hat, sollten wir ruhig zuhören und einander helfen.",
+          "examples": [
+            {
+              "question": "Arbeitest du gern mit anderen zusammen?",
+              "answer": "Ja, ich arbeite gern mit anderen zusammen und tausche Ideen aus. Wenn jemand eine Frage hat, sollten wir ruhig zuhören und einander helfen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was ist dir bei deinen Kollegen wichtig und warum?",
+              "answer": "Mir ist wichtig, dass meine Kollegen freundlich und hilfsbereit sind, weil wir viel Zeit miteinander verbringen. Wenn jemand eine Frage hat, sollten wir ruhig zuhören und einander helfen.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Gehalt",
+          "memorySentence": "Später möchte ich genug verdienen, um meine Miete zu bezahlen und etwas Geld zu sparen.",
+          "examples": [
+            {
+              "question": "Bekommst du schon ein festes Gehalt?",
+              "answer": "Nein, im Moment habe ich noch kein festes Gehalt und bereite mich auf meine Ausbildung vor. Später möchte ich genug verdienen, um meine Miete zu bezahlen und etwas Geld zu sparen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was ist dir bei einer Arbeit außer dem Gehalt wichtig und warum?",
+              "answer": "Neben dem Gehalt sind mir freundliche Kollegen und gute Arbeitszeiten wichtig, weil ich mich bei der Arbeit wohlfühlen möchte. Später möchte ich genug verdienen, um meine Miete zu bezahlen und etwas Geld zu sparen.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Lieblingsfach",
+          "memorySentence": "Ich habe neue Wörter mit Beispielsätzen gelernt und kurze Videos zum Üben angesehen.",
+          "examples": [
+            {
+              "question": "Was war dein Lieblingsfach in der Schule?",
+              "answer": "Mein Lieblingsfach war Englisch, weil ich gern Sprachen lerne. Ich habe neue Wörter mit Beispielsätzen gelernt und kurze Videos zum Üben angesehen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum hat dir dein Lieblingsfach gefallen und wie hast du dafür gelernt?",
+              "answer": "Englisch hat mir gefallen, weil ich damit mit Menschen aus anderen Ländern sprechen konnte. Ich habe neue Wörter mit Beispielsätzen gelernt und kurze Videos zum Üben angesehen.",
+              "difficulty": "a2-plus"
+            }
+          ]
         }
       ]
     },
@@ -854,6 +902,70 @@
             }
           ],
           "memorySentence": "Es gibt viele Geschäfte und Cafés in meiner Nähe, aber ich wünsche mir weniger Verkehr."
+        },
+        {
+          "term": "Haus",
+          "memorySentence": "Wichtig sind mir genug Platz zum Lernen und eine ruhige Umgebung.",
+          "examples": [
+            {
+              "question": "Wohnst du in einem Haus?",
+              "answer": "Nein, ich wohne allein in einer sehr kleinen Schlafbox in Ho-Chi-Minh-Stadt. Wichtig sind mir genug Platz zum Lernen und eine ruhige Umgebung.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Möchtest du später lieber in einem Haus oder in einer Wohnung wohnen und warum?",
+              "answer": "Später möchte ich lieber in einer Wohnung wohnen, weil sie leichter sauber zu halten ist. Wichtig sind mir genug Platz zum Lernen und eine ruhige Umgebung.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Einrichtung",
+          "memorySentence": "Ich möchte meine Sachen ordentlich aufbewahren und genug Platz zum Deutschlernen haben.",
+          "examples": [
+            {
+              "question": "Welche Möbel brauchst du in deinem Zimmer?",
+              "answer": "Ich brauche ein Bett und einen kleinen Tisch zum Lernen. Ich möchte meine Sachen ordentlich aufbewahren und genug Platz zum Deutschlernen haben.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was ist dir bei der Einrichtung wichtig und warum?",
+              "answer": "Mir sind praktische Möbel wichtig, weil mein Zimmer sehr klein ist. Ich möchte meine Sachen ordentlich aufbewahren und genug Platz zum Deutschlernen haben.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Stress",
+          "memorySentence": "Zwischendurch mache ich eine kurze Pause und höre Musik, damit ich mich wieder besser konzentrieren kann.",
+          "examples": [
+            {
+              "question": "Wann hast du Stress?",
+              "answer": "Ich habe manchmal Stress, wenn ich viele Aufgaben gleichzeitig erledigen muss. Zwischendurch mache ich eine kurze Pause und höre Musik, damit ich mich wieder besser konzentrieren kann.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn du vor einer Prüfung Stress hast?",
+              "answer": "Dann teile ich die Aufgaben in kleine Schritte ein und lerne nicht alles auf einmal. Zwischendurch mache ich eine kurze Pause und höre Musik, damit ich mich wieder besser konzentrieren kann.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Probleme",
+          "memorySentence": "Wenn wir ruhig darüber sprechen, finden wir meistens gemeinsam eine Lösung.",
+          "examples": [
+            {
+              "question": "Mit wem sprichst du über Probleme?",
+              "answer": "Über Probleme spreche ich meistens mit meiner Familie oder einem guten Freund. Wenn wir ruhig darüber sprechen, finden wir meistens gemeinsam eine Lösung.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was machst du, wenn du ein Problem nicht allein lösen kannst?",
+              "answer": "Dann bitte ich meine Familie oder einen Freund um Hilfe und erkläre, was passiert ist. Wenn wir ruhig darüber sprechen, finden wir meistens gemeinsam eine Lösung.",
+              "difficulty": "a2-plus"
+            }
+          ]
         }
       ]
     },
@@ -1252,6 +1364,118 @@
             }
           ],
           "memorySentence": "Am liebsten schaue ich lustige Filme, weil ich dabei lachen und mich entspannen kann."
+        },
+        {
+          "term": "Musikinstrument",
+          "memorySentence": "Mit einer Gitarre könnte ich zu Hause üben und später mit Freunden Musik machen.",
+          "examples": [
+            {
+              "question": "Spielst du ein Musikinstrument?",
+              "answer": "Nein, im Moment spiele ich kein Instrument. Mit einer Gitarre könnte ich zu Hause üben und später mit Freunden Musik machen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Welches Instrument möchtest du lernen und warum?",
+              "answer": "Ich möchte gern Gitarre spielen lernen, weil ich Musik mag. Mit einer Gitarre könnte ich zu Hause üben und später mit Freunden Musik machen.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Lieblingsort",
+          "memorySentence": "Dort treffe ich einen Freund, trinke etwas und übe mit ihm Deutsch.",
+          "examples": [
+            {
+              "question": "Was ist dein Lieblingsort?",
+              "answer": "Mein Lieblingsort ist ein ruhiges Café in der Nähe meiner Wohnung. Dort treffe ich einen Freund, trinke etwas und übe mit ihm Deutsch.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Warum ist dieses Café dein Lieblingsort?",
+              "answer": "Ich mag dieses Café, weil es ruhig ist und ich mich dort wohlfühle. Dort treffe ich einen Freund, trinke etwas und übe mit ihm Deutsch.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Verein",
+          "memorySentence": "Am liebsten würde ich mit anderen Badminton spielen und dabei neue Leute kennenlernen.",
+          "examples": [
+            {
+              "question": "Bist du Mitglied in einem Verein?",
+              "answer": "Nein, im Moment bin ich in keinem Verein. Am liebsten würde ich mit anderen Badminton spielen und dabei neue Leute kennenlernen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Würdest du gern in einen Sportverein gehen und warum?",
+              "answer": "Ja, ich würde gern in einen Sportverein gehen, um regelmäßig Sport zu machen. Am liebsten würde ich mit anderen Badminton spielen und dabei neue Leute kennenlernen.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Kino",
+          "memorySentence": "Besonders gern schaue ich lustige Filme, weil ich dabei lachen und mich entspannen kann.",
+          "examples": [
+            {
+              "question": "Gehst du gern ins Kino?",
+              "answer": "Ja, ich gehe ab und zu gern mit Freunden ins Kino. Besonders gern schaue ich lustige Filme, weil ich dabei lachen und mich entspannen kann.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Siehst du Filme lieber im Kino oder zu Hause und warum?",
+              "answer": "Meistens sehe ich Filme lieber zu Hause, weil das günstiger ist. Besonders gern schaue ich lustige Filme, weil ich dabei lachen und mich entspannen kann.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Ausgehen",
+          "memorySentence": "Wir trinken etwas und erzählen uns von unserer Woche, ohne viel Geld auszugeben.",
+          "examples": [
+            {
+              "question": "Gehst du am Wochenende gern aus?",
+              "answer": "Ja, am Wochenende gehe ich gern aus und treffe einen Freund. Wir trinken etwas und erzählen uns von unserer Woche, ohne viel Geld auszugeben.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Wohin gehst du gern aus und warum?",
+              "answer": "Ich gehe gern in ein ruhiges Café, weil ich mich dort gut unterhalten kann. Wir trinken etwas und erzählen uns von unserer Woche, ohne viel Geld auszugeben.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Spaß",
+          "memorySentence": "Gemeinsame Aktivitäten machen mir gute Laune und helfen mir, mich zu entspannen.",
+          "examples": [
+            {
+              "question": "Was macht dir Spaß?",
+              "answer": "Es macht mir Spaß, mit einem Freund Deutsch zu lernen oder Badminton zu spielen. Gemeinsame Aktivitäten machen mir gute Laune und helfen mir, mich zu entspannen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was macht dir zusammen mit Freunden besonders viel Spaß und warum?",
+              "answer": "Besonders gern spiele ich mit Freunden Badminton, weil wir dabei viel lachen. Gemeinsame Aktivitäten machen mir gute Laune und helfen mir, mich zu entspannen.",
+              "difficulty": "a2-plus"
+            }
+          ]
+        },
+        {
+          "term": "Tanzen",
+          "memorySentence": "Dabei ist mir gute Musik wichtiger als perfekte Schritte, denn ich möchte einfach Spaß haben.",
+          "examples": [
+            {
+              "question": "Tanzt du gern?",
+              "answer": "Ja, ich tanze ab und zu gern, besonders bei einer Geburtstagsfeier mit Freunden. Dabei ist mir gute Musik wichtiger als perfekte Schritte, denn ich möchte einfach Spaß haben.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Tanzt du lieber zu Hause oder auf einer Party und warum?",
+              "answer": "Ich tanze lieber auf einer Party, weil ich dort mit meinen Freunden zusammen bin. Dabei ist mir gute Musik wichtiger als perfekte Schritte, denn ich möchte einfach Spaß haben.",
+              "difficulty": "a2-plus"
+            }
+          ]
         }
       ]
     },
@@ -1467,6 +1691,22 @@
             }
           ],
           "memorySentence": "Mir ist wichtig, dass ich unterwegs genug Zeit zum Entspannen und für neue Orte habe."
+        },
+        {
+          "term": "Kultur",
+          "memorySentence": "Deshalb lerne ich Deutsch und spreche gern mit Menschen über ihre Erfahrungen.",
+          "examples": [
+            {
+              "question": "Interessierst du dich für andere Kulturen?",
+              "answer": "Ja, ich interessiere mich für andere Kulturen, besonders für die deutsche Kultur. Deshalb lerne ich Deutsch und spreche gern mit Menschen über ihre Erfahrungen.",
+              "difficulty": "easy"
+            },
+            {
+              "question": "Was möchtest du über die deutsche Kultur erfahren und warum?",
+              "answer": "Ich möchte wissen, wie die Menschen Feste feiern und ihren Alltag gestalten, weil ich dort leben möchte. Deshalb lerne ich Deutsch und spreche gern mit Menschen über ihre Erfahrungen.",
+              "difficulty": "a2-plus"
+            }
+          ]
         }
       ]
     }
@@ -1476,6 +1716,375 @@
       "title": "Wordwall · Goethe Zertifikat A2 – Sprechen Teil 1",
       "url": "https://wordwall.net/de/resource/60215009/goethe-zertifikat-a2-sprechen-teil-1",
       "note": "Topic prompts only; questions and model answers are written for this site."
+    },
+    {
+      "title": "Wordwall · Goethe A2 – Sprechen Teil 1 · 20040164",
+      "url": "https://wordwall.net/resource/58278190/goethe-a2-sprechen-teil-1",
+      "note": "60 source keywords, mapped to existing and new topics. Questions and answers written for this site.",
+      "keywordMap": [
+        {
+          "sourceTerm": "die Herkunft",
+          "topics": [
+            "Herkunft"
+          ]
+        },
+        {
+          "sourceTerm": "das Musikinstrument",
+          "topics": [
+            "Musikinstrument"
+          ]
+        },
+        {
+          "sourceTerm": "die Musik",
+          "topics": [
+            "Musik"
+          ]
+        },
+        {
+          "sourceTerm": "der Sport",
+          "topics": [
+            "Sport"
+          ]
+        },
+        {
+          "sourceTerm": "das Buch",
+          "topics": [
+            "Bücher"
+          ]
+        },
+        {
+          "sourceTerm": "der Film",
+          "topics": [
+            "Filme"
+          ]
+        },
+        {
+          "sourceTerm": "die Ausbildung",
+          "topics": [
+            "Ausbildung"
+          ]
+        },
+        {
+          "sourceTerm": "das Studium",
+          "topics": [
+            "Studium"
+          ]
+        },
+        {
+          "sourceTerm": "die Schule",
+          "topics": [
+            "Schule"
+          ]
+        },
+        {
+          "sourceTerm": "lernen",
+          "topics": [
+            "Lernen"
+          ]
+        },
+        {
+          "sourceTerm": "Deutsch",
+          "topics": [
+            "Deutsch lernen"
+          ]
+        },
+        {
+          "sourceTerm": "die Sprache",
+          "topics": [
+            "Sprachkenntnisse"
+          ]
+        },
+        {
+          "sourceTerm": "der Urlaub",
+          "topics": [
+            "Urlaub"
+          ]
+        },
+        {
+          "sourceTerm": "die Reise",
+          "topics": [
+            "Reisen"
+          ]
+        },
+        {
+          "sourceTerm": "das Lieblingsessen",
+          "topics": [
+            "Lieblingsessen"
+          ]
+        },
+        {
+          "sourceTerm": "das Lieblingsgetränk",
+          "topics": [
+            "Lieblingsgetränke"
+          ]
+        },
+        {
+          "sourceTerm": "Essen und Trinken",
+          "topics": [
+            "Essen",
+            "Lieblingsgetränke"
+          ]
+        },
+        {
+          "sourceTerm": "die Lieblingskleidung",
+          "topics": [
+            "Kleidung"
+          ]
+        },
+        {
+          "sourceTerm": "der Lieblingsort",
+          "topics": [
+            "Lieblingsort"
+          ]
+        },
+        {
+          "sourceTerm": "die Eltern",
+          "topics": [
+            "Eltern"
+          ]
+        },
+        {
+          "sourceTerm": "die Kinder",
+          "topics": [
+            "Kinder"
+          ]
+        },
+        {
+          "sourceTerm": "das Geschwister",
+          "topics": [
+            "Geschwister"
+          ]
+        },
+        {
+          "sourceTerm": "der Freund",
+          "topics": [
+            "Freunde"
+          ]
+        },
+        {
+          "sourceTerm": "die Freizeit",
+          "topics": [
+            "Freizeit"
+          ]
+        },
+        {
+          "sourceTerm": "das Wochenende",
+          "topics": [
+            "Wochenende"
+          ]
+        },
+        {
+          "sourceTerm": "der Beruf",
+          "topics": [
+            "Beruf"
+          ]
+        },
+        {
+          "sourceTerm": "der Verein",
+          "topics": [
+            "Verein"
+          ]
+        },
+        {
+          "sourceTerm": "die Arbeit",
+          "topics": [
+            "Arbeit"
+          ]
+        },
+        {
+          "sourceTerm": "das Land",
+          "topics": [
+            "Land"
+          ]
+        },
+        {
+          "sourceTerm": "das Heimatland",
+          "topics": [
+            "Herkunft"
+          ]
+        },
+        {
+          "sourceTerm": "das Frühstück",
+          "topics": [
+            "Frühstück"
+          ]
+        },
+        {
+          "sourceTerm": "die Mittagspause",
+          "topics": [
+            "Mittagspause"
+          ]
+        },
+        {
+          "sourceTerm": "einkaufen",
+          "topics": [
+            "Einkaufen"
+          ]
+        },
+        {
+          "sourceTerm": "fernsehen",
+          "topics": [
+            "Fernsehen"
+          ]
+        },
+        {
+          "sourceTerm": "kochen",
+          "topics": [
+            "Kochen"
+          ]
+        },
+        {
+          "sourceTerm": "der Geburtstag",
+          "topics": [
+            "Geburtstag"
+          ]
+        },
+        {
+          "sourceTerm": "wohnen",
+          "topics": [
+            "Wohnort",
+            "Wohnung"
+          ]
+        },
+        {
+          "sourceTerm": "die Wohnung",
+          "topics": [
+            "Wohnung"
+          ]
+        },
+        {
+          "sourceTerm": "das Haus",
+          "topics": [
+            "Haus"
+          ]
+        },
+        {
+          "sourceTerm": "das Haustier",
+          "topics": [
+            "Haustiere"
+          ]
+        },
+        {
+          "sourceTerm": "das Lieblingstier",
+          "topics": [
+            "Tiere"
+          ]
+        },
+        {
+          "sourceTerm": "das Kino",
+          "topics": [
+            "Kino"
+          ]
+        },
+        {
+          "sourceTerm": "die Prüfung",
+          "topics": [
+            "Prüfungen"
+          ]
+        },
+        {
+          "sourceTerm": "das Medium/die Medien",
+          "topics": [
+            "Medien"
+          ]
+        },
+        {
+          "sourceTerm": "das Internet",
+          "topics": [
+            "Internet"
+          ]
+        },
+        {
+          "sourceTerm": "das Fest, -e",
+          "topics": [
+            "Feste / Lieblingsfest"
+          ]
+        },
+        {
+          "sourceTerm": "das Wetter",
+          "topics": [
+            "Wetter"
+          ]
+        },
+        {
+          "sourceTerm": "ausgehen",
+          "topics": [
+            "Ausgehen"
+          ]
+        },
+        {
+          "sourceTerm": "der Haushalt",
+          "topics": [
+            "Haushalt"
+          ]
+        },
+        {
+          "sourceTerm": "die Kultur",
+          "topics": [
+            "Kultur"
+          ]
+        },
+        {
+          "sourceTerm": "die Kollegen",
+          "topics": [
+            "Kollegen"
+          ]
+        },
+        {
+          "sourceTerm": "der Feierabend",
+          "topics": [
+            "Feierabend"
+          ]
+        },
+        {
+          "sourceTerm": "das Verkehrsmittel",
+          "topics": [
+            "Verkehrsmittel"
+          ]
+        },
+        {
+          "sourceTerm": "das Gehalt",
+          "topics": [
+            "Gehalt"
+          ]
+        },
+        {
+          "sourceTerm": "die Einrichtung",
+          "topics": [
+            "Einrichtung"
+          ]
+        },
+        {
+          "sourceTerm": "der Spaß",
+          "topics": [
+            "Spaß"
+          ]
+        },
+        {
+          "sourceTerm": "der Stress",
+          "topics": [
+            "Stress"
+          ]
+        },
+        {
+          "sourceTerm": "das Problem, -e",
+          "topics": [
+            "Probleme"
+          ]
+        },
+        {
+          "sourceTerm": "tanzen",
+          "topics": [
+            "Tanzen"
+          ]
+        },
+        {
+          "sourceTerm": "das Fach",
+          "topics": [
+            "Lieblingsfach"
+          ]
+        }
+      ]
     }
   ]
 }
