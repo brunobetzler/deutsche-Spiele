@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const { createDeck, createFlipDeck, shuffle } = require('../assets/js/speaking-card-game.js');
+const { createDeck, createDealDeck, shuffle } = require('../assets/js/speaking-card-game.js');
 const topics = require('../assets/data/a2-speaking-part1.json').groups.flatMap(group => group.topics);
 const deck = createDeck(topics.length, () => 0.37);
 assert.equal(deck.take(8), 8);
@@ -29,36 +29,30 @@ assert(html.includes('data-card-disclosure') && html.includes('<noscript>'), 'Vo
 assert(html.includes('href="#teil1-kartenspiel"'), 'Use the existing Part 1 tab navigation');
 console.log('Speaking cards: all keywords, non-repeating draws, manual reopen, shuffle, restart and page integration passed.');
 
-const flip = createFlipDeck(topics.length, () => 0.23);
-const first = flip.current;
-assert.equal(flip.flipped, false);
-flip.flip();
-assert.equal(flip.flipped, true, 'Turn shows the back');
-flip.flip();
-assert.equal(flip.flipped, false, 'Turn again shows the keyword');
-flip.move(-1);
-assert.equal(flip.position, 0, 'Previous stays within the deck');
-const seen = new Set([first]);
-for (let i = 1; i < topics.length; i++) {
-  flip.flip();
-  flip.move(1);
-  assert.equal(flip.flipped, false, 'Every new card starts on the front');
-  assert(!seen.has(flip.current), 'A pass through the deck never repeats a word');
-  seen.add(flip.current);
-}
-assert.equal(seen.size, topics.length);
-flip.move(1);
-assert.equal(flip.position, topics.length - 1, 'Next stays within the deck');
-flip.move(-1);
-flip.move(-(topics.length - 2));
-assert.equal(flip.current, first, 'Back returns to the same card in this round');
-flip.flip();
-flip.reset();
-assert.equal(flip.position, 0);
-assert.equal(flip.flipped, false, 'Shuffle starts a new round on the front');
-for (const id of ['teil1-kartenspiel', 'teil1-flashcards']) {
-  assert(html.includes(`id="${id}"`) && html.includes(`href="#${id}"`), 'Keep two separate games');
-}
-assert(html.includes('data-flip-previous') && html.includes('data-flip-next') && html.includes('data-flip-shuffle'));
-assert(fs.readFileSync('assets/css/speaking-card-game.css', 'utf8').includes('prefers-reduced-motion'));
-console.log('Flip cards: all keywords, front/back, previous/next bounds, reshuffle and separate game preserved.');
+const dealt = createDealDeck(topics.length, () => 0.23);
+assert.equal(dealt.current, null, 'Start with an empty dealt pile');
+assert.equal(dealt.remaining, topics.length);
+assert.equal(dealt.undo(), null, 'Undo cannot move before the first card');
+const first = dealt.give();
+const second = dealt.give();
+assert.notEqual(first, second);
+assert.equal(dealt.undo(), first, 'Undo restores the preceding card');
+assert.equal(dealt.remaining, topics.length - 1, 'Undo returns one card to the stack');
+assert.equal(dealt.give(), second, 'The returned card can be dealt again');
+const seen = new Set([first, second]);
+while (dealt.remaining) { const current=dealt.give(); assert(!seen.has(current)); seen.add(current); }
+assert.equal(seen.size, topics.length, 'Every word is dealt exactly once per pass');
+assert.equal(dealt.dealt, topics.length);
+const last = dealt.current;
+assert.equal(dealt.give(), last, 'Giving from an empty stack keeps the current card');
+dealt.reset();
+assert.equal(dealt.current, null);
+assert.equal(dealt.remaining, topics.length, 'Shuffle restores the whole pile');
+assert.equal(dealt.dealt, 0);
+assert.equal(createDealDeck(0).give(), null, 'An empty source remains safe');
+for (const id of ['teil1-kartenspiel', 'teil1-flashcards']) assert(html.includes('id="'+id+'"') && html.includes('href="#'+id+'"'), 'Keep the existing opening game and stable random-card link');
+for (const attribute of ['data-deal-stack','data-deal-card','data-deal-undo','data-deal-give','data-deal-shuffle','data-deal-solution']) assert(html.includes(attribute));
+assert(html.includes('data-speaking-card-game') && html.includes('data-speaking-deal-game'));
+assert(!html.includes('data-speaking-flip-game'), 'Replace only the requested two-sided game');
+assert(fs.readFileSync('assets/js/speaking-card-game.js','utf8').includes('prefers-reduced-motion'));
+console.log('Random cards: empty start, deal all words without repeats, undo, exhausted pile, shuffle and original opening game preserved.');

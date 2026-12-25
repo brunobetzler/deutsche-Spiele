@@ -25,24 +25,17 @@
       }
     };
   }
-  function createFlipDeck(size, random = Math.random) {
-    let order, position, flipped;
-    const reset = () => {
-      order = shuffle(Array.from({ length: size }, (_, i) => i), random);
-      position = 0;
-      flipped = false;
-    };
+  function createDealDeck(size, random = Math.random) {
+    let order, position;
+    const reset = () => { order = shuffle(Array.from({ length: size }, (_, i) => i), random); position = -1; };
     reset();
     return {
       reset,
       get current() { return order[position] ?? null; },
-      get position() { return position; },
-      get flipped() { return flipped; },
-      flip() { if (size) flipped = !flipped; },
-      move(delta) {
-        const next = Math.max(0, Math.min(size - 1, position + delta));
-        if (next !== position) { position = next; flipped = false; }
-      }
+      get dealt() { return position + 1; },
+      get remaining() { return size - position - 1; },
+      give() { if (position < size - 1) position++; return this.current; },
+      undo() { if (position >= 0) position--; return this.current; }
     };
   }
   function fillExamples(source, container) {
@@ -60,7 +53,7 @@
       container.append(item);
     });
   }
-  if (typeof module !== 'undefined' && module.exports) module.exports = { createDeck, createFlipDeck, shuffle };
+  if (typeof module !== 'undefined' && module.exports) module.exports = { createDeck, createDealDeck, shuffle };
   if (typeof document === 'undefined') return;
   document.addEventListener('DOMContentLoaded', () => {
     const game = document.querySelector('[data-speaking-card-game]');
@@ -128,59 +121,50 @@
     update();
   });
   document.addEventListener('DOMContentLoaded', () => {
-    const game = document.querySelector('[data-speaking-flip-game]');
+    const game = document.querySelector('[data-speaking-deal-game]');
     if (!game || game.dataset.ready) return;
     game.dataset.ready = 'true';
     const sources = [...document.querySelectorAll('details[data-speaking-keyword]')];
     if (!sources.length) return;
-    const deck = createFlipDeck(sources.length);
-    const card = game.querySelector('[data-flip-card]');
-    const front = game.querySelector('[data-flip-front]');
-    const back = game.querySelector('[data-flip-back]');
-    const title = game.querySelector('[data-flip-title]');
-    const examples = game.querySelector('[data-flip-examples]');
-    const status = game.querySelector('[data-flip-status]');
-    const turn = game.querySelector('[data-flip-turn]');
-    const previous = game.querySelector('[data-flip-previous]');
-    const next = game.querySelector('[data-flip-next]');
-    function show() {
-      const source = sources[deck.current];
-      front.textContent = source.dataset.speakingKeyword;
-      front.setAttribute('aria-label', `${source.dataset.speakingKeyword} · Karte umdrehen`);
-      title.textContent = source.dataset.speakingKeyword;
-      // Build only the current card's back; the original answers remain canonical.
-      if (card.dataset.current !== String(deck.current)) {
-        fillExamples(source, examples);
-        card.dataset.current = String(deck.current);
-        back.scrollTop = 0;
+    const deck = createDealDeck(sources.length);
+    const stack = game.querySelector('[data-deal-stack]');
+    const card = game.querySelector('[data-deal-card]');
+    const word = game.querySelector('[data-deal-word]');
+    const placeholder = game.querySelector('[data-deal-placeholder]');
+    const status = game.querySelector('[data-deal-status]');
+    const stackCount = game.querySelector('[data-deal-count]');
+    const give = game.querySelector('[data-deal-give]');
+    const undo = game.querySelector('[data-deal-undo]');
+    const solution = game.querySelector('[data-deal-solution]');
+    const examples = game.querySelector('[data-deal-examples]');
+    let animation;
+    function show(animate = false) {
+      animation?.cancel();
+      const source = deck.current === null ? null : sources[deck.current];
+      word.textContent = source?.dataset.speakingKeyword || '';
+      card.hidden = !source;
+      placeholder.hidden = !!source;
+      solution.hidden = !source;
+      solution.open = false;
+      examples.replaceChildren();
+      give.disabled = !deck.remaining;
+      stack.disabled = !deck.remaining;
+      undo.disabled = !deck.dealt;
+      stackCount.textContent = deck.remaining + ' Karten';
+      status.textContent = deck.dealt + ' von ' + sources.length + ' Karten gegeben' + (!deck.remaining ? ' · Alle Wörter geschafft!' : '');
+      if (source && animate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        animation = card.animate([{ opacity: 0, transform: 'translateX(-65px) rotateY(75deg)' }, { opacity: 1, transform: 'translateX(0) rotateY(0)' }], { duration: 320, easing: 'ease-out' });
       }
-      card.classList.toggle('is-flipped', deck.flipped);
-      front.inert = deck.flipped;
-      back.inert = !deck.flipped;
-      front.setAttribute('aria-hidden', String(deck.flipped));
-      back.setAttribute('aria-hidden', String(!deck.flipped));
-      turn.textContent = deck.flipped ? 'Zur Vorderseite' : 'Karte umdrehen';
-      turn.setAttribute('aria-expanded', String(deck.flipped));
-      previous.disabled = deck.position === 0;
-      next.disabled = deck.position === sources.length - 1;
-      status.textContent = `Karte ${deck.position + 1} von ${sources.length} · ${deck.flipped ? 'Rückseite' : 'Vorderseite'}`;
     }
-    function flip() {
-      deck.flip();
-      if (deck.flipped && document.activeElement === front) turn.focus();
-      show();
-    }
-    front.addEventListener('click', flip);
-    turn.addEventListener('click', flip);
-    previous.addEventListener('click', () => { deck.move(-1); show(); });
-    next.addEventListener('click', () => { deck.move(1); show(); });
-    game.querySelector('[data-flip-shuffle]').addEventListener('click', () => {
-      deck.reset();
-      card.removeAttribute('data-current');
-      show();
+    function deal() { if (deck.remaining) { deck.give(); show(true); } }
+    give.addEventListener('click', deal);
+    stack.addEventListener('click', deal);
+    undo.addEventListener('click', () => { deck.undo(); show(); });
+    game.querySelector('[data-deal-shuffle]').addEventListener('click', () => { deck.reset(); show(); });
+    solution.addEventListener('toggle', () => {
+      if (solution.open && deck.current !== null) fillExamples(sources[deck.current], examples);
     });
-    game.querySelector('[data-flip-controls]').hidden = false;
-    card.hidden = false;
+    game.querySelector('[data-deal-stage]').hidden = false;
     show();
   });
 })();

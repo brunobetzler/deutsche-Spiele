@@ -18,19 +18,25 @@
 .speaking-game-result li+li{border-top:1px solid #dddccf;margin-top:16px;padding-top:10px}
 .speaking-game-question{font-weight:750;color:#174f43}
 @media(max-width:600px){.speaking-game-board{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.speaking-game-card{min-height:90px;padding:8px}.speaking-game-card.is-open{font-size:16px}.speaking-game-result{padding:16px}}
-/* A separate two-sided deck; the numbered opening-card game stays intact. */
-.speaking-flip-card{perspective:1400px;max-width:900px;margin:24px auto}
-.speaking-flip-card[hidden]{display:none}
-.speaking-flip-inner{position:relative;height:clamp(340px,55vh,500px);transform-style:preserve-3d;transition:transform .4s ease}
-.speaking-flip-card.is-flipped .speaking-flip-inner{transform:rotateY(180deg)}
-.speaking-flip-front,.speaking-flip-back{position:absolute;inset:0;box-sizing:border-box;border:2px solid #c59845;border-radius:20px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 7px 20px #173f3510}
-.speaking-flip-front{width:100%;padding:30px;background:linear-gradient(145deg,#fff4ce,#f5dfaa);color:#174f43;font:inherit;font-size:clamp(30px,5vw,58px);font-weight:750;overflow-wrap:anywhere;cursor:pointer}
-.speaking-flip-front:hover{border-color:#174f43}
-.speaking-flip-front:focus-visible{outline:3px solid #174f43;outline-offset:4px}
-.speaking-flip-back{padding:22px 28px;overflow-y:auto;background:#f3f8ef;transform:rotateY(180deg);overscroll-behavior:contain}
-.speaking-flip-back h5{margin:0 0 18px;font-size:28px;color:#174f43}
-.speaking-flip-back ol{padding-left:25px;margin:0}
-.speaking-flip-back li+li{border-top:1px solid #cbded2;padding-top:12px;margin-top:16px}
-.speaking-flip-back p{line-height:1.65}
-@media(max-width:600px){.speaking-flip-back{padding:18px}.speaking-flip-inner{height:440px}.speaking-flip-back h5{font-size:24px}}
-@media(prefers-reduced-motion:reduce){.speaking-flip-inner{transition:none}}
+/* A shuffled pile and a separate dealt card, without external images or audio. */
+.speaking-deal-stage{padding:35px;border-radius:22px;border:2px solid #b89b55;background-color:#15526c;background-image:radial-gradient(#ffffff08 1.5px,transparent 1.5px),linear-gradient(135deg,#164f68,#103e52);background-size:14px 14px,100% 100%;color:#fff;overflow:hidden}
+.speaking-deal-stage[hidden],.speaking-deal-card[hidden],.speaking-deal-placeholder[hidden],.speaking-deal-solution[hidden]{display:none}
+.speaking-deal-table{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:50px;min-height:340px;max-width:1100px;margin:auto}
+.speaking-deal-pile{display:grid;gap:25px;justify-items:center}
+.speaking-deal-stack{position:relative;width:100%;aspect-ratio:1.2;border:10px solid #f7f0d9;border-radius:18px;background:repeating-linear-gradient(45deg,#d5b86a 0 12px,#c8a758 12px 24px);box-shadow:0 7px 0 #c6c7bb,0 12px 0 #f5eedc,0 17px 0 #b9bbb2,0 22px 0 #f5eedc,0 27px 0 #b2b6b0,0 30px 16px #0004;cursor:pointer;color:#fff4d6;font:inherit}
+.speaking-deal-stack:before{content:'';position:absolute;inset:14px;border:3px double #fff1c5;border-radius:8px}
+.speaking-deal-stack:hover{filter:brightness(1.06)}
+.speaking-deal-stack:focus-visible,.speaking-deal-controls button:focus-visible{outline:3px solid #fff;outline-offset:6px}
+.speaking-deal-stack:disabled{opacity:.4;cursor:default}
+.speaking-deal-emblem{display:grid;place-items:center;width:100px;height:100px;margin:auto;border:3px solid #fff1c5;border-radius:50%;font-size:37px;font-weight:750;background:#bd984b}
+.speaking-deal-count{font-size:17px;color:#eee4c7}
+.speaking-deal-slot{display:grid;align-items:center;perspective:1000px;min-width:0;aspect-ratio:1.35;border:2px solid #c4a562;border-radius:18px}
+.speaking-deal-placeholder{text-align:center;font-size:26px;color:#f1e7ca;padding:20px}.speaking-deal-placeholder span{display:block;margin-top:15px;font-size:16px;color:#d9e5e7}
+.speaking-deal-card{display:grid;place-items:center;align-self:stretch;min-height:0;min-width:0;border:10px solid #eee7d3;border-radius:16px;background:#fffdf7;box-shadow:inset 0 0 0 3px #c3a052,0 7px 0 #d4cbb3,0 10px 0 #a98a48;overflow-wrap:anywhere;padding:25px}
+.speaking-deal-card h5{margin:0;text-align:center;color:#173f35;font-size:clamp(29px,4.5vw,62px);line-height:1.2;font-weight:750}
+.speaking-deal-controls{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:35px}
+.speaking-deal-controls button{border:1px solid #c9d7dc;border-radius:9px;min-width:145px;padding:12px 22px;background:#0f3449;color:#fff;font:inherit;cursor:pointer}.speaking-deal-controls button:last-child{background:#f4e2ae;color:#173f35;border-color:#f4e2ae;font-weight:750}
+.speaking-deal-controls button:disabled{opacity:.45;cursor:default}.speaking-deal-controls button:not(:disabled):hover{filter:brightness(1.1)}
+.speaking-deal-status{text-align:center;margin:18px 0 0;color:#e5edef;font-size:17px}.speaking-deal-solution{margin-top:20px}
+@media(max-width:650px){.speaking-deal-stage{padding:22px 14px}.speaking-deal-table{gap:20px;min-height:250px;grid-template-columns:.7fr 1fr}.speaking-deal-stack{border-width:6px;aspect-ratio:.85}.speaking-deal-stack:before{inset:8px}.speaking-deal-emblem{width:55px;height:55px;font-size:24px}.speaking-deal-slot{aspect-ratio:.9}.speaking-deal-card{padding:12px;border-width:6px}.speaking-deal-card h5{font-size:clamp(21px,5vw,32px)}.speaking-deal-placeholder{font-size:20px;padding:8px}.speaking-deal-placeholder span{font-size:13px}.speaking-deal-controls{gap:8px}.speaking-deal-controls button{min-width:0;flex:1;padding:10px 8px;font-size:16px}.speaking-deal-count,.speaking-deal-status{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.speaking-deal-card{animation:none}}
