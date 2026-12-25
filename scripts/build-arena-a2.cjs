@@ -35,9 +35,10 @@ ${tests}
 </main></body></html>\n`;
 write('pruefung/arena-a2.html', html);
 const card = `<a class="arena-link-card" href="arena-a2.html"><div><strong>Arena A2 · 10 Modelltests</strong><span lang="en">Tasks, audio, answer keys &amp; transcripts · All four skills</span></div><b aria-hidden="true">↗</b></a>`;
-for (const [file, at] of [['pruefung/index.html', '<div class="exam-next-levels">'], ['pruefung/a2.html', '<nav data-study-navigation="sticky" class="exam-navigation"']]) {
+for (const [file, at] of [['index.html', '<div class="exam-next-levels">'], ['pruefung/index.html', '<div class="exam-next-levels">'], ['pruefung/a2.html', '<nav data-study-navigation="sticky" class="exam-navigation"']]) {
   const current = fs.readFileSync(file, 'utf8');
-  write(file, replaceMarkedBlock(current, '<!-- arena-library:start -->', '<!-- arena-library:end -->', card, at));
+  const entry = file === 'index.html' ? card.replace('href="arena-a2.html"', 'href="pruefung/arena-a2.html"') : card;
+  write(file, replaceMarkedBlock(current, '<!-- arena-library:start -->', '<!-- arena-library:end -->', entry, at));
 }
 require('./sync-exam-assets.cjs')();
 require('node:child_process').execFileSync(process.execPath, ['scripts/sync-editor-assets.cjs']);
