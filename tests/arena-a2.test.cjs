@@ -58,3 +58,19 @@ select(buttons[0]); assert.equal(a.audio.src,'first.mp3'); assert.equal(a.audio.
 select(buttons[1]); assert.equal(a.audio.src,'second.mp3'); assert.equal(a.now.textContent,'second.mp3');
 select(buttons[2]); assert.equal(a.audio.paused,1,'Stop the previous test before playing another'); assert.equal(b.audio.played,1);
 console.log('Arena A2: 256 book pages, 131 unchanged tracks, ten matched tests, valid links, stable build and lazy audio passed.');
+
+// Wider previews preserve companion page anchors and hide the thumbnail sidebar.
+let previewClick, frame;
+const viewer = {replaceChildren(value){frame=value;},requestFullscreen(){return Promise.resolve();}};
+const fullscreen = {hidden:true};
+const preview = {dataset:{arenaPreview:'../answers.pdf#page=2',title:'Answers'},closest(){return panel;},setAttribute(){}};
+const panel = {querySelector(selector){return selector==='[data-arena-viewer]' ? viewer : fullscreen;},querySelectorAll(){return [preview];},contains(){return true;}};
+const previewRoot = {addEventListener(type,fn){previewClick=fn;},querySelectorAll(selector){return selector==='details.arena-test' ? [] : [preview];}};
+vm.runInNewContext(fs.readFileSync('assets/js/arena-a2.js','utf8'),{document:{querySelector(){return previewRoot;},createElement(){return {remove(){}};}}});
+previewClick({target:{closest(selector){return selector==='[data-arena-preview]' ? preview : null;}}});
+assert.equal(frame.src,'../answers.pdf#page=2&view=FitH&navpanes=0');
+assert.equal(fullscreen.hidden,false);
+const css=fs.readFileSync('assets/css/arena-a2.css','utf8');
+assert(css.includes('.arena-workspace,.study-page.exam-workspace .arena-extras-grid{grid-template-columns:minmax(0,1fr)}'));
+assert(css.includes('.arena-viewer:fullscreen iframe'));
+console.log('PDF reading: full-width layout, fit-width view, hidden thumbnails, preserved page anchors and fullscreen control passed.');

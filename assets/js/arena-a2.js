@@ -19,13 +19,21 @@
       activeFrame?.remove();
       const frame = document.createElement('iframe');
       frame.title = preview.dataset.title;
-      frame.src = preview.dataset.arenaPreview;
+      const [source, fragment = ''] = preview.dataset.arenaPreview.split('#');
+      frame.src = source + '#' + (fragment ? fragment + '&' : '') + 'view=FitH&navpanes=0';
       viewer.replaceChildren(frame);
+      const fullscreen = panel.querySelector('[data-arena-fullscreen]');
+      if (fullscreen) fullscreen.hidden = !viewer.requestFullscreen;
       activeFrame = frame;
       panel.querySelectorAll('[data-arena-preview]').forEach(button => button.setAttribute('aria-pressed', String(button === preview)));
       root.querySelectorAll('[data-arena-preview]').forEach(button => {
         if (!panel.contains(button)) button.setAttribute('aria-pressed', 'false');
       });
+    }
+    const fullscreen = event.target.closest('[data-arena-fullscreen]');
+    if (fullscreen) {
+      const viewer = fullscreen.closest('[data-arena-panel]').querySelector('[data-arena-viewer]');
+      viewer.requestFullscreen?.().catch(() => {});
     }
     const track = event.target.closest('[data-arena-track]');
     if (track) {
