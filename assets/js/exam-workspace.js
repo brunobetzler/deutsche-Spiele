@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!navigation) return;
   const items = [...navigation.querySelectorAll('a[href^="#"]')].map(trigger => ({ trigger, panel: document.getElementById(trigger.hash.slice(1)) }));
   if (items.some(item => !item.panel)) return;
-  window.StudyTabs.create({ navigation, items, initial: items.findIndex(item => item.panel.id === 'sprechen') });
+  window.StudyTabs.create({ navigation, items, initial: Math.max(0, items.findIndex(item => item.panel.id === 'modelltests')) });
   const speakingParts = document.querySelector('[data-speaking-parts]');
   if (speakingParts) {
     const parts = [...speakingParts.querySelectorAll('a[href^="#"]')].map(trigger => ({ trigger, panel: document.getElementById(trigger.hash.slice(1)) }));

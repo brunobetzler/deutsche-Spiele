@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const cp = require('node:child_process');
 const assert = require('node:assert/strict');
-const files = [...fs.readdirSync('pruefung').filter(file => file.endsWith('.html')).map(file => 'pruefung/' + file), 'index.html'];
+const files = [...fs.readdirSync('pruefung').filter(file => file.endsWith('.html')).map(file => 'pruefung/' + file), 'index.html'].filter(file => !fs.readFileSync(file,'utf8').includes('http-equiv="refresh"'));
 const before = files.map(file => fs.readFileSync(file, 'utf8'));
 cp.execFileSync(process.execPath, ['scripts/sync-exam-assets.cjs']);
 files.forEach((file, index) => {
@@ -13,7 +13,9 @@ files.forEach((file, index) => {
 });
 const overview = fs.readFileSync('pruefung/index.html', 'utf8');
 const homepage = fs.readFileSync('index.html', 'utf8');
-assert(homepage.includes('href="pruefung/arena-a2.html"'), 'Arena is reachable directly from the homepage exam overview');
+assert(homepage.includes('href="pruefung/a2.html"'), 'One A2 preparation destination');
+assert(!homepage.includes('href="pruefung/arena-a2.html"'), 'No competing Arena page entry');
+assert(homepage.includes('10 Modelltests · 131 Hördateien · Kartenspiele'));
 assert(homepage.includes('103 Stichwörter · 2 Kartenspiele'));
 assert(homepage.includes('14 Themen · 14 Musterpräsentationen'));
 assert(overview.includes('103 Stichwörter · 2 Kartenspiele'));

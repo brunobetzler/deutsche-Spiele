@@ -4,6 +4,13 @@
   if (!root) return;
   let activeFrame;
   let activeAudio;
+  // Switching skill tabs stops the hidden test media, using the shared tab state.
+  if (typeof MutationObserver !== 'undefined') new MutationObserver(() => {
+    if (!root.hidden) return;
+    activeAudio?.pause();
+    activeFrame?.remove();
+    root.querySelectorAll('[data-arena-preview]').forEach(button => button.setAttribute('aria-pressed', 'false'));
+  }).observe(root, { attributes: true, attributeFilter: ['hidden'] });
   root.addEventListener('click', event => {
     const preview = event.target.closest('[data-arena-preview]');
     if (preview) {

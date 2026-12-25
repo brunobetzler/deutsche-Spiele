@@ -23,17 +23,21 @@ for (const asset of assets) {
   assert.equal(crypto.createHash('sha256').update(fs.readFileSync(asset.file)).digest('hex'), asset.sha256, 'Imported asset unchanged: ' + asset.file);
   assert(asset.bytes < 100 * 1024 * 1024);
 }
-const html = fs.readFileSync('pruefung/arena-a2.html', 'utf8');
+const page = fs.readFileSync('pruefung/a2.html', 'utf8');
+const html = page.match(/<!-- arena-tests:start -->([\s\S]*?)<!-- arena-tests:end -->/)[1];
 assert(!html.includes('<iframe'), 'PDF frames are created only on request');
 assert.equal((html.match(/<audio controls preload="none"/g) || []).length, 11);
 assert(!/<audio[^>]+src=/.test(html), 'Audio source is assigned on user action');
 assert.equal((html.match(/data-arena-track=/g) || []).length, 131);
 assert.equal((html.match(/class="arena-test"/g) || []).length, 10);
-assert(html.includes('data-study-navigation="sticky"'));
-for (const page of ['pruefung/a2.html', 'pruefung/index.html']) assert(fs.readFileSync(page,'utf8').includes('href="arena-a2.html"'));
+assert(page.includes('data-study-navigation="sticky"') && html.includes('data-study-navigation="scroll"'));
+assert(page.includes('href="#modelltests"'), 'Full tests share the main A2 skill navigation');
+assert(page.includes('id="sprechen-teil1"') && page.includes('id="sprechen-teil2"') && page.includes('id="schreiben"'), 'Keep existing training in the same page');
+for (const entry of ['index.html', 'pruefung/index.html']) assert(!fs.readFileSync(entry,'utf8').includes('href="arena-a2.html"'), 'No separate Arena destination');
+assert(fs.readFileSync('pruefung/arena-a2.html','utf8').includes('url=a2.html#modelltests'), 'Old bookmarks redirect to the merged page');
 for (const link of html.matchAll(/(?:href|data-arena-track|data-arena-preview)="(\.\.\/[^"#?]+)[^" ]*"/g)) assert(fs.existsSync(require('node:path').resolve('pruefung', link[1])), link[1]);
 cp.execFileSync(process.execPath, ['scripts/build-arena-a2.cjs']);
-assert.equal(fs.readFileSync('pruefung/arena-a2.html', 'utf8'), html, 'Builder is stable');
+assert.equal(fs.readFileSync('pruefung/a2.html', 'utf8'), page, 'Merged builder is stable');
 
 // Verify lazy player behavior without requesting or playing actual media.
 let click;
