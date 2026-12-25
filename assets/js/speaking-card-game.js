@@ -44,12 +44,24 @@
       const item = document.createElement('li');
       const question = document.createElement('p');
       const answer = document.createElement('p');
+      const level = document.createElement('span');
+      level.className = 'speaking-game-level';
+      level.textContent = row.cells[0].querySelector('small')?.textContent.trim() || 'Beispiel';
       const cell = row.cells[0].cloneNode(true);
       cell.querySelectorAll('small').forEach(label => label.remove());
       question.textContent = cell.textContent.trim();
       question.className = 'speaking-game-question';
-      answer.textContent = row.cells[1].textContent.trim();
-      item.append(question, answer);
+      answer.className = 'speaking-game-answer';
+      const text = row.cells[1].textContent.trim();
+      const common = source.dataset.memorySentence;
+      if (common && text.endsWith(common)) {
+        answer.append(document.createTextNode(text.slice(0, -common.length).trim()));
+        const shared = document.createElement('span');
+        shared.className = 'speaking-shared-sentence';
+        shared.textContent = common;
+        answer.append(shared);
+      } else answer.textContent = text;
+      item.append(level, question, answer);
       container.append(item);
     });
   }

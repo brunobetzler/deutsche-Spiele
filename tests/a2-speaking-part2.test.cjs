@@ -52,3 +52,6 @@ const userAnswers=topics.slice(-4).map(t=>plain(t.originalDeHtml)).join(' ');
 for(const detail of ['Vorsorgeuntersuchung','Badminton','etwas Leckeres für sie','neue Städte zu Fuß','Brathähnchen mit Reis','Schokolade oder Kerzen','zwei oder vier Stunden','der Schwerpunkt ist jeden Tag anders','mit einer KI'])assert(userAnswers.includes(detail),detail);
 assert(before.includes('künstliche Intelligenz'));
 console.log('All four photo/text submissions retain the user’s details and form ten-sentence structured presentations.');
+
+assert(before.includes('<details class="speaking-plan" id="teil2-aufbau"><summary>'),"Part 2 guide stays available as a compact disclosure");
+assert.equal((before.match(/speaking-intro-translation/g)||[]).length,1,"English instructions are wrapped once");

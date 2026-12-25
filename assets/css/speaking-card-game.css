@@ -1,52 +1,83 @@
-.exam-part1-modes{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
-.speaking-game-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:18px 0}
+/* Speaking workspace: two clear game choices and readable answer cards. */
+#sprechen .exam-speaking-paths{gap:12px;margin:18px 0 24px}
+#sprechen .exam-speaking-paths a{padding:16px 20px;border-radius:12px;background:#f6f8f3;border-color:#d2e0d6}
+#sprechen .exam-speaking-paths a>span{letter-spacing:.08em}
+#sprechen .exam-part1-counts{color:#607269;margin:4px 0 16px}
+#sprechen .exam-part1-modes{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 24px}
+#sprechen .exam-part1-modes a{padding:14px 18px;border-radius:12px;gap:3px 12px;align-content:center}
+#sprechen .exam-part1-modes .exam-mode-number{border:0;background:#e5eee6;padding:7px 9px;color:#39634e}
+#sprechen .exam-part1-modes a.is-selected .exam-mode-number{background:#ffffff1f;color:#fff}
+#sprechen .exam-part1-modes small{font-weight:400}
+#sprechen .exam-part1-panel-heading{border-bottom:0;margin-bottom:12px;padding-bottom:4px}
+#sprechen .exam-part1-panel-heading h4 span{display:inline;margin-left:7px;color:#6e7e75}
+#sprechen .exam-part1-panel-heading p{max-width:78ch;margin-top:8px}
+.speaking-game-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0}
 .speaking-game-controls[hidden]{display:none}
-.speaking-game-controls button{padding:12px 18px;border:1px solid #174f43;border-radius:10px;background:#174f43;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.speaking-game-controls button{padding:11px 16px;border:1px solid #174f43;border-radius:9px;background:#174f43;color:#fff;font:inherit;font-weight:650;cursor:pointer}
 .speaking-game-controls button+button{background:#fff;color:#174f43}
-.speaking-game-controls button:disabled{opacity:.55;cursor:default}
-.speaking-game-board{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:12px;margin:22px 0}
-.speaking-game-card{min-height:112px;padding:12px;border:2px solid #c59845;border-radius:15px;background:linear-gradient(145deg,#fff4ce,#f5dfaa);color:#694919;font:inherit;font-size:25px;font-weight:750;cursor:pointer;overflow-wrap:anywhere;box-shadow:0 3px 0 #c5984530}
-.speaking-game-card:hover{border-color:#174f43;background:#fff7df}
-.speaking-game-card.is-open{border-color:#b9d1bf;background:#edf4e9;color:#174f43;font-size:19px}
-.speaking-game-card[aria-current=true]{outline:3px solid #174f43;outline-offset:2px}
+.speaking-game-controls [role=status]{margin-left:auto;color:#607269;font-variant-numeric:tabular-nums}
+.speaking-game-controls button:disabled{opacity:.5;cursor:default}
+.speaking-game-board{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:10px;margin:22px 0}
+.speaking-game-card{min-height:86px;padding:10px;border:1px solid #d4bc80;border-radius:12px;background:linear-gradient(145deg,#fff8e6,#f5e6bc);color:#775821;font:inherit;font-weight:700;cursor:pointer;overflow-wrap:anywhere;box-shadow:0 2px 0 #c5984520}
+.speaking-game-card:hover{border-color:#174f43;background:#fffaf0}
+.speaking-game-card.is-open{border-color:#c4d7c8;background:#eef5eb;color:#174f43}
+.speaking-game-card[aria-current=true]{outline:2px solid #174f43;outline-offset:2px}
 .speaking-game-controls button:focus-visible,.speaking-game-card:focus-visible{outline:3px solid #916010;outline-offset:4px}
-.speaking-game-result{padding:22px;border:2px solid #c59845;border-radius:16px;background:#fffaf0}
+.speaking-game-result{padding:22px;border:1px solid #cdddcf;border-radius:14px;background:#f7faf5;margin-top:18px}
 .speaking-game-result[hidden]{display:none}
-.speaking-game-result h5{margin:0 0 16px;font-size:clamp(25px,4vw,38px);color:#174f43}
-.speaking-game-result summary{cursor:pointer;font-weight:700;padding:10px 0}
-.speaking-game-result ol{padding-left:26px}
-.speaking-game-result li+li{border-top:1px solid #dddccf;margin-top:16px;padding-top:10px}
-.speaking-game-question{font-weight:750;color:#174f43}
-@media(max-width:600px){.speaking-game-board{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.speaking-game-card{min-height:90px;padding:8px}.speaking-game-card.is-open{font-size:16px}.speaking-game-result{padding:16px}}
-/* A shuffled pile and a separate dealt card, without external images or audio. */
-.speaking-deal-stage{padding:35px;border-radius:22px;border:2px solid #b89b55;background-color:#15526c;background-image:radial-gradient(#ffffff08 1.5px,transparent 1.5px),linear-gradient(135deg,#164f68,#103e52);background-size:14px 14px,100% 100%;color:#fff;overflow:hidden}
-.speaking-deal-stage[hidden],.speaking-deal-card[hidden],.speaking-deal-placeholder[hidden],.speaking-deal-solution[hidden]{display:none}
-.speaking-deal-table{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:50px;min-height:340px;max-width:1100px;margin:auto}
-.speaking-deal-pile{display:grid;gap:25px;justify-items:center}
-.speaking-deal-stack{position:relative;width:100%;aspect-ratio:1.2;border:10px solid #f7f0d9;border-radius:18px;background:repeating-linear-gradient(45deg,#d5b86a 0 12px,#c8a758 12px 24px);box-shadow:0 7px 0 #c6c7bb,0 12px 0 #f5eedc,0 17px 0 #b9bbb2,0 22px 0 #f5eedc,0 27px 0 #b2b6b0,0 30px 16px #0004;cursor:pointer;color:#fff4d6;font:inherit}
-.speaking-deal-stack:before{content:'';position:absolute;inset:14px;border:3px double #fff1c5;border-radius:8px}
+.speaking-game-result h5{margin:0 0 10px;font-size:30px;color:#174f43}
+.speaking-game-result summary{cursor:pointer;font-weight:650}
+.speaking-game-result ol,.speaking-deal-examples{list-style:none;padding:0;margin:18px 0 0}
+.speaking-game-result li,.speaking-deal-examples li{padding:18px;border:1px solid #e0e6dc;border-radius:12px;background:#fff}
+.speaking-game-result li+li,.speaking-deal-examples li+li{margin-top:14px}
+.speaking-game-level{display:inline-block;padding:3px 9px;margin-bottom:8px;border-radius:6px;background:#f5edd9;color:#786128;font-size:14px;font-weight:650}
+.speaking-game-question{font-weight:750;color:#174f43;margin:0 0 12px;line-height:1.5}
+.speaking-game-answer{margin:0;padding:14px 16px;border-radius:9px;background:#f0f6ee;color:#263f32}
+.speaking-shared-sentence{display:block;margin-top:12px;padding-left:12px;border-left:3px solid #87ad8d;color:#365d43}
+/* A compact pile leaves the larger reading area to the dealt card. */
+.speaking-deal-stage{padding:22px;border-radius:18px;border:1px solid #c2ae76;background:#164e61;background-image:radial-gradient(#ffffff07 1px,transparent 1px);background-size:12px 12px;color:#fff}
+.speaking-deal-stage[hidden],.speaking-deal-card[hidden],.speaking-deal-placeholder[hidden]{display:none}
+.speaking-deal-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-bottom:19px;margin-bottom:22px;border-bottom:1px solid #ffffff24}
+.speaking-deal-controls{display:flex;flex-wrap:wrap;gap:9px}
+.speaking-deal-controls button{border:1px solid #b8cbd3;border-radius:9px;padding:10px 18px;background:#ffffff0d;color:#fff;font:inherit;cursor:pointer}
+.speaking-deal-controls button:last-child{background:#f4e2ae;color:#173f35;border-color:#f4e2ae;font-weight:750}
+.speaking-deal-controls button:disabled{opacity:.4;cursor:default}
+.speaking-deal-controls button:not(:disabled):hover{filter:brightness(1.12)}
+.speaking-deal-status{margin:0;color:#dce8e9;font-variant-numeric:tabular-nums}
+.speaking-deal-table{display:grid;grid-template-columns:minmax(155px,220px) minmax(0,1fr);align-items:start;gap:26px;max-width:1250px;margin:auto}
+.speaking-deal-pile{display:grid;gap:24px;justify-items:center;margin-top:10px}
+.speaking-deal-stack{position:relative;width:100%;aspect-ratio:.92;border:6px solid #f7f0d9;border-radius:14px;background:repeating-linear-gradient(45deg,#d5b86a 0 10px,#c8a758 10px 20px);box-shadow:0 6px 0 #c6c7bb,0 10px 0 #f5eedc,0 14px 0 #b9bbb2,0 18px 12px #0003;cursor:pointer;color:#fff4d6;font:inherit}
+.speaking-deal-stack:before{content:'';position:absolute;inset:12px;border:2px solid #fff1c5;border-radius:7px}
 .speaking-deal-stack:hover{filter:brightness(1.06)}
-.speaking-deal-stack:focus-visible,.speaking-deal-controls button:focus-visible{outline:3px solid #fff;outline-offset:6px}
+.speaking-deal-stack:focus-visible,.speaking-deal-controls button:focus-visible{outline:3px solid #fff;outline-offset:5px}
 .speaking-deal-stack:disabled{opacity:.4;cursor:default}
-.speaking-deal-emblem{display:grid;place-items:center;width:100px;height:100px;margin:auto;border:3px solid #fff1c5;border-radius:50%;font-size:37px;font-weight:750;background:#bd984b}
-.speaking-deal-count{font-size:17px;color:#eee4c7}
-.speaking-deal-slot{display:grid;align-items:center;perspective:1000px;min-width:0;aspect-ratio:1.35;border:2px solid #c4a562;border-radius:18px}
-.speaking-deal-placeholder{text-align:center;font-size:26px;color:#f1e7ca;padding:20px}.speaking-deal-placeholder span{display:block;margin-top:15px;font-size:16px;color:#d9e5e7}
-.speaking-deal-card{display:grid;place-items:center;align-self:stretch;min-height:0;min-width:0;border:10px solid #eee7d3;border-radius:16px;background:#fffdf7;box-shadow:inset 0 0 0 3px #c3a052,0 7px 0 #d4cbb3,0 10px 0 #a98a48;overflow-wrap:anywhere;padding:25px}
-.speaking-deal-card h5{margin:0;text-align:center;color:#173f35;font-size:clamp(29px,4.5vw,62px);line-height:1.2;font-weight:750}
-.speaking-deal-controls{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:35px}
-.speaking-deal-controls button{border:1px solid #c9d7dc;border-radius:9px;min-width:145px;padding:12px 22px;background:#0f3449;color:#fff;font:inherit;cursor:pointer}.speaking-deal-controls button:last-child{background:#f4e2ae;color:#173f35;border-color:#f4e2ae;font-weight:750}
-.speaking-deal-controls button:disabled{opacity:.45;cursor:default}.speaking-deal-controls button:not(:disabled):hover{filter:brightness(1.1)}
-.speaking-deal-status{text-align:center;margin:18px 0 0;color:#e5edef;font-size:17px}.speaking-deal-solution{margin-top:20px}
-@media(max-width:650px){.speaking-deal-stage{padding:22px 14px}.speaking-deal-table{gap:20px;min-height:250px;grid-template-columns:.7fr 1fr}.speaking-deal-stack{border-width:6px;aspect-ratio:.85}.speaking-deal-stack:before{inset:8px}.speaking-deal-emblem{width:55px;height:55px;font-size:24px}.speaking-deal-slot{aspect-ratio:.9}.speaking-deal-card{padding:12px;border-width:6px}.speaking-deal-card h5{font-size:clamp(21px,5vw,32px)}.speaking-deal-placeholder{font-size:20px;padding:8px}.speaking-deal-placeholder span{font-size:13px}.speaking-deal-controls{gap:8px}.speaking-deal-controls button{min-width:0;flex:1;padding:10px 8px;font-size:16px}.speaking-deal-count,.speaking-deal-status{font-size:15px}}
+.speaking-deal-emblem{display:grid;place-items:center;width:74px;height:74px;margin:auto;border:2px solid #fff1c5;border-radius:50%;font-size:30px;font-weight:750;background:#bd984b}
+.speaking-deal-count{color:#eee4c7}
+.speaking-deal-slot{display:grid;align-items:center;perspective:1000px;min-width:0;min-height:340px;border:1px solid #bda773;border-radius:14px}
+.speaking-deal-placeholder{text-align:center;color:#f1e7ca;padding:25px}
+.speaking-deal-placeholder span{display:block;margin-top:12px;color:#d9e5e7}
+.speaking-deal-card{min-width:0;max-height:660px;overflow-y:auto;scrollbar-gutter:stable;overscroll-behavior:contain;padding:22px;box-sizing:border-box;border:5px solid #e9e0c9;border-radius:13px;background:#fbfcf8;box-shadow:0 5px 0 #cbbd99;overflow-wrap:anywhere}
+.speaking-deal-card h5{margin:0;padding:0 0 16px;border-bottom:1px solid #d7dfd2;color:#174f43;font-size:32px;line-height:1.25;font-weight:750}
+.speaking-deal-examples{margin-top:16px;text-align:left}
+#sprechen .speaking-deal-examples .speaking-game-question{margin:0 0 12px}
+#sprechen .speaking-deal-examples .speaking-game-answer{margin:0}
+/* Part 2 keeps its guide available without pushing all fourteen topics away. */
+#sprechen #sprechen-teil2{margin-top:36px;padding-top:26px;border-top:1px solid #cfddd1}
+#sprechen .speaking-plan{padding:0;margin:20px 0;border:1px solid #cdddcf;border-radius:12px;background:#f6f9f3;overflow:hidden}
+#sprechen .speaking-plan>summary{cursor:pointer;padding:16px 20px;color:#174f43;font-weight:700}
+#sprechen .speaking-plan-content{padding:0 20px 20px}
+#sprechen .speaking-plan-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#sprechen .speaking-plan-steps article{padding:16px;background:#fff;border:1px solid #e0e6dc;border-radius:10px}
+#sprechen .speaking-plan-count{font-size:28px}
+#sprechen .speaking-plan-steps h5{margin:6px 0 10px}
+#sprechen #sprechen-teil2>.exam-topic{border:1px solid #ceddd0;border-radius:12px;margin:12px 0;overflow:hidden}
+#sprechen #sprechen-teil2>.exam-topic>summary{background:#f5f8f2;color:#174f43}
+#sprechen #sprechen-teil2>.exam-topic>summary .topic-title-en{font-weight:400;color:#66796b}
+#sprechen #sprechen-teil2>.exam-topic>summary small{display:block;width:fit-content;margin-top:8px;padding:2px 8px;background:#e9f0e5;border-radius:5px;font-weight:400;color:#4f6b54}
+#sprechen .speaking-model-part{padding:18px 0}
+#sprechen .speaking-model-part-label{background:#e8f0e4;border:1px solid #d6e4d1}
+#sprechen .speaking-model table th:first-child{width:72%}
+@media(max-width:850px){.speaking-deal-table{grid-template-columns:140px minmax(0,1fr);gap:18px}.speaking-deal-stage{padding:18px}.speaking-deal-card{padding:16px}.speaking-game-result li,.speaking-deal-examples li{padding:14px}#sprechen .speaking-plan-steps{grid-template-columns:1fr}}
+@media(max-width:600px){#sprechen .exam-part1-modes{gap:8px}#sprechen .exam-part1-modes a{padding:12px;gap:4px 8px}#sprechen .exam-part1-modes .exam-mode-number{display:none}#sprechen .exam-part1-modes small{grid-column:1/-1}#sprechen .exam-part1-panel-heading h4 span{display:block;margin:5px 0 0}.speaking-deal-stage{padding:14px}.speaking-deal-table{grid-template-columns:1fr;gap:18px}.speaking-deal-pile{display:flex;align-items:center;justify-content:center;gap:24px;margin:0 0 12px}.speaking-deal-stack{width:100px;aspect-ratio:1.3;flex-shrink:0}.speaking-deal-stack:before{inset:7px}.speaking-deal-emblem{width:42px;height:42px;font-size:22px}.speaking-deal-toolbar{gap:12px;margin-bottom:18px}.speaking-deal-controls{width:100%;gap:6px}.speaking-deal-controls button{flex:1;padding:10px 6px}.speaking-deal-card{padding:12px;border-width:3px;max-height:none;overflow:visible}.speaking-deal-card h5{font-size:28px}.speaking-game-answer{padding:12px}.speaking-shared-sentence{padding-left:9px}.speaking-game-board{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.speaking-game-card{min-height:78px;padding:8px}.speaking-game-result{padding:14px}.speaking-game-controls [role=status]{width:100%;margin:0}.speaking-game-level{font-size:13px}#sprechen .speaking-model table th:first-child{width:auto}}
 @media(prefers-reduced-motion:reduce){.speaking-deal-card{animation:none}}
-/* The dealt card includes its questions and answers directly. */
-.speaking-deal-table{grid-template-columns:.65fr 1.35fr;align-items:start;gap:35px}
-.speaking-deal-pile{margin-top:20px}
-.speaking-deal-slot{aspect-ratio:auto;min-height:360px}
-.speaking-deal-card{display:block;max-height:580px;overflow-y:auto;overscroll-behavior:contain;padding:24px;box-sizing:border-box}
-.speaking-deal-card h5{font-size:clamp(28px,3vw,40px);padding:0 0 18px;border-bottom:1px solid #d9d6c7}
-.speaking-deal-examples{margin:14px 0 0;padding-left:26px;color:#173f35;text-align:left}
-.speaking-deal-examples li+li{border-top:1px solid #dddccf;margin-top:18px;padding-top:12px}
-.speaking-deal-examples p{font-size:19px;line-height:1.65;margin:9px 0}
-@media(max-width:650px){.speaking-deal-table{grid-template-columns:1fr;gap:25px}.speaking-deal-pile{display:flex;gap:30px;margin:0 10px 15px;justify-content:center;align-items:center}.speaking-deal-stack{width:130px;aspect-ratio:1.3;flex-shrink:0}.speaking-deal-slot{min-height:260px}.speaking-deal-card{padding:16px;max-height:530px}.speaking-deal-examples p{font-size:18px}}
+@media(max-width:600px){.speaking-deal-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.speaking-deal-controls button{min-width:0;white-space:nowrap}.speaking-deal-controls [data-deal-give]{grid-column:1/-1}.speaking-deal-stack{width:80px}.speaking-deal-examples li,.speaking-game-result li{padding:0;border:0;border-radius:0;background:transparent}.speaking-deal-examples li+li,.speaking-game-result li+li{padding-top:18px;border-top:1px solid #d9e3d4}.speaking-game-answer{padding:10px}.speaking-deal-pile{gap:20px}}
