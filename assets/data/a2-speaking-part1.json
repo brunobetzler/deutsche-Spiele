@@ -1621,6 +1621,11 @@
               "difficulty": "easy"
             },
             {
+              "question": "Magst du Weihnachten?",
+              "answer": "Ja, ich mag Weihnachten sehr, weil ich dann viel Zeit mit meiner Familie verbringe. Wir kochen zusammen und schauen uns am Abend manchmal die großen Weihnachtsbäume in unserem Dorf an.",
+              "difficulty": "easy"
+            },
+            {
               "question": "Warum magst du Weihnachten besonders gern?",
               "answer": "Ich mag Weihnachten besonders gern, weil ich viel Zeit mit meiner Familie verbringe. Wir kochen zusammen und schauen uns am Abend manchmal die großen Weihnachtsbäume in unserem Dorf an.",
               "difficulty": "a2-plus"
