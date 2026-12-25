@@ -1,0 +1,20 @@
+const fs = require('node:fs');
+const cp = require('node:child_process');
+const assert = require('node:assert/strict');
+const files = fs.readdirSync('pruefung').filter(file => file.endsWith('.html')).map(file => 'pruefung/' + file);
+const before = files.map(file => fs.readFileSync(file, 'utf8'));
+cp.execFileSync(process.execPath, ['scripts/sync-exam-assets.cjs']);
+files.forEach((file, index) => {
+  const html = fs.readFileSync(file, 'utf8');
+  assert.equal(html, before[index], 'Shared exam asset synchronization stays stable');
+  for (const asset of ['exam-layout.css', 'exam-preparation.css']) assert.equal(html.split(asset).length - 1, 1, 'Shared asset loads once: ' + file);
+  assert(html.indexOf('exam-layout.css') < html.indexOf('study-readability.css'), 'Keep shared readability last');
+  assert(!html.includes('#teil1-person'), 'Use a working Part 1 destination');
+});
+const overview = fs.readFileSync('pruefung/index.html', 'utf8');
+assert(overview.includes('103 Stichwörter · 2 Kartenspiele'));
+assert(overview.includes('14 Themen · 14 Musterpräsentationen'));
+const css = fs.readFileSync('assets/css/exam-layout.css', 'utf8');
+assert(!css.includes('#sprechen'), 'General exam styles apply to every skill');
+assert(!/https?:/.test(css), 'No external styling dependencies');
+console.log('Shared exam layout: all pages, current topic counts, working anchors and stable asset versions passed.');

@@ -1,4 +1,13 @@
 document.addEventListener('DOMContentLoaded', () => {
+  // Keep long English introductions available without pushing tasks off-screen.
+  document.querySelectorAll('.exam-area > p[lang="en"]').forEach(paragraph => {
+    const disclosure = document.createElement('details');
+    disclosure.className = 'reading-translation exam-intro-translation';
+    const summary = document.createElement('summary');
+    summary.textContent = 'English instructions';
+    paragraph.before(disclosure);
+    disclosure.append(summary, paragraph);
+  });
   const navigation = document.querySelector('.exam-navigation');
   if (!navigation) return;
   const items = [...navigation.querySelectorAll('a[href^="#"]')].map(trigger => ({ trigger, panel: document.getElementById(trigger.hash.slice(1)) }));
