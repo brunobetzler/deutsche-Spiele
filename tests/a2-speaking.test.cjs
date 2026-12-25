@@ -10,10 +10,13 @@ assert(html.includes('210 Fragen'),'Show reduced total');
 const patterns=require('../assets/data/a2-speaking-patterns.json');
 const patternTerms=new Set(patterns.flatMap(p=>p.rows.map(r=>r[0])));
 for(const term of terms)assert(patternTerms.has(term),'Reusable patterns cover keyword: '+term);
-for(const p of patterns)for(const row of p.rows){assert.equal(row.length,5);assert(row.every(s=>typeof s==='string'&&s.trim()));assert(html.includes(row[1]));assert(html.includes(row[2]));for(const answer of row.slice(3)){const count=(answer.match(/[.!?](?:\s|$)/g)||[]).length;assert(count>=2&&count<=3,'Pattern answer has 2–3 sentences: '+row[0]);assert(html.includes(answer.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')));}}
-for(const id of ['teil1-themen','teil1-fragemuster','teil1-hilfe'])assert(html.includes('href="#'+id+'"')&&html.includes('id="'+id+'"'),'Dedicated Part 1 mode: '+id);
-assert(html.includes('class="exam-topic-grid"'),'Topic groups use their own card grid');
-assert(html.indexOf('id="teil1-themen"')<html.indexOf('id="teil1-fragemuster"'),'Topic practice is the first mode');
+for(const p of patterns)for(const row of p.rows){assert.equal(row.length,5);assert(row.every(s=>typeof s==='string'&&s.trim()));for(const answer of row.slice(3)){const count=(answer.match(/[.!?](?:\s|$)/g)||[]).length;assert(count>=2&&count<=3,'Pattern answer has 2–3 sentences: '+row[0]);}}
+const part1=html.slice(html.indexOf('<!-- speaking-part1:start -->'),html.indexOf('<!-- speaking-part1:end -->'));
+const modeNav=part1.match(/<nav data-speaking-part1-modes[\s\S]*?<\/nav>/)[0];
+assert.equal((modeNav.match(/<a /g)||[]).length,2,'Exactly the two requested games');
+for(const id of ['teil1-kartenspiel','teil1-flashcards'])assert(modeNav.includes('href="#'+id+'"'));
+for(const id of ['teil1-themen','teil1-fragemuster','teil1-uebungen','teil1-hilfe'])assert(!part1.includes('id="'+id+'"'),'Removed extra mode: '+id);
+assert.equal((part1.match(/<template data-speaking-keyword=/g)||[]).length,terms.size,'Both games reuse complete topic templates');
 assert(fs.readFileSync('assets/js/exam-workspace.js','utf8').includes('navigation: speakingModes'),'Reuse shared tab controller for the modes');
 
 for(const term of ["Sonntag","Garten","Bücher","Abendessen","Haushalt","Reisen","Prüfungen","Mittagspause","Fernsehen","Feierabend","Lehrer","Café","Stadt","Filme","Aussehen"])assert(terms.has(term),"Worksheet keyword: "+term);

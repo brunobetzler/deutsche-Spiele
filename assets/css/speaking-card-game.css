@@ -40,3 +40,13 @@
 .speaking-deal-status{text-align:center;margin:18px 0 0;color:#e5edef;font-size:17px}.speaking-deal-solution{margin-top:20px}
 @media(max-width:650px){.speaking-deal-stage{padding:22px 14px}.speaking-deal-table{gap:20px;min-height:250px;grid-template-columns:.7fr 1fr}.speaking-deal-stack{border-width:6px;aspect-ratio:.85}.speaking-deal-stack:before{inset:8px}.speaking-deal-emblem{width:55px;height:55px;font-size:24px}.speaking-deal-slot{aspect-ratio:.9}.speaking-deal-card{padding:12px;border-width:6px}.speaking-deal-card h5{font-size:clamp(21px,5vw,32px)}.speaking-deal-placeholder{font-size:20px;padding:8px}.speaking-deal-placeholder span{font-size:13px}.speaking-deal-controls{gap:8px}.speaking-deal-controls button{min-width:0;flex:1;padding:10px 8px;font-size:16px}.speaking-deal-count,.speaking-deal-status{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.speaking-deal-card{animation:none}}
+/* The dealt card includes its questions and answers directly. */
+.speaking-deal-table{grid-template-columns:.65fr 1.35fr;align-items:start;gap:35px}
+.speaking-deal-pile{margin-top:20px}
+.speaking-deal-slot{aspect-ratio:auto;min-height:360px}
+.speaking-deal-card{display:block;max-height:580px;overflow-y:auto;overscroll-behavior:contain;padding:24px;box-sizing:border-box}
+.speaking-deal-card h5{font-size:clamp(28px,3vw,40px);padding:0 0 18px;border-bottom:1px solid #d9d6c7}
+.speaking-deal-examples{margin:14px 0 0;padding-left:26px;color:#173f35;text-align:left}
+.speaking-deal-examples li+li{border-top:1px solid #dddccf;margin-top:18px;padding-top:12px}
+.speaking-deal-examples p{font-size:19px;line-height:1.65;margin:9px 0}
+@media(max-width:650px){.speaking-deal-table{grid-template-columns:1fr;gap:25px}.speaking-deal-pile{display:flex;gap:30px;margin:0 10px 15px;justify-content:center;align-items:center}.speaking-deal-stack{width:130px;aspect-ratio:1.3;flex-shrink:0}.speaking-deal-slot{min-height:260px}.speaking-deal-card{padding:16px;max-height:530px}.speaking-deal-examples p{font-size:18px}}

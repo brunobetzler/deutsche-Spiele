@@ -40,7 +40,7 @@
   }
   function fillExamples(source, container) {
     container.replaceChildren();
-    source.querySelectorAll('tbody > tr').forEach(row => {
+    (source.content || source).querySelectorAll('tbody > tr').forEach(row => {
       const item = document.createElement('li');
       const question = document.createElement('p');
       const answer = document.createElement('p');
@@ -59,7 +59,7 @@
     const game = document.querySelector('[data-speaking-card-game]');
     if (!game || game.dataset.ready) return;
     game.dataset.ready = 'true';
-    const sources = shuffle([...document.querySelectorAll('details[data-speaking-keyword]')]);
+    const sources = shuffle([...document.querySelectorAll('template[data-speaking-keyword]')]);
     const deck = createDeck(sources.length);
     const board = game.querySelector('[data-card-board]');
     const status = game.querySelector('[data-card-status]');
@@ -124,7 +124,7 @@
     const game = document.querySelector('[data-speaking-deal-game]');
     if (!game || game.dataset.ready) return;
     game.dataset.ready = 'true';
-    const sources = [...document.querySelectorAll('details[data-speaking-keyword]')];
+    const sources = [...document.querySelectorAll('template[data-speaking-keyword]')];
     if (!sources.length) return;
     const deck = createDealDeck(sources.length);
     const stack = game.querySelector('[data-deal-stack]');
@@ -135,7 +135,6 @@
     const stackCount = game.querySelector('[data-deal-count]');
     const give = game.querySelector('[data-deal-give]');
     const undo = game.querySelector('[data-deal-undo]');
-    const solution = game.querySelector('[data-deal-solution]');
     const examples = game.querySelector('[data-deal-examples]');
     let animation;
     function show(animate = false) {
@@ -144,9 +143,8 @@
       word.textContent = source?.dataset.speakingKeyword || '';
       card.hidden = !source;
       placeholder.hidden = !!source;
-      solution.hidden = !source;
-      solution.open = false;
-      examples.replaceChildren();
+      if (source) fillExamples(source, examples);
+      else examples.replaceChildren();
       give.disabled = !deck.remaining;
       stack.disabled = !deck.remaining;
       undo.disabled = !deck.dealt;
@@ -161,9 +159,6 @@
     stack.addEventListener('click', deal);
     undo.addEventListener('click', () => { deck.undo(); show(); });
     game.querySelector('[data-deal-shuffle]').addEventListener('click', () => { deck.reset(); show(); });
-    solution.addEventListener('toggle', () => {
-      if (solution.open && deck.current !== null) fillExamples(sources[deck.current], examples);
-    });
     game.querySelector('[data-deal-stage]').hidden = false;
     show();
   });
