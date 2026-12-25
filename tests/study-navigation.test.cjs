@@ -74,3 +74,14 @@ assert.deepEqual(orderedLinks.map(l=>l.hash),['#s0','#s1','#s2']);
 orderWin.StudyNavigation.init();
 assert.deepEqual(orderedLinks.map(l=>l.hash),['#s0','#s1','#s2']);
 console.log('Shortcut order follows document sections and stays stable on reinitialization.');
+
+// A direct link into an exam disclosure must open on initial navigation too.
+const hashEvents = {}, parent = {tagName:'DETAILS',open:false};
+const hashTarget = {tagName:'DETAILS',open:false,parentElement:parent,closest:()=>({}),scrollIntoView(){this.scrolled=true;}};
+vm.runInNewContext(fs.readFileSync('assets/js/study-navigation.js','utf8'), {
+  window:{location:{hash:'#test-10'},addEventListener(type,fn){hashEvents[type]=fn;}},
+  document:{querySelectorAll:()=>[],getElementById:()=>hashTarget,addEventListener(type,fn){fn();}}
+});
+assert(hashTarget.open && parent.open && hashTarget.scrolled,'Initial hash reveals the target and enclosing disclosures');
+hashTarget.open=false; hashEvents.hashchange(); assert(hashTarget.open,'Changed hash reveals the target again');
+console.log('Direct hash links reveal nested disclosures on load and navigation.');

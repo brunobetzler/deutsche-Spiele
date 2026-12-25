@@ -6,6 +6,22 @@
   const initialized = new WeakSet();
   const bars = new Set();
   let resizeObserver;
+  function revealTarget(target) {
+    for (let node = target; node; node = node.parentElement) {
+      if (node.tagName === 'DETAILS') node.open = true;
+    }
+    window.StudyTableTools?.reveal(target);
+    updateOffsets();
+  }
+  function revealHash() {
+    const hash = window.location?.hash;
+    if (!hash) return;
+    let target;
+    try { target = document.getElementById(decodeURIComponent(hash.slice(1))); } catch { return; }
+    if (!target?.closest('[data-navigation-scope]')) return;
+    revealTarget(target);
+    target.scrollIntoView?.({ block: 'start' });
+  }
   function revealLink(nav, link) {
     if (nav.scrollWidth <= nav.clientWidth) return;
     const bar = nav.getBoundingClientRect();
@@ -78,12 +94,7 @@
         if (!link || !nav.contains(link)) return;
         const target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
         if (!target) return;
-        // Open enclosing disclosures as well as the target itself before scrolling.
-        for (let node = target; node; node = node.parentElement) {
-          if (node.tagName === 'DETAILS') node.open = true;
-        }
-        window.StudyTableTools?.reveal(target);
-        updateOffsets();
+        revealTarget(target);
       });
       // Scroll-position feedback is for anchor shortcuts, not controlled tablists.
       if (nav.dataset.studyNavigation === 'sticky' && 'IntersectionObserver' in window) {
@@ -120,5 +131,6 @@
   }
   window.StudyNavigation = { init };
   window.addEventListener('resize', updateOffsets);
-  document.addEventListener('DOMContentLoaded', () => init());
+  window.addEventListener('hashchange', revealHash);
+  document.addEventListener('DOMContentLoaded', () => { init(); revealHash(); });
 })();

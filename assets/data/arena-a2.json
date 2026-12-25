@@ -1,0 +1,1355 @@
+{
+  "title": "Arena A2",
+  "edition": "Goethe-Zertifikat A2 · Fit in Deutsch",
+  "documents": {
+    "solutions": {
+      "file": "assets/media/arena-a2/pdf/loesungen.pdf",
+      "bytes": 2072218,
+      "sha256": "26c6fe080a4fe7edefd18b21dd1620956e1c248d2605d5ab9e916e45bed2ffe9",
+      "pages": 16,
+      "originalName": "ArenaA2-Loesungsschluessel_V2.pdf"
+    },
+    "transcripts": {
+      "file": "assets/media/arena-a2/pdf/transkriptionen.pdf",
+      "bytes": 1997233,
+      "sha256": "96819a92cdbc8a055dacf64e442952dfca0109c1423c127e779b6425e31684b1",
+      "pages": 30,
+      "originalName": "ArenaA2-Transkriptionen.pdf"
+    },
+    "introduction": {
+      "file": "assets/media/arena-a2/pdf/einleitung.pdf",
+      "bytes": 1229087,
+      "sha256": "51e0c0700f8b90c4c17fa7db208c2231aaaa04523c12bbf9d64470090b341398",
+      "start": 1,
+      "end": 8
+    },
+    "appendix": {
+      "file": "assets/media/arena-a2/pdf/anhang.pdf",
+      "bytes": 1520877,
+      "sha256": "809e315d72728235d2b2f0693826d88a2948de27cab6caa87a819b2dbf203f4d",
+      "start": 247,
+      "end": 256
+    }
+  },
+  "introTrack": {
+    "file": "assets/media/arena-a2/audio/track-000.mp3",
+    "bytes": 302528,
+    "sha256": "280770819d066d7cdf3810888b0c0901e29940fbf42f5735d11e9b3597f2f547",
+    "number": 0,
+    "test": 0,
+    "part": "intro",
+    "originalName": "Praxis Spezialverlag DaF - Arena A2 - 00 - Intro.mp3"
+  },
+  "tests": [
+    {
+      "number": 1,
+      "book": {
+        "file": "assets/media/arena-a2/pdf/test-01.pdf",
+        "bytes": 5652039,
+        "sha256": "dc2b2473326f175a2120c501465a691855b08b6006a6622a41e45c215224f3f3",
+        "start": 9,
+        "end": 36
+      },
+      "solutionsPage": 2,
+      "transcriptsPage": 2,
+      "tracks": [
+        {
+          "file": "assets/media/arena-a2/audio/track-001.mp3",
+          "bytes": 2215584,
+          "sha256": "d65e04adba42e02c8dc637299649fae606b8cc4a205bb16a80499850c763645c",
+          "number": 1,
+          "test": 1,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 01 - Test1 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-002.mp3",
+          "bytes": 1494432,
+          "sha256": "ccfc2c4c1a1cc2178896b85dad6bcfd52bb0030be481dd3ce2b3d3a35746d34a",
+          "number": 2,
+          "test": 1,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 02 - Test1 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-003.mp3",
+          "bytes": 1681606,
+          "sha256": "cc55c3c17a1466f4f321917bc74bfa45d89b29442badd18fec4747cb8606a4ba",
+          "number": 3,
+          "test": 1,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 03 - Test1 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-004.mp3",
+          "bytes": 1908218,
+          "sha256": "345817229ea691a8cb3c91270b3d87031758dff7cb1bf491a37be372b0922fd5",
+          "number": 4,
+          "test": 1,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 04 - Test1 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-005.mp3",
+          "bytes": 2315744,
+          "sha256": "9de6beac63810f75fea7b43ee066345bf3146fc9af6129630a313af0a544ca50",
+          "number": 5,
+          "test": 1,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 05 - Test1 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-006.mp3",
+          "bytes": 3119528,
+          "sha256": "48713740e523c5cc24de87e676028767a8e5af41c7dd96300b0927e104d41664",
+          "number": 6,
+          "test": 1,
+          "part": "2",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 06 - Test1 - Teil2.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-007.mp3",
+          "bytes": 1527610,
+          "sha256": "9165432b8513320a62cf672698f1479841e4dc1472bab3904cec4ac1c413acb0",
+          "number": 7,
+          "test": 1,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 07 - Test1 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-008.mp3",
+          "bytes": 1261560,
+          "sha256": "2899002436218f112cae69dd376717c6690a5339444053124fd2e3ffc6940eae",
+          "number": 8,
+          "test": 1,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 08 - Test1 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-009.mp3",
+          "bytes": 1200212,
+          "sha256": "bd87e87fc03767389bf6438112ebd6f6112b12f571f825ecd131d5523e7b651b",
+          "number": 9,
+          "test": 1,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 09 - Test1 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-010.mp3",
+          "bytes": 1398654,
+          "sha256": "4048dd9ec3530bdd6383aa2812158864b00d18abcd293d8072f55376818edffd",
+          "number": 10,
+          "test": 1,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 10 - Test1 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-011.mp3",
+          "bytes": 1584576,
+          "sha256": "baa0ce97103eec4ca9f3313cab6d8412acc14ee48c50e3b702882e921b55106c",
+          "number": 11,
+          "test": 1,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 11 - Test1 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-012.mp3",
+          "bytes": 4024098,
+          "sha256": "55ea6d364eb6e649e7846fe27652c8b159e551df7153166fe4cc14d7ee7358c8",
+          "number": 12,
+          "test": 1,
+          "part": "4a",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 12 - Test1 - Teil4a.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-013.mp3",
+          "bytes": 2830316,
+          "sha256": "7002a83f1fffb23717e2aa496f3617cefed536985f1dad44abb75edb551a6ceb",
+          "number": 13,
+          "test": 1,
+          "part": "4b",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 13 - Test1 - Teil4b.mp3"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "book": {
+        "file": "assets/media/arena-a2/pdf/test-02.pdf",
+        "bytes": 3564464,
+        "sha256": "24ef7aa72dec865d127b906b8863ca350137facee02fa281590723cf7fd4f54b",
+        "start": 37,
+        "end": 54
+      },
+      "solutionsPage": 2,
+      "transcriptsPage": 5,
+      "tracks": [
+        {
+          "file": "assets/media/arena-a2/audio/track-014.mp3",
+          "bytes": 2440944,
+          "sha256": "7f625f0e2bfc3eb455bcad1f0c43360b0ccf30c987711e5b090a1c1497e82eff",
+          "number": 14,
+          "test": 2,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 14 - Test2 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-015.mp3",
+          "bytes": 1905088,
+          "sha256": "26902d18200d7204f3785c4aa3985546d411ccf5fa3c8210e420be9d49daba8b",
+          "number": 15,
+          "test": 2,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 15 - Test2 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-016.mp3",
+          "bytes": 1776132,
+          "sha256": "22a791b44cd3b7765477aa7af723c58e69ef14666f1354aafaacf42970f5a1a4",
+          "number": 16,
+          "test": 2,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 16 - Test2 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-017.mp3",
+          "bytes": 1737946,
+          "sha256": "6b992293230ff6258cbd4938c3a1d8390dc8c742373de9ec616393228e190520",
+          "number": 17,
+          "test": 2,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 17 - Test2 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-018.mp3",
+          "bytes": 2337028,
+          "sha256": "7c31e85c4547cc4e8e83f4743a08687151dd5d765d539f676d634ce71601a7fe",
+          "number": 18,
+          "test": 2,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 18 - Test2 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-019.mp3",
+          "bytes": 3228452,
+          "sha256": "cb305a6ec76dafcf557d8a83f768358fd44c129ed5ebbc5393ea74307563e0d8",
+          "number": 19,
+          "test": 2,
+          "part": "2",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 19 - Test2 - Teil2.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-020.mp3",
+          "bytes": 1629022,
+          "sha256": "794a875cb90ca82c619193531bf611843fde8638f8d72b0a829b596b564aec18",
+          "number": 20,
+          "test": 2,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 20 - Test2 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-021.mp3",
+          "bytes": 1218992,
+          "sha256": "121798683399ac0d9bf987ed8ce8e30e6233323cdf4221bd35de03faad7751da",
+          "number": 21,
+          "test": 2,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 21 - Test2 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-022.mp3",
+          "bytes": 1276584,
+          "sha256": "d12004665c35182457033d5db86dd992b1a903eb7c78c99b0a20668882a9e671",
+          "number": 22,
+          "test": 2,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 22 - Test2 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-023.mp3",
+          "bytes": 667486,
+          "sha256": "83fe630fc579d7c4a3aa7c2063ff5dcc54a882dd82bfe7a56a51bba3f6327575",
+          "number": 23,
+          "test": 2,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 23 - Test2 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-024.mp3",
+          "bytes": 1525732,
+          "sha256": "aff7d3f58b4567a4fbc5ec6b00c5ce708651018d8ac5c61d889f8120b6354966",
+          "number": 24,
+          "test": 2,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 24 - Test2 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-025.mp3",
+          "bytes": 3297312,
+          "sha256": "919c39ddb3c8f1e6daec42efaa7dac431825301adbf22c4b3196fd08821b6431",
+          "number": 25,
+          "test": 2,
+          "part": "4a",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 25 - Test2 - Teil4a.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-026.mp3",
+          "bytes": 2753318,
+          "sha256": "38fd1425b1ce4f47b93424050b079a6d57820cbad52c2c30a1e4c6ab7ff178b2",
+          "number": 26,
+          "test": 2,
+          "part": "4b",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 26 - Test2 - Teil4b.mp3"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "book": {
+        "file": "assets/media/arena-a2/pdf/test-03.pdf",
+        "bytes": 4309177,
+        "sha256": "0976c91edbff621b8953d481ca885bed0244e3f1c6a41c0754c90bb2cc3818e5",
+        "start": 55,
+        "end": 78
+      },
+      "solutionsPage": 2,
+      "transcriptsPage": 8,
+      "tracks": [
+        {
+          "file": "assets/media/arena-a2/audio/track-027.mp3",
+          "bytes": 2368328,
+          "sha256": "159dcdd9ddfa2dd4c3dfed3d0ea2417932dd4b5d3d83c10ed1e52d4b2a737e32",
+          "number": 27,
+          "test": 3,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 27 - Test3 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-028.mp3",
+          "bytes": 1949534,
+          "sha256": "1b9ad6602cc2d149a22f2640d0cb1548de81740b944441fcc698c2efcc018e5a",
+          "number": 28,
+          "test": 3,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 28 - Test3 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-029.mp3",
+          "bytes": 2393994,
+          "sha256": "4a4cb0995f4fe9113632451ca85b156bff76cc533257c669784d9e96c5118d84",
+          "number": 29,
+          "test": 3,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 29 - Test3 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-030.mp3",
+          "bytes": 2010256,
+          "sha256": "a077b2b76366a5a7053833126733b4919e5c6de3f1572576d0f960040d2522f3",
+          "number": 30,
+          "test": 3,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 30 - Test3 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-031.mp3",
+          "bytes": 2029662,
+          "sha256": "e6c140f8500d52646970b7bafc9292ac5142ecbc3fa8124444930e463529b907",
+          "number": 31,
+          "test": 3,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 31 - Test3 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-032.mp3",
+          "bytes": 3351774,
+          "sha256": "359fef61f199537ae45c64ecdb3534ecf8bae198ef0258521c5d0bf5ccc888d6",
+          "number": 32,
+          "test": 3,
+          "part": "2",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 32 - Test3 - Teil2.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-033.mp3",
+          "bytes": 1476904,
+          "sha256": "7943987b90f971029bddc822c0654a16903ad024d9897c97e20d06b7021f10ed",
+          "number": 33,
+          "test": 3,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 33 - Test3 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-034.mp3",
+          "bytes": 1282844,
+          "sha256": "beec4df840c398211309eaf8dfb3a61586ae1c3407215d0a6a6c5f593cf82c84",
+          "number": 34,
+          "test": 3,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 34 - Test3 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-035.mp3",
+          "bytes": 1061240,
+          "sha256": "ab5f9708de1cea25f6e8be4f9b13bd3e0ba430d51db93e51b193816cd17e78cf",
+          "number": 35,
+          "test": 3,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 35 - Test3 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-036.mp3",
+          "bytes": 1139490,
+          "sha256": "f0fde36ba5fc2763d9af877a1526d721d73d7d25ebe582a85e9d3cf44b7ce9d0",
+          "number": 36,
+          "test": 3,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 36 - Test3 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-037.mp3",
+          "bytes": 1408670,
+          "sha256": "b93e914809369adbdcd68ac2f2635ab520947b910f283483bc1430f2b058d1ba",
+          "number": 37,
+          "test": 3,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 37 - Test3 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-038.mp3",
+          "bytes": 3310458,
+          "sha256": "0286ffeef7fd75a7c5d8a8cb02903036ff9456a07b739a90b3b677a1417884d2",
+          "number": 38,
+          "test": 3,
+          "part": "4a",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 38 - Test3 - Teil4a.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-039.mp3",
+          "bytes": 2731408,
+          "sha256": "a43ccb36e426915b34516d46ba552ede363aa9291618ed4e83c8ea8090642bf5",
+          "number": 39,
+          "test": 3,
+          "part": "4b",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 39 - Test3 - Teil4b.mp3"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "book": {
+        "file": "assets/media/arena-a2/pdf/test-04.pdf",
+        "bytes": 4356152,
+        "sha256": "38ecd3f8d1ac6fa6a2acbe2e18ba81ca152109f4b26c6a416aefb3d7092723ed",
+        "start": 79,
+        "end": 102
+      },
+      "solutionsPage": 4,
+      "transcriptsPage": 11,
+      "tracks": [
+        {
+          "file": "assets/media/arena-a2/audio/track-040.mp3",
+          "bytes": 2273802,
+          "sha256": "4b9897e0a523e4e8045d56d2e9bd401be5358fabf04666c2dc8f6247565dd14a",
+          "number": 40,
+          "test": 4,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 40 - Test4 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-041.mp3",
+          "bytes": 2129196,
+          "sha256": "bd78711de090cdbfd9499d69d36816f032933bbb9753846a1a55af7c442164fe",
+          "number": 41,
+          "test": 4,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 41 - Test4 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-042.mp3",
+          "bytes": 1887560,
+          "sha256": "9b51f80a069e5d13a8ef84f826d69a4ddb29b766bcc060729866c671dc0133c6",
+          "number": 42,
+          "test": 4,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 42 - Test4 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-043.mp3",
+          "bytes": 1712906,
+          "sha256": "0cffe2e91c2b42ad66099b1829e9f1403cd343e2181cc9727d2eda3ce1dad1bd",
+          "number": 43,
+          "test": 4,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 43 - Test4 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-044.mp3",
+          "bytes": 1717914,
+          "sha256": "16ec90fdaee1023a11a10440a87bfe706e94942a17124bae13432bdf40043035",
+          "number": 44,
+          "test": 4,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 44 - Test4 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-045.mp3",
+          "bytes": 3208420,
+          "sha256": "986d426a108e3563064c7de06315da7fd313cb342a0231d7abbb0911660eec37",
+          "number": 45,
+          "test": 4,
+          "part": "2",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 45 - Test4 - Teil2.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-046.mp3",
+          "bytes": 1493180,
+          "sha256": "1ae652077cebcda3c8a231c369d32f59e7cf59b06b54084b084a93f54f6a623e",
+          "number": 46,
+          "test": 4,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 46 - Test4 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-047.mp3",
+          "bytes": 1327916,
+          "sha256": "5b3861e4a064c6813558fa75e255e34157f4f4627ca0008317c8355bafccd0dd",
+          "number": 47,
+          "test": 4,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 47 - Test4 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-048.mp3",
+          "bytes": 1068752,
+          "sha256": "63f1a00f281f2618cd5216d4e5f526ae9ceee1a6b66979d9965be9f2fb43f459",
+          "number": 48,
+          "test": 4,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 48 - Test4 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-049.mp3",
+          "bytes": 977982,
+          "sha256": "6d775279077bda05fcb77f865c857d657283222b668fe258ddb6b0cb64b86e05",
+          "number": 49,
+          "test": 4,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 49 - Test4 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-050.mp3",
+          "bytes": 1480034,
+          "sha256": "da9ce4522f7c3cb99a512cd0b68a74aaadb0b6fd115b8d7f6a998db4ec941690",
+          "number": 50,
+          "test": 4,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 50 - Test4 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-051.mp3",
+          "bytes": 3618450,
+          "sha256": "e4501439129fb3ac86b2a0026b325f762684c0ed1fe297769bf6d9ae1bf3b711",
+          "number": 51,
+          "test": 4,
+          "part": "4a",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 51 - Test4 - Teil4a.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-052.mp3",
+          "bytes": 3132048,
+          "sha256": "a567a74c8bacc59c409b961af4dd890cbd5b8833e51fefe60e434acf808fae4a",
+          "number": 52,
+          "test": 4,
+          "part": "4b",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 52 - Test4 - Teil4b.mp3"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "book": {
+        "file": "assets/media/arena-a2/pdf/test-05.pdf",
+        "bytes": 4305830,
+        "sha256": "1272d5fc22158e42aca6ac3ea0c1a89d8a69a961bf84821be9e6bcb4420d0f99",
+        "start": 103,
+        "end": 126
+      },
+      "solutionsPage": 6,
+      "transcriptsPage": 14,
+      "tracks": [
+        {
+          "file": "assets/media/arena-a2/audio/track-053.mp3",
+          "bytes": 2380597,
+          "sha256": "41053148a6fe7c1bc2e13f965a8beaf240b795e3240f3f7ce45cf431a47206b2",
+          "number": 53,
+          "test": 5,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 53 - Test5 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-054.mp3",
+          "bytes": 1559536,
+          "sha256": "728cebfe6c7b3c7cbf4fc7631e25519ea874778c7dbb6ab930cebc38443bf147",
+          "number": 54,
+          "test": 5,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 54 - Test5 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-055.mp3",
+          "bytes": 1629648,
+          "sha256": "e5f5bdb948c17fcd79faf81dcd10e0bfa8caa6f8020385b4a21d5846d6f25d08",
+          "number": 55,
+          "test": 5,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 55 - Test5 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-056.mp3",
+          "bytes": 1911348,
+          "sha256": "e5021157dc0227f5eac5fbfe8000e0313abbaf7dfbe5ec77d43da68483016cf5",
+          "number": 56,
+          "test": 5,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 56 - Test5 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-057.mp3",
+          "bytes": 2093514,
+          "sha256": "0b70bd78eb37dadefbcb3caca98c2ee8e33248582560b8b2c97b802b7220d703",
+          "number": 57,
+          "test": 5,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 57 - Test5 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-058.mp3",
+          "bytes": 3220940,
+          "sha256": "0a913e6507e7dd28606b7f2bc300addef3ecb57336a42e884037c327e0225a9d",
+          "number": 58,
+          "test": 5,
+          "part": "2",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 58 - Test5 - Teil2.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-059.mp3",
+          "bytes": 1372362,
+          "sha256": "129fef15172d1325842ae62688ed3c6344be36496a4bd3730efd87593aa62aa4",
+          "number": 59,
+          "test": 5,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 59 - Test5 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-060.mp3",
+          "bytes": 956698,
+          "sha256": "72535c264d55e1b05334213191e0bdeb75161bf9762158142634eb9e957ed11a",
+          "number": 60,
+          "test": 5,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 60 - Test5 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-061.mp3",
+          "bytes": 1179554,
+          "sha256": "63b365b7b855098b801aa2645d30f764b641ee2f9599cddecea2c997a9bf74e8",
+          "number": 61,
+          "test": 5,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 61 - Test5 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-062.mp3",
+          "bytes": 1056858,
+          "sha256": "3e20002a761e0ba033277891679c0504bbc63a32946c2da165d1187a6aaa66a2",
+          "number": 62,
+          "test": 5,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 62 - Test5 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-063.mp3",
+          "bytes": 1498814,
+          "sha256": "3b77f2e45978d7aa5fc8428406bd3ed97bb84af39e36c50b77a319ec6e02940b",
+          "number": 63,
+          "test": 5,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 63 - Test5 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-064.mp3",
+          "bytes": 3404358,
+          "sha256": "455751b769474c6b361f89a07c80544ecde5d0eceb84440e7cc1e12856119129",
+          "number": 64,
+          "test": 5,
+          "part": "4a",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 64 - Test5 - Teil4a.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-065.mp3",
+          "bytes": 2855356,
+          "sha256": "bb966a61862d2fbe81cce3b78068f7e13544f5a4cbba883e1f185c1e4bf0c4c9",
+          "number": 65,
+          "test": 5,
+          "part": "4b",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 65 - Test5 - Teil4b.mp3"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "book": {
+        "file": "assets/media/arena-a2/pdf/test-06.pdf",
+        "bytes": 4429204,
+        "sha256": "101a021fc35fdf188907e70784eb1e86ea10f09b01ff125b756f0117d7d2b7d0",
+        "start": 127,
+        "end": 150
+      },
+      "solutionsPage": 8,
+      "transcriptsPage": 16,
+      "tracks": [
+        {
+          "file": "assets/media/arena-a2/audio/track-066.mp3",
+          "bytes": 2403167,
+          "sha256": "08ae0f4a1e69eeb75cde7593fa25d06cc90427162cef8809b5c160e1f5c76998",
+          "number": 66,
+          "test": 6,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 66 - Test6 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-067.mp3",
+          "bytes": 1533244,
+          "sha256": "76a1616de183b02df1365389248b301d83b01d8db7d13e13decb97b3ccdc7623",
+          "number": 67,
+          "test": 6,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 67 - Test6 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-068.mp3",
+          "bytes": 1673468,
+          "sha256": "abdf84e7e4cb3ac6277b3625423c3158234b257f423f1bcd5a708562c6e98c16",
+          "number": 68,
+          "test": 6,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 68 - Test6 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-069.mp3",
+          "bytes": 1823082,
+          "sha256": "e9333c35dd4a09c0b2354bb4b77cccbda907ac4456b45ccf080de0058b72456d",
+          "number": 69,
+          "test": 6,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 69 - Test6 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-070.mp3",
+          "bytes": 1874414,
+          "sha256": "7e82ad66a9452d873a370701e0f9709b4d7645e4f1ff759abc8a5a075a151c77",
+          "number": 70,
+          "test": 6,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 70 - Test6 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-071.mp3",
+          "bytes": 3108886,
+          "sha256": "7d57ac4f1b279f2a6c050d63807ff6be93898613155077f7c9f23b26dba32233",
+          "number": 71,
+          "test": 6,
+          "part": "2",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 71 - Test6 - Teil2.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-072.mp3",
+          "bytes": 1777384,
+          "sha256": "a20ea6ff0a821d60d1ea0a03d6afe2f64c638d61f6f3d40902c5e468ca15733a",
+          "number": 72,
+          "test": 6,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 72 - Test6 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-073.mp3",
+          "bytes": 1026810,
+          "sha256": "112af516e60cfc570b34ce520da636e050be0de7ad1107a580e13e146e8ee89b",
+          "number": 73,
+          "test": 6,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 73 - Test6 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-074.mp3",
+          "bytes": 1128222,
+          "sha256": "879ce553e94d6b1b99ef86b0c534ba8b15ba05a6a6fe6065a70aaee2dc39f53c",
+          "number": 74,
+          "test": 6,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 74 - Test6 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-075.mp3",
+          "bytes": 1126344,
+          "sha256": "96b5ffd8f26f6b72ad128dbdd307b710c49ba0425d1de85f7389cb1aedfba3e2",
+          "number": 75,
+          "test": 6,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 75 - Test6 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-076.mp3",
+          "bytes": 1299746,
+          "sha256": "f78ca4e8319722e2eb819942526383c5c5957c412347eedfff4155d5c988350b",
+          "number": 76,
+          "test": 6,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 76 - Test6 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-077.mp3",
+          "bytes": 3845688,
+          "sha256": "e9f33822f7e0a5845b6a98a02ffedacec3dab7161281abebaad42508c454d108",
+          "number": 77,
+          "test": 6,
+          "part": "4a",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 77 - Test6 - Teil4a.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-078.mp3",
+          "bytes": 3271646,
+          "sha256": "51b4043502e5dbafbc8290d660218420b7b831fa0037e254a36272fa839e9fc8",
+          "number": 78,
+          "test": 6,
+          "part": "4b",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 78 - Test6 - Teil4b.mp3"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "book": {
+        "file": "assets/media/arena-a2/pdf/test-07.pdf",
+        "bytes": 4354125,
+        "sha256": "2e2ace60a43f218c59eba931d9684fcb469f3d1626fd05a17677d96536664aaa",
+        "start": 151,
+        "end": 174
+      },
+      "solutionsPage": 9,
+      "transcriptsPage": 19,
+      "tracks": [
+        {
+          "file": "assets/media/arena-a2/audio/track-079.mp3",
+          "bytes": 2178096,
+          "sha256": "629b8c84129b7f5c25a35ae8fa4b4bf28131710ac693ae2e07e003fc204415c7",
+          "number": 79,
+          "test": 7,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 79 - Test7 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-080.mp3",
+          "bytes": 1799294,
+          "sha256": "c08e32801b9f6c91c42c2117571309d1e4fa52fbd82f86ca3389f08181062dd0",
+          "number": 80,
+          "test": 7,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 80 - Test7 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-081.mp3",
+          "bytes": 1659070,
+          "sha256": "a09bd4bc70b1dc61ed48a478f4bff592cafe6cd59ef44d2578494139d060570b",
+          "number": 81,
+          "test": 7,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 81 - Test7 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-082.mp3",
+          "bytes": 1600226,
+          "sha256": "934ae2e56ee2ab68dd631f800efe4bef42eb8b081fa018c43954e159c24c133d",
+          "number": 82,
+          "test": 7,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 82 - Test7 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-083.mp3",
+          "bytes": 2272550,
+          "sha256": "c099e6f07b1228d355e2da3740b9865da74c185521ece2029520456bebee05d1",
+          "number": 83,
+          "test": 7,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 83 - Test7 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-084.mp3",
+          "bytes": 3122658,
+          "sha256": "fd3fa12aa0874cdc9f18a453987b3d5581f5bf3477429054f1a412be71987b5a",
+          "number": 84,
+          "test": 7,
+          "part": "2",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 84 - Test7 - Teil2.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-085.mp3",
+          "bytes": 1430580,
+          "sha256": "cb56b6c8c3378ab6b40f5a01da2741f8cccbf9413083e1b69b0fc5ab30d4e609",
+          "number": 85,
+          "test": 7,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 85 - Test7 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-086.mp3",
+          "bytes": 949812,
+          "sha256": "e4283d93fcc922a4396e348bed31e760a2af1c4bdfc685df5fbe7428663763e4",
+          "number": 86,
+          "test": 7,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 86 - Test7 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-087.mp3",
+          "bytes": 1132604,
+          "sha256": "f638e55e8ec2dcae7e56ddf9329f4eda83b211580316ea677e9434c1ac5c4a86",
+          "number": 87,
+          "test": 7,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 87 - Test7 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-088.mp3",
+          "bytes": 1051850,
+          "sha256": "f67cb9173126a874db7693935e28fe35509be7325281dd09c808d25f4a980568",
+          "number": 88,
+          "test": 7,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 88 - Test7 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-089.mp3",
+          "bytes": 1445604,
+          "sha256": "6e972efa492e6c179a7c44d17a0cdf728b2239a1ffd7029d38c6dfc8bcbefc5f",
+          "number": 89,
+          "test": 7,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 89 - Test7 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-090.mp3",
+          "bytes": 3925190,
+          "sha256": "220ce689750c7c6be2a1208782fd3e6366eea894650f2385095dc22dc03cce89",
+          "number": 90,
+          "test": 7,
+          "part": "4a",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 90 - Test7 - Teil4a.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-091.mp3",
+          "bytes": 3379318,
+          "sha256": "8ec9823e6c6036601dbfc2a0427be097807da5c6ef231bb7f493eb5f2d5c7fd5",
+          "number": 91,
+          "test": 7,
+          "part": "4b",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 91 - Test7 - Teil4b.mp3"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "book": {
+        "file": "assets/media/arena-a2/pdf/test-08.pdf",
+        "bytes": 4331610,
+        "sha256": "074ea1bcb0a9117c03fa79be676d36754dc3030ffb011b9ba82d405be7f20109",
+        "start": 175,
+        "end": 198
+      },
+      "solutionsPage": 11,
+      "transcriptsPage": 22,
+      "tracks": [
+        {
+          "file": "assets/media/arena-a2/audio/track-092.mp3",
+          "bytes": 2384986,
+          "sha256": "2524f2a88501a8837464bb779e41a0e6098192512cc31a4dc9e928b0a3c09868",
+          "number": 92,
+          "test": 8,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 92 - Test8 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-093.mp3",
+          "bytes": 1774254,
+          "sha256": "505c1aa89a289988527d69f5a826d0b3ab2759aa3a9a30d7052d3e79e054ff46",
+          "number": 93,
+          "test": 8,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 93 - Test8 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-094.mp3",
+          "bytes": 1688492,
+          "sha256": "f76e7caf49ad9a7f9fc43ee00e4492695e1cc38bf13ca1f570a481173c7b4e50",
+          "number": 94,
+          "test": 8,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 94 - Test8 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-095.mp3",
+          "bytes": 1958298,
+          "sha256": "648122d95e787fddd59a531f1cdd715d3b61bf8dff147fe7c81b175b347bbc0b",
+          "number": 95,
+          "test": 8,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 95 - Test8 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-096.mp3",
+          "bytes": 1858764,
+          "sha256": "ce34918070bcf0b297535ac3f9d6ae51c5a1c54b6ce4a0af30da82be95be7d47",
+          "number": 96,
+          "test": 8,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 96 - Test8 - Teil1 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-097.mp3",
+          "bytes": 3150202,
+          "sha256": "51f0a410734d05f45387005a7fa97c01c86e1b3400449c2d01163d8d27774d8c",
+          "number": 97,
+          "test": 8,
+          "part": "2",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 97 - Test8 - Teil2.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-098.mp3",
+          "bytes": 1500692,
+          "sha256": "a59380b8c087064a65662c5adf5dda2b11836b5c9f8f6dbd7f7c2de4a464032b",
+          "number": 98,
+          "test": 8,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 98 - Test8 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-099.mp3",
+          "bytes": 1049346,
+          "sha256": "c822fa39fa7098d6e36fe85aa18a4a25f6b3b275158dcf60f478e6b59b619f37",
+          "number": 99,
+          "test": 8,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 99 - Test8 - Teil3 - A.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-100.mp3",
+          "bytes": 1304128,
+          "sha256": "b99aa37305cd9a46a1f4711afe70ee87d7ea220dba0edbab7400654e3051ba17",
+          "number": 100,
+          "test": 8,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 100 - Test8 - Teil3 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-101.mp3",
+          "bytes": 1137612,
+          "sha256": "699a6a97e52f7a0a09d4e6a6ee0c715c016c8166fe52ca000c88b4a931c76c0d",
+          "number": 101,
+          "test": 8,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 101 - Test8 - Teil3 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-102.mp3",
+          "bytes": 1388012,
+          "sha256": "3558b9ea4b63589ad4cb94fd03f0059bebb540f817877a5f6083b02a5d61a16a",
+          "number": 102,
+          "test": 8,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 102 - Test8 - Teil3 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-103.mp3",
+          "bytes": 3574630,
+          "sha256": "95e1e0f7b13880bbdc0b663e061bc83e4c27d54f9fc2a250c6f535f1656e18d0",
+          "number": 103,
+          "test": 8,
+          "part": "4a",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 103 - Test8 - Teil4a.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-104.mp3",
+          "bytes": 3018742,
+          "sha256": "b24401439b8d213ab43613207de660e60d155c23dc1ad44bac9c31a876ba173e",
+          "number": 104,
+          "test": 8,
+          "part": "4b",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 104 - Test8 - Teil4b.mp3"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "book": {
+        "file": "assets/media/arena-a2/pdf/test-09.pdf",
+        "bytes": 4325735,
+        "sha256": "b4dea84a321323dc27c01729c5485bb2490300808e76293c12adf39cb5c2adf4",
+        "start": 199,
+        "end": 222
+      },
+      "solutionsPage": 13,
+      "transcriptsPage": 25,
+      "tracks": [
+        {
+          "file": "assets/media/arena-a2/audio/track-105.mp3",
+          "bytes": 2083429,
+          "sha256": "45ddd0845cb493662d7f3937224b38fb73b10e844679c104a709454e29561c06",
+          "number": 105,
+          "test": 9,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 105 - Test9 - Teil1 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-106.mp3",
+          "bytes": 1791156,
+          "sha256": "528e2fa59c9b150acc62b874edf840e6ff5e99f57b12c62c6ed1bcc0fcae7041",
+          "number": 106,
+          "test": 9,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 106 - Test9 - Teil1 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-107.mp3",
+          "bytes": 1705394,
+          "sha256": "019a40cd10688f6e82ad04ada55303e4567d6971311c1a9ebee485166d3f8620",
+          "number": 107,
+          "test": 9,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 107 - Test9 - Teil1 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-108.mp3",
+          "bytes": 1711654,
+          "sha256": "f56ab088c382b536c40aa7f2db8f42a5ddabd05dbfe0c598130c84c437585a49",
+          "number": 108,
+          "test": 9,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 108 - Test9 - Teil1 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-109.mp3",
+          "bytes": 2374588,
+          "sha256": "38c55c4ef8b4dc17abfe0e051c4ebac5c0d98b5f3f1c36c17fd36b5b574bb29f",
+          "number": 109,
+          "test": 9,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 109 - Test9 - Teil1 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-110.mp3",
+          "bytes": 2993702,
+          "sha256": "bc05073119d4054fb0fd33ab7cbb23e321797f9efb68b8cf897fe0d9c1f284c9",
+          "number": 110,
+          "test": 9,
+          "part": "2",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 110 - Test9 - Teil2.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-111.mp3",
+          "bytes": 1480660,
+          "sha256": "f2db4c17e773af324826fa54167a94d8825f5709d715b590ed2641370c801481",
+          "number": 111,
+          "test": 9,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 111 - Test9 - Teil3 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-112.mp3",
+          "bytes": 1012412,
+          "sha256": "63af7f65d778c510f811c675aadbd7188284470b024cce665a9236e6f4c1ae1c",
+          "number": 112,
+          "test": 9,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 112 - Test9 - Teil3 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-113.mp3",
+          "bytes": 1095044,
+          "sha256": "cb577093cbfc2ede20bf112a486a029e074d6a493e54536b88d975aeee055da6",
+          "number": 113,
+          "test": 9,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 113 - Test9 - Teil3 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-114.mp3",
+          "bytes": 1092540,
+          "sha256": "6af3f73d090857fee2b0c32dc68f91512325611d974f14650895c405ed74b04a",
+          "number": 114,
+          "test": 9,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 114 - Test9 - Teil3 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-115.mp3",
+          "bytes": 1400532,
+          "sha256": "78449e746f81df131266ff4ae1d392a0f9562750486e54187257d8b7bd4132af",
+          "number": 115,
+          "test": 9,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 115 - Test9 - Teil3 - .mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-116.mp3",
+          "bytes": 3986538,
+          "sha256": "f92e9b644b6de7d8e459868869c91f828889460ef2c456552044c2e5268efb0e",
+          "number": 116,
+          "test": 9,
+          "part": "4a",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 116 - Test9 - Teil4a.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-117.mp3",
+          "bytes": 3404984,
+          "sha256": "f34c9919e841555c0163b1b954830a33027f06ccadcfd1f9520d72678cc1b5c0",
+          "number": 117,
+          "test": 9,
+          "part": "4b",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 117 - Test9 - Teil4b.mp3"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "book": {
+        "file": "assets/media/arena-a2/pdf/test-10.pdf",
+        "bytes": 4415609,
+        "sha256": "5eca7ff2c253dd0d266ecb2282965a4083f0b0ce5367a8a3cb118a1ce76f965b",
+        "start": 223,
+        "end": 246
+      },
+      "solutionsPage": 15,
+      "transcriptsPage": 28,
+      "tracks": [
+        {
+          "file": "assets/media/arena-a2/audio/track-118.mp3",
+          "bytes": 2242673,
+          "sha256": "2067558b839bed0418b1c2304154da2ac8cab5859ad701c5026fac89a34e3cbc",
+          "number": 118,
+          "test": 10,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 118 - Test10 - Teil1 -.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-119.mp3",
+          "bytes": 1729808,
+          "sha256": "cd8e7245abca7a1a76e4bd6b47b98e00c5a805f431fbac863e7a0321d34e49e6",
+          "number": 119,
+          "test": 10,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 119 - Test10 - Teil1 -.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-120.mp3",
+          "bytes": 1851252,
+          "sha256": "c25fdea7fd94a94f5fdae4c243605154d0dcfc0e81a509563753501593df537b",
+          "number": 120,
+          "test": 10,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 120 - Test10 - Teil1 -.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-121.mp3",
+          "bytes": 1678476,
+          "sha256": "82c05f9f77783809038eb313e2fb47e277370cea11f1dd8e989176068a2f8887",
+          "number": 121,
+          "test": 10,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 121 - Test10 - Teil1 -.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-122.mp3",
+          "bytes": 1922616,
+          "sha256": "aef1ab0bd4fbfd21e6af5998b0ee44f929a9a95c91b71ae3bd5dcc965bb2055d",
+          "number": 122,
+          "test": 10,
+          "part": "1",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 122 - Test10 - Teil1 -.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-123.mp3",
+          "bytes": 3208420,
+          "sha256": "a2239066b58bc976f3f8ade326ea02f1f1e20208618e99479d56d261b76ab960",
+          "number": 123,
+          "test": 10,
+          "part": "2",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 123 - Test10 - Teil2.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-124.mp3",
+          "bytes": 1439344,
+          "sha256": "4bbf044869facc2247239549ca9b762d7f48e9d8a3e9dd9222d4bf3885a6ecfa",
+          "number": 124,
+          "test": 10,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 124 - Test10 - Teil3 -.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-125.mp3",
+          "bytes": 1037452,
+          "sha256": "0018dbd117cfa5855a607dfcaea4baa2db70ebbcd8b2ed1476b6a3f5280d8798",
+          "number": 125,
+          "test": 10,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 125 - Test10 - Teil3 -.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-126.mp3",
+          "bytes": 1159522,
+          "sha256": "a8dff1cc67720809c3384eeb4120766e611f33e19b558d94760e651c13ffe74f",
+          "number": 126,
+          "test": 10,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 126 - Test10 - Teil3 -.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-127.mp3",
+          "bytes": 1208976,
+          "sha256": "30341a97ec9e247e0b82f06d9cc8c08399bcc8a7d5cafa499205c6dd06e03c8b",
+          "number": 127,
+          "test": 10,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 127 - Test10 - Teil3 -.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-128.mp3",
+          "bytes": 1586454,
+          "sha256": "6947d72a2f831b01866bb0a49fdd232afffaf175a64ff9c76ec72593cf6ed508",
+          "number": 128,
+          "test": 10,
+          "part": "3",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 128 - Test10 - Teil3 -.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-129.mp3",
+          "bytes": 3841306,
+          "sha256": "f79a8bc3931d2ada33ccc304de0734ddbbb1551f97ff397de2ad8e3cc020b6e5",
+          "number": 129,
+          "test": 10,
+          "part": "4a",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 129 - Test10 - Teil4a.mp3"
+        },
+        {
+          "file": "assets/media/arena-a2/audio/track-130.mp3",
+          "bytes": 3292304,
+          "sha256": "3ef03f4c27ad2929352025fa5a7ea0b584bc7bbae325ba058a95c3ed86454dd9",
+          "number": 130,
+          "test": 10,
+          "part": "4b",
+          "originalName": "Praxis Spezialverlag DaF - Arena A2 - 130 - Test10 - Teil4b.mp3"
+        }
+      ]
+    }
+  ]
+}
