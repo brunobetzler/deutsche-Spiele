@@ -1,0 +1,30 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const { createDeck, shuffle } = require('../assets/js/speaking-card-game.js');
+const topics = require('../assets/data/a2-speaking-part1.json').groups.flatMap(group => group.topics);
+const deck = createDeck(topics.length, () => 0.37);
+assert.equal(deck.take(8), 8);
+assert.equal(deck.remaining, topics.length - 1);
+deck.take(8);
+assert.equal(deck.remaining, topics.length - 1, 'Reopening a card never advances progress twice');
+const opened = new Set([8]);
+while (deck.remaining) {
+  const card = deck.draw();
+  assert(!opened.has(card), 'Random draws do not repeat opened cards');
+  opened.add(card);
+}
+assert.equal(opened.size, topics.length, 'Every keyword can be drawn');
+assert.equal(deck.draw(), null, 'A completed round has no further card');
+deck.reset();
+assert.equal(deck.remaining, topics.length, 'Restart restores the entire deck');
+const original = topics.map(topic => topic.term);
+const shuffled = shuffle([...original], () => 0);
+assert.notDeepEqual(shuffled, original, 'Restart can change card positions');
+assert.deepEqual([...shuffled].sort(), [...original].sort(), 'Shuffle retains every unique keyword');
+const html = fs.readFileSync('pruefung/a2.html', 'utf8');
+assert.equal((html.match(/data-speaking-keyword=/g) || []).length, topics.length);
+assert(html.indexOf('id="teil1-kartenspiel"') < html.indexOf('id="teil1-themen"'), 'Card game appears first');
+for (const asset of ['speaking-card-game.js', 'speaking-card-game.css']) assert.equal(html.split(asset).length - 1, 1, 'Load shared game asset once');
+assert(html.includes('data-card-disclosure') && html.includes('<noscript>'), 'Voluntary model disclosure and static fallback');
+assert(html.includes('href="#teil1-kartenspiel"'), 'Use the existing Part 1 tab navigation');
+console.log('Speaking cards: all keywords, non-repeating draws, manual reopen, shuffle, restart and page integration passed.');
