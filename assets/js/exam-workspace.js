@@ -13,6 +13,11 @@ document.addEventListener('DOMContentLoaded', () => {
   const items = [...navigation.querySelectorAll('a[href^="#"]')].map(trigger => ({ trigger, panel: document.getElementById(trigger.hash.slice(1)) }));
   if (items.some(item => !item.panel)) return;
   window.StudyTabs.create({ navigation, items, initial: items.findIndex(item => item.panel.id === 'sprechen') });
+  const speakingParts = document.querySelector('[data-speaking-parts]');
+  if (speakingParts) {
+    const parts = [...speakingParts.querySelectorAll('a[href^="#"]')].map(trigger => ({ trigger, panel: document.getElementById(trigger.hash.slice(1)) }));
+    if (parts.every(item => item.panel)) window.StudyTabs.create({ navigation: speakingParts, items: parts });
+  }
   const speakingModes = document.querySelector('[data-speaking-part1-modes]');
   if (speakingModes) {
     const modes = [...speakingModes.querySelectorAll('a[href^="#"]')].map(trigger => ({ trigger, panel: document.getElementById(trigger.hash.slice(1)) }));

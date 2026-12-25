@@ -1,6 +1,5 @@
 {
   "pages": {
-    "index.html": "f4282b57508c7cd2321aa093f52c7293c176e6b4965c1096bc15b99b78065c39",
     "references/vokale_lang_oder_kurz.html": "031786792a76363c89d76ef1c96d98328a310c18eca9f647f062e4c3678af222",
     "references/verbkonjugation_perfekt.html": "90ba49630c340d65fe7f6e2ebdedff32c2d1ee8df1808f846888cfa7ca14f618",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "3fa28d7aa70333e071551882de8e9ef1c129efea5b9637e6d907b5373faf123c",
@@ -17,8 +16,9 @@
     "references/just_zu_infinitiv.html": "c866dea9c63bf94b0f32afebc55d1ab8a9ca508b1c4a38527a83830f5cf99771",
     "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
     "references/german_verb_conjugation_reference.html": "f3f263660b1904e0b00db2fbe08242d5f928f792f6189df6010686312c78a9b5",
+    "index.html": "f4282b57508c7cd2321aa093f52c7293c176e6b4965c1096bc15b99b78065c39",
     "pruefung/index.html": "09f6b16717ab9e1937316bebf85a9d651b803d3f7d252e25e16d759f0be4760f",
-    "pruefung/a2.html": "d4bb92e608f1ef06be9ed4dcf0ab8c0eddd6e80299d8fc8b73af1ebc612a96be",
+    "pruefung/a2.html": "5bc2c275e01f24d0153cc8473fedb4fefb35e0ab301d771a7e43a6f56dd44f36",
     "chapters/A2/A2_KAPITEL_4.html": "9664e4b3a244ed6412ac06e9349b8514651a5baee8e161cb98dc4288dbb67b2e",
     "chapters/A2/A2_KAPITEL_3.html": "4411b98b11ff8e5989e40a5b63a146e694736ac432c7468ec80cd99e2d3fa506",
     "chapters/A2/A2_KAPITEL_2.html": "8ded45465e45d3e6d3208e2c063aae174d8529b69bc3aed7d365b8a103297d05",
@@ -119,7 +119,6 @@
     }
   },
   "annotations": {
-    "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/vokale_lang_oder_kurz.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/verbkonjugation_perfekt.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -136,6 +135,7 @@
     "references/just_zu_infinitiv.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/imperativ.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "references/german_verb_conjugation_reference.html": "6cdf1407251b2f8e0444bb6b37f200cd012033db5919662045aff6078bcb1f10",
+    "index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "pruefung/index.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "pruefung/a2.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "chapters/A2/A2_KAPITEL_4.html": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",

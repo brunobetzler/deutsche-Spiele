@@ -57,7 +57,11 @@ assert(!html.includes('data-speaking-flip-game'), 'Replace only the requested tw
 assert(fs.readFileSync('assets/js/speaking-card-game.js','utf8').includes('prefers-reduced-motion'));
 console.log('Random cards: empty start, deal all words without repeats, undo, exhausted pile, shuffle and original opening game preserved.');
 
-assert(/<div class="speaking-deal-card"[\s\S]*?data-deal-word[\s\S]*?data-deal-examples/.test(html),"Questions and answers appear inside the dealt card");
+assert(/<div class="speaking-deal-card"[\s\S]*?data-deal-word[\s\S]*?data-deal-examples/.test(html),"Questions and answers remain within the dealt card");
 assert(!html.includes("data-deal-solution"),"No separate answer disclosure in random cards");
 
 assert.equal((html.match(/data-memory-sentence=/g)||[]).length,topics.length,"Each card retains its reusable sentence");
+
+const answerDisclosure=html.match(/<details class="speaking-deal-disclosure"[^>]*>/)?.[0];
+assert(answerDisclosure && !/\bopen(?:[\s=>]|$)/.test(answerDisclosure),"Random card answers start collapsed");
+assert(fs.readFileSync("assets/js/speaking-card-game.js","utf8").includes("disclosure.open = false;"),"Reset the answer disclosure on every draw, undo and shuffle");

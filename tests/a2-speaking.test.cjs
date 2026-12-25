@@ -28,3 +28,9 @@ assert(data.groups.flatMap(g=>g.topics).find(t=>t.term==='Familie').examples.som
 for(const t of data.groups.flatMap(g=>g.topics)){assert(t.memorySentence?.trim(),"Reusable sentence: "+t.term);for(const e of t.examples)assert(e.answer.endsWith(t.memorySentence),"Answers reuse the same topic sentence: "+t.term);}
 
 const newSource=data.sources.find(s=>s.url.includes("58278190"));assert.equal(newSource.keywordMap.length,60,"All linked worksheet words covered");for(const entry of newSource.keywordMap)for(const topic of entry.topics)assert(terms.has(topic),"Source keyword mapped: "+entry.sourceTerm);
+
+const partTabs=html.match(/<nav class="exam-speaking-paths" data-speaking-parts[\s\S]*?<\/nav>/)?.[0];
+assert(partTabs && partTabs.includes('href="#sprechen-teil1"') && partTabs.includes('href="#sprechen-teil2"'),"Distinct Part 1 and Part 2 tabs");
+assert(html.includes('id="sprechen-teil1" data-speaking-part') && html.includes('id="sprechen-teil2" data-speaking-part'),"Each part has its own panel");
+assert.equal((html.match(/id="sprachhinweise"/g)||[]).length,1,"Language notes remain available once");
+assert(fs.readFileSync("assets/js/exam-workspace.js","utf8").includes("navigation: speakingParts"),"Part selection reuses shared tabs");

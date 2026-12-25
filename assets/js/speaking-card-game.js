@@ -148,6 +148,8 @@
     const give = game.querySelector('[data-deal-give]');
     const undo = game.querySelector('[data-deal-undo]');
     const examples = game.querySelector('[data-deal-examples]');
+    const disclosure = game.querySelector('[data-deal-disclosure]');
+    const reveal = disclosure.querySelector('summary');
     let animation;
     function show(animate = false) {
       animation?.cancel();
@@ -155,8 +157,10 @@
       word.textContent = source?.dataset.speakingKeyword || '';
       card.hidden = !source;
       placeholder.hidden = !!source;
-      if (source) fillExamples(source, examples);
-      else examples.replaceChildren();
+      disclosure.open = false;
+      reveal.textContent = 'Fragen und Antworten anzeigen';
+      card.classList.remove('answers-open');
+      examples.replaceChildren();
       give.disabled = !deck.remaining;
       stack.disabled = !deck.remaining;
       undo.disabled = !deck.dealt;
@@ -171,6 +175,11 @@
     stack.addEventListener('click', deal);
     undo.addEventListener('click', () => { deck.undo(); show(); });
     game.querySelector('[data-deal-shuffle]').addEventListener('click', () => { deck.reset(); show(); });
+    disclosure.addEventListener('toggle', () => {
+      card.classList.toggle('answers-open', disclosure.open);
+      reveal.textContent = disclosure.open ? 'Fragen und Antworten ausblenden' : 'Fragen und Antworten anzeigen';
+      if (disclosure.open && deck.current !== null) fillExamples(sources[deck.current], examples);
+    });
     game.querySelector('[data-deal-stage]').hidden = false;
     show();
   });
