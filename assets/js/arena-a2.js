@@ -16,6 +16,13 @@
     if (preview) {
       const panel = preview.closest('[data-arena-panel]');
       const viewer = panel.querySelector('[data-arena-viewer]');
+      if (preview.dataset.arenaSkill) {
+        const audioPanel = panel.querySelector('.arena-audio');
+        if (audioPanel) {
+          audioPanel.hidden = preview.dataset.arenaSkill !== 'hoeren';
+          if (audioPanel.hidden) audioPanel.querySelector('audio')?.pause();
+        }
+      }
       activeFrame?.remove();
       const frame = document.createElement('iframe');
       frame.title = preview.dataset.title;

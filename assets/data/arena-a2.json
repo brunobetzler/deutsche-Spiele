@@ -170,6 +170,48 @@
           "part": "4b",
           "originalName": "Praxis Spezialverlag DaF - Arena A2 - 13 - Test1 - Teil4b.mp3"
         }
+      ],
+      "skills": [
+        {
+          "key": "lesen",
+          "label": "Lesen",
+          "labelEn": "Reading",
+          "file": "assets/media/arena-a2/pdf/test-01-lesen.pdf",
+          "start": 11,
+          "end": 19,
+          "bytes": 1812619,
+          "sha256": "cc948691810eb2db8a04c56da1c5d1dea6065377f9d23129293bce42774cd3ac"
+        },
+        {
+          "key": "hoeren",
+          "label": "Hören",
+          "labelEn": "Listening",
+          "file": "assets/media/arena-a2/pdf/test-01-hoeren.pdf",
+          "start": 20,
+          "end": 27,
+          "bytes": 1570678,
+          "sha256": "97f66692771a05747d8dc5ede7fbf36d36c373a6e3a99ae8d26d6ccb62ceca7e"
+        },
+        {
+          "key": "schreiben",
+          "label": "Schreiben",
+          "labelEn": "Writing",
+          "file": "assets/media/arena-a2/pdf/test-01-schreiben.pdf",
+          "start": 28,
+          "end": 30,
+          "bytes": 672696,
+          "sha256": "d02a0b5beb02ce9ba3a53a7ab44c430c63a35d86417136d21b5e2ab734c58315"
+        },
+        {
+          "key": "sprechen",
+          "label": "Sprechen",
+          "labelEn": "Speaking",
+          "file": "assets/media/arena-a2/pdf/test-01-sprechen.pdf",
+          "start": 31,
+          "end": 36,
+          "bytes": 1262856,
+          "sha256": "01996a58300957fdab9a1e675be7874fb22bfe3995a5f1cc2bf59c0ac3e8bf94"
+        }
       ]
     },
     {
@@ -300,6 +342,48 @@
           "test": 2,
           "part": "4b",
           "originalName": "Praxis Spezialverlag DaF - Arena A2 - 26 - Test2 - Teil4b.mp3"
+        }
+      ],
+      "skills": [
+        {
+          "key": "lesen",
+          "label": "Lesen",
+          "labelEn": "Reading",
+          "file": "assets/media/arena-a2/pdf/test-02-lesen.pdf",
+          "start": 38,
+          "end": 45,
+          "bytes": 1531899,
+          "sha256": "fd6715c16822fea1dc29f27d68e2488e825a9344977f163dfcd26d59f80fa499"
+        },
+        {
+          "key": "hoeren",
+          "label": "Hören",
+          "labelEn": "Listening",
+          "file": "assets/media/arena-a2/pdf/test-02-hoeren.pdf",
+          "start": 46,
+          "end": 49,
+          "bytes": 869039,
+          "sha256": "8d2ea4650cb7f8431dba999c1604531cab64d2157b4fa173aa19492b35f97c4e"
+        },
+        {
+          "key": "schreiben",
+          "label": "Schreiben",
+          "labelEn": "Writing",
+          "file": "assets/media/arena-a2/pdf/test-02-schreiben.pdf",
+          "start": 50,
+          "end": 50,
+          "bytes": 212798,
+          "sha256": "0a2727296b5140a49020dd7a670ce51be8d824c3e58f50ef0098ced965c3b1b4"
+        },
+        {
+          "key": "sprechen",
+          "label": "Sprechen",
+          "labelEn": "Speaking",
+          "file": "assets/media/arena-a2/pdf/test-02-sprechen.pdf",
+          "start": 51,
+          "end": 54,
+          "bytes": 819091,
+          "sha256": "56f58f9c203dc82aa0be1d733d02c57c39ae21f19b873aab5d6169a0faddc766"
         }
       ]
     },
@@ -432,6 +516,48 @@
           "part": "4b",
           "originalName": "Praxis Spezialverlag DaF - Arena A2 - 39 - Test3 - Teil4b.mp3"
         }
+      ],
+      "skills": [
+        {
+          "key": "lesen",
+          "label": "Lesen",
+          "labelEn": "Reading",
+          "file": "assets/media/arena-a2/pdf/test-03-lesen.pdf",
+          "start": 56,
+          "end": 65,
+          "bytes": 1796388,
+          "sha256": "893ce0332896896585a046b32a38b1948690e438596c2b2e3bf7af5488e36cfe"
+        },
+        {
+          "key": "hoeren",
+          "label": "Hören",
+          "labelEn": "Listening",
+          "file": "assets/media/arena-a2/pdf/test-03-hoeren.pdf",
+          "start": 66,
+          "end": 71,
+          "bytes": 1095515,
+          "sha256": "f785140ebc67d974cc22ba37742a33da4a4105ff021106333145d250be4162ee"
+        },
+        {
+          "key": "schreiben",
+          "label": "Schreiben",
+          "labelEn": "Writing",
+          "file": "assets/media/arena-a2/pdf/test-03-schreiben.pdf",
+          "start": 72,
+          "end": 72,
+          "bytes": 204721,
+          "sha256": "a53bbec615d5e9436d378b15c7a224b02ddc3a5240374f9af146d0ccbf1b2843"
+        },
+        {
+          "key": "sprechen",
+          "label": "Sprechen",
+          "labelEn": "Speaking",
+          "file": "assets/media/arena-a2/pdf/test-03-sprechen.pdf",
+          "start": 73,
+          "end": 78,
+          "bytes": 1086265,
+          "sha256": "3f0e93884efac9f0600c077867040f19c47c6f8061cf66e4d0ceaa514d18387a"
+        }
       ]
     },
     {
@@ -562,6 +688,48 @@
           "test": 4,
           "part": "4b",
           "originalName": "Praxis Spezialverlag DaF - Arena A2 - 52 - Test4 - Teil4b.mp3"
+        }
+      ],
+      "skills": [
+        {
+          "key": "lesen",
+          "label": "Lesen",
+          "labelEn": "Reading",
+          "file": "assets/media/arena-a2/pdf/test-04-lesen.pdf",
+          "start": 80,
+          "end": 89,
+          "bytes": 1848377,
+          "sha256": "332acaf9a5518d8c0b2a48524ffc8d6c061d660a053aed6ff8f2af2fd633fabd"
+        },
+        {
+          "key": "hoeren",
+          "label": "Hören",
+          "labelEn": "Listening",
+          "file": "assets/media/arena-a2/pdf/test-04-hoeren.pdf",
+          "start": 90,
+          "end": 95,
+          "bytes": 1128256,
+          "sha256": "a3c6044174d02ccd8bcf81111855a707e4d2665c442d1c7f1603ac45946d9ebf"
+        },
+        {
+          "key": "schreiben",
+          "label": "Schreiben",
+          "labelEn": "Writing",
+          "file": "assets/media/arena-a2/pdf/test-04-schreiben.pdf",
+          "start": 96,
+          "end": 96,
+          "bytes": 200803,
+          "sha256": "5789d4801f7db21b2e38a7d358ffdc14b69ff71fe221182dd9c61ec2c64fac68"
+        },
+        {
+          "key": "sprechen",
+          "label": "Sprechen",
+          "labelEn": "Speaking",
+          "file": "assets/media/arena-a2/pdf/test-04-sprechen.pdf",
+          "start": 97,
+          "end": 102,
+          "bytes": 1061020,
+          "sha256": "52c6bf202359802ea38123fbc454743a1cee56f577864175caf17d40aa5d7574"
         }
       ]
     },
@@ -694,6 +862,48 @@
           "part": "4b",
           "originalName": "Praxis Spezialverlag DaF - Arena A2 - 65 - Test5 - Teil4b.mp3"
         }
+      ],
+      "skills": [
+        {
+          "key": "lesen",
+          "label": "Lesen",
+          "labelEn": "Reading",
+          "file": "assets/media/arena-a2/pdf/test-05-lesen.pdf",
+          "start": 104,
+          "end": 113,
+          "bytes": 1806876,
+          "sha256": "bb6afa36e85ef26a75ca4e119228b9dfe46c613dd06815d892dba9d8f752777d"
+        },
+        {
+          "key": "hoeren",
+          "label": "Hören",
+          "labelEn": "Listening",
+          "file": "assets/media/arena-a2/pdf/test-05-hoeren.pdf",
+          "start": 114,
+          "end": 119,
+          "bytes": 1119732,
+          "sha256": "adb477df4e93e5bf8ed3e6a7fa84c4b6a5fe105e74a050c26f4677465c1cac1e"
+        },
+        {
+          "key": "schreiben",
+          "label": "Schreiben",
+          "labelEn": "Writing",
+          "file": "assets/media/arena-a2/pdf/test-05-schreiben.pdf",
+          "start": 120,
+          "end": 120,
+          "bytes": 198236,
+          "sha256": "e460d718bb21675d6a75746ba3cb07dec4aad832cf57233a0daef08cd061eb1a"
+        },
+        {
+          "key": "sprechen",
+          "label": "Sprechen",
+          "labelEn": "Speaking",
+          "file": "assets/media/arena-a2/pdf/test-05-sprechen.pdf",
+          "start": 121,
+          "end": 126,
+          "bytes": 1076595,
+          "sha256": "43ad89a8c0c089943c26ebdcf9e3dbad99b56a225680bdd9de9f2a8e789d1e4d"
+        }
       ]
     },
     {
@@ -824,6 +1034,48 @@
           "test": 6,
           "part": "4b",
           "originalName": "Praxis Spezialverlag DaF - Arena A2 - 78 - Test6 - Teil4b.mp3"
+        }
+      ],
+      "skills": [
+        {
+          "key": "lesen",
+          "label": "Lesen",
+          "labelEn": "Reading",
+          "file": "assets/media/arena-a2/pdf/test-06-lesen.pdf",
+          "start": 128,
+          "end": 137,
+          "bytes": 1836882,
+          "sha256": "543563684c418293d30ae0bf93e805e7ca699d0f81811aa6a27b3070c5d80dc0"
+        },
+        {
+          "key": "hoeren",
+          "label": "Hören",
+          "labelEn": "Listening",
+          "file": "assets/media/arena-a2/pdf/test-06-hoeren.pdf",
+          "start": 138,
+          "end": 143,
+          "bytes": 1168804,
+          "sha256": "c1058c05f4506308f3efc5ea15d65417de93a3734673b31de7f76c066e59476e"
+        },
+        {
+          "key": "schreiben",
+          "label": "Schreiben",
+          "labelEn": "Writing",
+          "file": "assets/media/arena-a2/pdf/test-06-schreiben.pdf",
+          "start": 144,
+          "end": 144,
+          "bytes": 195957,
+          "sha256": "f7a78b5d2da4caeca94e41a58414c5f9525f836ac57b583cf9e3180942dd3eca"
+        },
+        {
+          "key": "sprechen",
+          "label": "Sprechen",
+          "labelEn": "Speaking",
+          "file": "assets/media/arena-a2/pdf/test-06-sprechen.pdf",
+          "start": 145,
+          "end": 150,
+          "bytes": 1123669,
+          "sha256": "523d1cbd592d4aaf516af2dec02873fe6930a2dc91095059e6087f9ef797fca4"
         }
       ]
     },
@@ -956,6 +1208,48 @@
           "part": "4b",
           "originalName": "Praxis Spezialverlag DaF - Arena A2 - 91 - Test7 - Teil4b.mp3"
         }
+      ],
+      "skills": [
+        {
+          "key": "lesen",
+          "label": "Lesen",
+          "labelEn": "Reading",
+          "file": "assets/media/arena-a2/pdf/test-07-lesen.pdf",
+          "start": 152,
+          "end": 161,
+          "bytes": 1813096,
+          "sha256": "b21c69cc96b6fa84c9bc06aa32993f55f82df2e1da4838cd8f69384bb30506a1"
+        },
+        {
+          "key": "hoeren",
+          "label": "Hören",
+          "labelEn": "Listening",
+          "file": "assets/media/arena-a2/pdf/test-07-hoeren.pdf",
+          "start": 162,
+          "end": 167,
+          "bytes": 1106671,
+          "sha256": "604bace68347fe8a65f4cdae2df7669f55c94773a0923de308d6ed3b55a231ae"
+        },
+        {
+          "key": "schreiben",
+          "label": "Schreiben",
+          "labelEn": "Writing",
+          "file": "assets/media/arena-a2/pdf/test-07-schreiben.pdf",
+          "start": 168,
+          "end": 168,
+          "bytes": 196803,
+          "sha256": "bd6a56a8335a95d3988cd30d8fb0a3abbcc5e4fa5058d0d7c460490d31650c14"
+        },
+        {
+          "key": "sprechen",
+          "label": "Sprechen",
+          "labelEn": "Speaking",
+          "file": "assets/media/arena-a2/pdf/test-07-sprechen.pdf",
+          "start": 169,
+          "end": 174,
+          "bytes": 1123877,
+          "sha256": "5b39ea0184b9adddb922bfb48a2b17f2162997d5948c53e01dff65058655fa3f"
+        }
       ]
     },
     {
@@ -1086,6 +1380,48 @@
           "test": 8,
           "part": "4b",
           "originalName": "Praxis Spezialverlag DaF - Arena A2 - 104 - Test8 - Teil4b.mp3"
+        }
+      ],
+      "skills": [
+        {
+          "key": "lesen",
+          "label": "Lesen",
+          "labelEn": "Reading",
+          "file": "assets/media/arena-a2/pdf/test-08-lesen.pdf",
+          "start": 176,
+          "end": 185,
+          "bytes": 1793562,
+          "sha256": "537ba67084aa6bcdf86177f980a6ff1fca584468b82cce71b89cc80b79183b17"
+        },
+        {
+          "key": "hoeren",
+          "label": "Hören",
+          "labelEn": "Listening",
+          "file": "assets/media/arena-a2/pdf/test-08-hoeren.pdf",
+          "start": 186,
+          "end": 191,
+          "bytes": 1158334,
+          "sha256": "87b42977eeffca4beb6afa165b93d4f56aaa23c59b8dd15cad8b5f1bc5cc28eb"
+        },
+        {
+          "key": "schreiben",
+          "label": "Schreiben",
+          "labelEn": "Writing",
+          "file": "assets/media/arena-a2/pdf/test-08-schreiben.pdf",
+          "start": 192,
+          "end": 192,
+          "bytes": 194661,
+          "sha256": "3a25e469d59b5054e73ec3992fb84cf7cd8f720e11dca2f1020f167ff3b72809"
+        },
+        {
+          "key": "sprechen",
+          "label": "Sprechen",
+          "labelEn": "Speaking",
+          "file": "assets/media/arena-a2/pdf/test-08-sprechen.pdf",
+          "start": 193,
+          "end": 198,
+          "bytes": 1085098,
+          "sha256": "5d9d8764b4db34cc0882bc52c009ad9885a91f6b24919a9418938ed0fdc0b1e1"
         }
       ]
     },
@@ -1218,6 +1554,48 @@
           "part": "4b",
           "originalName": "Praxis Spezialverlag DaF - Arena A2 - 117 - Test9 - Teil4b.mp3"
         }
+      ],
+      "skills": [
+        {
+          "key": "lesen",
+          "label": "Lesen",
+          "labelEn": "Reading",
+          "file": "assets/media/arena-a2/pdf/test-09-lesen.pdf",
+          "start": 200,
+          "end": 209,
+          "bytes": 1778167,
+          "sha256": "bde1f4277e8029489f2d1897ef4c7287c039a9ad7768defdf55dbd141b03eb31"
+        },
+        {
+          "key": "hoeren",
+          "label": "Hören",
+          "labelEn": "Listening",
+          "file": "assets/media/arena-a2/pdf/test-09-hoeren.pdf",
+          "start": 210,
+          "end": 215,
+          "bytes": 1130845,
+          "sha256": "f7e601e686c30141004fd79d4bb737a0124e3252d0d4f573cac56d8f7dd5a308"
+        },
+        {
+          "key": "schreiben",
+          "label": "Schreiben",
+          "labelEn": "Writing",
+          "file": "assets/media/arena-a2/pdf/test-09-schreiben.pdf",
+          "start": 216,
+          "end": 216,
+          "bytes": 189687,
+          "sha256": "88f4e137b761a80f6c3bede210be36635d95be8c96f11ead62b8cf8124ad58b5"
+        },
+        {
+          "key": "sprechen",
+          "label": "Sprechen",
+          "labelEn": "Speaking",
+          "file": "assets/media/arena-a2/pdf/test-09-sprechen.pdf",
+          "start": 217,
+          "end": 222,
+          "bytes": 1103869,
+          "sha256": "eecf47db9e792a07e64c5944b83b5eb320ac4b73566b309465845d73aa3af991"
+        }
       ]
     },
     {
@@ -1348,6 +1726,48 @@
           "test": 10,
           "part": "4b",
           "originalName": "Praxis Spezialverlag DaF - Arena A2 - 130 - Test10 - Teil4b.mp3"
+        }
+      ],
+      "skills": [
+        {
+          "key": "lesen",
+          "label": "Lesen",
+          "labelEn": "Reading",
+          "file": "assets/media/arena-a2/pdf/test-10-lesen.pdf",
+          "start": 224,
+          "end": 233,
+          "bytes": 1819719,
+          "sha256": "ab65a431d8654e9b0fe463d35621df9cf38ce28b69d8b9aa1d6e45c890c39e76"
+        },
+        {
+          "key": "hoeren",
+          "label": "Hören",
+          "labelEn": "Listening",
+          "file": "assets/media/arena-a2/pdf/test-10-hoeren.pdf",
+          "start": 234,
+          "end": 239,
+          "bytes": 1172722,
+          "sha256": "eb30dc08ae07ab6e8cb27f0c1f0df520e83d6004b0f84ea5b0c7bb057b178650"
+        },
+        {
+          "key": "schreiben",
+          "label": "Schreiben",
+          "labelEn": "Writing",
+          "file": "assets/media/arena-a2/pdf/test-10-schreiben.pdf",
+          "start": 240,
+          "end": 240,
+          "bytes": 192742,
+          "sha256": "4ea766b4f581177d4d80c2ad415a84a680204147b744cf31cfa75beab3de4228"
+        },
+        {
+          "key": "sprechen",
+          "label": "Sprechen",
+          "labelEn": "Speaking",
+          "file": "assets/media/arena-a2/pdf/test-10-sprechen.pdf",
+          "start": 241,
+          "end": 246,
+          "bytes": 1105056,
+          "sha256": "790d7824b7b8c7a0bf939e127b7d6d45a6d42adadc834909918d648b6372bf80"
         }
       ]
     }

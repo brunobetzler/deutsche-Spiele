@@ -8,6 +8,7 @@ import json
 import re
 import shutil
 import sys
+import subprocess
 from pathlib import Path
 from pypdf import PdfReader, PdfWriter
 
@@ -73,3 +74,4 @@ manifest = {"title": "Arena A2", "edition": "Goethe-Zertifikat A2 · Fit in Deut
 manifest_path = root / "assets/data/arena-a2.json"
 manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print("Imported all 256 book pages, both companion PDFs and 131 unchanged MP3 tracks.")
+subprocess.run([sys.executable, str(root / "scripts/split-arena-skills.py")], check=True)

@@ -10,13 +10,20 @@ assert.deepEqual(sections.flatMap(section => Array.from({length: section.end - s
 const tracks = [data.introTrack, ...data.tests.flatMap(test => test.tracks)];
 assert.deepEqual(tracks.map(track => track.number), Array.from({length:131}, (_, i) => i));
 for (const test of data.tests) {
+  assert.deepEqual(test.skills.map(skill => skill.key), ['lesen','hoeren','schreiben','sprechen']);
+  assert.equal(test.skills.at(-1).end,test.book.end);
+  for (let index=0;index<test.skills.length;index++) {
+    const skill=test.skills[index];
+    assert(skill.start>=test.book.start && skill.end>=skill.start && skill.end<=test.book.end);
+    if(index) assert.equal(skill.start,test.skills[index-1].end+1,'Skill PDFs keep adjacent source pages');
+  }
   assert.equal(test.tracks.length, 13);
   assert(test.tracks.every(track => track.test === test.number));
   assert.deepEqual(test.tracks.map(track => track.part), [...Array(5).fill('1'), '2', ...Array(5).fill('3'), '4a', '4b']);
   assert(test.solutionsPage >= 2 && test.solutionsPage <= 16);
   assert(test.transcriptsPage >= 2 && test.transcriptsPage <= 30);
 }
-const assets = [...Object.values(data.documents), ...data.tests.map(test => test.book), ...tracks];
+const assets = [...Object.values(data.documents), ...data.tests.map(test => test.book), ...data.tests.flatMap(test=>test.skills), ...tracks];
 assert.equal(new Set(assets.map(asset => asset.file)).size, assets.length);
 for (const asset of assets) {
   assert.equal(fs.statSync(asset.file).size, asset.bytes, asset.file);
@@ -30,6 +37,9 @@ assert.equal((html.match(/<audio controls preload="none"/g) || []).length, 11);
 assert(!/<audio[^>]+src=/.test(html), 'Audio source is assigned on user action');
 assert.equal((html.match(/data-arena-track=/g) || []).length, 131);
 assert.equal((html.match(/class="arena-test"/g) || []).length, 10);
+assert.equal((html.match(/data-arena-skill=/g) || []).length,40,'Four separate skill choices per test');
+assert(!html.includes('Aufgaben · Tasks'),'No combined tasks button');
+for(const test of data.tests) for(const skill of test.skills) assert(html.includes('../'+skill.file));
 assert(page.includes('data-study-navigation="sticky"') && html.includes('data-study-navigation="scroll"'));
 assert(page.includes('href="#modelltests"'), 'Full tests share the main A2 skill navigation');
 assert(page.includes('id="sprechen-teil1"') && page.includes('id="sprechen-teil2"') && page.includes('id="schreiben"'), 'Keep existing training in the same page');
@@ -63,13 +73,22 @@ console.log('Arena A2: 256 book pages, 131 unchanged tracks, ten matched tests, 
 let previewClick, frame;
 const viewer = {replaceChildren(value){frame=value;},requestFullscreen(){return Promise.resolve();}};
 const fullscreen = {hidden:true};
+let skillPaused=0;
+const skillAudio={hidden:true,querySelector(){return {pause(){skillPaused++;}};}};
 const preview = {dataset:{arenaPreview:'../answers.pdf#page=2',title:'Answers'},closest(){return panel;},setAttribute(){}};
-const panel = {querySelector(selector){return selector==='[data-arena-viewer]' ? viewer : fullscreen;},querySelectorAll(){return [preview];},contains(){return true;}};
+const panel = {querySelector(selector){return selector==='[data-arena-viewer]' ? viewer : selector==='.arena-audio' ? skillAudio : fullscreen;},querySelectorAll(){return [preview];},contains(){return true;}};
 const previewRoot = {addEventListener(type,fn){previewClick=fn;},querySelectorAll(selector){return selector==='details.arena-test' ? [] : [preview];}};
 vm.runInNewContext(fs.readFileSync('assets/js/arena-a2.js','utf8'),{document:{querySelector(){return previewRoot;},createElement(){return {remove(){}};}}});
 previewClick({target:{closest(selector){return selector==='[data-arena-preview]' ? preview : null;}}});
 assert.equal(frame.src,'../answers.pdf#page=2&view=FitH&navpanes=0');
 assert.equal(fullscreen.hidden,false);
+preview.dataset.arenaSkill='hoeren';
+previewClick({target:{closest(selector){return selector==='[data-arena-preview]' ? preview : null;}}});
+assert.equal(skillAudio.hidden,false,'Hören reveals matching audio');
+preview.dataset.arenaSkill='sprechen';
+previewClick({target:{closest(selector){return selector==='[data-arena-preview]' ? preview : null;}}});
+assert.equal(skillAudio.hidden,true,'Other skills hide the listening panel');
+assert.equal(skillPaused,1,'Switching skills stops listening audio');
 const css=fs.readFileSync('assets/css/arena-a2.css','utf8');
 assert(css.includes('.arena-workspace,.study-page.exam-workspace .arena-extras-grid{grid-template-columns:minmax(0,1fr)}'));
 assert(css.includes('.arena-viewer:fullscreen iframe'));
