@@ -39,6 +39,7 @@
     };
   }
   function fillExamples(source, container) {
+    window.StudyEditor?.flushProxies?.();
     container.replaceChildren();
     (source.content || source).querySelectorAll('tbody > tr').forEach(row => {
       const item = document.createElement('li');
@@ -49,12 +50,17 @@
       level.textContent = row.cells[0].querySelector('small')?.textContent.trim() || 'Beispiel';
       const cell = row.cells[0].cloneNode(true);
       cell.querySelectorAll('small').forEach(label => label.remove());
-      question.textContent = cell.textContent.trim();
+      const questionSource = row.cells[0].querySelector('[data-card-source="question"]');
+      const answerSource = row.cells[1].querySelector('[data-card-source="answer"]');
+      if (questionSource) question.innerHTML = questionSource.innerHTML;
+      else question.textContent = cell.textContent.trim();
       question.className = 'speaking-game-question';
       answer.className = 'speaking-game-answer';
       const text = row.cells[1].textContent.trim();
       const common = source.dataset.memorySentence;
-      if (common && text.endsWith(common)) {
+      if (answerSource?.querySelector('*')) {
+        answer.innerHTML = answerSource.innerHTML;
+      } else if (common && text.endsWith(common)) {
         answer.append(document.createTextNode(text.slice(0, -common.length).trim()));
         const shared = document.createElement('span');
         shared.className = 'speaking-shared-sentence';
@@ -63,6 +69,8 @@
       } else answer.textContent = text;
       item.append(level, question, answer);
       container.append(item);
+      if (questionSource) window.StudyEditor?.bindProxy?.(question, questionSource);
+      if (answerSource) window.StudyEditor?.bindProxy?.(answer, answerSource);
     });
   }
   if (typeof module !== 'undefined' && module.exports) module.exports = { createDeck, createDealDeck, shuffle };
@@ -84,6 +92,7 @@
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'speaking-game-card';
+      button.dataset.cardKeyword = source.dataset.speakingKeyword;
       button.textContent = String(index + 1);
       button.setAttribute('aria-label', `Karte ${index + 1} öffnen`);
       button.addEventListener('click', () => show(deck.take(index)));
@@ -115,9 +124,11 @@
     }
     draw.addEventListener('click', () => show(deck.draw()));
     game.querySelector('[data-card-reset]').addEventListener('click', () => {
+      window.StudyEditor?.flushProxies?.();
       deck.reset();
       shuffle(sources);
       buttons.forEach((button, index) => {
+        button.dataset.cardKeyword = sources[index].dataset.speakingKeyword;
         button.textContent = String(index + 1);
         button.classList.remove('is-open');
         button.removeAttribute('aria-current');
@@ -152,6 +163,7 @@
     const reveal = disclosure.querySelector('summary');
     let animation;
     function show(animate = false) {
+      window.StudyEditor?.flushProxies?.();
       animation?.cancel();
       const source = deck.current === null ? null : sources[deck.current];
       word.textContent = source?.dataset.speakingKeyword || '';
