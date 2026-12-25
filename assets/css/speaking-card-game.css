@@ -18,3 +18,19 @@
 .speaking-game-result li+li{border-top:1px solid #dddccf;margin-top:16px;padding-top:10px}
 .speaking-game-question{font-weight:750;color:#174f43}
 @media(max-width:600px){.speaking-game-board{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.speaking-game-card{min-height:90px;padding:8px}.speaking-game-card.is-open{font-size:16px}.speaking-game-result{padding:16px}}
+/* A separate two-sided deck; the numbered opening-card game stays intact. */
+.speaking-flip-card{perspective:1400px;max-width:900px;margin:24px auto}
+.speaking-flip-card[hidden]{display:none}
+.speaking-flip-inner{position:relative;height:clamp(340px,55vh,500px);transform-style:preserve-3d;transition:transform .4s ease}
+.speaking-flip-card.is-flipped .speaking-flip-inner{transform:rotateY(180deg)}
+.speaking-flip-front,.speaking-flip-back{position:absolute;inset:0;box-sizing:border-box;border:2px solid #c59845;border-radius:20px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 7px 20px #173f3510}
+.speaking-flip-front{width:100%;padding:30px;background:linear-gradient(145deg,#fff4ce,#f5dfaa);color:#174f43;font:inherit;font-size:clamp(30px,5vw,58px);font-weight:750;overflow-wrap:anywhere;cursor:pointer}
+.speaking-flip-front:hover{border-color:#174f43}
+.speaking-flip-front:focus-visible{outline:3px solid #174f43;outline-offset:4px}
+.speaking-flip-back{padding:22px 28px;overflow-y:auto;background:#f3f8ef;transform:rotateY(180deg);overscroll-behavior:contain}
+.speaking-flip-back h5{margin:0 0 18px;font-size:28px;color:#174f43}
+.speaking-flip-back ol{padding-left:25px;margin:0}
+.speaking-flip-back li+li{border-top:1px solid #cbded2;padding-top:12px;margin-top:16px}
+.speaking-flip-back p{line-height:1.65}
+@media(max-width:600px){.speaking-flip-back{padding:18px}.speaking-flip-inner{height:440px}.speaking-flip-back h5{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.speaking-flip-inner{transition:none}}
