@@ -13,6 +13,8 @@
     reset();
     return {
       reset,
+      snapshot:()=>[...remaining],
+      restore(values){if(Array.isArray(values)&&new Set(values).size===values.length&&values.every(i=>Number.isInteger(i)&&i>=0&&i<size))remaining=[...values];},
       get remaining() { return remaining.length; },
       take(index) {
         const at = remaining.indexOf(index);
@@ -31,6 +33,8 @@
     reset();
     return {
       reset,
+      snapshot:()=>({order:[...order],position}),
+      restore(value){if(value&&Array.isArray(value.order)&&value.order.length===size&&new Set(value.order).size===size&&value.order.every(i=>Number.isInteger(i)&&i>=0&&i<size)&&Number.isInteger(value.position)&&value.position>=-1&&value.position<size){order=[...value.order];position=value.position;}},
       get current() { return order[position] ?? null; },
       get dealt() { return position + 1; },
       get remaining() { return size - position - 1; },
@@ -38,6 +42,11 @@
       undo() { if (position >= 0) position--; return this.current; }
     };
   }
+  const viewKey=typeof location==='undefined'?'':'deutsche-spiele:game-view:'+location.pathname;
+  const gameViews=new Map();
+  function remembered(id){try{return JSON.parse(sessionStorage.getItem(viewKey)||'{}')[id];}catch{return null;}}
+  function saveGames(){try{sessionStorage.setItem(viewKey,JSON.stringify(Object.fromEntries([...gameViews].map(([id,capture])=>[id,capture()]))));}catch{}}
+  if(typeof window!=='undefined'){window.addEventListener('pagehide',saveGames);document.addEventListener('study-game-view-save',saveGames);}
   const visibleExamples=new Map();
   if(typeof document!=='undefined')document.addEventListener('study-cards-refresh',()=>{for(const [container,source]of visibleExamples)if(container.isConnected)fillExamples(source,container);else visibleExamples.delete(container);});
   function fillExamples(source, container) {
@@ -113,8 +122,10 @@
       status.textContent = `${sources.length - deck.remaining} von ${sources.length} Karten geöffnet${deck.remaining ? '' : ' · Alle Wörter geschafft!'}`;
       draw.disabled = !deck.remaining;
     }
-    function show(index) {
+    let current=null;
+    function show(index, restoring=false) {
       if (index === null) return;
+      current=index;
       const source = sources[index];
       buttons.forEach(button => button.removeAttribute('aria-current'));
       const button = buttons[index];
@@ -127,13 +138,12 @@
       disclosure.open = false;
       result.hidden = false;
       update();
-      title.focus({ preventScroll: true });
-      result.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+      if(!restoring){title.focus({ preventScroll: true });result.scrollIntoView({ block: 'nearest', behavior: 'instant' });}
     }
     draw.addEventListener('click', () => show(deck.draw()));
     game.querySelector('[data-card-reset]').addEventListener('click', () => {
       window.StudyEditor?.flushProxies?.();
-      deck.reset();
+      deck.reset();current=null;
       shuffle(sources);
       buttons.forEach((button, index) => {
         button.dataset.cardKeyword = sources[index].dataset.speakingKeyword;
@@ -148,6 +158,9 @@
       update();
       draw.focus();
     });
+    const previous=remembered('open');
+    if(previous&&Array.isArray(previous.words)&&previous.words.length===sources.length&&new Set(previous.words).size===sources.length){const byWord=new Map(sources.map(source=>[source.dataset.speakingKeyword,source]));if(previous.words.every(word=>byWord.has(word))){sources.splice(0,sources.length,...previous.words.map(word=>byWord.get(word)));deck.restore(previous.deck);const remaining=new Set(deck.snapshot());buttons.forEach((button,index)=>{button.dataset.cardKeyword=sources[index].dataset.speakingKeyword;if(!remaining.has(index)){button.classList.add('is-open');button.textContent=sources[index].dataset.speakingKeyword;}});if(Number.isInteger(previous.current)&&previous.current>=0&&previous.current<sources.length){show(previous.current,true);disclosure.open=!!previous.open;}}}
+    gameViews.set('open',()=>({words:sources.map(source=>source.dataset.speakingKeyword),deck:deck.snapshot(),current,open:disclosure.open}));
     game.querySelector('[data-card-controls]').hidden = false;
     update();
   });
@@ -200,8 +213,11 @@
       reveal.textContent = disclosure.open ? 'Fragen und Antworten ausblenden' : 'Fragen und Antworten anzeigen';
       if (disclosure.open && deck.current !== null) fillExamples(sources[deck.current], examples);
     });
+    const previous=remembered('deal');if(previous)deck.restore(previous.deck);
     game.querySelector('[data-deal-stage]').hidden = false;
     show();
+    if(previous&&deck.current!==null){disclosure.open=!!previous.open;if(disclosure.open)fillExamples(sources[deck.current],examples);requestAnimationFrame(()=>{card.scrollTop=previous.scroll||0;});}
+    gameViews.set('deal',()=>({deck:deck.snapshot(),open:disclosure.open,scroll:card.scrollTop}));
   });
   document.addEventListener('DOMContentLoaded',()=>{
     const panel=document.querySelector('[data-speaking-lookup]');if(!panel)return;

@@ -65,3 +65,7 @@ assert.equal((html.match(/data-memory-sentence=/g)||[]).length,topics.length,"Ea
 const answerDisclosure=html.match(/<details class="speaking-deal-disclosure"[^>]*>/)?.[0];
 assert(answerDisclosure && !/\bopen(?:[\s=>]|$)/.test(answerDisclosure),"Random card answers start collapsed");
 assert(fs.readFileSync("assets/js/speaking-card-game.js","utf8").includes("disclosure.open = false;"),"Reset the answer disclosure on every draw, undo and shuffle");
+
+const savedOpen=createDeck(8,()=>0);savedOpen.take(2);savedOpen.take(5);const openCopy=createDeck(8);openCopy.restore(savedOpen.snapshot());assert.deepEqual(openCopy.snapshot(),savedOpen.snapshot());assert.equal(openCopy.remaining,6);openCopy.restore([2,2]);assert.equal(openCopy.remaining,6,'Malformed progress cannot replace a valid deck');
+const savedDeal=createDealDeck(8,()=>0.4);savedDeal.give();savedDeal.give();savedDeal.give();const dealCopy=createDealDeck(8,()=>0);dealCopy.restore(savedDeal.snapshot());assert.equal(dealCopy.current,savedDeal.current);assert.equal(dealCopy.dealt,3);assert.equal(dealCopy.give(),savedDeal.give(),'Restoring keeps the next card and original shuffled order');dealCopy.restore({order:[0,0],position:0});assert.equal(dealCopy.dealt,4);
+console.log('Speaking progress: both decks restore independently, preserve next/previous cards and reject invalid saved state.');
