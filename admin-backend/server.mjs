@@ -83,7 +83,7 @@ export function createAdminServer(config, { fetchImpl = fetch, pages = JSON.pars
         flows.delete(state);
         const token=await github.exchange(url.searchParams.get('code'),flow.verifier);
         const user=await github.owner(token.access_token);
-        const id=nonce(),seconds=Math.min(3600,Math.max(1,Number(token.expires_in || 28800)-60));
+        const id=nonce(),seconds=Math.min(28800,Math.max(1,Number(token.expires_in || 28800)-60));
         sessions.set(id,{token:token.access_token,user,csrf:nonce(),expires:now()+seconds*1000});
         return redirect(res,flow.returnTo,{'Set-Cookie':[cookie(sessionCookie,id,seconds),cookie(flowCookie,'',0)]});
       }

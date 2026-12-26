@@ -10,3 +10,5 @@ html body.study-page[class] .study-editor-bar button:disabled{opacity:.42;cursor
 html body.study-page[class].study-editor-paint [contenteditable=true]{cursor:crosshair}
 .study-editor-actions .editor-publish{background:#174f46;color:#fff;border-color:#174f46;font-weight:750}
 .study-editor-status a{color:inherit;text-underline-offset:3px}
+
+.study-editor-status .editor-sign-in{display:inline-block;padding:8px 12px;border-radius:7px;background:#174f46;color:#fff;font-weight:700;text-decoration:none}

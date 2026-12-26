@@ -35,6 +35,7 @@ async function setup(t) {
     assert.equal(callback.status,302);assert.equal(callback.headers.get('location'),'/deutsche-Spiele/pruefung/a2.html#sprechen');
     const setCookie=callback.headers.getSetCookie().find(value=>value.startsWith('__Host-study_session='));
     assert(setCookie.includes('HttpOnly')&&setCookie.includes('SameSite=Lax')&&setCookie.includes('Secure'));
+    assert(setCookie.includes('Max-Age=28740'),'Owner session lasts up to the GitHub token lifetime, capped at eight hours');
     const cookie=setCookie.split(';')[0];const info=await request('/api/admin/session',{headers:{cookie}});const session=await info.json();
     assert.equal(session.user.id,42);assert(!JSON.stringify(session).includes('server-only-test-token'));
     assert.equal(exchangeBody.client_secret,'test-secret');assert.equal(exchangeBody.code_verifier.length,43);

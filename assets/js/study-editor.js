@@ -44,7 +44,14 @@
       if(draftPatches.some(p=>!app.resolve(p)))throw Error('Some saved edits no longer match the current lesson. Export a backup so they can be reviewed before publishing.');
       const merged=new Map([...app.publishedPatches,...draftPatches].map(p=>[p.id,p]));
       const response=await fetch(app.admin.api+'/publish',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Study-CSRF':app.admin.csrf},body:JSON.stringify({path:location.pathname,revision:app.publishedRevision,patches:[...merged.values()]})});
-      const result=await response.json();if(!response.ok)throw Error(result.error||'Publishing failed.');
+      const result=await response.json();
+      if(response.status===401){
+        try{localStorage.setItem(app.storageKey,JSON.stringify(draftPatches));app.patches=draftPatches;savedState=state();dirty=false;saveView();}
+        catch{throw Error('Your sign-in expired. Export a backup before signing in again because this browser could not save the draft.');}
+        say('Your sign-in expired. Your draft is saved. Sign in again to continue editing this page.');
+        const login=document.createElement('a');login.className='editor-sign-in';login.textContent='Sign in again →';login.href='/auth/login?return='+encodeURIComponent(location.pathname+location.search+location.hash);login.addEventListener('click',()=>{try{sessionStorage.setItem(app.storageKey+':resume','true');}catch{}leaving=true;});status.append(' ',login);return;
+      }
+      if(!response.ok)throw Error(result.error||'Publishing failed.');
       app.publishedRevision=result.revision;app.publishedPatches=result.patches;app.patches=[];app.applied=0;
       for(const patch of result.patches){const unit=app.resolve(patch);if(unit){unit.element.innerHTML=app.clean(patch.html);unit.original=unit.element.innerHTML;}}
       app.refreshProxies?.();document.dispatchEvent(new Event('study-cards-refresh'));editable();savedState=state();dirty=false;

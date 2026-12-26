@@ -6,10 +6,10 @@ The public site remains on GitHub Pages. A small Node service on Render provides
 
 - **Publish** commits shared edits to the HTML page in the GitHub repository. Everyone receives these edits after the normal Pages deployment.
 - Shared edits are embedded as inert JSON in the page. The loader applies them before the tables and speaking cards are built. Existing lesson data and generated source are retained, so the existing builders do not discard published changes.
-- **Save draft** stays in that browser. It does not publish.
+- **Save draft** stays in that browser. It does not publish. If Publish detects an expired login, it saves the current draft automatically and offers Sign in again; the owner returns to the same page and editor after login.
 - Existing browser drafts are never deleted by this upgrade. On the public site, **Export saved drafts** can recover them; import that JSON on the authenticated admin site, review the changes, then Publish.
 - Unmatched old edits block publishing instead of silently being discarded. Keep the exported backup so those edits can be reviewed and transferred to the updated lesson.
-- Sessions and OAuth state are in memory and expire. A Render restart signs the owner out; published content remains in GitHub. No GitHub token is returned to the browser or placed in the repository.
+- Owner sessions last up to eight hours, bounded by the GitHub token expiry. Sessions and OAuth state are in memory and expire. A Render restart signs the owner out; published content remains in GitHub. No GitHub token is returned to the browser or placed in the repository.
 
 ## Deploy the service
 
