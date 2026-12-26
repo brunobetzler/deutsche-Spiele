@@ -1,0 +1,17 @@
+{
+  "name": "deutsche-spiele-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Owner-authenticated publishing for the static German study site",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "sanitize-html": "2.19.0"
+  }
+}

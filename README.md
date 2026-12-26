@@ -69,3 +69,6 @@ The integrity baseline protects lesson wording and complete example data during 
 Use the existing static stack and native controls; avoid adding a framework or large dependency for routine changes. Fonts come from the device, audio uses `preload="none"`, and vocabulary examples are static HTML. `study-tables.js` prepares scrollable tables when their chapter panel or disclosure is opened.
 
 Run `node tests/performance-budget.test.cjs` and `node tests/study-tables.test.cjs` alongside the content/navigation checks. The budgets prevent external font requests, eager audio/quiz loading, chapter startup JavaScript above 40 KiB and a homepage topic index above 32 KiB.
+# Owner publishing
+
+The owner-authenticated editor backend and deployment instructions are in [admin-backend/README.md](admin-backend/README.md). Browser drafts remain recoverable; public edits require GitHub owner authentication and an explicit Publish action.
