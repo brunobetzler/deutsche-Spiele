@@ -38,10 +38,16 @@
       undo() { if (position >= 0) position--; return this.current; }
     };
   }
+  const visibleExamples=new Map();
+  if(typeof document!=='undefined')document.addEventListener('study-cards-refresh',()=>{for(const [container,source]of visibleExamples)if(container.isConnected)fillExamples(source,container);else visibleExamples.delete(container);});
   function fillExamples(source, container) {
     window.StudyEditor?.flushProxies?.();
-    container.replaceChildren();
-    (source.content || source).querySelectorAll('tbody > tr').forEach(row => {
+    container.replaceChildren();visibleExamples.set(container,source);
+    const app=window.StudyEditor,structure=app?.cardStructures?.get(source);
+    const deleted=new Set([...structure?.querySelectorAll('.card-deleted')||[]].map(e=>e.textContent));
+    const rows=[...(source.content || source).querySelectorAll('tbody > tr')].map((row,index)=>({row,key:String(index)})).filter(({key})=>!deleted.has(key));
+    for(const added of structure?.querySelectorAll('.card-added')||[])rows.push({row:{cells:[added.querySelector('.card-added-question'),added.querySelector('.card-added-answer')]},added});
+    rows.forEach(({row,key,added}) => {
       const item = document.createElement('li');
       const question = document.createElement('p');
       const answer = document.createElement('p');
@@ -50,8 +56,8 @@
       level.textContent = row.cells[0].querySelector('small')?.textContent.trim() || 'Beispiel';
       const cell = row.cells[0].cloneNode(true);
       cell.querySelectorAll('small').forEach(label => label.remove());
-      const questionSource = row.cells[0].querySelector('[data-card-source="question"]');
-      const answerSource = row.cells[1].querySelector('[data-card-source="answer"]');
+      const questionSource = added?row.cells[0]:row.cells[0].querySelector('[data-card-source="question"]');
+      const answerSource = added?row.cells[1]:row.cells[1].querySelector('[data-card-source="answer"]');
       if (questionSource) question.innerHTML = questionSource.innerHTML;
       else question.textContent = cell.textContent.trim();
       question.className = 'speaking-game-question';
@@ -71,7 +77,9 @@
       container.append(item);
       if (questionSource) window.StudyEditor?.bindProxy?.(question, questionSource);
       if (answerSource) window.StudyEditor?.bindProxy?.(answer, answerSource);
+      if(app?.canEdit&&structure){const remove=document.createElement('button');remove.type='button';remove.className='speaking-card-edit-control';remove.textContent='Frage und Antwort löschen';remove.addEventListener('click',()=>{if(!confirm('Diese Frage und Antwort löschen? Mit Undo kannst du sie wiederherstellen.'))return;app.changeCards?.(()=>{if(added)added.remove();else{const marker=document.createElement('span');marker.className='card-deleted';marker.textContent=key;structure.append(marker);}});});item.append(remove);}
     });
+    if(app?.canEdit&&structure){const item=document.createElement('li');item.className='speaking-card-edit-control';const add=document.createElement('button');add.type='button';add.textContent='+ Frage und Antwort';add.addEventListener('click',()=>{app.changeCards?.(()=>{const pair=document.createElement('div');pair.className='card-added';const question=document.createElement('span'),answer=document.createElement('span');question.className='card-added-question';answer.className='card-added-answer';question.textContent='Neue Frage?';answer.textContent='Neue Antwort.';pair.append(question,answer);structure.append(pair);});container.querySelector('li:nth-last-child(2) .speaking-game-question')?.focus();});item.append(add);container.append(item);}
   }
   if (typeof module !== 'undefined' && module.exports) module.exports = { createDeck, createDealDeck, shuffle };
   if (typeof document === 'undefined') return;

@@ -19,9 +19,9 @@
   const state=()=>{app.flushProxies?.();return app.units.map(u=>serialize(u));};
   let savedState=state();
   function snapshot(){clearTimeout(timer);const next=state();if(JSON.stringify(next)===JSON.stringify(history[cursor]))return;history=history.slice(0,cursor+1);history.push(next);if(history.length>25)history.shift();cursor=history.length-1;dirty=JSON.stringify(next)!==JSON.stringify(savedState);updateButtons();}
-  function editable(){for(const u of app.units){if(u.element.tagName==='TABLE'){u.element.querySelectorAll('td,th,caption').forEach(e=>{if(!e.querySelector('table'))e.contentEditable=String(active);});}else u.element.contentEditable=String(active&&!u.transient&&u.element.tagName!=='SUMMARY');}for(const [element]of app.proxies||[])element.contentEditable=String(active);}
+  function editable(){for(const u of app.units){if(u.element.tagName==='TABLE'){u.element.querySelectorAll('td,th,caption').forEach(e=>{if(!e.querySelector('table'))e.contentEditable=String(active);});}else u.element.contentEditable=String(active&&!u.transient&&u.kind!=='card-structure'&&u.element.tagName!=='SUMMARY');}for(const [element]of app.proxies||[])element.contentEditable=String(active);}
   function clearSelection(){selected.forEach(c=>c.classList.remove('editor-cell-selected'));selected=[];}
-  function restore(values){clearSelection();anchor=null;range=null;app.units.forEach((u,i)=>{if(!u.transient)u.element.innerHTML=values[i];});app.refreshProxies?.();editable();dirty=JSON.stringify(values)!==JSON.stringify(savedState);}
+  function restore(values){clearSelection();anchor=null;range=null;app.units.forEach((u,i)=>{if(!u.transient)u.element.innerHTML=values[i];});app.refreshProxies?.();document.dispatchEvent(new Event('study-cards-refresh'));editable();dirty=JSON.stringify(values)!==JSON.stringify(savedState);}
   function rememberRange(){if(!active)return;const sel=getSelection();if(sel.rangeCount){const r=sel.getRangeAt(0),e=r.commonAncestorContainer.nodeType===1?r.commonAncestorContainer:r.commonAncestorContainer.parentElement;if(e.closest('[data-editor-unit]'))range=r.cloneRange();else if(!e.closest('.study-editor-bar'))range=null;}else if(!bar.contains(document.activeElement))range=null;updateButtons();}
   document.addEventListener('selectionchange',rememberRange);
   document.addEventListener('dblclick',event=>{const summary=event.target.closest('summary[data-editor-unit]');if(active&&summary){event.preventDefault();summary.contentEditable='true';summary.focus();}});
@@ -47,7 +47,7 @@
       const result=await response.json();if(!response.ok)throw Error(result.error||'Publishing failed.');
       app.publishedRevision=result.revision;app.publishedPatches=result.patches;app.patches=[];app.applied=0;
       for(const patch of result.patches){const unit=app.resolve(patch);if(unit){unit.element.innerHTML=app.clean(patch.html);unit.original=unit.element.innerHTML;}}
-      app.refreshProxies?.();editable();savedState=state();dirty=false;
+      app.refreshProxies?.();document.dispatchEvent(new Event('study-cards-refresh'));editable();savedState=state();dirty=false;
       try{localStorage.removeItem(app.storageKey);}catch{}
       say('Published to GitHub. The public website will update after deployment.');
       if(result.commitUrl&&/^https:\/\/github\.com\//.test(result.commitUrl)){const link=document.createElement('a');link.href=result.commitUrl;link.target='_blank';link.rel='noopener';link.textContent=' View saved version ↗';status.append(link);}
@@ -58,6 +58,7 @@
     snapshot();if(dirty&&!confirm('Sign out without saving these changes? Export a backup first if you want to keep them.'))return;
     try{const response=await fetch(app.admin.api+'/logout',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Study-CSRF':app.admin.csrf},body:'{}'});if(!response.ok)throw Error('Could not sign out.');dirty=false;leaving=true;location.reload();}catch(error){say(error.message);}
   }
+  app.changeCards=change=>{snapshot();change();document.dispatchEvent(new Event('study-cards-refresh'));editable();snapshot();say('Questions updated. Publish to update both games for everyone.');};
   function saveView(){try{const details=[...document.querySelectorAll('details')].map((e,index)=>({id:e.id,index,open:e.open}));const visible=app.units.filter(u=>u.element.getClientRects().length).map(u=>({id:u.id,top:u.element.getBoundingClientRect().top})),target=visible.find(u=>u.top>=0)||visible.at(-1);sessionStorage.setItem(app.storageKey+':view',JSON.stringify({x:scrollX,y:scrollY,details,target}));}catch{}}
   function save(){snapshot();try{const changed=app.units.filter((u,i)=>serialize(u)!==savedState[i]),cardOnly=changed.length&&changed.every(u=>u.kind==='card'),patches=patchesNow();localStorage.setItem(app.storageKey,JSON.stringify(patches));app.patches=patches;app.applied=patches.filter(p=>app.resolve(p)).length;savedState=state();dirty=false;if(cardOnly){say('Saved in this browser. Your card edits are shared by both games.');return;}saveView();say('Saved on this browser. Reloading to refresh tables…');leaving=true;location.reload();}catch{say('Storage is full or unavailable. Export a backup before closing.');}}
   function backup(){snapshot();const pages=Object.create(null);for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);if(key.startsWith('deutsche-spiele:edits:v1:'))try{pages[key.slice('deutsche-spiele:edits:v1:'.length)]=JSON.parse(localStorage.getItem(key));}catch{}}
