@@ -8,3 +8,5 @@ html body.study-page[class] .study-editor-bar button.editor-feedback,html body.s
 html body.study-page[class] .study-editor-bar button:focus-visible{outline:3px solid #ad762b;outline-offset:2px}
 html body.study-page[class] .study-editor-bar button:disabled{opacity:.42;cursor:default}
 html body.study-page[class].study-editor-paint [contenteditable=true]{cursor:crosshair}
+.study-editor-actions .editor-publish{background:#174f46;color:#fff;border-color:#174f46;font-weight:750}
+.study-editor-status a{color:inherit;text-underline-offset:3px}
