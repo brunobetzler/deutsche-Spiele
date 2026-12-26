@@ -13,8 +13,8 @@ for(const term of terms)assert(patternTerms.has(term),'Reusable patterns cover k
 for(const p of patterns)for(const row of p.rows){assert.equal(row.length,5);assert(row.every(s=>typeof s==='string'&&s.trim()));for(const answer of row.slice(3)){const count=(answer.match(/[.!?](?:\s|$)/g)||[]).length;assert(count>=2&&count<=3,'Pattern answer has 2–3 sentences: '+row[0]);}}
 const part1=html.slice(html.indexOf('<!-- speaking-part1:start -->'),html.indexOf('<!-- speaking-part1:end -->'));
 const modeNav=part1.match(/<nav data-speaking-part1-modes[\s\S]*?<\/nav>/)[0];
-assert.equal((modeNav.match(/<a /g)||[]).length,2,'Exactly the two requested games');
-for(const id of ['teil1-kartenspiel','teil1-flashcards'])assert(modeNav.includes('href="#'+id+'"'));
+assert.equal((modeNav.match(/<a /g)||[]).length,3,'Two games and the requested keyword lookup');
+for(const id of ['teil1-kartenspiel','teil1-flashcards','teil1-woerter-suchen'])assert(modeNav.includes('href="#'+id+'"'));
 for(const id of ['teil1-themen','teil1-fragemuster','teil1-uebungen','teil1-hilfe'])assert(!part1.includes('id="'+id+'"'),'Removed extra mode: '+id);
 assert.equal((part1.match(/<template data-speaking-keyword=/g)||[]).length,terms.size,'Both games reuse complete topic templates');
 assert(fs.readFileSync('assets/js/exam-workspace.js','utf8').includes('navigation: speakingModes'),'Reuse shared tab controller for the modes');

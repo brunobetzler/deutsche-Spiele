@@ -203,4 +203,14 @@
     game.querySelector('[data-deal-stage]').hidden = false;
     show();
   });
+  document.addEventListener('DOMContentLoaded',()=>{
+    const panel=document.querySelector('[data-speaking-lookup]');if(!panel)return;
+    panel.innerHTML='<header class="exam-part1-panel-heading"><h4>Wörter suchen <span lang="en">— Keyword lookup</span></h4><p>Suche ein Stichwort und öffne die Fragen und Antworten.<br><span lang="en">Search for a keyword, then select it to see its questions and answers.</span></p></header><label for="speaking-keyword-search">Stichwort suchen · Find a keyword</label><div class="speaking-lookup-search"><input id="speaking-keyword-search" type="search" autocomplete="off" placeholder="z. B. Familie, Wohnen, Musik"><button type="button" data-lookup-clear>Suche leeren</button></div><p role="status" aria-live="polite" data-lookup-status></p><div class="speaking-lookup-keywords" data-lookup-keywords role="group" aria-label="Stichwörter"></div><section class="speaking-game-result" data-lookup-result hidden><h5 data-lookup-title tabindex="-1"></h5><ol data-lookup-examples lang="de"></ol></section>';
+    const input=panel.querySelector('input'),list=panel.querySelector('[data-lookup-keywords]'),status=panel.querySelector('[data-lookup-status]'),result=panel.querySelector('[data-lookup-result]'),title=panel.querySelector('[data-lookup-title]'),examples=panel.querySelector('[data-lookup-examples]');
+    const normalize=text=>text.toLocaleLowerCase('de').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ß','ss').trim();
+    const sources=[...document.querySelectorAll('template[data-speaking-keyword]')].sort((a,b)=>a.dataset.speakingKeyword.localeCompare(b.dataset.speakingKeyword,'de'));
+    const entries=sources.map(source=>{const button=document.createElement('button');button.type='button';button.textContent=source.dataset.speakingKeyword;button.addEventListener('click',()=>{for(const entry of entries)entry.button.setAttribute('aria-pressed',String(entry.button===button));title.textContent=source.dataset.speakingKeyword;fillExamples(source,examples);result.hidden=false;title.focus({preventScroll:true});result.scrollIntoView({block:'nearest',behavior:'instant'});});button.setAttribute('aria-pressed','false');list.append(button);return{button,term:normalize(source.dataset.speakingKeyword)};});
+    function filter(){const query=normalize(input.value);let count=0;for(const entry of entries){entry.button.hidden=!entry.term.includes(query);if(!entry.button.hidden)count++;}if(!normalize(title.textContent).includes(query))result.hidden=true;status.textContent=count?count+(count===1?' Stichwort gefunden':' Stichwörter gefunden'):'Keine Stichwörter gefunden. Versuche ein anderes Wort.';}
+    input.addEventListener('input',filter);panel.querySelector('[data-lookup-clear]').addEventListener('click',()=>{input.value='';filter();input.focus();});filter();
+  });
 })();
