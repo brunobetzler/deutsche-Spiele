@@ -52,7 +52,8 @@ assert.equal(fs.readFileSync('pruefung/a2.html', 'utf8'), page, 'Merged builder 
 // Verify lazy player behavior without requesting or playing actual media.
 let click;
 const buttons = [];
-const root = {addEventListener(type, fn){ click = fn; }, querySelectorAll(selector){ return selector === 'details.arena-test' ? [] : buttons; }};
+const extraTest={}, resources={before(node){assert.equal(node,extraTest);this.moved=true;}};
+const root = {querySelector(selector){return selector==='#zusatztest-11'?extraTest:selector==='#arena-materialien'?resources:null;},addEventListener(type, fn){ click = fn; }, querySelectorAll(selector){ return selector === 'details.arena-test' ? [] : buttons; }};
 const makePanel = () => {
   const audio = {dataset:{}, paused:0, played:0, pause(){this.paused++;}, play(){this.played++; return Promise.resolve();}};
   const now = {}, link = {};
@@ -62,6 +63,8 @@ const a = makePanel(), b = makePanel();
 const button = (panel, file) => ({dataset:{arenaTrack:file, title:file}, closest(){return panel;}, setAttribute(){}});
 buttons.push(button(a, 'first.mp3'), button(a, 'second.mp3'), button(b, 'other.mp3'));
 vm.runInNewContext(fs.readFileSync('assets/js/arena-a2.js','utf8'), {document:{querySelector(){return root;}}});
+assert(resources.moved,'Test 11 appears before resources without changing saved editor source IDs');
+assert(page.includes('<h2>11 Modelltests</h2>'));
 assert.equal(a.audio.src, undefined);
 function select(track){click({target:{closest(selector){return selector==='[data-arena-track]' ? track : null;}}});}
 select(buttons[0]); assert.equal(a.audio.src,'first.mp3'); assert.equal(a.audio.played,1); assert.equal(a.link.href,'first.mp3');

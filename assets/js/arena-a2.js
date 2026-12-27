@@ -2,6 +2,10 @@
 (() => {
   const root = document.querySelector('[data-arena-library]');
   if (!root) return;
+  // Move after the editor has captured source units, preserving existing published edit IDs.
+  const extraTest = root.querySelector?.('#zusatztest-11');
+  const resources = root.querySelector?.('#arena-materialien');
+  if (extraTest && resources) resources.before(extraTest);
   let activeFrame;
   let activeAudio;
   // Switching skill tabs stops the hidden test media, using the shared tab state.
