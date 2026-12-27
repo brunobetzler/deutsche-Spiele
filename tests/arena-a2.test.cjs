@@ -36,7 +36,7 @@ assert(!html.includes('<iframe'), 'PDF frames are created only on request');
 assert.equal((html.match(/<audio controls preload="none"/g) || []).length, 11);
 assert(!/<audio[^>]+src=/.test(html), 'Audio source is assigned on user action');
 assert.equal((html.match(/data-arena-track=/g) || []).length, 131);
-assert.equal((html.match(/class="arena-test"/g) || []).length, 10);
+assert.equal((html.match(/class="arena-test"/g) || []).length, 11);
 assert.equal((html.match(/data-arena-skill=/g) || []).length,40,'Four separate skill choices per test');
 assert(!html.includes('Aufgaben · Tasks'),'No combined tasks button');
 for(const test of data.tests) for(const skill of test.skills) assert(html.includes('../'+skill.file));

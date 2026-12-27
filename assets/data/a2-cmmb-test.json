@@ -1,0 +1,82 @@
+{
+  "id": "zusatztest-11",
+  "title": "Zusatztest 11 · Schule, Reisen und Grammatik",
+  "listening": [
+    ["Was soll Yvonna nicht vergessen?", ["Die Blumen.", "Das Buch.", "Den Käsekuchen."], 2],
+    ["Was sollen die Hörerinnen und Hörer machen?", ["Den Namen von dem Lied nennen.", "Anrufen, wenn sie das Lied hören.", "Konzertkarten für Namika reservieren."], 1],
+    ["Warum kann Anke nicht zur Hochzeit kommen?", ["Weil sie krank ist.", "Weil sie arbeiten muss.", "Weil sie Urlaub hat."], 0],
+    ["Wie wird das Wetter am Samstag?", ["Windig und kalt, aber sonnig.", "Windig, kalt und es regnet.", "Windig, kalt und es schneit."], 1],
+    ["Wo findet die Präsentation statt?", ["Im Hotel Zur Linde.", "Im Rathaus.", "Im Veranstaltungssaal."], 0]
+  ],
+  "listeningNotes": [
+    [6, "Krankenhaus", "arbeiten: Samstagmorgen + …"],
+    [7, "Berlin–München", "Abfahrt: 11:49 Uhr · Preis ohne Bahncard: … €"],
+    [8, "Ruben", "Treffen um 20:00 Uhr · Wo? …"],
+    [9, "Restaurant", "Geschäftsessen · neuer Preis: … €"],
+    [10, "Maler", "Frage: Farbe? · Rufnummer: …"]
+  ],
+  "readings": [
+    {
+      "title": "Glück gehabt",
+      "paragraphs": [
+        "Michael Landhort ist 18 Jahre alt und geht gern in die Schule. „Ich weiß, es ist uncool, wenn man das sagt, aber es ist so. Und zum ersten Mal nach 10 Jahren Schule in Hamburg fühle ich mich hier wirklich gut.“ Seine Schule ist eine Privatschule in England, er wohnt auch in der Schule. Vor einem Jahr ist Michael mit seinem Vater nach Manchester gezogen. Am Anfang hat er alles schrecklich gefunden: ein kleines Zimmer zusammen mit einem Mitschüler, die Dusche und das WC auf dem Gang, kein eigenes Bad wie in Hamburg. Englisch ist inzwischen die zweite Sprache von Michael Landhort geworden. „Ich träume in der Nacht auf Englisch, und ich habe keine Nachteile mehr gegenüber anderen Schülern.“ Und wenn die Schüler Projekte machen, dann kann Michael auch deutsche Informationen verwenden. Das ist gut für seine Mitschüler und sein Team.",
+        "In seiner Klasse sind nur 12 Schüler, nicht 25 wie zuletzt in Hamburg. „Ich muss hier viel für die Schule arbeiten“, sagt er, „aber die Lehrer sind auch wie Kollegen. Wenn ich bei den Prüfungen gute Ergebnisse bekomme, dann ist das auch ein Erfolg für die Lehrer. Das war neu für mich.“ Aber Michael weiß auch, dass er Glück hat. „Ich kann diese Schule nur besuchen, weil mein Vater viel Geld hat. Dieses Glück haben nicht viele.“"
+      ],
+      "questions": [
+        ["Michael besucht jetzt eine Schule in England.", ["Richtig", "Falsch"], 0, "Seine Schule ist eine Privatschule in England.", "Michael now attends a school in England."],
+        ["In der Schule hat Michael ein Einzelzimmer.", ["Richtig", "Falsch"], 1, "Er teilt ein kleines Zimmer mit einem Mitschüler.", "He shares a small room with another pupil."],
+        ["Die Mitschüler lernen von Michael Deutsch.", ["Richtig", "Falsch"], 1, "Er verwendet deutsche Informationen für Projekte. Der Text sagt nicht, dass er seine Mitschüler Deutsch unterrichtet.", "He uses German information for projects; the text does not say that he teaches German."],
+        ["Früher waren 25 Schüler in Michaels Klasse.", ["Richtig", "Falsch"], 0, "In Hamburg waren es 25 Schüler; jetzt sind es 12.", "There were 25 pupils in Hamburg; now there are 12."],
+        ["Michael ist froh, dass er diese Schule besuchen kann.", ["Richtig", "Falsch"], 0, "Er fühlt sich dort gut und weiß, dass er Glück hat.", "He feels happy there and knows he is fortunate."]
+      ]
+    },
+    {
+      "title": "Reisen mit Mama",
+      "paragraphs": [
+        "Reisen mit Mama, geht das? Viele fahren mit Freunden, dem Partner oder der Partnerin in Urlaub, aber mit der Mutter? Jakob und seine Mutter Gabi sagen: „Das geht super!“ Jakob war nach der Schule ein halbes Jahr in Buenos Aires. Wieder zu Hause hat er viel von dem Land und den Leuten erzählt. Gabi reist nicht viel und ihr haben seine Geschichten gut gefallen. Seit letztem Jahr ist sie in Rente und hat viel Zeit. Da hatten sie die Idee: Sie wollen gemeinsam durch Argentinien reisen. Sie haben alles gemeinsam geplant, die Flüge gekauft und die Orte ausgewählt. Jakob hat noch eine Unterkunft für die erste Woche reserviert. Anfang Dezember sind sie nach Buenos Aires geflogen. Dort hat Jakob ihr die Stadt gezeigt. Abends sind sie in einen Tango-Club gegangen und haben sich mit Freunden von Jakob getroffen. Manchmal war die Kommunikation schwierig, weil Gabi kein Spanisch und kein Englisch spricht und die Freunde kein Deutsch. Aber am Ende haben sie mit Händen und Füßen gesprochen. Nach einer Woche sind sie weitergefahren: fünf Wochen mit dem Bus und dem Zug in Richtung Süden, nach Patagonien. Sie haben viele spannende Orte gesehen. Beide sagen, dass es eine tolle Erfahrung war. Nächstes Jahr wollen sie zusammen nach Peru reisen."
+      ],
+      "questions": [
+        ["Gabi …", ["arbeitet nicht mehr.", "hat kaum Zeit.", "plant häufig Reisen."], 0, "Seit letztem Jahr ist sie in Rente.", "She has been retired since last year."],
+        ["Für die Reise …", ["hat Jakob die Flüge gekauft.", "haben Jakob und Gabi die Orte ausgewählt.", "hat Gabi die Unterkunft reserviert."], 1, "Sie haben die Orte gemeinsam ausgewählt; Jakob hat die Unterkunft reserviert.", "They chose the places together; Jakob booked the accommodation."],
+        ["In Argentinien …", ["haben sie Tango tanzen gelernt.", "sind sie nach Patagonien gereist.", "haben sie viele Freunde besucht."], 1, "Sie sind fünf Wochen nach Süden, nach Patagonien, weitergereist.", "They travelled south to Patagonia for five weeks."],
+        ["Gabi spricht …", ["Deutsch und Spanisch.", "Deutsch und Englisch.", "Deutsch."], 2, "Gabi spricht kein Spanisch und kein Englisch.", "Gabi speaks neither Spanish nor English."],
+        ["Auf der Reise …", ["war es oft langweilig.", "haben sie viel gemacht.", "haben sie auch Peru besucht."], 1, "Sie haben viele spannende Orte gesehen. Peru ist erst für nächstes Jahr geplant.", "They saw many exciting places. Peru is planned for next year."]
+      ]
+    }
+  ],
+  "grammar": [
+    ["Heute bleibe ich zu Hause, ___ es stark regnet.", ["dass", "weil", "wenn", "aber"], 1, "Heute bleibe ich zu Hause, weil es stark regnet.", "I am staying at home today because it is raining heavily."],
+    ["Ruf mich an, ___ du zu Hause bist.", ["weil", "dass", "wenn", "obwohl"], 2, "Ruf mich an, wenn du zu Hause bist.", "Call me when you are at home."],
+    ["Gestern ___ er lange arbeiten.", ["muss", "musste", "mussten", "gemusst"], 1, "Gestern musste er lange arbeiten.", "Yesterday he had to work late."],
+    ["Ich ___ gestern nicht ins Kino gehen, weil ich krank war.", ["konnte", "können", "gekonnt", "könntest"], 0, "Ich konnte gestern nicht ins Kino gehen, weil ich krank war.", "I could not go to the cinema yesterday because I was ill."],
+    ["Er freut ___ auf die Ferien.", ["sich", "ihn", "ihm", "er"], 0, "Er freut sich auf die Ferien.", "He is looking forward to the holidays."],
+    ["Wir treffen ___ am Abend.", ["uns", "euch", "wir", "ihnen"], 0, "Wir treffen uns am Abend.", "We are meeting in the evening."],
+    ["Die Kinder müssen ___ beeilen, sonst verpassen sie den Bus.", ["sich", "euch", "uns", "ihn"], 0, "Die Kinder müssen sich beeilen, sonst verpassen sie den Bus.", "The children must hurry, otherwise they will miss the bus."],
+    ["Ich lese ein ___ Buch.", ["interessant", "interessante", "interessanter", "interessantes"], 3, "Ich lese ein interessantes Buch.", "I am reading an interesting book."],
+    ["Er besucht einen ___ Freund.", ["gut", "guter", "guten", "gute"], 2, "Er besucht einen guten Freund.", "He is visiting a good friend."],
+    ["Ich sehe eine ___ Frau, wenn ich im Park spazieren gehe.", ["nett", "netten", "netter", "nette"], 3, "Ich sehe eine nette Frau, wenn ich im Park spazieren gehe.", "I see a nice woman when I go for a walk in the park."],
+    ["Ich muss noch das ___ T-Shirt waschen, wenn ich nach Hause ankomme.", ["weißen", "weiße", "weißem", "weißer"], 1, "Ich muss noch das weiße T-Shirt waschen, wenn ich zu Hause ankomme.", "I still have to wash the white T-shirt when I arrive home."],
+    ["Mein Bruder ist ___ als ich.", ["groß", "größer", "am größten", "größter"], 1, "Mein Bruder ist größer als ich.", "My brother is taller than me."],
+    ["Der Mount Everest ist ___ in der Welt.", ["höher", "hoch", "am höchsten", "höchsten"], 2, "Der Mount Everest ist am höchsten in der Welt.", "Mount Everest is the highest in the world."],
+    ["Heute ist es ___ als gestern.", ["kalt", "kälter", "am kältesten", "kalter"], 1, "Heute ist es kälter als gestern.", "Today it is colder than yesterday."],
+    ["Maria ist ___ in der Klasse.", ["klüger", "am klügsten", "klug", "klügere"], 1, "Maria ist am klügsten in der Klasse.", "Maria is the cleverest in the class."],
+    ["Anna läuft schneller ___ Maria.", ["wie", "als", "am schnellsten", "schneller"], 1, "Anna läuft schneller als Maria.", "Anna runs faster than Maria."],
+    ["Entschuldigung. ___ Sie mir bitte den Weg zum Markt zeigen?", ["könne", "könnten", "könnte", "könntest"], 1, "Entschuldigung. Könnten Sie mir bitte den Weg zum Markt zeigen?", "Excuse me. Could you please show me the way to the market?"],
+    ["___ wem triffst du dich oft?", ["auf", "zu", "für", "mit"], 3, "Mit wem triffst du dich oft?", "Who do you often meet up with?"],
+    ["___ wem hast du dich heute schon bedankt?", ["auf", "bei", "für", "mit"], 1, "Bei wem hast du dich heute schon bedankt?", "Who have you already thanked today?"],
+    ["Sie können ___ Reisepass nicht reisen.", ["auf", "bei", "ohne", "mit"], 2, "Sie können ohne Reisepass nicht reisen.", "You cannot travel without a passport."]
+  ],
+  "sentenceBuilding": [
+    ["fliegen / Anna / möchten / nach Deutschland /, weil / machen / ich / nächstes Jahr / in Deutschland / eine Ausbildung / möchten", "Anna möchte nach Deutschland fliegen, weil ich nächstes Jahr in Deutschland eine Ausbildung machen möchte.", "Anna would like to fly to Germany because I would like to start vocational training there next year.", "Die Vorlage wechselt von Anna zu ich. Das Modell behält ich bei. Wenn Anna selbst die Ausbildung machen möchte: … weil sie nächstes Jahr in Deutschland eine Ausbildung machen möchte."],
+    ["sie / unterhalten / sich / nicht / mit ihrem Vater / können / vor 3 Jahren", "Vor drei Jahren konnte sie sich nicht mit ihrem Vater unterhalten.", "Three years ago she could not talk with her father.", "können im Präteritum: konnte; sich mit jdm. unterhalten."],
+    ["wenn / du / eine wichtig- Prüfung / haben /, mit dem Lernen / du / rechtzeitig / anfangen / sollten", "Wenn du eine wichtige Prüfung hast, solltest du mit dem Lernen rechtzeitig anfangen.", "If you have an important exam, you should start studying in good time.", "Nach dem vorangestellten Nebensatz steht solltest direkt nach dem Komma."],
+    ["sich / für eine lang- Studium / entscheiden / er / nach dem schwierig- Abitur / letzte Woche", "Letzte Woche hat er sich nach dem schwierigen Abitur für ein langes Studium entschieden.", "Last week, after his difficult school-leaving exams, he decided on a long course of study.", "Achtung: das Studium → für ein langes Studium. eine in der Vorlage ist ein Fehler; sich für etw. entscheiden + Akkusativ."],
+    ["Früher haben meine Bruder gedacht, dass er später Professor werden", "Früher hat mein Bruder gedacht, dass er später Professor wird.", "My brother used to think that he would become a professor later.", "Auch möglich: … dass er später Professor werden würde. Singular: mein Bruder hat. Der gedruckte Satz ist fehlerhaft."]
+  ],
+  "writing": {
+    "task": "Sie wollten mit Ihrer Freundin Julia ins Kino gehen und haben plötzlich keine Zeit. Schreiben Sie eine E-Mail an Ihre Freundin Julia.",
+    "points": ["Entschuldigen Sie sich, dass Sie nicht kommen können.", "Schreiben Sie, warum.", "Machen Sie einen Vorschlag, wann Sie ins Kino gehen können."],
+    "model": "Liebe Julia,\nes tut mir leid, dass ich heute nicht ins Kino kommen kann. Ich muss leider länger arbeiten. Können wir stattdessen am Freitagabend zusammen ins Kino gehen? Ich hoffe, du hast Zeit.\nLiebe Grüße\nVu",
+    "en": "Dear Julia,\nI am sorry that I cannot come to the cinema today. Unfortunately, I have to work longer. Can we go to the cinema together on Friday evening instead? I hope you have time.\nBest wishes,\nVu"
+  }
+}
