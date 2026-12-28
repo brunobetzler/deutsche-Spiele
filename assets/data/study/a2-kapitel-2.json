@@ -448,6 +448,35 @@
         161,
         162,
         101
+      ],
+      "entries": [
+        {
+          "term": "Anweisungen im Gespräch",
+          "pos": "wendungen",
+          "rows": [
+            139,
+            140
+          ],
+          "examples": []
+        },
+        {
+          "term": "Anweisungen verstehen",
+          "pos": "wendungen",
+          "rows": [
+            141,
+            161,
+            162
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Grafik, -en",
+          "pos": "nomen",
+          "rows": [
+            101
+          ],
+          "examples": []
+        }
       ]
     },
     {
@@ -521,12 +550,445 @@
         150,
         151,
         154
+      ],
+      "entries": [
+        {
+          "term": "die Dauer (Sg.)",
+          "pos": "nomen",
+          "rows": [
+            10
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Altenpfleger, -",
+          "pos": "nomen",
+          "rows": [
+            43,
+            134,
+            148
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Ärztin, -nen",
+          "pos": "nomen",
+          "rows": [
+            44
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Au-pair, -s",
+          "pos": "nomen",
+          "rows": [
+            45
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Englischlehrer, -",
+          "pos": "nomen",
+          "rows": [
+            46
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Gärtnerin, -nen",
+          "pos": "nomen",
+          "rows": [
+            47
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Grafiker, -",
+          "pos": "nomen",
+          "rows": [
+            48
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Hotelkaufmann, Hotelkaufleute",
+          "pos": "nomen",
+          "rows": [
+            49,
+            129,
+            149
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Hotelkauffrau, -en",
+          "pos": "nomen",
+          "rows": [
+            50
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Krankenschwester, -n",
+          "pos": "nomen",
+          "rows": [
+            51,
+            145
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Krankenpfleger, -",
+          "pos": "nomen",
+          "rows": [
+            52
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Arbeitswelt (Sg.)",
+          "pos": "nomen",
+          "rows": [
+            53
+          ],
+          "examples": []
+        },
+        {
+          "term": "der/die Auszubildende, -n",
+          "pos": "nomen",
+          "rows": [
+            54
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Azubi, -s",
+          "pos": "nomen",
+          "rows": [
+            55
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Lehre, -n",
+          "pos": "nomen",
+          "rows": [
+            56
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Berufserfahrung (Sg.)",
+          "pos": "nomen",
+          "rows": [
+            57
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Erfahrung, -en",
+          "pos": "nomen",
+          "rows": [
+            58
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Berufsleben (Sg.)",
+          "pos": "nomen",
+          "rows": [
+            59
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Handwerk (Sg.)",
+          "pos": "nomen",
+          "rows": [
+            60
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Messe, -n",
+          "pos": "nomen",
+          "rows": [
+            62
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Arztpraxis, Arztpraxen",
+          "pos": "nomen",
+          "rows": [
+            63
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Reisebüro, -s",
+          "pos": "nomen",
+          "rows": [
+            64
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Werbung (Sg.)",
+          "pos": "nomen",
+          "rows": [
+            65
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Werbeagentur, -en",
+          "pos": "nomen",
+          "rows": [
+            66
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Behinderung, -en",
+          "pos": "nomen",
+          "rows": [
+            91
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Rollstuhl, Rollstühle",
+          "pos": "nomen",
+          "rows": [
+            92
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Ausbildung, -en",
+          "pos": "nomen",
+          "rows": [
+            108
+          ],
+          "examples": []
+        },
+        {
+          "term": "abschließen",
+          "pos": "verben",
+          "rows": [
+            109
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Arbeit (Singular)",
+          "pos": "nomen",
+          "rows": [
+            111
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Überstunde, -n",
+          "pos": "nomen",
+          "rows": [
+            112
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Augenoptiker, -",
+          "pos": "nomen",
+          "rows": [
+            113
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Augenoptikerin, -nen",
+          "pos": "nomen",
+          "rows": [
+            114
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Bankkaufmann, Bankkaufleute",
+          "pos": "nomen",
+          "rows": [
+            115
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Bankkauffrau, Bankkauffrauen",
+          "pos": "nomen",
+          "rows": [
+            116
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Kollege, -n",
+          "pos": "nomen",
+          "rows": [
+            120
+          ],
+          "examples": []
+        },
+        {
+          "term": "eine Ausbildung anfangen",
+          "pos": "verben",
+          "rows": [
+            121,
+            123
+          ],
+          "examples": []
+        },
+        {
+          "term": "Grafikerin · Zeitschrift",
+          "pos": "wendungen",
+          "rows": [
+            122
+          ],
+          "examples": []
+        },
+        {
+          "term": "Praktikum · Werbeagentur",
+          "pos": "wendungen",
+          "rows": [
+            127
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Grafik-Abteilung",
+          "pos": "nomen",
+          "rows": [
+            128
+          ],
+          "examples": []
+        },
+        {
+          "term": "erst mal · eine Ausbildung machen",
+          "pos": "wendungen",
+          "rows": [
+            132
+          ],
+          "examples": []
+        },
+        {
+          "term": "erst noch · auf Messen jobben",
+          "pos": "wendungen",
+          "rows": [
+            133
+          ],
+          "examples": []
+        },
+        {
+          "term": "Geld verdienen",
+          "pos": "wendungen",
+          "rows": [
+            135
+          ],
+          "examples": []
+        },
+        {
+          "term": "als Au-pair · betreuen",
+          "pos": "wendungen",
+          "rows": [
+            155
+          ],
+          "examples": []
+        },
+        {
+          "term": "auf Messen jobben",
+          "pos": "verben",
+          "rows": [
+            156,
+            154
+          ],
+          "examples": []
+        },
+        {
+          "term": "Seiten für eine Zeitschrift gestalten · zusammenpassen",
+          "pos": "wendungen",
+          "rows": [
+            157
+          ],
+          "examples": []
+        },
+        {
+          "term": "sich um ältere Menschen kümmern · das Pflegeheim",
+          "pos": "verben",
+          "rows": [
+            158
+          ],
+          "examples": []
+        },
+        {
+          "term": "Gäste betreuen · Zimmerreservierungen organisieren",
+          "pos": "wendungen",
+          "rows": [
+            159
+          ],
+          "examples": []
+        },
+        {
+          "term": "kranke Menschen versorgen · die nächsten Schritte",
+          "pos": "verben",
+          "rows": [
+            160
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Mechanikerlehre · in einer Werkstatt",
+          "pos": "nomen",
+          "rows": [
+            163
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Grafikerin · bei einer Zeitschrift · für die",
+          "pos": "nomen",
+          "rows": [
+            146
+          ],
+          "examples": []
+        },
+        {
+          "term": "als Verkäufer arbeiten · statt … zu",
+          "pos": "verben",
+          "rows": [
+            147
+          ],
+          "examples": []
+        },
+        {
+          "term": "Au-pair in England · obwohl · getrennt sein",
+          "pos": "wendungen",
+          "rows": [
+            150
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Praktikum bei einer Werbeagentur · während · als erwartet",
+          "pos": "nomen",
+          "rows": [
+            151
+          ],
+          "examples": []
+        }
       ]
     },
     {
       "id": "studium",
-      "title": "Studium & Weiterbildung",
-      "titleEn": "Studies & further education",
+      "title": "Studienfächer und Studienwahl",
+      "titleEn": "Subjects and choosing a degree",
       "keywords": [
         "das Studium",
         "die Vorlesung",
@@ -548,6 +1010,113 @@
         144,
         152,
         153
+      ],
+      "entries": [
+        {
+          "term": "jobben",
+          "pos": "verben",
+          "rows": [
+            61
+          ],
+          "examples": []
+        },
+        {
+          "term": "Jura",
+          "pos": "wendungen",
+          "rows": [
+            67
+          ],
+          "examples": []
+        },
+        {
+          "term": "Medizin",
+          "pos": "wendungen",
+          "rows": [
+            68
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Vorlesung, -en",
+          "pos": "nomen",
+          "rows": [
+            69
+          ],
+          "examples": []
+        },
+        {
+          "term": "eine Vorlesung besuchen",
+          "pos": "verben",
+          "rows": [
+            70
+          ],
+          "examples": []
+        },
+        {
+          "term": "Biologie (ohne Artikel)",
+          "pos": "wendungen",
+          "rows": [
+            117
+          ],
+          "examples": []
+        },
+        {
+          "term": "Grafik studieren",
+          "pos": "wendungen",
+          "rows": [
+            125,
+            152
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Studium",
+          "pos": "nomen",
+          "rows": [
+            126
+          ],
+          "examples": []
+        },
+        {
+          "term": "Medizin studieren",
+          "pos": "wendungen",
+          "rows": [
+            130
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Studienplatz",
+          "pos": "nomen",
+          "rows": [
+            131
+          ],
+          "examples": []
+        },
+        {
+          "term": "bekannt für · die Bibliothek",
+          "pos": "wendungen",
+          "rows": [
+            164
+          ],
+          "examples": []
+        },
+        {
+          "term": "Informatik studieren · obwohl · dabei, … zu lösen",
+          "pos": "wendungen",
+          "rows": [
+            144
+          ],
+          "examples": []
+        },
+        {
+          "term": "durch Südamerika reisen · nachdem · um … zu",
+          "pos": "verben",
+          "rows": [
+            153
+          ],
+          "examples": []
+        }
       ]
     },
     {

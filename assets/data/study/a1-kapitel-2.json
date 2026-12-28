@@ -3,8 +3,8 @@
   "groups": [
     {
       "id": "beruf",
-      "title": "Berufe & Arbeitswelt",
-      "titleEn": "Professions & working life",
+      "title": "Berufe und Arbeitszeiten",
+      "titleEn": "Professions and working hours",
       "keywords": [
         "der Beruf",
         "die Studentin",
@@ -144,6 +144,151 @@
         111,
         112,
         113
+      ],
+      "entries": [
+        {
+          "term": "die Information",
+          "pos": "nomen",
+          "rows": [
+            27,
+            102
+          ],
+          "examples": [],
+          "meaningEn": "information"
+        },
+        {
+          "term": "das Formular",
+          "pos": "nomen",
+          "rows": [
+            29,
+            113
+          ],
+          "examples": [],
+          "meaningEn": "form"
+        },
+        {
+          "term": "die Daten",
+          "pos": "nomen",
+          "rows": [
+            32
+          ],
+          "examples": [],
+          "meaningEn": "personal details; data"
+        },
+        {
+          "term": "die Angabe",
+          "pos": "nomen",
+          "rows": [
+            39
+          ],
+          "examples": [
+            {
+              "de": "Die Angaben im Formular sind nicht richtig.",
+              "en": "The details on the form are not correct."
+            }
+          ],
+          "meaningEn": "detail; information supplied",
+          "noteEn": "Often plural: die Angaben, details supplied on a form."
+        },
+        {
+          "term": "alt",
+          "pos": "adjektive",
+          "rows": [
+            90
+          ],
+          "examples": [],
+          "meaningEn": "old; aged"
+        },
+        {
+          "term": "der Familienname",
+          "pos": "nomen",
+          "rows": [
+            103
+          ],
+          "examples": [],
+          "meaningEn": "surname"
+        },
+        {
+          "term": "die Adresse",
+          "pos": "nomen",
+          "rows": [
+            104
+          ],
+          "examples": [],
+          "meaningEn": "address"
+        },
+        {
+          "term": "die Straße",
+          "pos": "nomen",
+          "rows": [
+            105
+          ],
+          "examples": [],
+          "meaningEn": "street"
+        },
+        {
+          "term": "die Hausnummer",
+          "pos": "nomen",
+          "rows": [
+            106
+          ],
+          "examples": [],
+          "meaningEn": "house number"
+        },
+        {
+          "term": "die Postleitzahl",
+          "pos": "nomen",
+          "rows": [
+            107
+          ],
+          "examples": [],
+          "meaningEn": "postcode"
+        },
+        {
+          "term": "der Wohnort",
+          "pos": "nomen",
+          "rows": [
+            108
+          ],
+          "examples": [],
+          "meaningEn": "place of residence"
+        },
+        {
+          "term": "das Geburtsdatum",
+          "pos": "nomen",
+          "rows": [
+            109
+          ],
+          "examples": [],
+          "meaningEn": "date of birth"
+        },
+        {
+          "term": "der Geburtsort",
+          "pos": "nomen",
+          "rows": [
+            110
+          ],
+          "examples": [],
+          "meaningEn": "place of birth"
+        },
+        {
+          "term": "männlich",
+          "pos": "wendungen",
+          "rows": [
+            111
+          ],
+          "examples": [],
+          "meaningEn": "male"
+        },
+        {
+          "term": "weiblich",
+          "pos": "wendungen",
+          "rows": [
+            112
+          ],
+          "examples": [],
+          "meaningEn": "female"
+        }
       ]
     },
     {

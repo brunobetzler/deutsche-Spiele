@@ -31,4 +31,6 @@ body.study-page .vocabulary-study-table[data-has-meaning] tbody td:nth-child(4){
 
 .study-chapter .study-example-count{display:inline-block;margin:4px 0 4px 12px;padding:3px 9px;border:1px solid #b7cfc5;border-radius:999px;background:#edf6f1;color:#205e4b;font-size:12px;font-weight:650;line-height:1.5;white-space:nowrap;vertical-align:middle}
 
+.vocabulary-note{display:block;margin-top:8px;padding-top:8px;border-top:1px solid #d8e4df;color:#526963;font-size:.88em;line-height:1.6}
+
 .vocabulary-pattern{margin-top:10px;padding:8px 9px;border-left:3px solid #739e8a;background:#edf6f1;border-radius:4px;font-size:13px;line-height:1.55;font-weight:500}.vocabulary-pattern>span{display:block}.vocabulary-pattern>span[lang="de"]{font-weight:650;color:#174f42}.vocabulary-pattern>span[lang="en"]{margin-top:5px;font-weight:400;color:#526963}

@@ -2486,6 +2486,188 @@
               "en": "I have put together all the necessary documents for my appointment at the public office."
             }
           ]
+        },
+        {
+          "term": "der Ausweis, die Ausweise",
+          "meaningEn": "identification document; ID",
+          "pos": "nomen",
+          "noteEn": "General term for proof of identity.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Bitte bringen Sie einen Ausweis mit.",
+              "en": "Please bring an identification document."
+            },
+            {
+              "de": "Ohne gültigen Ausweis kann ich den Antrag nicht abgeben.",
+              "en": "Without valid ID I cannot submit the application."
+            }
+          ]
+        },
+        {
+          "term": "der Personalausweis, die Personalausweise",
+          "meaningEn": "identity card",
+          "pos": "nomen",
+          "noteEn": "A specific identity card, unlike the general term Ausweis.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Personalausweis war in der Geldbörse.",
+              "en": "My identity card was in my wallet."
+            },
+            {
+              "de": "Da mein Personalausweis bald abläuft, muss ich einen neuen beantragen.",
+              "en": "Since my identity card expires soon, I have to apply for a new one."
+            }
+          ]
+        },
+        {
+          "term": "der Pass, die Pässe",
+          "meaningEn": "passport",
+          "pos": "nomen",
+          "noteEn": "Also: der Reisepass.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich brauche einen neuen Pass.",
+              "en": "I need a new passport."
+            },
+            {
+              "de": "Für den neuen Pass brauche ich ein aktuelles Foto.",
+              "en": "For the new passport I need a recent photograph."
+            }
+          ]
+        },
+        {
+          "term": "der Führerschein, die Führerscheine",
+          "meaningEn": "driving licence",
+          "pos": "nomen",
+          "noteEn": "The document proving you are licensed to drive.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Führerschein war auch in der Geldbörse.",
+              "en": "My driving licence was also in my wallet."
+            },
+            {
+              "de": "Ich muss einen Ersatzführerschein beantragen, weil meine Geldbörse gestohlen wurde.",
+              "en": "I have to apply for a replacement driving licence because my wallet was stolen."
+            }
+          ]
+        },
+        {
+          "term": "die Unterschrift, die Unterschriften",
+          "meaningEn": "signature",
+          "pos": "nomen",
+          "noteEn": "Here noch means still needed.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich brauche hier noch Ihre Unterschrift.",
+              "en": "I still need your signature here."
+            },
+            {
+              "de": "Prüfen Sie alle Angaben, bevor Sie Ihre Unterschrift unter das Formular setzen.",
+              "en": "Check all the details before you sign the form."
+            }
+          ]
+        },
+        {
+          "term": "der Fingerabdruck, die Fingerabdrücke",
+          "meaningEn": "fingerprint",
+          "pos": "nomen",
+          "noteEn": "Fingerabdrücke is plural; noch can mean additionally.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Dann brauche ich noch Ihre Fingerabdrücke.",
+              "en": "Then I also need your fingerprints."
+            },
+            {
+              "de": "Für den neuen Pass werden meine Fingerabdrücke aufgenommen.",
+              "en": "My fingerprints are taken for the new passport."
+            }
+          ]
+        },
+        {
+          "term": "prüfen",
+          "meaningEn": "to check; to verify",
+          "pos": "verben",
+          "noteEn": "Check whether something is correct.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich muss die Angaben im Formular prüfen.",
+              "en": "I have to check the details on the form."
+            },
+            {
+              "de": "Bitte prüfen Sie, ob alle erforderlichen Unterlagen vollständig sind.",
+              "en": "Please check whether all the required documents are complete."
+            }
+          ]
+        },
+        {
+          "term": "die Rückseite, die Rückseiten",
+          "meaningEn": "back; reverse side",
+          "pos": "nomen",
+          "noteEn": "The opposite side of a document or object.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Auf der Rückseite steht das Datum.",
+              "en": "The date is written on the back."
+            },
+            {
+              "de": "Bitte unterschreiben Sie auch auf der Rückseite des Formulars.",
+              "en": "Please also sign the back of the form."
+            }
+          ]
+        },
+        {
+          "term": "das Datum, die Daten",
+          "meaningEn": "date",
+          "pos": "nomen",
+          "noteEn": "A calendar date; Daten can also mean data in other contexts.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Auf dem Foto steht das Datum.",
+              "en": "The date is printed on the photograph."
+            },
+            {
+              "de": "Prüfen Sie bitte, ob das Datum auf dem Dokument richtig ist.",
+              "en": "Please check whether the date on the document is correct."
+            }
+          ]
+        },
+        {
+          "term": "stehen (steht, hat gestanden)",
+          "meaningEn": "to be written; to say",
+          "pos": "verben",
+          "noteEn": "stehen describes written information; liegen describes the physical position of an object.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Name steht auf dem Formular.",
+              "en": "My name is written on the form."
+            },
+            {
+              "de": "Auf der Rückseite steht das Datum, aber das Blatt liegt auf dem Tisch.",
+              "en": "The date is written on the back, but the sheet is lying on the table."
+            },
+            {
+              "de": "Was steht in der E-Mail?",
+              "en": "What does the email say?"
+            },
+            {
+              "de": "Das steht im Buch.",
+              "en": "That is written in the book."
+            },
+            {
+              "de": "Auf dem Schild steht: Eingang.",
+              "en": "The sign says: Entrance."
+            }
+          ]
         }
       ]
     },
@@ -2524,6 +2706,116 @@
             {
               "de": "Mein größter Traum ist es, einen Beruf zu finden, der mir Freude macht und genug Zeit für meine Familie lässt.",
               "en": "My biggest dream is to find a job that I enjoy and that leaves enough time for my family."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-verlust-polizei",
+      "title": "Verlust und Diebstahl melden",
+      "titleEn": "Reporting loss and theft",
+      "rows": [],
+      "entries": [
+        {
+          "term": "weg sein / verloren sein",
+          "meaningEn": "to be gone / to be lost",
+          "pos": "verben",
+          "noteEn": "weg: absent, location may be known; verloren: lost or misplaced, not necessarily forever.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Meine Bankkarte ist weg, aber sie ist nicht verloren.",
+              "en": "My bank card is gone, but it is not lost."
+            },
+            {
+              "de": "Der Automat hat meine Karte behalten; ich weiß also, wo sie ist.",
+              "en": "The ATM kept my card, so I know where it is."
+            }
+          ]
+        },
+        {
+          "term": "der Diebstahl, die Diebstähle",
+          "meaningEn": "theft",
+          "pos": "nomen",
+          "noteEn": "Taking someone else’s property without permission.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich möchte einen Diebstahl melden.",
+              "en": "I would like to report a theft."
+            },
+            {
+              "de": "Nach dem Diebstahl habe ich sofort meine Bankkarte sperren lassen.",
+              "en": "After the theft I immediately had my bank card blocked."
+            }
+          ]
+        },
+        {
+          "term": "etw. melden",
+          "meaningEn": "to report something",
+          "pos": "verben",
+          "noteEn": "The reported thing takes the accusative: einen Diebstahl.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich möchte einen Diebstahl melden.",
+              "en": "I would like to report a theft."
+            },
+            {
+              "de": "Ich habe den Verlust meines Passes bei der Polizei gemeldet.",
+              "en": "I reported the loss of my passport to the police."
+            }
+          ]
+        },
+        {
+          "term": "stehlen (stiehlt, hat gestohlen)",
+          "meaningEn": "to steal",
+          "pos": "verben",
+          "noteEn": "The person affected takes the dative: mir.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Man hat mir die Geldbörse gestohlen.",
+              "en": "Someone stole my wallet."
+            },
+            {
+              "de": "Während ich auf den Bus gewartet habe, hat jemand meinen Rucksack gestohlen.",
+              "en": "While I was waiting for the bus, someone stole my backpack."
+            }
+          ]
+        },
+        {
+          "term": "das Protokoll, die Protokolle",
+          "meaningEn": "written record; report",
+          "pos": "nomen",
+          "noteEn": "Here: a written record of the incident.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Da müssen wir ein Protokoll machen.",
+              "en": "We need to make a written report of that."
+            },
+            {
+              "de": "Bitte lesen Sie das Protokoll genau durch, bevor Sie es unterschreiben.",
+              "en": "Please read the report carefully before you sign it."
+            }
+          ]
+        },
+        {
+          "term": "man",
+          "meaningEn": "one; people; someone",
+          "pos": "pronomen",
+          "noteEn": "Unspecified people; singular verb: man hat. der Mann means a man.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Man hat mir die Geldbörse gestohlen.",
+              "en": "Someone stole my wallet."
+            },
+            {
+              "de": "Wenn man einen Diebstahl bemerkt, sollte man ihn der Polizei melden.",
+              "en": "If you notice a theft, you should report it to the police."
             }
           ]
         }

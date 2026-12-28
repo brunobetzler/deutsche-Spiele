@@ -854,5 +854,54 @@
     ],
     "de": "Dienst haben; einen Dienst übernehmen",
     "en": "be on duty; cover or take on a shift"
+  },
+  {
+    "keywords": [
+      "überweisen"
+    ],
+    "de": "jdm. (Dat.) etw. (Akk.) überweisen; Geld auf ein Konto (Akk.) überweisen",
+    "en": "transfer something to someone; transfer money into an account"
+  },
+  {
+    "keywords": [
+      "Geld abheben"
+    ],
+    "de": "Geld von einem Konto (Dat.) / am Automaten abheben",
+    "en": "withdraw money from an account / at an ATM"
+  },
+  {
+    "keywords": [
+      "eintippen"
+    ],
+    "de": "etw. (Akk.) eintippen",
+    "en": "type something in"
+  },
+  {
+    "keywords": [
+      "die Angabe"
+    ],
+    "de": "Angaben zu etw. (Dat.) machen",
+    "en": "give details about something"
+  },
+  {
+    "keywords": [
+      "etw. melden"
+    ],
+    "de": "etw. (Akk.) bei der Polizei melden",
+    "en": "report something to the police"
+  },
+  {
+    "keywords": [
+      "stehlen"
+    ],
+    "de": "jdm. (Dat.) etw. (Akk.) stehlen",
+    "en": "steal something from someone"
+  },
+  {
+    "keywords": [
+      "prüfen"
+    ],
+    "de": "etw. (Akk.) auf Fehler prüfen",
+    "en": "check something for errors"
   }
 ]

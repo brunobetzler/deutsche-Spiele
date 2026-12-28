@@ -85,6 +85,185 @@
         36,
         37,
         38
+      ],
+      "entries": [
+        {
+          "term": "die Bank",
+          "pos": "nomen",
+          "rows": [
+            32
+          ],
+          "examples": [],
+          "meaningEn": "bank"
+        },
+        {
+          "term": "der Automat",
+          "pos": "nomen",
+          "rows": [
+            33
+          ],
+          "examples": [
+            {
+              "de": "Der Automat hat meine Karte nicht zurückgegeben.",
+              "en": "The ATM did not return my card."
+            }
+          ],
+          "meaningEn": "ATM; machine",
+          "noteEn": "Plural: die Automaten. Geldautomat specifically means ATM."
+        },
+        {
+          "term": "holen",
+          "pos": "verben",
+          "rows": [
+            34
+          ],
+          "examples": [],
+          "meaningEn": "to fetch; to get"
+        },
+        {
+          "term": "das Konto",
+          "pos": "nomen",
+          "rows": [
+            35
+          ],
+          "examples": [],
+          "meaningEn": "bank account"
+        },
+        {
+          "term": "überweisen",
+          "pos": "verben",
+          "rows": [
+            36
+          ],
+          "examples": [
+            {
+              "de": "Überweisen Sie den Betrag am besten noch heute.",
+              "en": "It is best to transfer the amount before the end of today."
+            }
+          ],
+          "meaningEn": "to transfer money",
+          "noteEn": "Transfer money to an account. Perfekt: hat überwiesen."
+        },
+        {
+          "term": "die Kontonummer",
+          "pos": "nomen",
+          "rows": [
+            37
+          ],
+          "examples": [],
+          "meaningEn": "account number"
+        },
+        {
+          "term": "die Kreditkarte",
+          "pos": "nomen",
+          "rows": [
+            38
+          ],
+          "examples": [],
+          "meaningEn": "credit card"
+        },
+        {
+          "term": "der Betrag, die Beträge",
+          "meaningEn": "amount of money",
+          "pos": "nomen",
+          "noteEn": "A specific sum of money.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Überweisen Sie den Betrag am besten noch heute.",
+              "en": "It is best to transfer the amount before the end of today."
+            },
+            {
+              "de": "Prüfen Sie den Betrag, bevor Sie die Überweisung bestätigen.",
+              "en": "Check the amount before you confirm the transfer."
+            }
+          ]
+        },
+        {
+          "term": "Geld abheben",
+          "meaningEn": "to withdraw money",
+          "pos": "verben",
+          "noteEn": "Separable: Ich hebe Geld ab.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich wollte Geld abheben.",
+              "en": "I wanted to withdraw money."
+            },
+            {
+              "de": "Weil meine Karte nicht funktioniert, kann ich am Automaten kein Geld abheben.",
+              "en": "Because my card is not working, I cannot withdraw money from the ATM."
+            }
+          ]
+        },
+        {
+          "term": "eintippen",
+          "meaningEn": "to type in; to enter",
+          "pos": "verben",
+          "noteEn": "Separable: Ich tippe die PIN ein.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe die PIN dreimal falsch eingetippt.",
+              "en": "I entered the PIN incorrectly three times."
+            },
+            {
+              "de": "Kontrollieren Sie die Kontonummer, nachdem Sie sie eingetippt haben.",
+              "en": "Check the account number after you have typed it in."
+            }
+          ]
+        },
+        {
+          "term": "der Schalter, die Schalter",
+          "meaningEn": "service counter",
+          "pos": "nomen",
+          "noteEn": "A bank service counter in this context.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Bitte gehen Sie zum Schalter 4.",
+              "en": "Please go to counter 4."
+            },
+            {
+              "de": "Am Schalter kann ich fragen, warum meine Karte gesperrt wurde.",
+              "en": "At the counter I can ask why my card was blocked."
+            }
+          ]
+        },
+        {
+          "term": "der Eingang, die Eingänge",
+          "meaningEn": "entrance",
+          "pos": "nomen",
+          "noteEn": "am Eingang = at the entrance.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Bankkarte ist direkt am Eingang im Automaten.",
+              "en": "The bank card is in the ATM right at the entrance."
+            },
+            {
+              "de": "Der Geldautomat neben dem Eingang ist auch nach Feierabend zugänglich.",
+              "en": "The ATM beside the entrance is accessible even after business hours."
+            }
+          ]
+        },
+        {
+          "term": "noch heute",
+          "meaningEn": "before the end of today",
+          "pos": "adverbien",
+          "noteEn": "noch sets a remaining time window; am besten gives advice, not a compulsory deadline.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Überweisen Sie den Betrag am besten noch heute.",
+              "en": "It is best to transfer the amount before the end of today."
+            },
+            {
+              "de": "Bitte erledigen Sie das noch diese Woche, möglichst noch vor dem Wochenende.",
+              "en": "Please take care of that before this week ends, ideally before the weekend."
+            }
+          ]
+        }
       ]
     },
     {

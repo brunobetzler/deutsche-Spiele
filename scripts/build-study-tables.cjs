@@ -28,7 +28,7 @@ for(const source of fs.readdirSync('assets/data/study').filter(f=>f.endsWith('.j
     }).join('');
     const en=examples.map(r=>`<div class="vocabulary-example"${r.index!==undefined?` data-study-translation="${r.index}"`:''}>${escape(r.en)}</div>`).join('');
     const patterns=patternsFor(entry.term).map(pattern=>`<div class="vocabulary-pattern"><span lang="de">${escape(pattern.de)}</span><span lang="en">${escape(pattern.en)}</span></div>`).join('');
-    return `<tr data-study-entry="${escape(normalize(entry.term))}"><th scope="row" lang="de">${escape(entry.term)}${patterns}</th>${hasMeaning?`<td lang="en">${escape(entry.meaningEn||'')}</td>`:''}<td lang="de">${de}</td><td lang="en">${en}</td></tr>`;
+    return `<tr data-study-entry="${escape(normalize(entry.term))}"><th scope="row" lang="de">${escape(entry.term)}${patterns}</th>${hasMeaning?`<td lang="en">${escape(entry.meaningEn||'')}${entry.noteEn?`<small class="vocabulary-note">${escape(entry.noteEn)}</small>`:''}</td>`:''}<td lang="de">${de}</td><td lang="en">${en}</td></tr>`;
    }).join('\n');
    return `<section class="vocabulary-word-class" aria-labelledby="${id}-${pos}"><h4 id="${id}-${pos}">${german} <span lang="en">— ${english}</span></h4><div class="study-table-scroll"><table class="vocabulary-study-table"${hasMeaning?' data-has-meaning':''}><thead><tr><th scope="col">Wort / Ausdruck <span lang="en">· Vocabulary</span></th>${hasMeaning?'<th scope="col" lang="en">English meaning</th>':''}<th scope="col">Deutsches Beispiel <span lang="en">· German example</span></th><th scope="col" lang="en">English translation</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
   }).join('');

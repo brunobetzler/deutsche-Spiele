@@ -159,6 +159,81 @@
         53,
         54,
         55
+      ],
+      "entries": [
+        {
+          "term": "auf dem Tisch",
+          "pos": "wendungen",
+          "rows": [
+            35,
+            47
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Gabel",
+          "pos": "nomen",
+          "rows": [
+            48
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Messer",
+          "pos": "nomen",
+          "rows": [
+            49
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Löffel",
+          "pos": "nomen",
+          "rows": [
+            50
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Glas",
+          "pos": "nomen",
+          "rows": [
+            51
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Tasse",
+          "pos": "nomen",
+          "rows": [
+            52
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Teller",
+          "pos": "nomen",
+          "rows": [
+            53
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Serviette",
+          "pos": "nomen",
+          "rows": [
+            54
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Besteck",
+          "pos": "nomen",
+          "rows": [
+            55
+          ],
+          "examples": []
+        }
       ]
     },
     {

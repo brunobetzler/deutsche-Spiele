@@ -1269,7 +1269,7 @@
       "target": "themen/verwaltung.html#lesson-76b1099b7f17",
       "kind": "vocabulary",
       "level": "A1",
-      "units": 7
+      "units": 9
     },
     {
       "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-18",
@@ -2145,6 +2145,13 @@
       "kind": "vocabulary",
       "level": "A2",
       "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-verlust-polizei-group",
+      "target": "themen/verwaltung.html#lesson-dd93b2776dd5",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 7
     },
     {
       "source": "chapters/A2/A2_KAPITEL_4.html#kapitel4-wenn",

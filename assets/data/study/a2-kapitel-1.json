@@ -25,6 +25,89 @@
         87,
         91,
         97
+      ],
+      "entries": [
+        {
+          "term": "geboren sein",
+          "pos": "wendungen",
+          "rows": [
+            0
+          ],
+          "examples": []
+        },
+        {
+          "term": "geschieden",
+          "pos": "adjektive",
+          "rows": [
+            1
+          ],
+          "examples": []
+        },
+        {
+          "term": "heiraten",
+          "pos": "verben",
+          "rows": [
+            2,
+            91
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Hochzeit, -en",
+          "pos": "nomen",
+          "rows": [
+            3
+          ],
+          "examples": []
+        },
+        {
+          "term": "romantisch",
+          "pos": "wendungen",
+          "rows": [
+            4
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Rentner, -",
+          "pos": "nomen",
+          "rows": [
+            5
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Rentnerin, -nen",
+          "pos": "nomen",
+          "rows": [
+            6
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Bruder, Brüder",
+          "pos": "nomen",
+          "rows": [
+            7
+          ],
+          "examples": []
+        },
+        {
+          "term": "Rentner",
+          "pos": "wendungen",
+          "rows": [
+            87
+          ],
+          "examples": []
+        },
+        {
+          "term": "jemandem danken",
+          "pos": "verben",
+          "rows": [
+            97
+          ],
+          "examples": []
+        }
       ]
     },
     {
@@ -60,6 +143,108 @@
         104,
         105,
         106
+      ],
+      "entries": [
+        {
+          "term": "mieten",
+          "pos": "verben",
+          "rows": [
+            8
+          ],
+          "examples": []
+        },
+        {
+          "term": "renovieren",
+          "pos": "verben",
+          "rows": [
+            9,
+            90
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Stadtzentrum, Stadtzentren",
+          "pos": "nomen",
+          "rows": [
+            10
+          ],
+          "examples": []
+        },
+        {
+          "term": "auf dem Land leben",
+          "pos": "verben",
+          "rows": [
+            11
+          ],
+          "examples": []
+        },
+        {
+          "term": "weitersuchen",
+          "pos": "verben",
+          "rows": [
+            12
+          ],
+          "examples": []
+        },
+        {
+          "term": "zusammenleben",
+          "pos": "verben",
+          "rows": [
+            13
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Apartment, -s",
+          "pos": "nomen",
+          "rows": [
+            14
+          ],
+          "examples": []
+        },
+        {
+          "term": "vor + Dativ (Wo?)",
+          "pos": "praepositionen",
+          "rows": [
+            99
+          ],
+          "examples": []
+        },
+        {
+          "term": "über + Akkusativ (Wohin?)",
+          "pos": "praepositionen",
+          "rows": [
+            100
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Dom",
+          "pos": "nomen",
+          "rows": [
+            101,
+            102
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Garage",
+          "pos": "nomen",
+          "rows": [
+            103,
+            104
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Keller",
+          "pos": "nomen",
+          "rows": [
+            105,
+            106
+          ],
+          "examples": []
+        }
       ]
     },
     {
@@ -174,6 +359,121 @@
         88,
         93,
         94
+      ],
+      "entries": [
+        {
+          "term": "die Angst, Ängste",
+          "pos": "nomen",
+          "rows": [
+            56
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Grippe (Singular)",
+          "pos": "nomen",
+          "rows": [
+            57
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Handy, -s",
+          "pos": "nomen",
+          "rows": [
+            58
+          ],
+          "examples": []
+        },
+        {
+          "term": "fast",
+          "pos": "adverbien",
+          "rows": [
+            59
+          ],
+          "examples": []
+        },
+        {
+          "term": "also",
+          "pos": "wendungen",
+          "rows": [
+            60,
+            88
+          ],
+          "examples": []
+        },
+        {
+          "term": "fließend",
+          "pos": "wendungen",
+          "rows": [
+            61
+          ],
+          "examples": []
+        },
+        {
+          "term": "eine Sprache fließend sprechen",
+          "pos": "verben",
+          "rows": [
+            62
+          ],
+          "examples": []
+        },
+        {
+          "term": "begründen",
+          "pos": "verben",
+          "rows": [
+            63
+          ],
+          "examples": []
+        },
+        {
+          "term": "rufen",
+          "pos": "verben",
+          "rows": [
+            64
+          ],
+          "examples": []
+        },
+        {
+          "term": "ganz",
+          "pos": "wendungen",
+          "rows": [
+            65
+          ],
+          "examples": []
+        },
+        {
+          "term": "Mal sehen.",
+          "pos": "wendungen",
+          "rows": [
+            66
+          ],
+          "examples": []
+        },
+        {
+          "term": "weil",
+          "pos": "verknuepfungen",
+          "rows": [
+            67
+          ],
+          "examples": []
+        },
+        {
+          "term": "Spaß machen",
+          "pos": "wendungen",
+          "rows": [
+            93
+          ],
+          "examples": []
+        },
+        {
+          "term": "keine Ahnung haben",
+          "pos": "verben",
+          "rows": [
+            94
+          ],
+          "examples": []
+        }
       ]
     },
     {
