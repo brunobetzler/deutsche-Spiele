@@ -7,3 +7,8 @@ const {toggleMode}=require('../assets/js/study-editor.js');let modes={bold:false
 modes=toggleMode({bold:false,highlight:false,clear:true},'highlight');assert.deepEqual(modes,{bold:false,highlight:true,clear:false});
 
 const version=require('../scripts/sync-editor-assets.cjs').version();for(const file of cp.execFileSync('rg',['--files'],{encoding:'utf8'}).trim().split(/\r?\n/).filter(f=>f.endsWith('.html')&&!f.startsWith('.'))){const h=fs.readFileSync(file,'utf8');if(h.includes('study-editor-loader.js')){assert(h.includes('study-editor-loader.js?v='+version),'Run node scripts/sync-editor-assets.cjs: '+file);assert(h.includes('study-editor.css?v='+version),'CSS cache version: '+file);}}
+
+const {mergePatches}=require('../assets/js/study-editor.js');
+const units=[{id:'u10',hash:'aaa'},{id:'u11',hash:'bbb'}],resolve=p=>units.find(u=>u.hash===p.hash);
+const merged=mergePatches([{id:'u9',hash:'aaa',html:'Keep old note'},{id:'u10',hash:'bbb',html:'Old second note'}],[{id:'u11',hash:'bbb',html:'Updated second note'}],resolve);
+assert.deepEqual([...merged.values()],[{id:'u10',hash:'aaa',html:'Keep old note'},{id:'u11',hash:'bbb',html:'Updated second note'}],'Reordered unit IDs must not erase unrelated published notes');

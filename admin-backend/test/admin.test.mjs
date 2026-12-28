@@ -7,7 +7,7 @@ import { cleanPublishedHtml, embedPublished, readPublished } from '../publishing
 const fixture='<!DOCTYPE html><html><head><script src="assets/js/study-editor-loader.js"></script></head><body><p>Original · Grüße</p></body></html>';
 const json=value=>new Response(JSON.stringify(value),{headers:{'content-type':'application/json'}});
 async function setup(t) {
-  let source=fixture, userId=42, writes=0, exchangeBody;
+  let source=fixture, publicSource=null, userId=42, writes=0, exchangeBody;
   const config={...configuration({PUBLIC_ORIGIN:'https://admin.example',GITHUB_CLIENT_ID:'test-client',GITHUB_CLIENT_SECRET:'test-secret'}),port:0};
   const fakeFetch=async(url,options={})=>{
     if(url==='https://github.com/login/oauth/access_token'){exchangeBody=JSON.parse(options.body);return json({access_token:'server-only-test-token',expires_in:28800});}
@@ -19,7 +19,7 @@ async function setup(t) {
       }
       return json({encoding:'base64',content:Buffer.from(source).toString('base64'),sha:'blob-'+writes});
     }
-    if(url.startsWith(config.site))return new Response(source,{headers:{'content-type':'text/html; charset=utf-8'}});
+    if(url.startsWith(config.site))return new Response(publicSource??source,{headers:{'content-type':'text/html; charset=utf-8'}});
     throw Error('Unexpected outbound URL '+url);
   };
   const server=createAdminServer(config,{fetchImpl:fakeFetch,pages:['index.html','pruefung/a2.html']});server.listen(0,'127.0.0.1');await once(server,'listening');
@@ -42,7 +42,7 @@ async function setup(t) {
     return {cookie,csrf:session.csrf};
   }
   const headers=s=>({Cookie:s.cookie,Origin:config.origin,'Content-Type':'application/json','X-Study-CSRF':s.csrf});
-  return {request,login,headers,config,source:()=>source,writes:()=>writes,setUser:value=>{userId=value;}};
+  return {request,login,headers,config,source:()=>source,writes:()=>writes,setUser:value=>{userId=value;},stalePublic:()=>{publicSource=fixture;}};
 }
 
 test('Unauthenticated access, forged OAuth callback and cross-site publishing are denied',async t=>{
@@ -90,4 +90,11 @@ test('HTML sanitization retains German text and table formatting and rejects scr
   const edited=embedPublished(fixture,[{id:'card:Stadt:0:answer',hash:'abc',html:'Ich wohne hier.'}],{revision:'one'});
   const again=embedPublished(edited.html,[{id:'card:Stadt:0:answer',hash:'abc',html:'Ich wohne dort.'}],{revision:'two'});
   assert.equal(again.html.split('id="study-published-edits"').length-1,1);assert.equal(readPublished(again.html).patches[0].html,'Ich wohne dort.');
+});
+
+test('Owner reload reads the latest GitHub revision while Pages is still stale',async t=>{
+ const app=await setup(t),session=await app.login();app.stalePublic();
+ const first=await app.request('/api/admin/publish',{method:'POST',headers:app.headers(session),body:JSON.stringify({path:'/deutsche-Spiele/pruefung/a2.html',revision:null,patches:[{id:'u0',hash:'abc',html:'First save'}]})});assert.equal(first.status,200);const saved=await first.json();
+ const reload=await app.request('/deutsche-Spiele/pruefung/a2.html',{headers:{Cookie:session.cookie}});const html=await reload.text();assert.equal(readPublished(html).revision,saved.revision);assert(html.includes('First save'));assert.equal(reload.headers.get('cache-control'),'no-store');
+ const second=await app.request('/api/admin/publish',{method:'POST',headers:app.headers(session),body:JSON.stringify({path:'/deutsche-Spiele/pruefung/a2.html',revision:readPublished(html).revision,patches:[{id:'u0',hash:'abc',html:'Second save'}]})});assert.equal(second.status,200);assert.equal(app.writes(),2);
 });

@@ -3,7 +3,16 @@
   function grid(table){const rows=[...table.rows],map=[],positions=new Map();rows.forEach((row,r)=>{map[r]||=[];let c=0;for(const cell of row.cells){while(map[r][c])c++;const rs=cell.rowSpan||1,cs=cell.colSpan||1;positions.set(cell,{r,c,rs,cs});for(let y=r;y<r+rs;y++){map[y]||=[];for(let x=c;x<c+cs;x++)map[y][x]=cell;}c+=cs;}});return{rows,map,positions,width:Math.max(0,...map.map(r=>r.length))};}
   function rectangle(table,a,b){const g=grid(table),x=g.positions.get(a),y=g.positions.get(b);if(!x||!y||a.parentElement.parentElement!==b.parentElement.parentElement)return null;const top=Math.min(x.r,y.r),left=Math.min(x.c,y.c),bottom=Math.max(x.r+x.rs,y.r+y.rs),right=Math.max(x.c+x.cs,y.c+y.cs),cells=new Set();for(let r=top;r<bottom;r++)for(let c=left;c<right;c++){const cell=g.map[r]?.[c],p=g.positions.get(cell);if(!p||p.r<top||p.c<left||p.r+p.rs>bottom||p.c+p.cs>right)return null;cells.add(cell);}return{top,left,bottom,right,cells:[...cells],first:g.map[top][left]};}
   const toggleMode=(modes,key)=>{const next={...modes,[key]:!modes[key]};if(next[key]){if(key==='clear'){next.bold=false;next.highlight=false;}else next.clear=false;}return next;};
-  if(typeof module!=='undefined')module.exports={grid,rectangle,toggleMode};
+  function mergePatches(published,drafts,resolve){
+    const merged=new Map();
+    for(const patch of [...published,...drafts]){
+      const unit=resolve(patch),value=unit?{...patch,id:unit.id,hash:unit.hash}:patch;
+      const key=unit?'unit:'+unit.id:'unmatched:'+patch.id+':'+patch.hash;
+      merged.set(key,value);
+    }
+    return merged;
+  }
+  if(typeof module!=='undefined')module.exports={grid,rectangle,toggleMode,mergePatches};
   if(typeof window==='undefined'||!window.StudyEditor||window.StudyEditor.canEdit===false)return;
   const app=window.StudyEditor;let active=false,anchor=null,selected=[],range=null,history=[],cursor=0,timer,dirty=false,leaving=false;
   Object.defineProperty(app,'isEditing',{get:()=>active});
@@ -38,12 +47,16 @@
   let publishing=false;
   async function publish(){
     if(publishing||!app.admin?.authenticated)return;
-    snapshot();document.dispatchEvent(new Event('study-game-view-save'));publishing=true;const publishButton=toolbarButtons.get('Publish');publishButton.disabled=true;say('Publishing the original content…');
+    const publishButton=toolbarButtons.get('Publish');
+    const position={x:scrollX,y:scrollY,panels:[...document.querySelectorAll('[data-deal-card],[data-card-result]')].map(element=>({element,top:element.scrollTop,left:element.scrollLeft}))};
+    publishing=true;publishButton.disabled=true;
     try{
+      say('Publishing the original content…');snapshot();document.dispatchEvent(new Event('study-game-view-save'));
       const draftPatches=patchesNow();
       if(draftPatches.some(p=>!app.resolve(p)))throw Error('Some saved edits no longer match the current lesson. Export a backup so they can be reviewed before publishing.');
-      const merged=new Map([...app.publishedPatches,...draftPatches].map(p=>[p.id,p]));
-      const response=await fetch(app.admin.api+'/publish',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Study-CSRF':app.admin.csrf},body:JSON.stringify({path:location.pathname,revision:app.publishedRevision,patches:[...merged.values()]})});
+      localStorage.setItem(app.storageKey,JSON.stringify(draftPatches));
+      const merged=mergePatches(app.publishedPatches,draftPatches,app.resolve);
+      const response=await fetch(app.admin.api+'/publish',{signal:AbortSignal.timeout(60000),method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Study-CSRF':app.admin.csrf},body:JSON.stringify({path:location.pathname,revision:app.publishedRevision,patches:[...merged.values()]})});
       const result=await response.json();
       if(response.status===401){
         try{localStorage.setItem(app.storageKey,JSON.stringify(draftPatches));app.patches=draftPatches;savedState=state();dirty=false;saveView();}
@@ -51,12 +64,17 @@
         say('Your sign-in expired. Your draft is saved. Sign in again to continue editing this page.');
         const login=document.createElement('a');login.className='editor-sign-in';login.textContent='Sign in again →';login.href='/auth/login?return='+encodeURIComponent(location.pathname+location.search+location.hash);login.addEventListener('click',()=>{try{sessionStorage.setItem(app.storageKey+':resume','true');}catch{}leaving=true;});status.append(' ',login);return;
       }
+      if(response.status===409){
+        localStorage.setItem(app.storageKey,JSON.stringify(draftPatches));app.patches=draftPatches;savedState=state();dirty=false;saveView();
+        say('A newer version exists. Your edits are saved in this browser. Load the latest version, then Publish again.');
+        const reload=document.createElement('button');reload.type='button';reload.textContent='Load latest version →';reload.addEventListener('click',()=>{sessionStorage.setItem(app.storageKey+':resume','true');leaving=true;location.reload();});status.append(' ',reload);return;
+      }
       if(!response.ok)throw Error(result.error||'Publishing failed.');
       app.publishedRevision=result.revision;app.publishedPatches=result.patches;app.patches=[];app.applied=0;
-      const position={x:scrollX,y:scrollY,panels:[...document.querySelectorAll('[data-deal-card],[data-card-result]')].map(element=>({element,top:element.scrollTop,left:element.scrollLeft}))};
-      for(const patch of result.patches){const unit=app.resolve(patch);if(unit&&!unit.transient){unit.element.innerHTML=app.clean(patch.html);unit.original=unit.element.innerHTML;}}
+      for(const patch of result.patches){const unit=app.resolve(patch);if(unit&&!unit.transient){const html=app.clean(patch.html);if(unit.element.innerHTML!==html)unit.element.innerHTML=html;unit.original=unit.element.innerHTML;}}
       app.refreshProxies?.();document.dispatchEvent(new Event('study-cards-refresh'));editable();savedState=state();dirty=false;
-      requestAnimationFrame(()=>{for(const panel of position.panels){panel.element.scrollTop=panel.top;panel.element.scrollLeft=panel.left;}window.scrollTo({left:position.x,top:position.y,behavior:'instant'});});
+      const restorePosition=()=>{for(const panel of position.panels){panel.element.scrollTop=panel.top;panel.element.scrollLeft=panel.left;}window.scrollTo({left:position.x,top:position.y,behavior:'instant'});};
+      requestAnimationFrame(()=>{restorePosition();requestAnimationFrame(restorePosition);});
       try{localStorage.removeItem(app.storageKey);}catch{}
       say('Published to GitHub. The public website will update after deployment.');
       if(result.commitUrl&&/^https:\/\/github\.com\//.test(result.commitUrl)){const link=document.createElement('a');link.href=result.commitUrl;link.target='_blank';link.rel='noopener';link.textContent=' View saved version ↗';status.append(link);}

@@ -120,6 +120,16 @@ export function createAdminServer(config, { fetchImpl = fetch, pages = JSON.pars
       if(upstream.origin!==new URL(config.site).origin || !upstream.pathname.startsWith(config.prefix))throw new ApiError(400,'Invalid page path.');
       // Serve large public media directly from Pages, keeping the admin service lightweight.
       if(/\.(?:pdf|mp3|mp4|wav|ogg|png|jpe?g|webp|gif|svg|ico|css|js|woff2?)$/i.test(upstream.pathname))return redirect(res,upstream.href);
+      // The editor must read the same revision that Publish writes. Pages can
+      // lag behind a successful commit and otherwise cause repeated conflicts.
+      const ownerSession=session(req), editableFile=pagePath(url.pathname);
+      if(req.method==='GET' && ownerSession && editableFile){
+        const current=await github.file(editableFile,ownerSession.token);
+        if(current.encoding!=='base64' || typeof current.content!=='string')throw new ApiError(502,'Could not read the latest lesson.');
+        const context={authenticated:true,csrf:ownerSession.csrf,user:ownerSession.user,api:'/api/admin'};
+        const html=Buffer.from(current.content,'base64').toString('utf8').replace('</head>','<script type="application/json" id="study-admin-context">'+jsonForHtml(context)+'</script></head>');
+        res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Content-Security-Policy':"frame-ancestors 'none'; object-src 'none'; base-uri 'self'"});return res.end(html);
+      }
       const headers={};if(req.headers.range)headers.Range=req.headers.range;
       const response=await fetchImpl(upstream.href,{method:req.method,headers,redirect:'error',signal:AbortSignal.timeout(30000)});
       const type=response.headers.get('content-type') || 'application/octet-stream';
