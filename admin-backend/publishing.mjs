@@ -42,7 +42,7 @@ export function validatePatches(values) {
   if (!Array.isArray(values) || values.length > 3000) throw new Error('Too many edits');
   const seen = new Set();
   return values.map(value => {
-    if (!value || typeof value.id !== 'string' || !/^(?:u\d+|card:[^\s<>]{1,400})$/.test(value.id)
+    if (!value || typeof value.id !== 'string' || !/^(?:u\d+|card:[^\s<>]{1,400}|topic:lesson-[a-f\d]{12}:\d+)$/.test(value.id)
       || typeof value.hash !== 'string' || !/^[a-z\d]{1,20}$/.test(value.hash)
       || typeof value.html !== 'string' || Buffer.byteLength(value.html) > 1024 * 1024) throw new Error('Invalid edit');
     if (seen.has(value.id)) throw new Error('Duplicate edit');

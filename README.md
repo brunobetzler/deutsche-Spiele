@@ -73,10 +73,14 @@ Run `node tests/performance-budget.test.cjs` and `node tests/study-tables.test.c
 
 The owner-authenticated editor backend and deployment instructions are in [admin-backend/README.md](admin-backend/README.md). Browser drafts remain recoverable; public edits require GitHub owner authentication and an explicit Publish action.
 
-## Topic navigation
+## Topic pages and migration
 
-The homepage starts with Themen; Grammatik and Prüfung remain separate, and Lernweg preserves the chapter order. Topic cards link to the original chapter sections so published edits and word-specific constructions stay in one place.
+The live site has three destinations: Themen, Grammatik and Prüfung. The fifteen pages in `themen/` and seven pages in `grammatik/` contain the actual lessons. Every section has one primary home; secondary topic associations link to that same home. Published notes remain on the active topic page.
 
-Assignments live in `assets/data/topic-catalog.json`. Each chapter section has one registry entry with its source anchor, content kind and one or more contextual topics. General grammar sections may belong only to a grammar group. Assign new sections by communicative context rather than isolated keywords. Add topic title translations in the same registry.
+Assignments live in `assets/data/topic-catalog.json`. Choose a primary topic by communicative context, followed by any useful secondary topics. General rules use a grammar group. Vocabulary constructions and Achtung notes stay with their words.
 
-Run `node sync-topics.cjs` after adding or renaming chapter sections; it also rebuilds the topic catalog and fails on missing or stale assignments. `node scripts/build-topic-catalog.cjs` rebuilds only the catalog. Run `node tests/topic-catalog.test.cjs` to check coverage, source links and stable output. Vocabulary examples remain in `assets/data/study/`; do not copy lessons into the catalog.
+The original chapter HTML and `assets/data/study/` remain internal build inputs to preserve all original material. Chapter URLs redirect to the matching new section, and the compatibility script copies matching browser drafts to stable topic unit IDs while retaining the old draft for recovery. Unmatched drafts stop navigation and offer an export. The active editor allowlist excludes chapter sources.
+
+Install the existing build-time parser with `npm ci --prefix admin-backend --ignore-scripts` if needed; no parser runs in the browser. After intentional source edits, run `node scripts/build-study-tables.cjs` and `node sync-topics.cjs`. Synchronization builds topic pages, the homepage and direct links. It preserves each active page's published metadata and fails on unassigned content or an unresolved migrated note. Never overwrite that metadata with a source-only render.
+
+Run `node tests/topic-pages.test.cjs`, `node tests/chapter-redirect.test.cjs` and `node tests/topic-catalog.test.cjs` alongside the standard data, integrity, navigation, table and performance checks. The migration manifest is `assets/data/topic-migration.json`.

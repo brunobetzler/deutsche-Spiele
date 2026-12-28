@@ -98,3 +98,7 @@ test('Owner reload reads the latest GitHub revision while Pages is still stale',
  const reload=await app.request('/deutsche-Spiele/pruefung/a2.html',{headers:{Cookie:session.cookie}});const html=await reload.text();assert.equal(readPublished(html).revision,saved.revision);assert(html.includes('First save'));assert.equal(reload.headers.get('cache-control'),'no-store');
  const second=await app.request('/api/admin/publish',{method:'POST',headers:app.headers(session),body:JSON.stringify({path:'/deutsche-Spiele/pruefung/a2.html',revision:readPublished(html).revision,patches:[{id:'u0',hash:'abc',html:'Second save'}]})});assert.equal(second.status,200);assert.equal(app.writes(),2);
 });
+
+test('Migrated topic units retain owner publishing support',()=>{
+ const id='topic:lesson-123456789abc:17';const saved=embedPublished(fixture,[{id,hash:'abc',html:'Grüße <mark>bleiben</mark>'}]);assert.equal(readPublished(saved.html).patches[0].id,id);assert.equal(readPublished(saved.html).patches[0].html,'Grüße <mark>bleiben</mark>');assert.throws(()=>embedPublished(fixture,[{id:'topic:invalid',hash:'abc',html:'Bad ID'}]));
+});

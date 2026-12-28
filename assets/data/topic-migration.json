@@ -1,0 +1,2186 @@
+{
+  "version": 1,
+  "pages": [
+    "themen/person.html",
+    "themen/wohnen.html",
+    "themen/alltag.html",
+    "themen/essen.html",
+    "themen/gesundheit.html",
+    "themen/lernen.html",
+    "themen/arbeit.html",
+    "themen/reisen.html",
+    "themen/feste.html",
+    "themen/gefuehle.html",
+    "themen/medien.html",
+    "themen/natur.html",
+    "themen/verwaltung.html",
+    "themen/kultur.html",
+    "themen/sprache.html",
+    "grammatik/verben.html",
+    "grammatik/satzbau.html",
+    "grammatik/nomen.html",
+    "grammatik/praepositionen.html",
+    "grammatik/pronomen.html",
+    "grammatik/vergleiche.html",
+    "grammatik/gebrauch.html"
+  ],
+  "sections": [
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-arbeit-group",
+      "target": "themen/arbeit.html#lesson-51451f918834",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 11
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-studium-group",
+      "target": "themen/lernen.html#lesson-608d563682f7",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-kultur-group",
+      "target": "themen/kultur.html#lesson-3d1b62447531",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-freizeit-group",
+      "target": "themen/reisen.html#lesson-d6e75f9cdd5c",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-medien-group",
+      "target": "themen/medien.html#lesson-ab8a8c0489fd",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-alltag-group",
+      "target": "themen/alltag.html#lesson-07fe1d1787e3",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-6",
+      "target": "grammatik/praepositionen.html#lesson-d858e6cc81cf",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 20
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-7",
+      "target": "themen/arbeit.html#lesson-87db027a291e",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 6
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-8",
+      "target": "themen/medien.html#lesson-bf2f6dae5f7f",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 14
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-9",
+      "target": "themen/arbeit.html#lesson-8b4933e30433",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-10",
+      "target": "themen/arbeit.html#lesson-e166bc712f9c",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-11",
+      "target": "themen/lernen.html#lesson-d5b29e56fb82",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-12",
+      "target": "themen/arbeit.html#lesson-55d4a2fb24a4",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-13",
+      "target": "themen/kultur.html#lesson-dfab33703898",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-14",
+      "target": "themen/medien.html#lesson-21018f8b66ef",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-15",
+      "target": "themen/alltag.html#lesson-d2702db93d24",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-urlaub-group",
+      "target": "themen/natur.html#lesson-0d00638ecc37",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-gepaeck-group",
+      "target": "themen/reisen.html#lesson-c63e127584ce",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-hotel-group",
+      "target": "themen/reisen.html#lesson-fb0322c9df6c",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-verkehr-group",
+      "target": "themen/reisen.html#lesson-d32ec1519ed5",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-orientierung-group",
+      "target": "themen/reisen.html#lesson-cf5cd8163513",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-wetter-group",
+      "target": "themen/natur.html#lesson-328894482003",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-alltag-group",
+      "target": "themen/reisen.html#lesson-668d3c15bc03",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-7",
+      "target": "themen/sprache.html#lesson-d78b8a70a9ec",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-8",
+      "target": "themen/reisen.html#lesson-7e539af1e084",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-9",
+      "target": "themen/reisen.html#lesson-adfc82acf4c0",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-10",
+      "target": "themen/reisen.html#lesson-d2ff873ac3b6",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-11",
+      "target": "themen/reisen.html#lesson-598db83e952e",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-12",
+      "target": "themen/reisen.html#lesson-e62b86e9f797",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-13",
+      "target": "themen/reisen.html#lesson-46da3bc6175d",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-14",
+      "target": "themen/natur.html#lesson-ef7caf98d29d",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-15",
+      "target": "themen/natur.html#lesson-67cde9e3504f",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-kleidung-group",
+      "target": "themen/essen.html#lesson-1ae678762fcb",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-beratung-group",
+      "target": "themen/essen.html#lesson-af1df804f2c0",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-geschaefte-group",
+      "target": "themen/essen.html#lesson-c429a443dbfa",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-online-group",
+      "target": "themen/essen.html#lesson-d0df2e2d39c1",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-waren-group",
+      "target": "themen/essen.html#lesson-e067fcf42eca",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-design-group",
+      "target": "themen/essen.html#lesson-4d938e6e65b2",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-alltag-group",
+      "target": "themen/gefuehle.html#lesson-582e03d3a706",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 13
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-7",
+      "target": "themen/essen.html#lesson-f4dbebb442b4",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 12
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-8",
+      "target": "themen/sprache.html#lesson-38f1c1d8537f",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 10
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-9",
+      "target": "themen/reisen.html#lesson-c872ed165a13",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-10",
+      "target": "grammatik/nomen.html#lesson-def79e177afe",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 10
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-11",
+      "target": "themen/essen.html#lesson-49536428026c",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-12",
+      "target": "themen/essen.html#lesson-ab4148b0bf51",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 14
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-13",
+      "target": "themen/gefuehle.html#lesson-190af6cc9544",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 14
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-14",
+      "target": "grammatik/satzbau.html#lesson-c48e75e8dcd4",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 16
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-15",
+      "target": "themen/essen.html#lesson-228645a536a6",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-16",
+      "target": "themen/essen.html#lesson-247e339751e4",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-17",
+      "target": "themen/essen.html#lesson-f5de1329ee61",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-18",
+      "target": "themen/essen.html#lesson-11b801d989af",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-19",
+      "target": "themen/essen.html#lesson-f20a2a54d495",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-20",
+      "target": "themen/essen.html#lesson-a2a391fab3f6",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-21",
+      "target": "themen/essen.html#lesson-70600168c37d",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#lernwortschatz-vorstellen-group",
+      "target": "themen/person.html#lesson-4871b4e5d4ce",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#lernwortschatz-begrüssen-group",
+      "target": "themen/person.html#lesson-af94edd42a7d",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#lernwortschatz-herkunft-group",
+      "target": "themen/reisen.html#lesson-9ca71987c0ba",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#lernwortschatz-lernen-group",
+      "target": "themen/lernen.html#lesson-8b9c16017739",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#lernwortschatz-alltag-group",
+      "target": "themen/gefuehle.html#lesson-b568d7929186",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-5",
+      "target": "grammatik/pronomen.html#lesson-a9cdd538bbd1",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 8
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-6",
+      "target": "themen/medien.html#lesson-5045b46f0d25",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 6
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-7",
+      "target": "themen/sprache.html#lesson-9aa7930ea6f0",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 13
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-8",
+      "target": "themen/sprache.html#lesson-7b90bccccdbd",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 6
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-9",
+      "target": "themen/sprache.html#lesson-1a2924270ef2",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 10
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-10",
+      "target": "themen/person.html#lesson-e198658715dd",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 33
+    },
+    {
+      "source": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-11",
+      "target": "themen/gefuehle.html#lesson-d144fa68046a",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 11
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-beruf-group",
+      "target": "themen/arbeit.html#lesson-bfe62158f725",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-freizeit-group",
+      "target": "themen/person.html#lesson-b7d3e88548c6",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-zeit-group",
+      "target": "themen/alltag.html#lesson-104f04ecd994",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-angaben-group",
+      "target": "themen/person.html#lesson-5823707166ea",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-kurs-group",
+      "target": "themen/lernen.html#lesson-981d55c43372",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-alltag-group",
+      "target": "themen/alltag.html#lesson-b80248a8f5c0",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 11
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-6",
+      "target": "themen/verwaltung.html#lesson-2337ddab5283",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-7",
+      "target": "themen/sprache.html#lesson-eb5268ad4935",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-8",
+      "target": "themen/sprache.html#lesson-86f90b5aa90c",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-9",
+      "target": "themen/sprache.html#lesson-07c077707d29",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-10",
+      "target": "themen/sprache.html#lesson-de368373d5b3",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-11",
+      "target": "themen/sprache.html#lesson-f370b0eb44b1",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 11
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-12",
+      "target": "grammatik/praepositionen.html#lesson-436db104f676",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-13",
+      "target": "themen/sprache.html#lesson-360d762017b6",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 8
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-14",
+      "target": "themen/reisen.html#lesson-d8494ae08ab7",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 27
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-15",
+      "target": "themen/gefuehle.html#lesson-fa7d8731df90",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 22
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-16",
+      "target": "themen/sprache.html#lesson-d80a54fab7c2",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 16
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-17",
+      "target": "grammatik/satzbau.html#lesson-00240839ae43",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 24
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-18",
+      "target": "themen/essen.html#lesson-8605c77c4118",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-19",
+      "target": "themen/lernen.html#lesson-d7a584ca3fed",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-20",
+      "target": "themen/sprache.html#lesson-80d520068458",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-21",
+      "target": "themen/reisen.html#lesson-d5e6eca1db66",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-22",
+      "target": "themen/reisen.html#lesson-3395218a4d22",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-23",
+      "target": "themen/sprache.html#lesson-0d7f12584601",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-24",
+      "target": "themen/sprache.html#lesson-891e575d378c",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-25",
+      "target": "themen/arbeit.html#lesson-8c702be743cb",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-26",
+      "target": "grammatik/nomen.html#lesson-5c323557e95f",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-27",
+      "target": "grammatik/nomen.html#lesson-f07ddfaf68f9",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-28",
+      "target": "themen/alltag.html#lesson-5fde9fb049fb",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-29",
+      "target": "themen/verwaltung.html#lesson-e8ff70be9af9",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 14
+    },
+    {
+      "source": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-30",
+      "target": "themen/sprache.html#lesson-adff9f81581b",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-kurs-group",
+      "target": "themen/lernen.html#lesson-7736afa3152f",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-stadt-group",
+      "target": "themen/reisen.html#lesson-8dbc3e9b6b0a",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-verkehr-group",
+      "target": "themen/reisen.html#lesson-7e099b4671a3",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-kultur-group",
+      "target": "themen/kultur.html#lesson-3ac2f68161ad",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-zeit-group",
+      "target": "themen/natur.html#lesson-9cc173b140bb",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-freizeit-group",
+      "target": "themen/alltag.html#lesson-afd76fd4cce2",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-6",
+      "target": "grammatik/gebrauch.html#lesson-dc753cb0f57e",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-7",
+      "target": "grammatik/verben.html#lesson-675cae17aedc",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-8",
+      "target": "themen/sprache.html#lesson-21beca5040f0",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-9",
+      "target": "themen/kultur.html#lesson-6efcabee3a48",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-10",
+      "target": "grammatik/praepositionen.html#lesson-1a26cb9a0124",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-11",
+      "target": "themen/sprache.html#lesson-305ceda57a3a",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-12",
+      "target": "themen/natur.html#lesson-5aed8551b846",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-13",
+      "target": "themen/reisen.html#lesson-b0b11c365c44",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-14",
+      "target": "themen/sprache.html#lesson-b1ca8574b903",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-15",
+      "target": "themen/reisen.html#lesson-1be4826c80f4",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-16",
+      "target": "themen/reisen.html#lesson-e07d087c2bb1",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#lernwortschatz-lebensmittel-group",
+      "target": "themen/essen.html#lesson-9d5d5679f0fa",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#lernwortschatz-einkauf-group",
+      "target": "themen/essen.html#lesson-f10fc49b3e8d",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#lernwortschatz-mahlzeiten-group",
+      "target": "themen/essen.html#lesson-57bdc6b3b2b8",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#lernwortschatz-zubereiten-group",
+      "target": "themen/essen.html#lesson-032c5b3ad9e8",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#lernwortschatz-lernen-group",
+      "target": "themen/lernen.html#lesson-842a42e1d35f",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-5",
+      "target": "themen/essen.html#lesson-1ac6233a4e11",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-6",
+      "target": "themen/sprache.html#lesson-f802f7d3e6c3",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-7",
+      "target": "themen/sprache.html#lesson-a1c361f00bd2",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-8",
+      "target": "themen/sprache.html#lesson-31221c0b24af",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-9",
+      "target": "grammatik/nomen.html#lesson-a3bd3a270f46",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-10",
+      "target": "themen/essen.html#lesson-240f743fa1c8",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-11",
+      "target": "themen/essen.html#lesson-8c4c27347931",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-12",
+      "target": "themen/essen.html#lesson-a0d3b10dd1e4",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-13",
+      "target": "themen/essen.html#lesson-56010dd86a5f",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 8
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-14",
+      "target": "themen/essen.html#lesson-c44bdd9705df",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-15",
+      "target": "themen/wohnen.html#lesson-905a2fe259c4",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-16",
+      "target": "themen/essen.html#lesson-0600b74312c0",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-17",
+      "target": "themen/essen.html#lesson-cf020a247a56",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 10
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-18",
+      "target": "themen/essen.html#lesson-717ea7d70f20",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 8
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-19",
+      "target": "themen/essen.html#lesson-99a33626c266",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 8
+    },
+    {
+      "source": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-20",
+      "target": "themen/essen.html#lesson-644f03201225",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-familie-group",
+      "target": "themen/person.html#lesson-d26ae4b564d5",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-uhrzeit-group",
+      "target": "themen/alltag.html#lesson-4319df5f05d9",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-termine-group",
+      "target": "themen/alltag.html#lesson-cf07620959cd",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-alltag-group",
+      "target": "themen/lernen.html#lesson-7437af4a2ce0",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-freizeit-group",
+      "target": "themen/feste.html#lesson-51d527639787",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-reden-group",
+      "target": "themen/gefuehle.html#lesson-68a3cef66060",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-6",
+      "target": "themen/person.html#lesson-5ccf8e1549f5",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-7",
+      "target": "themen/arbeit.html#lesson-53846d071567",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-8",
+      "target": "themen/alltag.html#lesson-8b73a964c1da",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-9",
+      "target": "themen/alltag.html#lesson-5d8dcaeead70",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-10",
+      "target": "themen/person.html#lesson-f8d0e03064ff",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-11",
+      "target": "themen/kultur.html#lesson-7ed12a14f581",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-12",
+      "target": "themen/alltag.html#lesson-7c59e904d030",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 11
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#lernwortschatz-freizeit-group",
+      "target": "themen/alltag.html#lesson-d13ec7eb5e06",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#lernwortschatz-feiern-group",
+      "target": "themen/feste.html#lesson-6cfecdcc6bb0",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#lernwortschatz-restaurant-group",
+      "target": "themen/essen.html#lesson-855c2e7c0364",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 11
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#lernwortschatz-tisch-group",
+      "target": "themen/essen.html#lesson-dae11b07c1e4",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#lernwortschatz-alltag-group",
+      "target": "themen/alltag.html#lesson-08b235186517",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-5",
+      "target": "themen/reisen.html#lesson-8dec8ff1112a",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-6",
+      "target": "themen/reisen.html#lesson-7b6eb418747d",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 8
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-7",
+      "target": "grammatik/verben.html#lesson-a5a7f0c5b5d1",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-8",
+      "target": "grammatik/verben.html#lesson-61ced0eb7d23",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-9",
+      "target": "themen/feste.html#lesson-43ac483c874d",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-10",
+      "target": "themen/medien.html#lesson-ae5dcf5767fd",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-11",
+      "target": "themen/essen.html#lesson-867007745f68",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#lernwortschatz-arbeit-group",
+      "target": "themen/arbeit.html#lesson-db96f4e926eb",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#lernwortschatz-medien-group",
+      "target": "themen/medien.html#lesson-8ab243e748e7",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#lernwortschatz-post-group",
+      "target": "themen/verwaltung.html#lesson-3cb7d59d3781",
+      "kind": "reading",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#lernwortschatz-kontakte-group",
+      "target": "themen/medien.html#lesson-6f494a0e1baa",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#lernwortschatz-reden-group",
+      "target": "themen/gefuehle.html#lesson-3adb9af585bf",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 15
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-5",
+      "target": "themen/arbeit.html#lesson-835003bfcab3",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 22
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-6",
+      "target": "grammatik/nomen.html#lesson-0729ac4cb46e",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-7",
+      "target": "grammatik/satzbau.html#lesson-0f37115da018",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-8",
+      "target": "themen/sprache.html#lesson-019f26625dcc",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-9",
+      "target": "themen/verwaltung.html#lesson-ff0d324fb568",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 6
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-10",
+      "target": "themen/medien.html#lesson-5fcd0d3a545f",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-11",
+      "target": "themen/medien.html#lesson-28ed86783799",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-12",
+      "target": "grammatik/nomen.html#lesson-24eceb83eb04",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-13",
+      "target": "themen/sprache.html#lesson-5aa079557cf6",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-14",
+      "target": "grammatik/nomen.html#lesson-f7c77774e5c2",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-15",
+      "target": "grammatik/nomen.html#lesson-e95c59c8ca92",
+      "kind": "grammar",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-16",
+      "target": "themen/medien.html#lesson-1c6c2a81a51d",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-17",
+      "target": "themen/verwaltung.html#lesson-76b1099b7f17",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-18",
+      "target": "themen/medien.html#lesson-84fa5ac2965e",
+      "kind": "reading",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-19",
+      "target": "themen/kultur.html#lesson-605d6dd662d4",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-20",
+      "target": "themen/medien.html#lesson-7fb47438dca2",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-fitness-group",
+      "target": "themen/gesundheit.html#lesson-f66b56583f3c",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-angaben-group",
+      "target": "themen/gesundheit.html#lesson-0c70bbffbacd",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-koerper-group",
+      "target": "themen/gesundheit.html#lesson-8424898bb8d4",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-unfall-group",
+      "target": "themen/gesundheit.html#lesson-8bcdc2642cd3",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-arzt-group",
+      "target": "themen/gesundheit.html#lesson-33d2c9b7ec0a",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 11
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-alltag-group",
+      "target": "themen/gefuehle.html#lesson-b14234ae3bb0",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 11
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-6",
+      "target": "themen/gesundheit.html#lesson-48a039c52ac3",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-7",
+      "target": "themen/gesundheit.html#lesson-b5ba57461f74",
+      "kind": "expressions",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-8",
+      "target": "themen/gesundheit.html#lesson-ada8cb667846",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-9",
+      "target": "themen/person.html#lesson-e6a1d20c0bbd",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-10",
+      "target": "themen/gesundheit.html#lesson-95ee0e7a2cbc",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-11",
+      "target": "themen/gesundheit.html#lesson-038de2be7b70",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-12",
+      "target": "themen/gesundheit.html#lesson-3c9ca87e8c74",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-13",
+      "target": "themen/gesundheit.html#lesson-bd8d4ac6e5af",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-wohnen-group",
+      "target": "themen/wohnen.html#lesson-e2b560291399",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-beschreiben-group",
+      "target": "themen/wohnen.html#lesson-d9d656677c07",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 9
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-moebel-group",
+      "target": "themen/wohnen.html#lesson-bc6b15ad0680",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-mieten-group",
+      "target": "themen/wohnen.html#lesson-40f26074c583",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-position-group",
+      "target": "themen/wohnen.html#lesson-e4753e13d252",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 7
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-farben-group",
+      "target": "themen/wohnen.html#lesson-9dba637e4f12",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-alltag-group",
+      "target": "themen/wohnen.html#lesson-94331d157bcd",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 11
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-7",
+      "target": "themen/wohnen.html#lesson-b6b1e2ebd00c",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-8",
+      "target": "themen/wohnen.html#lesson-7b14e37369ae",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 2
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-9",
+      "target": "themen/wohnen.html#lesson-7e7811ca2f78",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-10",
+      "target": "themen/wohnen.html#lesson-c3edb3a0b707",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-11",
+      "target": "themen/wohnen.html#lesson-1ef1642e3cb8",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 4
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-12",
+      "target": "themen/wohnen.html#lesson-a62c885f607f",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 3
+    },
+    {
+      "source": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-13",
+      "target": "themen/wohnen.html#lesson-0085cbb15ee2",
+      "kind": "vocabulary",
+      "level": "A1",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#lernwortschatz-weil-gruende-group",
+      "target": "grammatik/satzbau.html#lesson-162bcd2d0d2d",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#lernwortschatz-wahlen-politik-group",
+      "target": "themen/kultur.html#lesson-6e1c41dce383",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#lernwortschatz-telefonnummern-group",
+      "target": "themen/medien.html#lesson-d5d432845396",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-3",
+      "target": "themen/natur.html#lesson-15be5f1b7ff8",
+      "kind": "reading",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#reisen-mit-mama",
+      "target": "themen/reisen.html#lesson-e6b427c1009a",
+      "kind": "reading",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#transkription-kurznachrichten",
+      "target": "themen/medien.html#lesson-ebba0f77dc67",
+      "kind": "reading",
+      "level": "A2",
+      "units": 13
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#uebung-4",
+      "target": "themen/person.html#lesson-34adcdb87f7c",
+      "kind": "reading",
+      "level": "A2",
+      "units": 14
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#tag2-julia",
+      "target": "themen/feste.html#lesson-a1b77b0aa267",
+      "kind": "reading",
+      "level": "A2",
+      "units": 7
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#tag2-dialog-14",
+      "target": "themen/alltag.html#lesson-8655559bcf98",
+      "kind": "reading",
+      "level": "A2",
+      "units": 10
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#tag2-dialog-16",
+      "target": "themen/reisen.html#lesson-6987227891d1",
+      "kind": "reading",
+      "level": "A2",
+      "units": 8
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-10",
+      "target": "themen/person.html#lesson-a3f3ed29b84d",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 10
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-11",
+      "target": "themen/wohnen.html#lesson-2af3799b01df",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 8
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-12",
+      "target": "themen/alltag.html#lesson-fc38337a4204",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 10
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-13",
+      "target": "themen/essen.html#lesson-9df5c0c8c46c",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 10
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-14",
+      "target": "themen/lernen.html#lesson-2272e6ff4efa",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 6
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-15",
+      "target": "themen/sprache.html#lesson-7b122d49f8c6",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 12
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#seit-perfekt-praesens",
+      "target": "grammatik/verben.html#lesson-5150c3b53684",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#erst-bedeutungen",
+      "target": "themen/sprache.html#lesson-7b8a15b6a5cd",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 2
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-18",
+      "target": "themen/sprache.html#lesson-69730f732f17",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 2
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#uebung-6",
+      "target": "grammatik/verben.html#lesson-7a8160a5e307",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 4
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#uebung-7",
+      "target": "grammatik/nomen.html#lesson-8c0d5108b77e",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_1.html#uebung-8",
+      "target": "grammatik/nomen.html#lesson-560efb5567f5",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 4
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-anweisungen-group",
+      "target": "themen/lernen.html#lesson-d740841fb5c0",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-berufe-group",
+      "target": "themen/arbeit.html#lesson-cbb5bcb3f615",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 7
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-studium-group",
+      "target": "themen/lernen.html#lesson-6c9a944e3da9",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 7
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-kommunikation-group",
+      "target": "themen/gefuehle.html#lesson-772daac9c03e",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 11
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-alltag-group",
+      "target": "themen/alltag.html#lesson-8d86f340678c",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 11
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-modalverben-group",
+      "target": "grammatik/verben.html#lesson-b3e21edc60ee",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-schule-group",
+      "target": "themen/lernen.html#lesson-53573304d3d7",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 14
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-7",
+      "target": "grammatik/nomen.html#lesson-20e4d0934e5a",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 10
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#vier-schulwege-im-vergleich",
+      "target": "themen/lernen.html#lesson-45ada6c6801f",
+      "kind": "reading",
+      "level": "A2",
+      "units": 17
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#erinnerungen-an-die-schule",
+      "target": "themen/lernen.html#lesson-df9394682083",
+      "kind": "reading",
+      "level": "A2",
+      "units": 43
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#larissa-weg-zur-universitaet",
+      "target": "themen/lernen.html#lesson-6d277be047f0",
+      "kind": "reading",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#transkription-nach-der-schule",
+      "target": "themen/lernen.html#lesson-360c7200dbf0",
+      "kind": "reading",
+      "level": "A2",
+      "units": 48
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#tag2-jonas",
+      "target": "themen/lernen.html#lesson-24c9f1a02f54",
+      "kind": "reading",
+      "level": "A2",
+      "units": 4
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#tag2-dialog-15",
+      "target": "themen/lernen.html#lesson-fc5fc82347cc",
+      "kind": "reading",
+      "level": "A2",
+      "units": 6
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#wenig-und-verstaerkungen",
+      "target": "grammatik/vergleiche.html#lesson-53857ba384b6",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#treffen-mit-oder-ohne-sich",
+      "target": "themen/alltag.html#lesson-40566e57d489",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 6
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-16",
+      "target": "themen/lernen.html#lesson-306b9ee70c84",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-17",
+      "target": "themen/gesundheit.html#lesson-727c349d9480",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 2
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-18",
+      "target": "themen/arbeit.html#lesson-020a2edfb24c",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 2
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-19",
+      "target": "themen/lernen.html#lesson-70576125daeb",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 2
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-20",
+      "target": "themen/lernen.html#lesson-0efc96a3a5bd",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 16
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-21",
+      "target": "themen/arbeit.html#lesson-86c0052ad4ca",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 8
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-22",
+      "target": "themen/person.html#lesson-ec308b55c907",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#lehre-wortfamilie",
+      "target": "themen/lernen.html#lesson-2e2ac62cca70",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 4
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#in-nairobi-deutsch-lernen",
+      "target": "themen/lernen.html#lesson-7197a0878d63",
+      "kind": "reading",
+      "level": "A2",
+      "units": 4
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_2.html#nach-der-schulzeit-livia-email",
+      "target": "themen/lernen.html#lesson-0207640fd182",
+      "kind": "reading",
+      "level": "A2",
+      "units": 15
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#lernwortschatz-telefon-und-bitten-group",
+      "target": "themen/medien.html#lesson-3f62f1a7760a",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 7
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#lernwortschatz-termine-und-besprechungen-group",
+      "target": "themen/alltag.html#lesson-ae9ea7367f68",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 7
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#lernwortschatz-hoffnung-und-angebote-group",
+      "target": "themen/alltag.html#lesson-dc27ff35ea2c",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#immer-und-ueberall",
+      "target": "themen/medien.html#lesson-e0b6a2721e0c",
+      "kind": "reading",
+      "level": "A2",
+      "units": 41
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#telefonische-nachrichten",
+      "target": "themen/medien.html#lesson-6b5944603dd3",
+      "kind": "reading",
+      "level": "A2",
+      "units": 32
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#wie-hat-dir-der-film-gefallen",
+      "target": "themen/medien.html#lesson-ebb4c4aff21f",
+      "kind": "reading",
+      "level": "A2",
+      "units": 2
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#handy-weg-beim-essen",
+      "target": "themen/essen.html#lesson-5acbf6b52130",
+      "kind": "reading",
+      "level": "A2",
+      "units": 2
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#das-mache-ich-am-liebsten",
+      "target": "themen/medien.html#lesson-00260222a0a1",
+      "kind": "reading",
+      "level": "A2",
+      "units": 30
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#gespraech-online-umfrage",
+      "target": "themen/medien.html#lesson-9b96209d6944",
+      "kind": "reading",
+      "level": "A2",
+      "units": 31
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#wortschatz-geraete",
+      "target": "themen/medien.html#lesson-ec05d9655626",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#wortschatz-aktivitaeten",
+      "target": "themen/medien.html#lesson-418ce2286b3a",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 7
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#wortschatz-vergleichen",
+      "target": "grammatik/gebrauch.html#lesson-796f65374540",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 9
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#wortschatz-arbeit",
+      "target": "themen/arbeit.html#lesson-9f7f54066048",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#wortschatz-meinung",
+      "target": "themen/medien.html#lesson-cd8d69aff57d",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 9
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#wortschatz-filme",
+      "target": "themen/medien.html#lesson-907257609482",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 9
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#wortschatz-gefuehle",
+      "target": "themen/gefuehle.html#lesson-e96617f8ef3a",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 11
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#indefinitpronomen-personen-dinge-mengen",
+      "target": "grammatik/gebrauch.html#lesson-4e4e6f7fd0e1",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 25
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#medien-verben",
+      "target": "themen/medien.html#lesson-9bfd0ece4357",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 2
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#vergleich-und-zustand",
+      "target": "grammatik/vergleiche.html#lesson-6796b5989f79",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 2
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#interview-medien-im-alltag",
+      "target": "themen/medien.html#lesson-0c1f3854c4f4",
+      "kind": "reading",
+      "level": "A2",
+      "units": 13
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#medien-vergleichen",
+      "target": "themen/medien.html#lesson-51a11e5e8e97",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 23
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#medien-bewerten-und-auswaehlen",
+      "target": "themen/medien.html#lesson-326ab16be9d2",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 14
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#lernalltag-vergleichen",
+      "target": "themen/lernen.html#lesson-f674cd995d21",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 18
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#zeitformen-im-dass-satz",
+      "target": "grammatik/satzbau.html#lesson-c7d97c6c1c51",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#du-arme-du-armer",
+      "target": "themen/gefuehle.html#lesson-0f7c7b061b77",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#neuigkeiten-und-nachrichten",
+      "target": "themen/medien.html#lesson-3dd29a4493ce",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 2
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#ort-und-richtung",
+      "target": "themen/reisen.html#lesson-e04bc9a892fd",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#jede-oder-alle",
+      "target": "grammatik/pronomen.html#lesson-c31e6d060f4d",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 4
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#stadt-und-dienstleistungen",
+      "target": "themen/reisen.html#lesson-a8c8b7673d36",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 47
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#komparativ-ohne-vergleich",
+      "target": "grammatik/vergleiche.html#lesson-7036540ef57c",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 6
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#dauer-mit-lang",
+      "target": "themen/sprache.html#lesson-da5147fc4be4",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 4
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-ereignisse-group",
+      "target": "themen/feste.html#lesson-3f4e762dfbd1",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-glueckwuensche-group",
+      "target": "themen/feste.html#lesson-fbbbcca4583e",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 7
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-gefuehle-group",
+      "target": "themen/gefuehle.html#lesson-0c2d79af3397",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 9
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-austausch-group",
+      "target": "themen/gefuehle.html#lesson-cd19c6b7e3a6",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-umgebung-group",
+      "target": "themen/reisen.html#lesson-0b8fdb39adf6",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 13
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-verabredungen-group",
+      "target": "themen/alltag.html#lesson-337453712e90",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-service-group",
+      "target": "themen/essen.html#lesson-913e92f66a57",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-konzerte-group",
+      "target": "themen/kultur.html#lesson-cee849998e9a",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-gesundheit-group",
+      "target": "themen/gesundheit.html#lesson-3433af1d7236",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-wetter-group",
+      "target": "themen/natur.html#lesson-69b13bb0a407",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 7
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-landleben-group",
+      "target": "themen/natur.html#lesson-1cb26958dadc",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-essen-group",
+      "target": "themen/essen.html#lesson-dd6816646695",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-arbeit-group",
+      "target": "themen/arbeit.html#lesson-20ff66c022c0",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 7
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-unterlagen-group",
+      "target": "themen/verwaltung.html#lesson-3ee1ddb73d25",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-traeume-group",
+      "target": "themen/gefuehle.html#lesson-38ecfcf862a2",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 5
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#kapitel4-wenn",
+      "target": "grammatik/satzbau.html#lesson-987cbcc7bce0",
+      "kind": "grammar",
+      "level": "A2",
+      "units": 3
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#kapitel4-reaktionen",
+      "target": "themen/gefuehle.html#lesson-a08dc4f00f79",
+      "kind": "vocabulary",
+      "level": "A2",
+      "units": 12
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#kapitel4-nachrichten-lesen",
+      "target": "themen/natur.html#lesson-e64dbd729f58",
+      "kind": "reading",
+      "level": "A2",
+      "units": 63
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#kapitel4-herbst-berge",
+      "target": "themen/natur.html#lesson-468c00a212cd",
+      "kind": "reading",
+      "level": "A2",
+      "units": 26
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_4.html#kapitel4-beruf-muellmann",
+      "target": "themen/arbeit.html#lesson-aa7dac057c8b",
+      "kind": "reading",
+      "level": "A2",
+      "units": 36
+    }
+  ],
+  "migratedPatches": 15
+}

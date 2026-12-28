@@ -20,17 +20,6 @@
     'nicht_oder_kein.html': 'Negation Verneinung',
     'vokale_lang_oder_kurz.html': 'pronunciation vowels'
   };
-  const chapterEntries = () => {
-    const tiles = new Map([...document.querySelectorAll('.chapter-link')].map(link => [link.getAttribute('href'), link]));
-    return (window.CHAPTER_TOPIC_INDEX || []).flatMap(chapter => {
-      const tile = tiles.get(chapter.href);
-      const number = Number(chapter.file.match(/KAPITEL_?(\d+)/i)?.[1] || 0);
-      const title = tile?.querySelector('h3')?.textContent.trim() || chapter.file;
-      const context = chapter.level + ' · Kapitel ' + number + ' · ' + title;
-      return [['grammar','Grammatik & Hinweise'],['reference','Wortschatz']].flatMap(([key,category]) =>
-        chapter[key].map(title => ({title,context,href:chapter.href,category})));
-    });
-  };
   const grammarEntries = () => [...document.querySelectorAll('#grammar .reference-link')].map(link => ({
     title: link.querySelector('h3').textContent.trim(),
     context: link.querySelector('p')?.textContent.trim() || '',
@@ -47,7 +36,7 @@
     const clear = card.querySelector('button');
     const status = card.querySelector('[role="status"]');
     const results = card.querySelector('ul');
-    const getEntries = card.dataset.searchKind === 'topics' ? chapterEntries : grammarEntries;
+    const getEntries = grammarEntries;
     let index;
     invalidate.push(() => { index = undefined; });
     const render = () => {
@@ -87,7 +76,7 @@
   // Re-index after local edits; search result rendering is outside these sources.
   if (typeof MutationObserver !== 'undefined') {
     const observer = new MutationObserver(() => invalidate.forEach(reset => reset()));
-    document.querySelectorAll('#grammar .grammar-groups, .chapters-section').forEach(source => {
+    document.querySelectorAll('#grammar .grammar-groups, .chapter-grammar-catalog').forEach(source => {
       observer.observe(source, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['href'] });
     });
   }

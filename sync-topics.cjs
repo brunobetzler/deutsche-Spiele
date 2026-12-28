@@ -33,4 +33,6 @@ writeIfChanged(path.join(root, 'assets/data/chapter-topics.js'), 'window.CHAPTER
 console.log('Synchronized both topic categories for all chapters.');
 
 // Keep the thematic view synchronized without copying lesson content.
+require('./scripts/build-topic-pages.cjs');
 require('./scripts/build-topic-catalog.cjs');
+require('./scripts/rewrite-topic-links.cjs');

@@ -14,7 +14,7 @@ for(const g of d.groups){
   }
 }
 assert(html.includes('id="kapitel4-wenn"')&&html.includes('id="kapitel4-reaktionen"'));
-assert(fs.readFileSync('index.html','utf8').includes('href="'+d.chapter+'"'));
+assert(fs.readFileSync('index.html','utf8').includes('href="themen/gefuehle.html"'));
 console.log('A2 chapter 4: all 150 entries, fifteen contextual groups, German/English examples and homepage link verified.');
 
 assert.equal(d.readingMessages.texts.length,6);
