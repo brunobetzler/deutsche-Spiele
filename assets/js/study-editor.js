@@ -21,7 +21,7 @@
   const toolbarButtons=new Map();
   const actions=document.createElement('div');actions.className='study-editor-actions';bar.append(actions);
   const status=document.createElement('p');status.className='study-editor-status';status.setAttribute('role','status');
-  const help=document.createElement('p');help.className='study-editor-help';help.textContent='Type to rewrite · Double-click a topic title · Shift-click cells → Merge. '+(app.admin?.authenticated?'Save draft stays in this browser. Publish updates the original website.':'Local drafts stay in this browser. Sign in on the admin site to publish.');bar.append(status,help);document.body.append(bar);
+  const help=document.createElement('p');help.className='study-editor-help';help.textContent='Type to rewrite · Double-click a topic title · Shift-click cells → Merge. '+(app.admin?.authenticated?'Save draft stays in this browser. Publish updates the original website.':'Local drafts stay in this browser. Sign in on the admin site to publish.');bar.prepend(status);bar.append(help);document.body.append(bar);
   const say=text=>{status.textContent=text;updateButtons();};
   function updateButtons(){if(!toolbarButtons.size)return;toolbarButtons.get('Bold')?.setAttribute('aria-pressed',String(paintModes.bold));toolbarButtons.get('Highlight')?.setAttribute('aria-pressed',String(paintModes.highlight));toolbarButtons.get('Clear style')?.setAttribute('aria-pressed',String(paintModes.clear));document.body.classList.toggle('study-editor-paint',paintModes.bold||paintModes.highlight||paintModes.clear);toolbarButtons.get('Undo')?.toggleAttribute('disabled',cursor<=0);toolbarButtons.get('Redo')?.toggleAttribute('disabled',cursor>=history.length-1);toolbarButtons.get('Merge cells')?.classList.toggle('editor-ready',selected.length>1);}
   function serialize(unit){if(unit.transient)return unit.original;const copy=unit.element.cloneNode(true);for(const e of [copy,...copy.querySelectorAll('*')]){for(const a of [...e.attributes])if(/^data-editor/.test(a.name)||['contenteditable','data-study-page-hidden'].includes(a.name))e.removeAttribute(a.name);e.classList.remove('editor-cell-selected','study-column-header');if(!e.getAttribute('class'))e.removeAttribute('class');if(!e.getAttribute('style'))e.removeAttribute('style');}return copy.innerHTML;}
@@ -49,7 +49,7 @@
     if(publishing||!app.admin?.authenticated)return;
     const publishButton=toolbarButtons.get('Publish');
     const position={x:scrollX,y:scrollY,panels:[...document.querySelectorAll('[data-deal-card],[data-card-result]')].map(element=>({element,top:element.scrollTop,left:element.scrollLeft}))};
-    publishing=true;publishButton.disabled=true;
+    publishing=true;publishButton.disabled=true;publishButton.textContent='Publishing…';
     try{
       say('Publishing the original content…');snapshot();document.dispatchEvent(new Event('study-game-view-save'));
       const draftPatches=patchesNow();
@@ -57,6 +57,7 @@
       localStorage.setItem(app.storageKey,JSON.stringify(draftPatches));
       const merged=mergePatches(app.publishedPatches,draftPatches,app.resolve);
       const response=await fetch(app.admin.api+'/publish',{signal:AbortSignal.timeout(60000),method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-Study-CSRF':app.admin.csrf},body:JSON.stringify({path:location.pathname,revision:app.publishedRevision,patches:[...merged.values()]})});
+      if(!response.headers.get('content-type')?.includes('application/json'))throw Error('The server is restarting or unavailable. Please try Publish again shortly.');
       const result=await response.json();
       if(response.status===401){
         try{localStorage.setItem(app.storageKey,JSON.stringify(draftPatches));app.patches=draftPatches;savedState=state();dirty=false;saveView();}
@@ -78,8 +79,8 @@
       try{localStorage.removeItem(app.storageKey);}catch{}
       say('Published to GitHub. The public website will update after deployment.');
       if(result.commitUrl&&/^https:\/\/github\.com\//.test(result.commitUrl)){const link=document.createElement('a');link.href=result.commitUrl;link.target='_blank';link.rel='noopener';link.textContent=' View saved version ↗';status.append(link);}
-    }catch(error){say(error.message+' Your draft is still here; use Export backup to keep it.');}
-    finally{publishing=false;publishButton.disabled=false;}
+    }catch(error){say((error.name==='TimeoutError'?'The server took too long to respond. Try Publish again shortly.':error.message)+' Your draft is still here; use Export backup to keep it.');}
+    finally{publishing=false;publishButton.disabled=false;publishButton.textContent='Publish';}
   }
   async function signOut(){
     snapshot();if(dirty&&!confirm('Sign out without saving these changes? Export a backup first if you want to keep them.'))return;
