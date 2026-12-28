@@ -37,7 +37,10 @@
     href: link.getAttribute('href'),
     category: [...link.closest('.reference-group').querySelector('.reference-group-heading h3').childNodes].map(node => node.textContent.trim()).filter(Boolean).join(' · '),
     aliases: aliases[link.getAttribute('href').split('/').pop()] || ''
-  }));
+  })).concat([...document.querySelectorAll('.chapter-grammar-catalog [data-catalog-item]')].map(item=>({
+    title:item.querySelector('strong').textContent.trim(),context:item.dataset.level+' · '+(item.querySelector('.catalog-source')?.textContent||'Kapitel'),
+    href:item.querySelector('a').getAttribute('href'),category:'Grammatik & Wortgebrauch',aliases:item.dataset.search
+  })));
   const invalidate = [];
   document.querySelectorAll('.hub-search-card').forEach(card => {
     const input = card.querySelector('input');

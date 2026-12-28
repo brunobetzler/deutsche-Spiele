@@ -72,3 +72,11 @@ Run `node tests/performance-budget.test.cjs` and `node tests/study-tables.test.c
 # Owner publishing
 
 The owner-authenticated editor backend and deployment instructions are in [admin-backend/README.md](admin-backend/README.md). Browser drafts remain recoverable; public edits require GitHub owner authentication and an explicit Publish action.
+
+## Topic navigation
+
+The homepage starts with Themen; Grammatik and Prüfung remain separate, and Lernweg preserves the chapter order. Topic cards link to the original chapter sections so published edits and word-specific constructions stay in one place.
+
+Assignments live in `assets/data/topic-catalog.json`. Each chapter section has one registry entry with its source anchor, content kind and one or more contextual topics. General grammar sections may belong only to a grammar group. Assign new sections by communicative context rather than isolated keywords. Add topic title translations in the same registry.
+
+Run `node sync-topics.cjs` after adding or renaming chapter sections; it also rebuilds the topic catalog and fails on missing or stale assignments. `node scripts/build-topic-catalog.cjs` rebuilds only the catalog. Run `node tests/topic-catalog.test.cjs` to check coverage, source links and stable output. Vocabulary examples remain in `assets/data/study/`; do not copy lessons into the catalog.

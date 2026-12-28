@@ -109,7 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
     ['wortschatz', 'Wortschatz & Beispiele', 'Vocabulary & examples'],
     ['texte', 'Texte & Lesen', 'Texts & readings'],
     ['grammatik', 'Grammatik & Hinweise', 'Grammar & notes'],
-    ['themen', 'Themen', 'Topics'],
+    ['themen', 'Ausdrücke & Hinweise', 'Expressions & usage notes'],
     ['gespraeche', 'Gespräche', 'Conversations']
   ];
   const firstPopulatedIndex = Math.max(0, labels.findIndex(([key]) => panels[key].length || topicLinks[key].length));

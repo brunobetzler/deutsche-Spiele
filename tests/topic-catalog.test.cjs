@@ -1,0 +1,9 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),cp=require('node:child_process');
+const {inventory}=require('../scripts/lib/topic-catalog.cjs'),{normalize}=require('../assets/js/topic-catalog.js'),data=require('../assets/data/topic-catalog.json');
+const sections=inventory(),keys=new Set(sections.map(s=>s.key)),html=fs.readFileSync('index.html','utf8');assert.equal(new Set(data.entries.map(e=>e.key)).size,sections.length);assert.equal(data.entries.length,sections.length);
+for(const e of data.entries){assert(keys.has(e.key));assert(e.topics.length||e.kind==='grammar','Non-grammar content needs a contextual topic');if(e.kind==='grammar')assert(data.grammarGroups.some(g=>g.id===e.grammarGroup));assert(html.includes('href="'+e.key.replaceAll('&','&amp;').replaceAll('"','&quot;')+'"'),e.key);}
+for(const t of data.topics){assert(html.includes('id="thema-'+t.id+'"'));assert(data.entries.some(e=>e.topics.includes(t.id)));for(const ref of t.grammar)assert(fs.existsSync('references/'+ref+'.html'));const [file,id]=t.exam.split('#');assert(fs.readFileSync(file,'utf8').includes('id="'+id+'"'));}
+assert.equal(normalize('Größe kümmern'),normalize('GROSSE kummern'));
+const collector=sections.find(s=>s.title==='Mein Beruf: Müllmann'),alpine=sections.find(s=>s.title==='Herbst in den Bergen!');assert(data.entries.find(e=>e.key===collector.key).topics.includes('arbeit'));assert(data.entries.find(e=>e.key===alpine.key).topics.includes('natur'));
+const before=fs.readFileSync('index.html','utf8'),mtime=fs.statSync('index.html').mtimeMs;cp.execFileSync(process.execPath,['scripts/build-topic-catalog.cjs']);assert.equal(fs.readFileSync('index.html','utf8'),before);assert.equal(fs.statSync('index.html').mtimeMs,mtime);
+assert(!fs.readFileSync('assets/js/topic-catalog.js','utf8').includes('fetch('));console.log('Topic catalog: complete source coverage, contextual assignments, reference/exam links, accent search and stable offline build verified.');

@@ -31,3 +31,6 @@ index = index.replace(/(<article class="chapter-tile"><a class="chapter-link" hr
 writeIfChanged(indexPath, index);
 writeIfChanged(path.join(root, 'assets/data/chapter-topics.js'), 'window.CHAPTER_TOPIC_INDEX=' + JSON.stringify(chapterIndex) + ';\n');
 console.log('Synchronized both topic categories for all chapters.');
+
+// Keep the thematic view synchronized without copying lesson content.
+require('./scripts/build-topic-catalog.cjs');

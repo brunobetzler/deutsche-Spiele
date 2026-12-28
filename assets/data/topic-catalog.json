@@ -1,0 +1,2370 @@
+{
+  "topics": [
+    {
+      "id": "person",
+      "title": "Person & Familie",
+      "titleEn": "Personal life & family",
+      "grammar": [
+        "german_verb_conjugation_reference",
+        "kasus_adjektivendungen"
+      ],
+      "exam": "pruefung/a2.html#teil2-kindheit"
+    },
+    {
+      "id": "wohnen",
+      "title": "Wohnen & Haushalt",
+      "titleEn": "Housing & household",
+      "grammar": [
+        "praepositionen",
+        "kasus_adjektivendungen"
+      ],
+      "exam": "pruefung/a2.html#teil2-wohnen"
+    },
+    {
+      "id": "alltag",
+      "title": "Alltag & Freizeit",
+      "titleEn": "Daily life & leisure",
+      "grammar": [
+        "german_verb_conjugation_reference",
+        "satzbau"
+      ],
+      "exam": "pruefung/a2.html#teil2-freizeit"
+    },
+    {
+      "id": "essen",
+      "title": "Essen & Einkaufen",
+      "titleEn": "Food & shopping",
+      "grammar": [
+        "kasus_adjektivendungen",
+        "komparativ_superlativ"
+      ],
+      "exam": "pruefung/a2.html#teil1-woerter-suchen"
+    },
+    {
+      "id": "gesundheit",
+      "title": "Gesundheit & Körper",
+      "titleEn": "Health & body",
+      "grammar": [
+        "imperativ",
+        "german_verb_conjugation_reference"
+      ],
+      "exam": "pruefung/a2.html#teil2-gesundheit"
+    },
+    {
+      "id": "lernen",
+      "title": "Schule & Deutschlernen",
+      "titleEn": "School & learning German",
+      "grammar": [
+        "satzbau",
+        "german_verb_conjugation_reference"
+      ],
+      "exam": "pruefung/a2.html#teil2-deutschunterricht"
+    },
+    {
+      "id": "arbeit",
+      "title": "Arbeit & Beruf",
+      "titleEn": "Work & careers",
+      "grammar": [
+        "german_verb_conjugation_reference",
+        "satzbau"
+      ],
+      "exam": "pruefung/a2.html#teil2-traumberuf"
+    },
+    {
+      "id": "reisen",
+      "title": "Reisen & Verkehr",
+      "titleEn": "Travel & transport",
+      "grammar": [
+        "praepositionen",
+        "german_verb_conjugation_reference"
+      ],
+      "exam": "pruefung/a2.html#teil1-woerter-suchen"
+    },
+    {
+      "id": "feste",
+      "title": "Feste & Einladungen",
+      "titleEn": "Celebrations & invitations",
+      "grammar": [
+        "kasus_adjektivendungen",
+        "satzbau"
+      ],
+      "exam": "pruefung/a2.html#teil2-geburtstag"
+    },
+    {
+      "id": "gefuehle",
+      "title": "Gefühle & Beziehungen",
+      "titleEn": "Feelings & relationships",
+      "grammar": [
+        "satzbau",
+        "german_verb_conjugation_reference"
+      ],
+      "exam": "pruefung/a2.html#teil2-karte1-streit"
+    },
+    {
+      "id": "medien",
+      "title": "Medien & Kommunikation",
+      "titleEn": "Media & communication",
+      "grammar": [
+        "satzbau",
+        "praepositionen"
+      ],
+      "exam": "pruefung/a2.html#teil2-musik"
+    },
+    {
+      "id": "natur",
+      "title": "Natur & Wetter",
+      "titleEn": "Nature & weather",
+      "grammar": [
+        "komparativ_superlativ",
+        "satzbau"
+      ],
+      "exam": "pruefung/a2.html#teil1-woerter-suchen"
+    },
+    {
+      "id": "verwaltung",
+      "title": "Geld, Post & Behörden",
+      "titleEn": "Money, post & administration",
+      "grammar": [
+        "kasus_adjektivendungen",
+        "imperativ"
+      ],
+      "exam": "pruefung/a2.html#teil1-woerter-suchen"
+    },
+    {
+      "id": "kultur",
+      "title": "Gesellschaft & Kultur",
+      "titleEn": "Society & culture",
+      "grammar": [
+        "praepositionen",
+        "satzbau"
+      ],
+      "exam": "pruefung/a2.html#teil2-musik"
+    },
+    {
+      "id": "sprache",
+      "title": "Sprache & Verständigung",
+      "titleEn": "Language & understanding",
+      "grammar": [
+        "satzbau",
+        "modalpartikeln"
+      ],
+      "exam": "pruefung/a2.html#teil1-woerter-suchen"
+    }
+  ],
+  "entries": [
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-arbeit-group",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-studium-group",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-kultur-group",
+      "topics": [
+        "kultur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-freizeit-group",
+      "topics": [
+        "reisen",
+        "person",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-medien-group",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#lernwortschatz-alltag-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-6",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "praepositionen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-7",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-8",
+      "topics": [
+        "medien"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-9",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-10",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-11",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-12",
+      "topics": [
+        "arbeit",
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-13",
+      "topics": [
+        "kultur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-14",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-15",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-urlaub-group",
+      "topics": [
+        "natur",
+        "reisen",
+        "kultur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-gepaeck-group",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-hotel-group",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-verkehr-group",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-orientierung-group",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-wetter-group",
+      "topics": [
+        "natur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#lernwortschatz-alltag-group",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-7",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-8",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-9",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-10",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-11",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-12",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-13",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-14",
+      "topics": [
+        "natur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html#kapitel-thema-15",
+      "topics": [
+        "natur",
+        "kultur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-kleidung-group",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-beratung-group",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-geschaefte-group",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-online-group",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-waren-group",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-design-group",
+      "topics": [
+        "essen",
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#lernwortschatz-alltag-group",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-7",
+      "topics": [
+        "essen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-8",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-9",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-10",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-11",
+      "topics": [
+        "essen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-12",
+      "topics": [
+        "essen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-13",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-14",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "grammar",
+      "grammarGroup": "satzbau"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-15",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-16",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-17",
+      "topics": [
+        "essen",
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-18",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-19",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-20",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html#kapitel-thema-21",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#lernwortschatz-vorstellen-group",
+      "topics": [
+        "person",
+        "verwaltung"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#lernwortschatz-begrüssen-group",
+      "topics": [
+        "person"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#lernwortschatz-herkunft-group",
+      "topics": [
+        "reisen",
+        "person"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#lernwortschatz-lernen-group",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#lernwortschatz-alltag-group",
+      "topics": [
+        "gefuehle",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-5",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "pronomen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-6",
+      "topics": [
+        "medien"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-7",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-8",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-9",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-10",
+      "topics": [
+        "person"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_1_Guten_Tag.html#kapitel-thema-11",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-beruf-group",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-freizeit-group",
+      "topics": [
+        "person",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-zeit-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-angaben-group",
+      "topics": [
+        "person",
+        "verwaltung"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-kurs-group",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#lernwortschatz-alltag-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-6",
+      "topics": [
+        "verwaltung"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-7",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-8",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-9",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-10",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-11",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-12",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "praepositionen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-13",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-14",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-15",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-16",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-17",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "satzbau"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-18",
+      "topics": [
+        "essen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-19",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-20",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-21",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-22",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-23",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-24",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-25",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-26",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-27",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-28",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-29",
+      "topics": [
+        "verwaltung"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html#kapitel-thema-30",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-kurs-group",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-stadt-group",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-verkehr-group",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-kultur-group",
+      "topics": [
+        "kultur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-zeit-group",
+      "topics": [
+        "natur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#lernwortschatz-freizeit-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-6",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "gebrauch"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-7",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "verben"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-8",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-9",
+      "topics": [
+        "kultur"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-10",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "praepositionen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-11",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-12",
+      "topics": [
+        "natur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-13",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-14",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-15",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_3_In_Hamburg.html#kapitel-thema-16",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#lernwortschatz-lebensmittel-group",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#lernwortschatz-einkauf-group",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#lernwortschatz-mahlzeiten-group",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#lernwortschatz-zubereiten-group",
+      "topics": [
+        "essen",
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#lernwortschatz-lernen-group",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-5",
+      "topics": [
+        "essen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-6",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-7",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-8",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-9",
+      "topics": [
+        "essen"
+      ],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-10",
+      "topics": [
+        "essen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-11",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-12",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-13",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-14",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-15",
+      "topics": [
+        "wohnen",
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-16",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-17",
+      "topics": [
+        "essen",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-18",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-19",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_4_Guten_Appetit.html#kapitel-thema-20",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-familie-group",
+      "topics": [
+        "person"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-uhrzeit-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-termine-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-alltag-group",
+      "topics": [
+        "lernen",
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-freizeit-group",
+      "topics": [
+        "feste",
+        "kultur",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#lernwortschatz-reden-group",
+      "topics": [
+        "gefuehle",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-6",
+      "topics": [
+        "person",
+        "alltag"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-7",
+      "topics": [
+        "arbeit",
+        "lernen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-8",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-9",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-10",
+      "topics": [
+        "person"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-11",
+      "topics": [
+        "kultur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_5_Alltag_und_Familie.html#kapitel-thema-12",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#lernwortschatz-freizeit-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#lernwortschatz-feiern-group",
+      "topics": [
+        "feste"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#lernwortschatz-restaurant-group",
+      "topics": [
+        "essen",
+        "verwaltung"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#lernwortschatz-tisch-group",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#lernwortschatz-alltag-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-5",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-6",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-7",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "verben"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-8",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "verben"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-9",
+      "topics": [
+        "feste"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-10",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html#kapitel-thema-11",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#lernwortschatz-arbeit-group",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#lernwortschatz-medien-group",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#lernwortschatz-post-group",
+      "topics": [
+        "verwaltung"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#lernwortschatz-kontakte-group",
+      "topics": [
+        "medien",
+        "sprache"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#lernwortschatz-reden-group",
+      "topics": [
+        "gefuehle",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-5",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-6",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-7",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "satzbau"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-8",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-9",
+      "topics": [
+        "verwaltung"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-10",
+      "topics": [
+        "medien"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-11",
+      "topics": [
+        "medien",
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-12",
+      "topics": [
+        "medien"
+      ],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-13",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-14",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-15",
+      "topics": [
+        "feste"
+      ],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-16",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-17",
+      "topics": [
+        "verwaltung"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-18",
+      "topics": [
+        "medien",
+        "verwaltung"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-19",
+      "topics": [
+        "kultur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_7_Arbeitsalltag.html#kapitel-thema-20",
+      "topics": [
+        "medien",
+        "sprache"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-fitness-group",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-angaben-group",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-koerper-group",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-unfall-group",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-arzt-group",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#lernwortschatz-alltag-group",
+      "topics": [
+        "gefuehle",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-6",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-7",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-8",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-9",
+      "topics": [
+        "person",
+        "verwaltung"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-10",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-11",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-12",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_8_Fit_und_Gesund.html#kapitel-thema-13",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-wohnen-group",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-beschreiben-group",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-moebel-group",
+      "topics": [
+        "wohnen",
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-mieten-group",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-position-group",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-farben-group",
+      "topics": [
+        "wohnen",
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#lernwortschatz-alltag-group",
+      "topics": [
+        "wohnen",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-7",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-8",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-9",
+      "topics": [
+        "wohnen",
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-10",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-11",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-12",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A1/KAPITEL_9_Meine_Wohnung.html#kapitel-thema-13",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#lernwortschatz-weil-gruende-group",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "satzbau"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#lernwortschatz-wahlen-politik-group",
+      "topics": [
+        "kultur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#lernwortschatz-telefonnummern-group",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-3",
+      "topics": [
+        "natur"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#reisen-mit-mama",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#transkription-kurznachrichten",
+      "topics": [
+        "medien"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#uebung-4",
+      "topics": [
+        "person",
+        "medien"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#tag2-julia",
+      "topics": [
+        "feste",
+        "lernen",
+        "reisen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#tag2-dialog-14",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#tag2-dialog-16",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-10",
+      "topics": [
+        "person"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-11",
+      "topics": [
+        "wohnen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-12",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-13",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-14",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-15",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#seit-perfekt-praesens",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "verben"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#erst-bedeutungen",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#kapitel-thema-18",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#uebung-6",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "verben"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#uebung-7",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_1.html#uebung-8",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-anweisungen-group",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-berufe-group",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-studium-group",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-kommunikation-group",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-alltag-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-modalverben-group",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "verben"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#lernwortschatz-schule-group",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-7",
+      "topics": [
+        "medien",
+        "alltag"
+      ],
+      "kind": "grammar",
+      "grammarGroup": "nomen"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#vier-schulwege-im-vergleich",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#erinnerungen-an-die-schule",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#larissa-weg-zur-universitaet",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#transkription-nach-der-schule",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#tag2-jonas",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#tag2-dialog-15",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#wenig-und-verstaerkungen",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "vergleiche"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#treffen-mit-oder-ohne-sich",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-16",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-17",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-18",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-19",
+      "topics": [
+        "lernen",
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-20",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-21",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#kapitel-thema-22",
+      "topics": [
+        "person"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#lehre-wortfamilie",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#in-nairobi-deutsch-lernen",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_2.html#nach-der-schulzeit-livia-email",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#lernwortschatz-telefon-und-bitten-group",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#lernwortschatz-termine-und-besprechungen-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#lernwortschatz-hoffnung-und-angebote-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#immer-und-ueberall",
+      "topics": [
+        "medien",
+        "alltag"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#telefonische-nachrichten",
+      "topics": [
+        "medien"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#wie-hat-dir-der-film-gefallen",
+      "topics": [
+        "medien"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#handy-weg-beim-essen",
+      "topics": [
+        "essen"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#das-mache-ich-am-liebsten",
+      "topics": [
+        "medien",
+        "alltag"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#gespraech-online-umfrage",
+      "topics": [
+        "medien"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#wortschatz-geraete",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#wortschatz-aktivitaeten",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#wortschatz-vergleichen",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "gebrauch"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#wortschatz-arbeit",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#wortschatz-meinung",
+      "topics": [
+        "medien",
+        "gefuehle"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#wortschatz-filme",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#wortschatz-gefuehle",
+      "topics": [
+        "gefuehle",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#indefinitpronomen-personen-dinge-mengen",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "gebrauch"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#medien-verben",
+      "topics": [
+        "medien"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#vergleich-und-zustand",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "vergleiche"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#interview-medien-im-alltag",
+      "topics": [
+        "medien",
+        "alltag"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#medien-vergleichen",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#medien-bewerten-und-auswaehlen",
+      "topics": [
+        "medien"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#lernalltag-vergleichen",
+      "topics": [
+        "lernen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#zeitformen-im-dass-satz",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "satzbau"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#du-arme-du-armer",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#neuigkeiten-und-nachrichten",
+      "topics": [
+        "medien"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#ort-und-richtung",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#jede-oder-alle",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "pronomen"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#stadt-und-dienstleistungen",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#komparativ-ohne-vergleich",
+      "topics": [],
+      "kind": "grammar",
+      "grammarGroup": "vergleiche"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_3.html#dauer-mit-lang",
+      "topics": [
+        "sprache"
+      ],
+      "kind": "expressions"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-ereignisse-group",
+      "topics": [
+        "feste"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-glueckwuensche-group",
+      "topics": [
+        "feste"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-gefuehle-group",
+      "topics": [
+        "gefuehle",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-austausch-group",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-umgebung-group",
+      "topics": [
+        "reisen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-verabredungen-group",
+      "topics": [
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-service-group",
+      "topics": [
+        "essen",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-konzerte-group",
+      "topics": [
+        "kultur",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-gesundheit-group",
+      "topics": [
+        "gesundheit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-wetter-group",
+      "topics": [
+        "natur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-landleben-group",
+      "topics": [
+        "natur"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-essen-group",
+      "topics": [
+        "essen"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-arbeit-group",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-unterlagen-group",
+      "topics": [
+        "verwaltung",
+        "alltag"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-traeume-group",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#kapitel4-wenn",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "grammar",
+      "grammarGroup": "satzbau"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#kapitel4-reaktionen",
+      "topics": [
+        "gefuehle"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#kapitel4-nachrichten-lesen",
+      "topics": [
+        "natur",
+        "medien",
+        "alltag"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#kapitel4-herbst-berge",
+      "topics": [
+        "natur"
+      ],
+      "kind": "reading"
+    },
+    {
+      "key": "chapters/A2/A2_KAPITEL_4.html#kapitel4-beruf-muellmann",
+      "topics": [
+        "arbeit"
+      ],
+      "kind": "reading"
+    }
+  ],
+  "grammarGroups": [
+    {
+      "id": "verben",
+      "title": "Verben & Zeitformen"
+    },
+    {
+      "id": "satzbau",
+      "title": "Satzbau & Verbindungen"
+    },
+    {
+      "id": "nomen",
+      "title": "Nomen, Artikel & Fälle"
+    },
+    {
+      "id": "praepositionen",
+      "title": "Präpositionen & Ergänzungen"
+    },
+    {
+      "id": "pronomen",
+      "title": "Pronomen & Mengen"
+    },
+    {
+      "id": "vergleiche",
+      "title": "Adjektive & Vergleiche"
+    },
+    {
+      "id": "gebrauch",
+      "title": "Bedeutung & Gebrauch"
+    }
+  ]
+}

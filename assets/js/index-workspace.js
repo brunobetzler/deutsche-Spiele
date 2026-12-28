@@ -30,11 +30,16 @@ document.addEventListener('DOMContentLoaded', () => {
   chapters.append(document.querySelector('.level-navigation'), document.querySelector('.dashboard-columns'));
   const future = document.querySelector('.future-levels');
   if (future) chapters.append(future);
-  addSearch(reference, grammarSearch); reference.append(grammar);
+  const coming=document.querySelector('.coming-levels');
+  if(coming)chapters.append(coming);
+  addSearch(reference, grammarSearch); reference.append(grammar, document.querySelector('.chapter-grammar-catalog'));
+  const topicCatalog=document.getElementById('topics');
+  main.insertBefore(topicCatalog,chapters);
   practice.append(exam); search.remove();
   window.StudyTabs.create({ navigation: nav, items: [
-    { trigger: nav.querySelector('[href="#chapters"]'), panel: chapters },
+    { trigger: nav.querySelector('[href="#topics"]'), panel: topicCatalog },
     { trigger: nav.querySelector('[href="#grammar"]'), panel: reference },
-    { trigger: nav.querySelector('[href="#exam"]'), panel: practice }
+    { trigger: nav.querySelector('[href="#exam"]'), panel: practice },
+    { trigger: nav.querySelector('[href="#chapters"]'), panel: chapters }
   ] });
 });
