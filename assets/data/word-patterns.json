@@ -826,5 +826,33 @@
     ],
     "de": "sich bewegen",
     "en": "move / be physically active"
+  },
+  {
+    "keywords": [
+      "beraten"
+    ],
+    "de": "jdn. (Akk.) beraten; jdn. bei etw. (Dat.) beraten",
+    "en": "advise someone; advise someone on or with something"
+  },
+  {
+    "keywords": [
+      "die Beratung"
+    ],
+    "de": "eine Beratung zu etw. (Dat.); eine Beratung in Anspruch nehmen",
+    "en": "advice or a consultation about something; make use of a consultation"
+  },
+  {
+    "keywords": [
+      "der Respekt"
+    ],
+    "de": "Respekt vor jdm. / etw. (Dat.) haben",
+    "en": "have respect for someone or something"
+  },
+  {
+    "keywords": [
+      "der Dienst"
+    ],
+    "de": "Dienst haben; einen Dienst übernehmen",
+    "en": "be on duty; cover or take on a shift"
   }
 ]

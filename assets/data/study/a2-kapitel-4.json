@@ -262,6 +262,22 @@
               "en": "We save a little money every month so that we can afford the trip to my sister’s wedding."
             }
           ]
+        },
+        {
+          "term": "die Überraschung, die Überraschungen",
+          "meaningEn": "surprise",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Geburtstagsfeier war eine schöne Überraschung.",
+              "en": "The birthday party was a lovely surprise."
+            },
+            {
+              "de": "Wir haben die Feier heimlich vorbereitet, damit sie eine Überraschung für unsere Mutter bleibt.",
+              "en": "We prepared the celebration secretly so that it would remain a surprise for our mother."
+            }
+          ]
         }
       ]
     },
@@ -1030,6 +1046,22 @@
               "en": "It annoys me that my flatmate does not wash the dishes even though we divided up the housework."
             }
           ]
+        },
+        {
+          "term": "in Ordnung sein",
+          "meaningEn": "to be all right; to be in order",
+          "pos": "wendungen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Keine Sorge, alles ist in Ordnung.",
+              "en": "Do not worry, everything is all right."
+            },
+            {
+              "de": "Nachdem wir über das Problem gesprochen haben, ist zwischen uns wieder alles in Ordnung.",
+              "en": "After we talked about the problem, everything is all right between us again."
+            }
+          ]
         }
       ]
     },
@@ -1514,6 +1546,38 @@
               "en": "I reserved a seat for you because the train is usually full at weekends."
             }
           ]
+        },
+        {
+          "term": "leer",
+          "meaningEn": "empty; deserted",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Am Wochenende sind die Straßen oft leer.",
+              "en": "At the weekend, the streets are often empty."
+            },
+            {
+              "de": "Als ich spät am Abend nach Hause kam, war der Bus fast leer.",
+              "en": "When I came home late in the evening, the bus was almost empty."
+            }
+          ]
+        },
+        {
+          "term": "unterwegs",
+          "meaningEn": "on the way; out and about",
+          "pos": "adverbien",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich bin noch unterwegs und komme später.",
+              "en": "I am still on my way and will arrive later."
+            },
+            {
+              "de": "Ich bin noch mit dem Zug unterwegs und gebe dir Bescheid, sobald ich angekommen bin.",
+              "en": "I am still travelling by train and will let you know as soon as I arrive."
+            }
+          ]
         }
       ]
     },
@@ -1634,6 +1698,22 @@
               "en": "Could you please send me the confirmation by email so that I can print it before the appointment?"
             }
           ]
+        },
+        {
+          "term": "der Kontakt, die Kontakte",
+          "meaningEn": "contact; connection",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe oft Kontakt mit meinen Kollegen.",
+              "en": "I am often in contact with my colleagues."
+            },
+            {
+              "de": "Auch wenn ich später in Deutschland lebe, möchte ich mit meiner Familie in Kontakt bleiben.",
+              "en": "Even if I live in Germany later, I would like to stay in touch with my family."
+            }
+          ]
         }
       ]
     },
@@ -1708,6 +1788,38 @@
             {
               "de": "Die Firma hat mir angeboten, zuerst ein Praktikum zu machen, damit ich den Beruf besser kennenlernen kann.",
               "en": "The company offered me the opportunity to do an internship first so that I can get to know the profession better."
+            }
+          ]
+        },
+        {
+          "term": "jdn. beraten (berät, hat beraten)",
+          "meaningEn": "to advise someone",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Als Verkäuferin muss ich die Kunden beraten.",
+              "en": "As a sales assistant, I have to advise customers."
+            },
+            {
+              "de": "Könnten Sie mich beraten, welches Angebot am besten zu meinem Budget passt?",
+              "en": "Could you advise me on which offer best suits my budget?"
+            }
+          ]
+        },
+        {
+          "term": "die Beratung, die Beratungen",
+          "meaningEn": "advice; consultation",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Beratung im Geschäft war sehr freundlich.",
+              "en": "The advice I received in the shop was very friendly."
+            },
+            {
+              "de": "Nach der ausführlichen Beratung habe ich mich für ein günstigeres Gerät entschieden.",
+              "en": "After the detailed consultation, I decided on a less expensive device."
             }
           ]
         }
@@ -1868,6 +1980,38 @@
             {
               "de": "Mein Arzt hat mir mehr Bewegung empfohlen, weil ich bei der Arbeit den ganzen Tag sitze.",
               "en": "My doctor recommended more physical activity because I sit all day at work."
+            }
+          ]
+        },
+        {
+          "term": "der Unfall, die Unfälle",
+          "meaningEn": "accident",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Heute Morgen gab es einen Unfall auf der Straße.",
+              "en": "There was an accident on the road this morning."
+            },
+            {
+              "de": "Nach dem Unfall musste meine Nachbarin ins Krankenhaus, aber zum Glück war sie nicht schwer verletzt.",
+              "en": "After the accident, my neighbour had to go to hospital, but fortunately she was not seriously injured."
+            }
+          ]
+        },
+        {
+          "term": "sich um jdn. / etw. kümmern",
+          "meaningEn": "to take care of someone or something",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Meine Eltern kümmern sich um ihre Kinder.",
+              "en": "My parents take care of their children."
+            },
+            {
+              "de": "Während meine Schwester arbeitet, kümmere ich mich um ihren Sohn, damit sie sich keine Sorgen machen muss.",
+              "en": "While my sister is working, I take care of her son so that she does not have to worry."
             }
           ]
         }
@@ -2132,6 +2276,254 @@
             {
               "de": "Ich war echt überrascht, dass das Essen so gut geschmeckt hat, obwohl das Restaurant ziemlich günstig ist.",
               "en": "I was really surprised that the food tasted so good even though the restaurant is quite inexpensive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-arbeit",
+      "title": "Arbeitsalltag und Anforderungen",
+      "titleEn": "Everyday work and job demands",
+      "rows": [],
+      "entries": [
+        {
+          "term": "die Arbeitszeit, die Arbeitszeiten",
+          "meaningEn": "working hours; working time",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Unsere Arbeitszeiten sind unterschiedlich.",
+              "en": "Our working hours are different."
+            },
+            {
+              "de": "Wegen meiner neuen Arbeitszeiten kann ich unter der Woche nur am Abend zum Deutschkurs gehen.",
+              "en": "Because of my new working hours, I can only attend German classes in the evening during the week."
+            }
+          ]
+        },
+        {
+          "term": "unterschiedlich",
+          "meaningEn": "different; varying",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Arbeitszeit ist in jeder Firma unterschiedlich.",
+              "en": "Working hours are different at every company."
+            },
+            {
+              "de": "Obwohl wir unterschiedliche Aufgaben haben, müssen wir im Team gut zusammenarbeiten.",
+              "en": "Although we have different tasks, we have to work well together as a team."
+            }
+          ]
+        },
+        {
+          "term": "der Unterschied, die Unterschiede",
+          "meaningEn": "difference",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Was ist der Unterschied zwischen den beiden Berufen?",
+              "en": "What is the difference between the two occupations?"
+            },
+            {
+              "de": "Der größte Unterschied zwischen den beiden Stellen ist, dass ich bei der zweiten auch am Wochenende arbeiten muss.",
+              "en": "The biggest difference between the two jobs is that I also have to work at weekends in the second one."
+            }
+          ]
+        },
+        {
+          "term": "der Dienst, die Dienste",
+          "meaningEn": "shift; duty; service",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich habe heute Dienst und arbeite bis 20 Uhr.",
+              "en": "I am on duty today and work until 8 p.m."
+            },
+            {
+              "de": "Könntest du morgen meinen Dienst übernehmen, weil ich einen wichtigen Arzttermin habe?",
+              "en": "Could you cover my shift tomorrow because I have an important medical appointment?"
+            }
+          ]
+        },
+        {
+          "term": "anstrengend",
+          "meaningEn": "tiring; demanding; strenuous",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Arbeit als Müllmann ist manchmal anstrengend.",
+              "en": "Working as a refuse collector is sometimes tiring."
+            },
+            {
+              "de": "Obwohl die Arbeit körperlich anstrengend ist, gefällt mir der Kontakt mit den Kollegen.",
+              "en": "Although the work is physically demanding, I enjoy interacting with my colleagues."
+            }
+          ]
+        },
+        {
+          "term": "die Anstrengung, die Anstrengungen",
+          "meaningEn": "effort; exertion",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Nach der Arbeit brauche ich eine Pause von der Anstrengung.",
+              "en": "After work, I need a break from the exertion."
+            },
+            {
+              "de": "Nach der körperlichen Anstrengung brauche ich eine längere Pause, bevor ich weiterarbeiten kann.",
+              "en": "After the physical exertion, I need a longer break before I can continue working."
+            }
+          ]
+        },
+        {
+          "term": "erledigen",
+          "meaningEn": "to complete; to take care of",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich muss meine Arbeit noch erledigen.",
+              "en": "I still have to finish my work."
+            },
+            {
+              "de": "Bevor ich nach Hause gehe, muss ich noch zwei dringende Aufgaben erledigen.",
+              "en": "Before I go home, I still have to complete two urgent tasks."
+            }
+          ]
+        },
+        {
+          "term": "der Müll (Singular)",
+          "meaningEn": "rubbish; waste; garbage",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Müllmänner holen den Müll jeden Morgen ab.",
+              "en": "The refuse collectors collect the rubbish every morning."
+            },
+            {
+              "de": "Bevor der Müll abgeholt wird, müssen wir Papier, Glas und Verpackungen richtig trennen.",
+              "en": "Before the rubbish is collected, we have to separate paper, glass and packaging correctly."
+            }
+          ]
+        },
+        {
+          "term": "der Respekt (Singular)",
+          "meaningEn": "respect",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir haben großen Respekt vor dieser Arbeit.",
+              "en": "We have great respect for this work."
+            },
+            {
+              "de": "Ich habe großen Respekt vor Menschen, die auch unter schwierigen Bedingungen anderen helfen.",
+              "en": "I have great respect for people who help others even under difficult conditions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-unterlagen",
+      "title": "Dokumente und Termine",
+      "titleEn": "Documents and appointments",
+      "rows": [],
+      "entries": [
+        {
+          "term": "das Dokument, die Dokumente",
+          "meaningEn": "document",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich muss das Dokument heute noch lesen.",
+              "en": "I still have to read the document today."
+            },
+            {
+              "de": "Bitte schicken Sie mir die fehlenden Dokumente, damit ich meinen Antrag rechtzeitig abgeben kann.",
+              "en": "Please send me the missing documents so that I can submit my application on time."
+            }
+          ]
+        },
+        {
+          "term": "das Formular, die Formulare",
+          "meaningEn": "form",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Sie müssen das Formular noch ausfüllen.",
+              "en": "You still have to fill in the form."
+            },
+            {
+              "de": "Wenn Sie das Formular vollständig ausgefüllt haben, können Sie es zusammen mit den Unterlagen abgeben.",
+              "en": "Once you have filled in the form completely, you can submit it together with the supporting documents."
+            }
+          ]
+        },
+        {
+          "term": "zusammenstellen (stellt zusammen, hat zusammengestellt)",
+          "meaningEn": "to compile; to put together",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich muss die Dokumente für den Termin zusammenstellen.",
+              "en": "I have to put together the documents for the appointment."
+            },
+            {
+              "de": "Für meinen Termin beim Amt habe ich alle notwendigen Unterlagen zusammengestellt.",
+              "en": "I have put together all the necessary documents for my appointment at the public office."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-4-traeume",
+      "title": "Wünsche und Träume",
+      "titleEn": "Wishes and dreams",
+      "rows": [],
+      "entries": [
+        {
+          "term": "träumen",
+          "meaningEn": "to dream",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich träume von einem schönen Urlaub.",
+              "en": "I dream of a lovely holiday."
+            },
+            {
+              "de": "Ich träume davon, später in Deutschland zu arbeiten und gleichzeitig neue Städte kennenzulernen.",
+              "en": "I dream of working in Germany later and getting to know new cities at the same time."
+            }
+          ]
+        },
+        {
+          "term": "der Traum, die Träume",
+          "meaningEn": "dream",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mein Traum ist ein guter Job mit viel Freizeit.",
+              "en": "My dream is a good job with plenty of free time."
+            },
+            {
+              "de": "Mein größter Traum ist es, einen Beruf zu finden, der mir Freude macht und genug Zeit für meine Familie lässt.",
+              "en": "My biggest dream is to find a job that I enjoy and that leaves enough time for my family."
             }
           ]
         }
