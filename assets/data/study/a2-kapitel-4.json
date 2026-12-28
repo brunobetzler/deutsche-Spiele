@@ -2696,5 +2696,95 @@
         "answer": "Richtig. Wenn der Sommer gut war und alle Kühe gesund zurückkommen, tragen sie Blumen und Glocken."
       }
     ]
+  },
+  "refuseCollectorReading": {
+    "title": "Mein Beruf: Müllmann",
+    "titleEn": "My job: refuse collector",
+    "paragraphs": [
+      [
+        "Ich bin Müllmann, das ist ein Traumberuf von vielen Kindern.",
+        "I am a refuse collector; it is a dream job for many children."
+      ],
+      [
+        "Erwachsene wählen diesen Beruf eher selten.",
+        "Adults tend to choose this occupation less often."
+      ],
+      [
+        "Aber: Besonders in einer großen Stadt ist unsere Arbeit sehr wichtig.",
+        "But our work is very important, especially in a large city."
+      ],
+      [
+        "Ohne uns gäbe es riesengroße Probleme.",
+        "Without us, there would be enormous problems."
+      ],
+      [
+        "Zum Glück haben die Leute inzwischen viel mehr Respekt vor unserer Arbeit.",
+        "Fortunately, people now have much more respect for our work."
+      ],
+      [
+        "Ich glaube, das ist so, weil die Menschen viel mehr an die Natur denken.",
+        "I think this is because people think much more about the environment."
+      ],
+      [
+        "Außerdem gibt es seit einiger Zeit eine Kampagne für unsere Arbeit.",
+        "There has also been a campaign promoting our work for some time."
+      ],
+      [
+        "Die ist informativ und gleichzeitig sehr lustig.",
+        "It is informative and very funny at the same time."
+      ],
+      [
+        "Die Leute grüßen mich und meine Kollegen jetzt oft freundlich.",
+        "People now often greet me and my colleagues warmly."
+      ],
+      [
+        "Wir merken, dass sie froh sind, dass wir uns um den Müll kümmern und alles sauber machen.",
+        "We notice that they are glad we take care of the rubbish and clean everything."
+      ],
+      [
+        "Mein Beruf ist nicht leicht, aber ich mag ihn.",
+        "My job is not easy, but I like it."
+      ],
+      [
+        "Ich bin viel unterwegs und draußen und kenne mich in der Stadt gut aus.",
+        "I am out and about a lot and know my way around the city well."
+      ],
+      [
+        "Nur im Winter oder wenn es regnet, träume ich manchmal von einem Bürojob.",
+        "Only in winter or when it rains do I sometimes dream of an office job."
+      ]
+    ],
+    "questions": [
+      {
+        "statement": "Sehr viele Erwachsene wählen den Beruf Müllmann.",
+        "correct": false,
+        "evidence": 1,
+        "answer": "Falsch. Erwachsene wählen diesen Beruf eher selten."
+      },
+      {
+        "statement": "Die Leute haben inzwischen mehr Respekt vor der Arbeit.",
+        "correct": true,
+        "evidence": 4,
+        "answer": "Richtig. Die Leute haben inzwischen viel mehr Respekt vor dieser Arbeit."
+      },
+      {
+        "statement": "Der Mann mag seinen Beruf als Müllmann.",
+        "correct": true,
+        "evidence": 10,
+        "answer": "Richtig. Er findet seinen Beruf nicht leicht, aber er mag ihn."
+      },
+      {
+        "statement": "Der Mann kennt die Stadt überhaupt nicht gut.",
+        "correct": false,
+        "evidence": 11,
+        "answer": "Falsch. Er kennt sich in der Stadt gut aus."
+      },
+      {
+        "statement": "Im Winter träumt der Mann manchmal von einem Bürojob.",
+        "correct": true,
+        "evidence": 12,
+        "answer": "Richtig. Im Winter oder bei Regen träumt er manchmal von einem Bürojob."
+      }
+    ]
   }
 }

@@ -2,8 +2,8 @@ const fs=require('node:fs'),assert=require('node:assert/strict');
 const d=require('../assets/data/study/a2-kapitel-4.json');
 const html=fs.readFileSync(d.chapter,'utf8');
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-assert.equal(d.groups.length,12);
-assert.equal(d.groups.flatMap(g=>g.entries).length,127);
+assert.equal(d.groups.length,15);
+assert.equal(d.groups.flatMap(g=>g.entries).length,150);
 for(const g of d.groups){
   assert.equal(new Set(g.entries.map(e=>e.term)).size,g.entries.length,'Unique entries in '+g.title);
   assert(html.includes(esc(g.title)));
@@ -15,7 +15,7 @@ for(const g of d.groups){
 }
 assert(html.includes('id="kapitel4-wenn"')&&html.includes('id="kapitel4-reaktionen"'));
 assert(fs.readFileSync('index.html','utf8').includes('href="'+d.chapter+'"'));
-console.log('A2 chapter 4: all 127 entries, twelve contextual groups, German/English examples and homepage link verified.');
+console.log('A2 chapter 4: all 150 entries, fifteen contextual groups, German/English examples and homepage link verified.');
 
 assert.equal(d.readingMessages.texts.length,6);
 assert(html.includes('data-topic-group="texte" class="grammar-tip" id="kapitel4-nachrichten-lesen"'));
@@ -32,3 +32,9 @@ assert.deepEqual(d.alpineReading.questions.map(q=>q.correct),[true,false,true,fa
 for(const [de,en] of d.alpineReading.paragraphs){assert(html.includes(esc(de)));assert(html.includes(esc(en)));}
 for(const q of d.alpineReading.questions){assert(d.alpineReading.paragraphs[q.evidence]);assert(html.includes(esc(q.statement)));assert(html.includes(esc(q.answer)));}
 console.log('Almabtrieb reading: all eight paragraphs, English translations and five evidenced true/false answers preserved.');
+
+assert.equal(d.refuseCollectorReading.paragraphs.length,13);
+assert.deepEqual(d.refuseCollectorReading.questions.map(q=>q.correct),[false,true,true,false,true]);
+for(const [de,en] of d.refuseCollectorReading.paragraphs){assert(html.includes(esc(de)));assert(html.includes(esc(en)));}
+for(const q of d.refuseCollectorReading.questions){assert(d.refuseCollectorReading.paragraphs[q.evidence]);assert(html.includes(esc(q.statement)));assert(html.includes(esc(q.answer)));}
+console.log('Refuse collector reading: thirteen bilingual paragraphs and five evidenced answers verified.');
