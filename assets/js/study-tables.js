@@ -6,7 +6,7 @@
       if (prepared.has(table) || table.closest('details:not([open]), [hidden]')) return;
       prepared.add(table);
       let frame=table.parentElement;
-      if (!frame.classList.contains('table-wrap')) {
+      if (!frame.classList.contains('table-wrap') && !frame.classList.contains('study-table-scroll')) {
         frame=document.createElement('div');
         table.before(frame);
         frame.append(table);

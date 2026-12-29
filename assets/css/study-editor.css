@@ -12,3 +12,20 @@ html body.study-page[class].study-editor-paint [contenteditable=true]{cursor:cro
 .study-editor-status a{color:inherit;text-underline-offset:3px}
 
 .study-editor-status .editor-sign-in{display:inline-block;padding:8px 12px;border-radius:7px;background:#174f46;color:#fff;font-weight:700;text-decoration:none}
+
+/* Primary actions stay visible; occasional tools use a compact native disclosure. */
+html body.study-page[class] .study-editor-bar{max-height:min(46vh,370px);padding:12px 16px;background:#fcfefc;scrollbar-width:thin}
+html body.study-page[class] .study-editor-bar .study-editor-actions{gap:8px}
+html body.study-page[class] .study-editor-bar :is(button,.study-editor-more>summary){font-size:16px!important;min-height:40px;line-height:1.4!important}
+html body.study-page[class] .study-editor-more{margin:10px 0 0;border:0;background:transparent;border-radius:0}
+html body.study-page[class] .study-editor-more>summary{width:fit-content;padding:6px 0!important;color:#48685b!important;font-weight:600}
+html body.study-page[class] .study-editor-extra-actions{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0 0;margin:0}
+html body.study-page[class] .study-editor-bar .study-editor-status{font-size:15px!important;margin:0 0 10px;line-height:1.5!important}
+html body.study-page[class] .study-editor-bar .study-editor-help{font-size:13px!important;line-height:1.5!important;margin-top:8px}
+html body.study-page[class].study-editor-active{padding-bottom:280px!important}
+@media(max-width:650px){
+  html body.study-page[class] .study-editor-bar{inset:auto 7px 7px;padding:10px 12px;max-height:44vh}
+  html body.study-page[class] .study-editor-bar .study-editor-actions{gap:6px}
+  html body.study-page[class] .study-editor-bar button{font-size:14px!important;padding:7px 10px}
+  html body.study-page[class].study-editor-active{padding-bottom:340px!important}
+}

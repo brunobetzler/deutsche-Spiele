@@ -35,3 +35,55 @@
   html body.study-page.study-chapter .topic-switcher::before{font-size:var(--reading-small)!important}
   @media(max-width:750px){html body.study-page.study-reference[class] table thead :is(td,th){font-size:17px!important}}
 }
+
+/* Keep supporting UI distinct from the large German reading text. */
+@media screen {
+  html body.study-page[class]{text-size-adjust:100%;-webkit-text-size-adjust:100%}
+  html body.study-page[class] :is(.topic-eyebrow,.eyebrow,.topic-tools label,.catalog-filters label){font-size:14px!important;line-height:1.5!important}
+  html body.study-page[class] :is(.topic-tools p,.catalog-status,.topic-hero-meta,.topic-card-meta,.topic-footer,.topic-section-heading h3>span){font-size:16px!important;line-height:1.55!important}
+  html body.study-page[class] :is(.topic-home-card>p,.topic-home-hero p[lang=en],.topic-hero p[lang=en]){font-size:18px!important;line-height:1.6!important;color:#5b706c}
+  html body.study-page[class] .topic-hero p[lang=en]{color:#d0e2dd}
+  html body.study-page[class] .vocabulary-note{font-size:var(--reading-small)!important;line-height:1.6!important;color:#536d67}
+  html body.study-page[class] :is(.topic-title-en,.catalog-source,.catalog-level){color:#536d67}
+  html body.study-page[class] .study-nav{gap:14px;flex-wrap:wrap}
+  html body.study-page[class] .study-nav a{min-height:44px;display:inline-flex;align-items:center}
+  html body.study-page[class] :is(input[type=search],select,textarea){max-width:100%;min-width:0}
+  html body.study-page[class] :is(button,a,input,select,summary){touch-action:manipulation}
+  html body.study-page[class] button:not(:disabled){cursor:pointer}
+  html body.study-page[class] button:disabled{cursor:default;opacity:.5}
+  html body.study-page[class] :is(.topic-tools,.catalog-filters) button:hover{background:#edf4ef;border-color:#8fae9c}
+  html body.study-page[class] .study-table-scroll{overscroll-behavior-x:contain;scrollbar-color:#97afa5 #f0f5f1;scrollbar-width:thin}
+  html body.study-page[class] .vocabulary-word-class h4{font-size:19px!important;letter-spacing:.04em}
+  html body.study-page[class] .vocabulary-word-class h4>span{font-size:14px!important}
+  html body.study-page[class] .reading-profile p[lang=de]{max-width:72ch}
+  html body.study-page[class] .topic-section-heading h3{font-size:25px!important}
+  html body.study-page[class] .topic-page-heading{overflow-wrap:break-word}
+  @media(max-width:750px){
+    html body.study-page[class] .study-nav{padding-block:12px;margin-bottom:14px}
+    html body.study-page[class] .study-nav>div,html body.study-page[class] .hub-nav-links{gap:14px;display:flex;flex-wrap:wrap}
+    html body.study-page[class] .study-nav a{font-size:16px!important}
+    html body.study-page[class] .study-brand{font-size:18px!important}
+    html body.study-page[class] .topic-section-nav{gap:4px;padding:6px;border-radius:10px}
+    html body.study-page[class] .topic-section-nav>a{min-width:0;max-width:240px;padding:9px 12px;font-size:16px!important;white-space:nowrap}
+    html body.study-page[class] .topic-section-nav>a small{display:none}
+    html body.study-page[class] .exam-navigation>a{flex:0 0 auto;min-width:0;min-height:44px;padding:10px 13px;font-size:16px!important;white-space:nowrap}
+    html body.study-page[class] .exam-navigation>a :is(small,span[lang=en]){display:none}
+    html body.study-page[class] .exam-navigation>a span{white-space:nowrap}
+    html body.study-page[class] .speaking-deal-card{max-height:none;overflow:visible;padding:16px}
+    html body.study-page[class] .topic-section-heading{gap:10px;margin-top:28px}
+    html body.study-page[class] .topic-section-heading h3{font-size:22px!important}
+    html body.study-page[class] .topic-tools{gap:10px}
+    html body.study-page[class] .topic-tools p{margin-top:2px}
+    html body.study-page[class] .topic-hero-meta{flex-wrap:wrap;white-space:normal}
+    html body.study-page[class] .catalog-filters button{flex:1}
+    html body.study-page[class] .catalog-grid{gap:12px}
+    html body.study-page[class] .topic-home-card>p{font-size:17px!important}
+    html body.study-page[class] .topic-footer{flex-wrap:wrap}
+  }
+  @media(max-width:480px){
+    html body.study-page[class] .study-nav{align-items:start;gap:2px}
+    html body.study-page[class] .study-nav>div,html body.study-page[class] .hub-nav-links{width:100%;justify-content:space-between}
+    html body.study-page[class] .study-nav>div a{padding:0 4px}
+    html body.study-page[class] .topic-tools input{width:100%}
+  }
+}

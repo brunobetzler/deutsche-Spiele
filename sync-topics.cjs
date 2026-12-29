@@ -36,3 +36,4 @@ console.log('Synchronized both topic categories for all chapters.');
 require('./scripts/build-topic-pages.cjs');
 require('./scripts/build-topic-catalog.cjs');
 require('./scripts/rewrite-topic-links.cjs');
+require('./scripts/sync-study-assets.cjs')();
