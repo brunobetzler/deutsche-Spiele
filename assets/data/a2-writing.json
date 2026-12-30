@@ -684,7 +684,8 @@
           "en": [
             "Flowers, congratulations, presents, friends, fun and laughter – a wonderful day!",
             "Thank you very much for the good wishes and the presents for our wedding."
-          ]
+          ],
+          "sender": "Julia und Nils"
         },
         {
           "type": "Glückwunschkarte mit Absage",
@@ -698,7 +699,8 @@
             "Dear Julia, dear Nils,",
             "How lovely, you are getting married! Thank you so much for inviting us to your wedding. Unfortunately, we cannot come because we will be on holiday. Our warmest congratulations to you both. All the best!",
             "Warm regards"
-          ]
+          ],
+          "sender": "Pia und Jan"
         },
         {
           "type": "Glückwunschkarte",
@@ -712,6 +714,179 @@
             "Dear newlyweds,",
             "Congratulations on your wedding! For the future, we wish you lasting well-being and happiness!",
             "With love"
+          ],
+          "sender": "Mai und Ben"
+        }
+      ]
+    },
+    "cardWorkshop": {
+      "title": "Karten verstehen und schreiben",
+      "titleEn": "Understanding and writing cards",
+      "noteEn": "These card activities are separate from the Mijail letter. The letter asks for about 40 words; the two card-writing tasks below ask for 40–60 words.",
+      "questions": [
+        {
+          "de": "Wofür bedanken sich Julia und Nils?",
+          "en": "What do Julia and Nils thank people for?",
+          "answerDe": "Sie bedanken sich für die Glückwünsche und die Geschenke.",
+          "answerEn": "They thank people for the good wishes and the presents."
+        },
+        {
+          "de": "Warum können Pia und Jan nicht zur Hochzeit kommen?",
+          "en": "Why can Pia and Jan not come to the wedding?",
+          "answerDe": "Sie können nicht kommen, weil sie im Urlaub sind.",
+          "answerEn": "They cannot come because they are on holiday."
+        },
+        {
+          "de": "Was wünschen Mai und Ben dem Brautpaar?",
+          "en": "What do Mai and Ben wish the newlyweds?",
+          "answerDe": "Sie wünschen dem Brautpaar, dass es ihm gut geht und es immer glücklich ist.",
+          "answerEn": "They wish the newlyweds lasting well-being and happiness."
+        }
+      ],
+      "matches": [
+        {
+          "number": 1,
+          "start": "zur Hochzeit",
+          "letter": "c",
+          "verb": "gratulieren",
+          "de": "zur Hochzeit gratulieren",
+          "en": "to congratulate someone on their wedding",
+          "pattern": "jdm. (Dat.) zur Hochzeit gratulieren"
+        },
+        {
+          "number": 2,
+          "start": "für die Einladung",
+          "letter": "a",
+          "verb": "danken",
+          "de": "für die Einladung danken",
+          "en": "to thank someone for the invitation",
+          "pattern": "jdm. (Dat.) für die Einladung danken"
+        },
+        {
+          "number": 3,
+          "start": "alles Gute",
+          "letter": "b",
+          "verb": "wünschen",
+          "de": "alles Gute wünschen",
+          "en": "to wish someone all the best",
+          "pattern": "jdm. (Dat.) alles Gute wünschen"
+        },
+        {
+          "number": 4,
+          "start": "eine Einladung",
+          "letter": "e",
+          "verb": "bekommen",
+          "de": "eine Einladung bekommen",
+          "en": "to receive an invitation"
+        },
+        {
+          "number": 5,
+          "start": "eine Karte",
+          "letter": "d",
+          "verb": "schreiben",
+          "de": "eine Karte schreiben",
+          "en": "to write a card"
+        }
+      ],
+      "phrases": [
+        {
+          "type": "Glückwünsche",
+          "typeEn": "Congratulations",
+          "de": [
+            "Herzlichen Glückwunsch zur Hochzeit!",
+            "Wir wünschen euch alles Gute."
+          ],
+          "en": [
+            "Congratulations on your wedding!",
+            "We wish you all the best."
+          ]
+        },
+        {
+          "type": "Absage",
+          "typeEn": "Declining",
+          "de": [
+            "Vielen Dank für die Einladung.",
+            "Leider können wir nicht kommen, weil …"
+          ],
+          "en": [
+            "Thank you very much for the invitation.",
+            "Unfortunately, we cannot come because …"
+          ]
+        },
+        {
+          "type": "Dank",
+          "typeEn": "Thanks",
+          "de": [
+            "Herzlichen Dank für eure Glückwünsche und Geschenke."
+          ],
+          "en": [
+            "Thank you very much for your good wishes and presents."
+          ]
+        },
+        {
+          "type": "Abschluss",
+          "typeEn": "Closing",
+          "de": [
+            "Herzliche Grüße",
+            "Alles Liebe"
+          ],
+          "en": [
+            "Warm regards",
+            "With love"
+          ]
+        }
+      ],
+      "grammarTip": {
+        "de": "Nach weil und dass steht das konjugierte Verb am Ende.",
+        "en": "After weil and dass, the conjugated verb goes at the end.",
+        "examples": [
+          [
+            "Leider kann ich nicht kommen, weil ich arbeiten muss.",
+            "Unfortunately, I cannot come because I have to work."
+          ],
+          [
+            "Ich wünsche euch, dass ihr immer glücklich seid.",
+            "I wish you lasting happiness."
+          ]
+        ]
+      },
+      "writingTasks": [
+        {
+          "id": "hochzeit-karte-absage",
+          "title": "A · Zur Hochzeit absagen",
+          "titleEn": "A · Decline a wedding invitation",
+          "promptDe": "Julia und Nils heiraten. Bedanken Sie sich für die Einladung, gratulieren Sie und sagen Sie mit einem Grund ab.",
+          "promptEn": "Julia and Nils are getting married. Thank them for the invitation, congratulate them and decline with a reason.",
+          "de": [
+            "Liebe Julia, lieber Nils,",
+            "vielen Dank für die Einladung zu eurer Hochzeit. Herzlichen Glückwunsch! Leider können wir nicht kommen, weil wir im Urlaub sind. Wir wünschen euch eine wunderschöne Feier und alles Gute für eure gemeinsame Zukunft. Wir denken an euch!",
+            "Herzliche Grüße",
+            "Pia und Jan"
+          ],
+          "en": [
+            "Dear Julia, dear Nils,",
+            "Thank you very much for inviting us to your wedding. Congratulations! Unfortunately, we cannot come because we are on holiday. We wish you a wonderful celebration and all the best for your future together. We will be thinking of you!",
+            "Warm regards",
+            "Pia and Jan"
+          ]
+        },
+        {
+          "id": "hochzeit-karte-dank",
+          "title": "B · Den Gästen danken",
+          "titleEn": "B · Thank the guests",
+          "promptDe": "Sie haben geheiratet. Bedanken Sie sich bei Ihren Gästen für ihr Kommen, die Glückwünsche und die Geschenke.",
+          "promptEn": "You have got married. Thank your guests for coming, for their good wishes and for the presents.",
+          "de": [
+            "Liebe Gäste,",
+            "unsere Hochzeit war ein wunderschöner Tag. Vielen Dank, dass ihr mit uns gefeiert habt! Wir bedanken uns herzlich für eure lieben Glückwünsche und die tollen Geschenke. Wir haben uns sehr darüber gefreut und werden diesen Tag nie vergessen.",
+            "Alles Liebe",
+            "Julia und Nils"
+          ],
+          "en": [
+            "Dear guests,",
+            "Our wedding was a wonderful day. Thank you very much for celebrating with us! Our heartfelt thanks for your lovely good wishes and wonderful presents. We were delighted with them and will never forget this day.",
+            "With love",
+            "Julia and Nils"
           ]
         }
       ]

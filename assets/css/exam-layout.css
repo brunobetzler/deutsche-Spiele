@@ -37,3 +37,29 @@ body.exam-workspace :is(.exam-resource-links a,.exam-feature-shortcuts a,.exam-l
 .arena-link-card strong{display:block;color:#174f46}
 .arena-link-card span{display:block;color:#526a5e;font-size:.95rem}
 .arena-link-card b{color:#9a7224;font-size:1.5rem}
+
+/* Wedding writing: one sequence, with the letter and card tasks clearly separated. */
+.wedding-writing .writing-lesson-nav{margin-top:0}
+.writing-lesson-step{min-width:0}
+.writing-lesson-step+.writing-lesson-step{margin-top:32px;padding-top:26px;border-top:2px solid #dce6df}
+.wedding-writing :is(h3,h4)>span[lang=en]{display:block;margin-top:5px;color:#61796d;font-size:.7em;font-weight:400}
+.writing-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.writing-source-card{min-width:0;padding:20px;border:1px solid #cfddd3;border-radius:13px;background:#fff}
+.writing-source-card header{margin:-20px -20px 18px;padding:16px 20px;background:#eff5ef;border-radius:13px 13px 0 0;border-bottom:1px solid #dbe5dc}
+.writing-source-card header h4{margin:0 0 7px}
+html body.study-page[class] .writing-source-card header p{font-size:16px!important;line-height:1.55!important;margin:6px 0;color:#557062}
+.writing-comprehension{padding-left:26px}
+.writing-comprehension>li{padding:12px 0 20px;border-bottom:1px solid #dce6dd}
+.writing-comprehension>li>p{margin:8px 0}
+.writing-match-options{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:740px;padding:12px 20px;border:1px solid #d5e0d7;border-radius:12px;background:#f8faf5}
+.writing-match-options ol{margin:8px 0}
+.writing-match-options li{padding:5px 0}
+.writing-phrase-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.writing-phrase-group{padding:18px 20px;border:1px solid #d6e2d8;border-radius:12px;background:#fff}
+.writing-phrase-group h4{margin:0 0 16px}
+.writing-phrase-group p{margin:8px 0}
+html body.study-page[class] .writing-question-en{font-size:var(--reading-support,19px)!important;color:#546e7a;line-height:1.65!important}
+.writing-card-task{margin-top:18px;padding:22px;border:1px solid #d1dfd4;border-radius:13px;background:#fafcf8}
+.writing-card-task>h4{margin-top:0}
+@media(max-width:1000px){.writing-card-grid{grid-template-columns:1fr}}
+@media(max-width:650px){.writing-phrase-grid{grid-template-columns:1fr}.writing-card-task{padding:16px}.writing-match-options{gap:12px;padding:12px}.writing-lesson-step+.writing-lesson-step{margin-top:26px;padding-top:22px}}
