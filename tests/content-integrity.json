@@ -3,7 +3,7 @@
     "pruefung/index.html": "e6a7e6c2d3f456527e3d58cbf8f570a34ac31cf4bbb4f92dfc65772a3c6c5686",
     "pruefung/arena-a2.html": "37383333df5f87f84115d197f6ca8d7208c481650b171bd903a8e4eda7de8780",
     "pruefung/a2.html": "843f825a5fad5f210109f3f5ba845569e72689100b280c554665adc37da3eb63",
-    "index.html": "4bd7e551b8598a7b1c1d83cd9156988ee3baa29a0c871665683ff1d1e84a00ad",
+    "index.html": "055ce19d8e3b50de1dd7e1d276847d70b260dbf3d8a52bf44e7bf30261720006",
     "references/vokale_lang_oder_kurz.html": "031786792a76363c89d76ef1c96d98328a310c18eca9f647f062e4c3678af222",
     "references/verbkonjugation_perfekt.html": "90ba49630c340d65fe7f6e2ebdedff32c2d1ee8df1808f846888cfa7ca14f618",
     "references/spickzettel_ausrufe_reaktionsw_rter.html": "3fa28d7aa70333e071551882de8e9ef1c129efea5b9637e6d907b5373faf123c",
@@ -22,15 +22,15 @@
     "references/german_verb_conjugation_reference.html": "f3f263660b1904e0b00db2fbe08242d5f928f792f6189df6010686312c78a9b5",
     "themen/feste.html": "865af23bf9e1592915446a555ab5677bd1dcc3b0c4521da7309f1bfb4beac665",
     "themen/essen.html": "23cda283336cae43e24fc0ebc597d8e3823f98140cb61bdc111b5a2695127bed",
-    "themen/arbeit.html": "3237b2017399779d8ca0560ac880ec24806d028c0ba8a565c600c2d5d9646f94",
-    "themen/alltag.html": "ea914d41577fec7cf91968384c5cbfb9a92d71bd7e3ad8c85a0262dd0e6871fb",
+    "themen/arbeit.html": "f066b71e8d18a72a483fb733b40d88624988f5edf97db2aded56581a67b57eca",
+    "themen/alltag.html": "8c00f17a1568c1b771f234fce3947c0c2b8e1adcaffe13a4110d8dc084510e7e",
     "themen/wohnen.html": "e42cfca0b583a7bd3090a0a8494088d6a482bb27c244d67daf12f14705a026a0",
     "themen/verwaltung.html": "5d66f4660497c8cb8e76e9b41d0605a2d4964cd790d7cd1bda94d03e6b1f9557",
     "themen/sprache.html": "8391ad62b7642294c19bf0652ea0554421b92966959e460d19abc16e0b4c16fd",
     "themen/reisen.html": "a6ce1c2b00c4e0aacc399d28c885d919ecf03b0f5e76431d30a4b51c1fbbb77c",
     "themen/person.html": "c0290f9bf11079100bc6dd2756b381016f8b4a73eaa8654d8778b865ddb8e5c4",
     "themen/natur.html": "3d1d6308a798aa5d39fdb95452d5c85d6ab3c3ff0dd7ef3882cc60adbc329f90",
-    "themen/medien.html": "8586fb43f7186b628cf172e6f1cac3c047a9d9ad391b3fa63ae1147cf4dd7ccd",
+    "themen/medien.html": "858076be9e7e06ddc3d741a07595bf4f12a6961fae05417d343db144b21329d0",
     "themen/lernen.html": "76a41f7d8f263db8db879151fe13d5ec15f5c7677c2c59426bbed360e1748052",
     "themen/kultur.html": "d9a1d3e502c8b2d0999300c7a6f9a0c5cbc0ab14670939118f6a0aa3297dce50",
     "themen/gesundheit.html": "5668a88572dade8fe23b25b50d7ea0bf4691b405a5267c4e9f441a27e3083ffc",
@@ -42,8 +42,8 @@
     "grammatik/praepositionen.html": "d27c93928b9cb84752cf7e5e290440c0ed3171d1131be5674e2d2c3b964c0bf6",
     "grammatik/nomen.html": "777d3465ed67e9b7fcdc1c5459cab6d24fc634e21bd8c9abfdb31cd927a0c6fe",
     "grammatik/gebrauch.html": "8908034c793d8d37fdf75f61c7e26e845ad1deb68f4679bf2211db4920f67373",
-    "chapters/A2/A2_KAPITEL_4.html": "7208910c7907e5fe44c3728caf1626b59a797ecb831db442974bfa9b52d1c1f7",
-    "chapters/A2/A2_KAPITEL_3.html": "4411b98b11ff8e5989e40a5b63a146e694736ac432c7468ec80cd99e2d3fa506",
+    "chapters/A2/A2_KAPITEL_4.html": "98f486c736d4ba643d1107f30ceac3bea60f9aec2ebcd414f00babbdd9f52ecf",
+    "chapters/A2/A2_KAPITEL_3.html": "89f0354fd4a33949b049892a738326ee055545237a7eb5774bde607504006187",
     "chapters/A2/A2_KAPITEL_2.html": "f1c1020ec227c009840b47d4ca22075ab6f6edd2ecb154ea66ad017a2f5f4aeb",
     "chapters/A2/A2_KAPITEL_1.html": "5f4c9126051cdd05aa388633bb944f83e8dfe4f7733b8369ac97be38a1c5a134",
     "chapters/A1/KAPITEL_2_Freunde,Kollege_und_ich.html": "05fca8f5fe63967b2ccd22d66c18a86bbe82862ba8007fbd3b0a87ec974aba63",
@@ -52,7 +52,7 @@
     "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": "2ff17f1fba1e1ba15acad096dbb298891ed3966dffe28127a709584a24c91d17",
     "chapters/A1/KAPITEL12_Ab_in_den_Urlaub.html": "bcaee1e2060928ab8a343c0f1125d2f7c7554f49a19b62b502e3f8c5db7d619b",
     "chapters/A1/KAPITEL_8_Fit_und_Gesund.html": "94032543dac7086da3645c48c47baef0c4352e55411bb2654efa750f2f068c06",
-    "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "e4c7571f9aedd7d0d4edf321ce891890d510d763ddb1bc5c4f4c0419902a5b24",
+    "chapters/A1/KAPITEL10_Studium_und_Beruf.html": "16c2b44cffb167683f0ea63582b3793a33f4ea89c23dd4ed6407549e5f6b5f12",
     "chapters/A1/KAPITEL_7_Arbeitsalltag.html": "ebb8f0c1c14b019b98cf47be4bf5c1e667187a32b99e6960322af069a6074b37",
     "chapters/A1/KAPITEL_6_Zeit_mit_Freunden.html": "e6afb8e574df73f44e48d31be572a1a46f97a1ec9a67ea4f4f7b49f1fe136ed2",
     "chapters/A1/KAPITEL_5_Alltag_und_Familie.html": "dba7845e9048e26b08738e131d8638945b2887429fada1722c4ebbde4f3a85d0",
@@ -68,7 +68,7 @@
     "chapters/A1/KAPITEL10_Studium_und_Beruf.html": {
       "source": "a1-kapitel-10.json",
       "count": 91,
-      "hash": "d1bec44a3b976da6628cb5bf2ba91e14b245e4c1dd8564af368a1ed406d61b4f"
+      "hash": "aebef3d69ee5a15ca2a7dbd9dbda03882a7c937d916e67e1045e0140c9bf3f00"
     },
     "chapters/A1/KAPITEL_11_Die_Jacke_gefällt_mir.html": {
       "source": "a1-kapitel-11.json",
@@ -133,7 +133,7 @@
     "chapters/A2/A2_KAPITEL_3.html": {
       "source": "a2-kapitel-3.json",
       "count": 71,
-      "hash": "c1c18c65b746e76518884227815441b39cf203b728715c5cfd7542f32f20ae60"
+      "hash": "05fc106a62c4c1c2b078075f67ac4337dd44b60d844c23c1e0af1b3bf69a22db"
     },
     "chapters/A2/A2_KAPITEL_4.html": {
       "source": "a2-kapitel-4.json",

@@ -796,8 +796,8 @@
     "keywords": [
       "erreichen"
     ],
-    "de": "jdn. (Akk.) erreichen",
-    "en": "reach / get hold of someone"
+    "de": "jdn. (Akk.) erreichen; jdn. unter einer Nummer (Dat.) erreichen",
+    "en": "reach / get hold of someone; reach someone at a number"
   },
   {
     "keywords": [
@@ -903,5 +903,12 @@
     ],
     "de": "etw. (Akk.) auf Fehler prüfen",
     "en": "check something for errors"
+  },
+  {
+    "keywords": [
+      "ausrichten"
+    ],
+    "de": "jdm. (Dat.) etw. (Akk.) ausrichten; jdm. ausrichten, dass …",
+    "en": "pass a message on to someone; tell someone that …"
   }
 ]

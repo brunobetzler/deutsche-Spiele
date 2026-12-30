@@ -114,7 +114,7 @@
       "target": "themen/arbeit.html#lesson-55d4a2fb24a4",
       "kind": "vocabulary",
       "level": "A1",
-      "units": 9
+      "units": 11
     },
     {
       "source": "chapters/A1/KAPITEL10_Studium_und_Beruf.html#kapitel-thema-13",
@@ -2040,6 +2040,13 @@
       "kind": "expressions",
       "level": "A2",
       "units": 4
+    },
+    {
+      "source": "chapters/A2/A2_KAPITEL_3.html#telefonat-durchwahl",
+      "target": "themen/medien.html#lesson-584e35299bfa",
+      "kind": "reading",
+      "level": "A2",
+      "units": 13
     },
     {
       "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-ereignisse-group",

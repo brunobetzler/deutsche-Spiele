@@ -98,6 +98,188 @@
         51,
         52,
         53
+      ],
+      "entries": [
+        {
+          "term": "der Anruf",
+          "pos": "nomen",
+          "rows": [
+            43
+          ],
+          "examples": [],
+          "meaningEn": "phone call"
+        },
+        {
+          "term": "der Anschluss",
+          "pos": "nomen",
+          "rows": [
+            44
+          ],
+          "examples": [],
+          "meaningEn": "telephone line; number"
+        },
+        {
+          "term": "besetzt",
+          "pos": "wendungen",
+          "rows": [
+            45
+          ],
+          "examples": [],
+          "meaningEn": "busy; engaged"
+        },
+        {
+          "term": "melden",
+          "pos": "verben",
+          "rows": [
+            46
+          ],
+          "examples": [],
+          "meaningEn": "to get in touch"
+        },
+        {
+          "term": "nachfragen",
+          "pos": "verben",
+          "rows": [
+            47
+          ],
+          "examples": [],
+          "meaningEn": "to ask for clarification"
+        },
+        {
+          "term": "verbinden",
+          "pos": "verben",
+          "rows": [
+            48,
+            49
+          ],
+          "examples": [
+            {
+              "de": "Können Sie mich mit Herrn Mendes verbinden?",
+              "en": "Could you put me through to Mr Mendes?"
+            }
+          ],
+          "meaningEn": "to put someone through; to connect",
+          "noteEn": "The person connected takes the accusative; mit takes the dative."
+        },
+        {
+          "term": "die Durchwahl",
+          "pos": "nomen",
+          "rows": [
+            50,
+            51
+          ],
+          "examples": [
+            {
+              "de": "Die Durchwahl ist 509.",
+              "en": "The extension is 509."
+            }
+          ],
+          "meaningEn": "direct extension number",
+          "noteEn": "Plural: die Durchwahlen. A direct extension, rather than the main switchboard number."
+        },
+        {
+          "term": "Wie bitte",
+          "pos": "wendungen",
+          "rows": [
+            52
+          ],
+          "examples": [],
+          "meaningEn": "Pardon?"
+        },
+        {
+          "term": "Auf Wiederhören",
+          "pos": "wendungen",
+          "rows": [
+            53
+          ],
+          "examples": [],
+          "meaningEn": "Goodbye (on the phone)"
+        },
+        {
+          "term": "die Verbindung, die Verbindungen",
+          "meaningEn": "connection",
+          "pos": "nomen",
+          "noteEn": "Can refer to a phone or internet connection.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Mit Internetverbindung kann man online Musik hören.",
+              "en": "With an internet connection, you can listen to music online."
+            },
+            {
+              "de": "Die Verbindung ist so schlecht, dass ich Sie kaum verstehen kann.",
+              "en": "The connection is so poor that I can hardly understand you."
+            }
+          ]
+        },
+        {
+          "term": "außer Haus",
+          "meaningEn": "out of the office; away from the premises",
+          "pos": "wendungen",
+          "noteEn": "A fixed expression. außer can also mean except in other contexts.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Herr Mendes ist heute außer Haus.",
+              "en": "Mr Mendes is out of the office today."
+            },
+            {
+              "de": "Da Frau Scholz außer Haus ist, können Sie ihr eine Nachricht hinterlassen.",
+              "en": "Since Ms Scholz is out of the office, you can leave her a message."
+            }
+          ]
+        },
+        {
+          "term": "ab + Dativ",
+          "meaningEn": "from; starting at",
+          "pos": "praepositionen",
+          "noteEn": "Marks a starting point: ab 9 Uhr; ab dem nächsten Montag.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Sie können ihn morgen ab 9 Uhr erreichen.",
+              "en": "You can reach him tomorrow from 9 a.m. onwards."
+            },
+            {
+              "de": "Ab dem nächsten Montag bin ich wieder unter meiner alten Nummer erreichbar.",
+              "en": "From next Monday, you can reach me at my old number again."
+            }
+          ]
+        },
+        {
+          "term": "jdn. erreichen",
+          "meaningEn": "to reach; to contact someone",
+          "pos": "verben",
+          "noteEn": "The person contacted takes the accusative: ihn erreichen.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Sie können ihn morgen ab 9 Uhr erreichen.",
+              "en": "You can reach him tomorrow from 9 a.m. onwards."
+            },
+            {
+              "de": "Unter welcher Nummer kann ich Sie erreichen, falls die Verbindung abbricht?",
+              "en": "At which number can I reach you if the connection cuts out?"
+            }
+          ]
+        },
+        {
+          "term": "ausrichten",
+          "meaningEn": "to pass on a message",
+          "pos": "verben",
+          "noteEn": "Separable: Ich richte es ihm aus. Perfekt: hat ausgerichtet.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Kann ich etwas ausrichten?",
+              "en": "Can I take a message?"
+            },
+            {
+              "de": "Könnten Sie Herrn Mendes bitte ausrichten, dass ich morgen noch einmal anrufe?",
+              "en": "Could you please tell Mr Mendes that I will call again tomorrow?"
+            }
+          ]
+        }
       ]
     },
     {

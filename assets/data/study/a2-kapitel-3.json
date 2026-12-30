@@ -2282,5 +2282,66 @@
         "He lived in Berlin for years."
       ]
     ]
+  },
+  "officePhoneReading": {
+    "title": "Am Telefon: nach der Durchwahl fragen",
+    "titleEn": "On the phone: asking for an extension",
+    "turns": [
+      [
+        "A",
+        "Firma Scholz, Maria Scholz am Apparat.",
+        "Scholz company, Maria Scholz speaking."
+      ],
+      [
+        "B",
+        "Guten Tag, hier ist Jeschke.",
+        "Hello, this is Jeschke."
+      ],
+      [
+        "A",
+        "Guten Tag, Herr Jeschke, was kann ich für Sie tun?",
+        "Hello, Mr Jeschke. What can I do for you?"
+      ],
+      [
+        "B",
+        "Können Sie mich mit Herrn Mendes verbinden?",
+        "Could you put me through to Mr Mendes?"
+      ],
+      [
+        "A",
+        "Tut mir leid, Herr Mendes ist heute außer Haus.",
+        "I am sorry, Mr Mendes is out of the office today."
+      ],
+      [
+        "B",
+        "Wann ist er denn wieder zu sprechen?",
+        "When will he be available again?"
+      ],
+      [
+        "A",
+        "Sie können ihn morgen ab 9 Uhr erreichen. Kann ich etwas ausrichten?",
+        "You can reach him tomorrow from 9 a.m. onwards. Can I take a message?"
+      ],
+      [
+        "B",
+        "Nein, danke. Aber können Sie mir bitte die Durchwahl geben?",
+        "No, thank you. But could you please give me his extension?"
+      ],
+      [
+        "A",
+        "Ja, gern. Die Durchwahl ist 509.",
+        "Yes, of course. The extension is 509."
+      ],
+      [
+        "B",
+        "Danke schön. Tschüss.",
+        "Thank you. Bye."
+      ],
+      [
+        "A",
+        "Auf Wiederhören.",
+        "Goodbye."
+      ]
+    ]
   }
 }
