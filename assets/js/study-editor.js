@@ -12,7 +12,26 @@
     }
     return merged;
   }
-  if(typeof module!=='undefined')module.exports={grid,rectangle,toggleMode,mergePatches};
+  // Opening the toolbar changes layout and resets filters. Keep the visible text,
+  // disclosure state and nested scroll panels in place through those updates.
+  function holdView(doc,win){
+    const x=win.scrollX,y=win.scrollY;
+    const hit=doc.elementFromPoint?.(win.innerWidth/2,win.innerHeight*.5);
+    const target=hit?.closest('p,li,td,th,summary,h2,h3,h4,h5');
+    const top=target?.getBoundingClientRect().top;
+    const details=[...doc.querySelectorAll('details')].map(element=>({element,open:element.open}));
+    const panels=[...doc.querySelectorAll('.study-table-scroll,[data-deal-card],[data-card-result]')].map(element=>({element,top:element.scrollTop,left:element.scrollLeft}));
+    const styles=[doc.documentElement,doc.body].map(element=>({element,anchor:element.style.overflowAnchor,behavior:element.style.scrollBehavior}));
+    for(const {element}of styles){element.style.overflowAnchor='none';element.style.scrollBehavior='auto';}
+    const restore=()=>{
+      for(const item of details)if(item.element.isConnected!==false)item.element.open=item.open;
+      for(const panel of panels)if(panel.element.isConnected!==false){panel.element.scrollTop=panel.top;panel.element.scrollLeft=panel.left;}
+      const anchored=target?.isConnected!==false&&target?.getClientRects().length;
+      win.scrollTo({left:x,top:anchored?win.scrollY+target.getBoundingClientRect().top-top:y,behavior:'instant'});
+    };
+    return{restore,finish(){restore();for(const {element,anchor,behavior}of styles){element.style.overflowAnchor=anchor;element.style.scrollBehavior=behavior;}}};
+  }
+  if(typeof module!=='undefined')module.exports={grid,rectangle,toggleMode,mergePatches,holdView};
   if(typeof window==='undefined'||!window.StudyEditor||window.StudyEditor.canEdit===false)return;
   const app=window.StudyEditor;let active=false,anchor=null,selected=[],range=null,history=[],cursor=0,timer,dirty=false,leaving=false;
   Object.defineProperty(app,'isEditing',{get:()=>active});
@@ -105,5 +124,5 @@
   document.addEventListener('paste',event=>{if(!active||!event.target.closest('[data-editor-unit]'))return;event.preventDefault();document.execCommand('insertText',false,event.clipboardData.getData('text/plain'));snapshot();});
   document.addEventListener('keydown',event=>{if(!active||!event.target.closest('[data-editor-unit]'))return;if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='s'){event.preventDefault();save();return;}if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='z'){event.preventDefault();undo(event.shiftKey?1:-1);return;}if(event.key!=='Tab')return;const cell=event.target.closest('td,th');if(!cell)return;event.preventDefault();const cells=[...cell.closest('table').rows].flatMap(r=>[...r.cells]),i=cells.indexOf(cell),next=cells[i+(event.shiftKey?-1:1)];if(next){anchor=next;next.focus();}else if(!event.shiftKey){anchor=cell;addRow();}else actions.querySelector('button').focus();});
   window.addEventListener('beforeunload',event=>{if(active&&!leaving){snapshot();if(dirty){event.preventDefault();event.returnValue='';}}});
-  app.open=()=>{active=true;bar.hidden=false;app.launch.hidden=true;app.launch.disabled=false;document.body.classList.add('study-editor-active');for(const search of document.querySelectorAll('input[type=search],.search-input')){search.value='';search.dispatchEvent(new Event('input',{bubbles:true}));}for(const u of app.units)if(u.element.tagName==='TABLE')for(const row of u.element.rows){row.hidden=false;row.style.display='';row.classList.remove('is-hidden');row.removeAttribute('data-study-page-hidden');}editable();savedState=state();history=[savedState];cursor=0;say(app.patches.length>app.applied?'Edit mode on. Some older edits no longer match updated content; export a backup to keep them.':(app.admin?.authenticated?'Owner edit mode. Publish updates the original website; Save draft is private.':'Local draft mode. These edits are not published.'));};
+  app.open=()=>{const view=holdView(document,window);active=true;bar.hidden=false;app.launch.hidden=true;app.launch.disabled=false;document.body.classList.add('study-editor-active');for(const search of document.querySelectorAll('input[type=search],.search-input')){if(!search.value)continue;search.value='';search.dispatchEvent(new Event('input',{bubbles:true}));search.dispatchEvent(new Event('change',{bubbles:true}));}for(const u of app.units)if(u.element.tagName==='TABLE')for(const row of u.element.rows){row.hidden=false;row.style.display='';row.classList.remove('is-hidden');row.removeAttribute('data-study-page-hidden');}editable();savedState=state();history=[savedState];cursor=0;say(app.patches.length>app.applied?'Edit mode on. Some older edits no longer match updated content; export a backup to keep them.':(app.admin?.authenticated?'Owner edit mode. Publish updates the original website; Save draft is private.':'Local draft mode. These edits are not published.'));view.restore();requestAnimationFrame(()=>{view.restore();requestAnimationFrame(()=>view.finish());});};
 })();

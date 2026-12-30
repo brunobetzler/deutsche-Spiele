@@ -55,6 +55,7 @@
     }
     // Coalesce rapid typing; clear/select actions stay immediate and deterministic.
     search.addEventListener('input', () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(apply); });
+    search.addEventListener('change', () => { cancelAnimationFrame(frame); apply(); });
     level.addEventListener('change', apply);
     root.querySelector('[data-topic-clear]').addEventListener('click', () => {
       cancelAnimationFrame(frame); search.value = ''; level.value = ''; apply(); search.focus();
