@@ -1,7 +1,7 @@
 /** Refresh shared asset URLs without changing lesson text or published edits. */
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
 const {writeIfChanged}=require('./lib/static-html.cjs');
-const assets=new Set(['study-readability.css','study-vocabulary.css','study-tables.js','topic-document.js']);
+const assets=new Set(['study-readability.css','study-vocabulary.css','study-tables.js','study-table-tools.js','topic-document.js']);
 function sync(){
   const hashes=new Map();let changed=0;
   for(const file of cp.execFileSync('rg',['--files'],{encoding:'utf8'}).trim().split(/\r?\n/).filter(file=>file.endsWith('.html')&&!file.startsWith('.'))){

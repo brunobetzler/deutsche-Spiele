@@ -11,4 +11,8 @@ view.restore();assert.equal(win.scrollY,1020);assert.equal(target.getBoundingCli
 documentTop+=40;view.finish();assert.equal(target.getBoundingClientRect().top,200);assert.equal(doc.documentElement.style.scrollBehavior,'smooth');assert.equal(doc.documentElement.style.overflowAnchor,'auto');
 // If the visible element is removed, preserve the original numeric scroll position.
 const fallback=holdView(doc,win),original=win.scrollY;target.isConnected=false;win.scrollY=0;fallback.finish();assert.equal(win.scrollY,original);assert.equal(win.scrollX,12);
-console.log('Opening Edit preserves visible content, open disclosures, nested scroll positions and fallback coordinates without smooth scrolling.');
+// Closing the toolbar reduces page height. Keep the same paragraph on screen.
+target.isConnected=true;documentTop=1200;win.scrollY=800;
+const closing=holdView(doc,win);documentTop-=180;panel.scrollTop=0;closing.finish();
+assert.equal(target.getBoundingClientRect().top,400);assert.equal(panel.scrollTop,140);
+console.log('Opening and closing Edit preserve visible content, disclosures, nested scroll positions and fallback coordinates without smooth scrolling.');

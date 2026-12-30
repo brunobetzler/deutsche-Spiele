@@ -1,0 +1,12 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),cp=require('node:child_process');
+const data=require('../assets/data/reflexive-feelings-exercises.json');
+const group=data.groups.find(g=>g.id==='reflexive-brief-gefuehle');
+assert.equal(group.showRows,false);assert.equal(group.rows.length,6,'Keep canonical examples available without repeating the table');
+const file='references/german_verb_conjugation_reference.html',html=fs.readFileSync(file,'utf8');
+const begin=html.indexOf('id="'+group.id+'"'),end=html.indexOf('id="'+data.groups[1].id+'"',begin),panel=html.slice(begin,end);
+assert(!panel.includes('<table'),'The requested six-row table is removed');
+for(const line of group.passageDe)assert(panel.includes(line));
+for(const line of group.passageEn)assert(panel.includes(line));
+cp.execFileSync(process.execPath,['scripts/build-reflexive-feelings-exercises.cjs']);
+assert.equal(fs.readFileSync(file,'utf8'),html,'Rebuilding does not bring the removed table back');
+console.log('Letter reading preserved in German and English; the redundant six-row table stays removed.');

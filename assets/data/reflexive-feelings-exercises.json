@@ -8,7 +8,7 @@
       "title": "Reflexive Verben im Brief",
       "titleEn": "Reflexive verbs in a letter",
       "instructionDe": "Aufgabe 5: Ergänzen Sie die Verben und Reflexivpronomen in der richtigen Form.",
-      "instructionEn": "Complete the verbs and reflexive pronouns. The full letter and the six completed verb forms are shown below.",
+      "instructionEn": "Read the completed letter. The verbs and reflexive pronouns appear in context.",
       "wordBank": "sich ärgern · sich freuen · sich entscheiden · sich langweilen · sich treffen · sich unterhalten",
       "passageDe": [
         "Hi Katja,",
@@ -57,7 +57,8 @@
           "I think it would be great if we met up again tonight.",
           "5: uns … treffen. Wir takes uns; treffen goes at the end of the wenn clause."
         ]
-      ]
+      ],
+      "showRows": false
     },
     {
       "id": "reflexive-aupair-lesen",

@@ -29,7 +29,7 @@
       const anchored=target?.isConnected!==false&&target?.getClientRects().length;
       win.scrollTo({left:x,top:anchored?win.scrollY+target.getBoundingClientRect().top-top:y,behavior:'instant'});
     };
-    return{restore,finish(){restore();for(const {element,anchor,behavior}of styles){element.style.overflowAnchor=anchor;element.style.scrollBehavior=behavior;}}};
+    return{target,restore,finish(){restore();for(const {element,anchor,behavior}of styles){element.style.overflowAnchor=anchor;element.style.scrollBehavior=behavior;}}};
   }
   if(typeof module!=='undefined')module.exports={grid,rectangle,toggleMode,mergePatches,holdView};
   if(typeof window==='undefined'||!window.StudyEditor||window.StudyEditor.canEdit===false)return;
@@ -111,8 +111,23 @@
   function backup(){snapshot();const pages=Object.create(null);for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);if(key.startsWith('deutsche-spiele:edits:v1:'))try{pages[key.slice('deutsche-spiele:edits:v1:'.length)]=JSON.parse(localStorage.getItem(key));}catch{}}
     pages[location.pathname]=[...new Map([...app.publishedPatches,...patchesNow()].map(p=>[p.id,p])).values()];const url=URL.createObjectURL(new Blob([JSON.stringify({version:1,pages},null,2)],{type:'application/json'})),link=document.createElement('a');link.href=url;link.download='deutsche-spiele-edits.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);say('Backup exported, including current unsaved edits.');}
   const file=document.createElement('input');file.type='file';file.accept='.json,application/json';bar.append(file);file.addEventListener('change',async()=>{const item=file.files[0];if(!item)return;try{if(item.size>15*1024*1024)throw Error('Backup is too large.');const data=JSON.parse(await item.text());if(data.version!==1||!data.pages||typeof data.pages!=='object'||Object.keys(data.pages).length>1000)throw Error('Invalid backup.');const entries=Object.entries(data.pages).map(([path,patches])=>{if(!path.startsWith('/')||path.length>500||!Array.isArray(patches)||patches.length>3000)throw Error('Invalid backup page.');return[path,patches.map(p=>{if(typeof p.id!=='string'||typeof p.hash!=='string'||typeof p.html!=='string')throw Error('Invalid edit.');return{id:p.id,hash:p.hash,html:app.clean(p.html)};})];});if(!confirm('Import this backup? It replaces saved edits for the included pages and discards unsaved changes. Export your current edits first if needed.'))return;for(const [path,patches]of entries)localStorage.setItem('deutsche-spiele:edits:v1:'+path,JSON.stringify(patches));dirty=false;leaving=true;location.reload();}catch(error){say('Import failed: '+error.message);}file.value='';});
+  function closeEditor(){
+    snapshot();
+    if(dirty&&!confirm('Close without saving your latest changes?'))return;
+    const view=holdView(document,window);
+    document.dispatchEvent(new Event('study-game-view-save'));
+    if(dirty)restore(savedState);
+    active=false;dirty=false;leaving=false;
+    clearSelection();paintModes={bold:false,highlight:false,clear:false};
+    document.body.classList.remove('study-editor-active');
+    bar.hidden=true;app.launch.hidden=false;app.launch.disabled=false;
+    editable();updateButtons();
+    for(const unit of app.units)if(unit.element.tagName==='TABLE')window.StudyTableTools?.refresh?.(unit.element);
+    if(view.target)window.StudyTableTools?.reveal(view.target);
+    view.restore();requestAnimationFrame(()=>{view.restore();requestAnimationFrame(()=>view.finish());});
+  }
   function button(text,fn,cls=''){const b=document.createElement('button');b.type='button';b.textContent=text;b.className=cls;b.addEventListener('mousedown',e=>e.preventDefault());if(text==='Bold'||text==='Highlight'||text==='Clear style')b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>{b.classList.remove('editor-feedback');void b.offsetWidth;b.classList.add('editor-feedback');clearTimeout(b.feedbackTimer);b.feedbackTimer=setTimeout(()=>b.classList.remove('editor-feedback'),850);fn();updateButtons();});toolbarButtons.set(text,b);actions.append(b);return b;}
-  button('Bold',()=>format('bold'));button('Highlight',()=>format('highlight'));button('Clear style',()=>format('clear'));button('Undo',()=>undo(-1));button('Redo',()=>undo(1));button('+ Row',addRow);button('+ Column',addColumn);button('Merge cells',merge);button('Save draft',save,'editor-save');if(app.admin?.authenticated)button('Publish',publish,'editor-publish');button('Export backup',backup);button('Import',()=>file.click());button('Reset page',()=>{if(confirm('Remove your saved edits for this page and return to the original content?')){localStorage.removeItem(app.storageKey);dirty=false;leaving=true;location.reload();}});if(app.admin?.authenticated)button('Sign out',signOut);button('Close',()=>{snapshot();if(!dirty||confirm('Close without saving your latest changes?')){dirty=false;leaving=true;location.reload();}});
+  button('Bold',()=>format('bold'));button('Highlight',()=>format('highlight'));button('Clear style',()=>format('clear'));button('Undo',()=>undo(-1));button('Redo',()=>undo(1));button('+ Row',addRow);button('+ Column',addColumn);button('Merge cells',merge);button('Save draft',save,'editor-save');if(app.admin?.authenticated)button('Publish',publish,'editor-publish');button('Export backup',backup);button('Import',()=>file.click());button('Reset page',()=>{if(confirm('Remove your saved edits for this page and return to the original content?')){localStorage.removeItem(app.storageKey);dirty=false;leaving=true;location.reload();}});if(app.admin?.authenticated)button('Sign out',signOut);button('Close',closeEditor);
   // Keep everyday editing and publishing visible; secondary tools remain one click away.
   const moreTools=document.createElement('details');moreTools.className='study-editor-more';
   const moreSummary=document.createElement('summary');moreSummary.textContent='More tools';

@@ -2,6 +2,7 @@
 (() => {
   const ready = new WeakSet();
   const controllers = new WeakMap();
+  const refreshers = new WeakMap();
   const norm = s => s.toLocaleLowerCase('de').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
   const isHeader = row => row.classList.contains('category-banner-row') || row.classList.contains('sub-rule-row');
   function groupRows(rows) {
@@ -36,8 +37,8 @@
   const slicePage = (groups, page, size) => groups.slice((page - 1) * size, page * size);
   function enhance(table, frame) {
     if (ready.has(table) || table.parentElement.closest('table')) return;
-    const rows = [...table.tBodies].flatMap(b => [...b.rows]);
-    const groups = groupRows(rows);
+    let rows = [...table.tBodies].flatMap(b => [...b.rows]);
+    let groups = groupRows(rows);
     if (groups.length < 12 || table.hasAttribute('data-no-pagination')) return;
     ready.add(table);
     const size = table.querySelector('.sub-rule-row') ? 5 : 10;
@@ -57,6 +58,8 @@
     frame.before(controls); frame.after(pages);
     let page = 1;
     function render() {
+      rows = [...table.tBodies].flatMap(b => [...b.rows]);
+      groups = groupRows(rows);
       const matches = matching(groups, search.value), count = Math.max(1, Math.ceil(matches.length / size));
       page = Math.min(page, count);
       const shown = new Set(slicePage(matches, page, size).flatMap(g => [...g.headers, ...g.rows]));
@@ -93,6 +96,7 @@
       const index = matches.indexOf(unit);
       if (index >= 0) { page = Math.floor(index / size) + 1; render(); }
     });
+    refreshers.set(table, render);
     render();
     revealHash();
   }
@@ -105,5 +109,5 @@
     const target = id && document.getElementById(id); if (target) reveal(target);
   }
   if (typeof module !== 'undefined') module.exports = { groupRows, matching, slicePage };
-  if (typeof window !== 'undefined') { window.StudyTableTools = { enhance, reveal }; window.addEventListener('hashchange', revealHash); }
+  if (typeof window !== 'undefined') { window.StudyTableTools = { enhance, reveal, refresh(table){refreshers.get(table)?.();} }; window.addEventListener('hashchange', revealHash); }
 })();
