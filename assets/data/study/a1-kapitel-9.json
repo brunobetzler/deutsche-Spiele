@@ -133,6 +133,108 @@
         64,
         65,
         66
+      ],
+      "entries": [
+        {
+          "term": "die Anzeige",
+          "pos": "nomen",
+          "rows": [
+            56
+          ],
+          "examples": []
+        },
+        {
+          "term": "besichtigen",
+          "pos": "verben",
+          "rows": [
+            57
+          ],
+          "examples": []
+        },
+        {
+          "term": "unterschreiben",
+          "pos": "verben",
+          "rows": [
+            58
+          ],
+          "examples": [
+            {
+              "de": "Der Chef hat Ihren Vertrag unterschrieben.",
+              "en": "The boss has signed your contract."
+            }
+          ],
+          "meaningEn": "to sign"
+        },
+        {
+          "term": "der Vertrag, die Verträge",
+          "pos": "nomen",
+          "rows": [
+            59
+          ],
+          "examples": [
+            {
+              "de": "Der Chef hat Ihren Vertrag unterschrieben.",
+              "en": "The boss has signed your contract."
+            }
+          ],
+          "meaningEn": "contract; agreement"
+        },
+        {
+          "term": "vermieten",
+          "pos": "verben",
+          "rows": [
+            60
+          ],
+          "examples": []
+        },
+        {
+          "term": "mieten",
+          "pos": "verben",
+          "rows": [
+            61
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Miete",
+          "pos": "nomen",
+          "rows": [
+            62
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Vermieter",
+          "pos": "nomen",
+          "rows": [
+            63
+          ],
+          "examples": []
+        },
+        {
+          "term": "packen",
+          "pos": "verben",
+          "rows": [
+            64
+          ],
+          "examples": []
+        },
+        {
+          "term": "umziehen",
+          "pos": "verben",
+          "rows": [
+            65
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Umzug",
+          "pos": "nomen",
+          "rows": [
+            66
+          ],
+          "examples": []
+        }
       ]
     },
     {

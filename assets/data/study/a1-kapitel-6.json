@@ -42,6 +42,262 @@
         94,
         95,
         96
+      ],
+      "entries": [
+        {
+          "term": "ins Fitness-Studio gehen",
+          "pos": "verben",
+          "rows": [
+            0
+          ],
+          "examples": []
+        },
+        {
+          "term": "klettern",
+          "pos": "verben",
+          "rows": [
+            1
+          ],
+          "examples": []
+        },
+        {
+          "term": "Ski fahren",
+          "pos": "wendungen",
+          "rows": [
+            2
+          ],
+          "examples": []
+        },
+        {
+          "term": "wandern",
+          "pos": "verben",
+          "rows": [
+            3
+          ],
+          "examples": []
+        },
+        {
+          "term": "einen Ausflug machen",
+          "pos": "verben",
+          "rows": [
+            4
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Fahrradtour",
+          "pos": "nomen",
+          "rows": [
+            5
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Picknick",
+          "pos": "nomen",
+          "rows": [
+            6
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Programm",
+          "pos": "nomen",
+          "rows": [
+            64
+          ],
+          "examples": []
+        },
+        {
+          "term": "los sein",
+          "pos": "wendungen",
+          "rows": [
+            65
+          ],
+          "examples": []
+        },
+        {
+          "term": "keine Lust haben",
+          "pos": "verben",
+          "rows": [
+            66
+          ],
+          "examples": []
+        },
+        {
+          "term": "mitkommen",
+          "pos": "verben",
+          "rows": [
+            67
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Treffpunkt",
+          "pos": "nomen",
+          "rows": [
+            68
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Eintritt, die Eintritte",
+          "pos": "nomen",
+          "rows": [
+            69
+          ],
+          "examples": [
+            {
+              "de": "Der Eintritt ist kostenlos.",
+              "en": "Admission is free."
+            }
+          ],
+          "meaningEn": "admission; entrance fee"
+        },
+        {
+          "term": "die Anmeldung",
+          "pos": "nomen",
+          "rows": [
+            70
+          ],
+          "examples": []
+        },
+        {
+          "term": "beginnen",
+          "pos": "verben",
+          "rows": [
+            71
+          ],
+          "examples": []
+        },
+        {
+          "term": "enden",
+          "pos": "verben",
+          "rows": [
+            72
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Karte",
+          "pos": "nomen",
+          "rows": [
+            73
+          ],
+          "examples": []
+        },
+        {
+          "term": "abholen",
+          "pos": "verben",
+          "rows": [
+            74
+          ],
+          "examples": []
+        },
+        {
+          "term": "anfangen",
+          "pos": "verben",
+          "rows": [
+            75
+          ],
+          "examples": []
+        },
+        {
+          "term": "anrufen",
+          "pos": "verben",
+          "rows": [
+            76
+          ],
+          "examples": []
+        },
+        {
+          "term": "aufhören",
+          "pos": "verben",
+          "rows": [
+            77
+          ],
+          "examples": []
+        },
+        {
+          "term": "mitmachen",
+          "pos": "verben",
+          "rows": [
+            78
+          ],
+          "examples": []
+        },
+        {
+          "term": "laufen",
+          "pos": "verben",
+          "rows": [
+            80
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Spielplatz",
+          "pos": "nomen",
+          "rows": [
+            91
+          ],
+          "examples": []
+        },
+        {
+          "term": "Warum nicht",
+          "pos": "wendungen",
+          "rows": [
+            93
+          ],
+          "examples": []
+        },
+        {
+          "term": "Alles klar",
+          "pos": "wendungen",
+          "rows": [
+            94
+          ],
+          "examples": []
+        },
+        {
+          "term": "Wann denn",
+          "pos": "wendungen",
+          "rows": [
+            95
+          ],
+          "examples": []
+        },
+        {
+          "term": "Klingt gut",
+          "pos": "wendungen",
+          "rows": [
+            96
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Wettbewerb, die Wettbewerbe",
+          "meaningEn": "competition",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Der große Fußballwettbewerb findet erst eine Woche später statt.",
+              "en": "The big football competition does not take place until a week later."
+            }
+          ]
+        },
+        {
+          "term": "die Halle, die Hallen",
+          "meaningEn": "hall; indoor sports venue",
+          "pos": "nomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wir spielen jeden Samstag Basketball in der Halle.",
+              "en": "We play basketball in the sports hall every Saturday."
+            }
+          ]
+        }
       ]
     },
     {

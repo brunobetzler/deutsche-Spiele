@@ -345,7 +345,12 @@
           "rows": [
             18
           ],
-          "examples": [],
+          "examples": [
+            {
+              "de": "Ich habe Ihnen gerade alle wichtigen Informationen zu dem neuen Projekt gemailt.",
+              "en": "I have just emailed you all the important information about the new project."
+            }
+          ],
           "pos": "verben"
         },
         {
@@ -1459,6 +1464,18 @@
             {
               "de": "Ich kann gerade nicht sprechen, aber ich rufe dich später zurück.",
               "en": "I can’t talk right now, but I will call you back later."
+            }
+          ]
+        },
+        {
+          "term": "nichts",
+          "meaningEn": "nothing; not anything",
+          "pos": "pronomen",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Wenn ich nichts mehr von Ihnen höre, warte ich um 14 Uhr an der Rezeption auf Sie.",
+              "en": "If I do not hear anything more from you, I will wait for you at reception at 2 p.m."
             }
           ]
         }

@@ -508,6 +508,174 @@
         85,
         86,
         92
+      ],
+      "entries": [
+        {
+          "term": "mitbringen · weil",
+          "pos": "verben",
+          "rows": [
+            68
+          ],
+          "examples": []
+        },
+        {
+          "term": "etwas erledigen",
+          "pos": "verben",
+          "rows": [
+            69
+          ],
+          "examples": []
+        },
+        {
+          "term": "Besuch bekommen",
+          "pos": "wendungen",
+          "rows": [
+            70
+          ],
+          "examples": []
+        },
+        {
+          "term": "für eine Prüfung lernen",
+          "pos": "verben",
+          "rows": [
+            71
+          ],
+          "examples": []
+        },
+        {
+          "term": "ein Referat vorbereiten",
+          "pos": "verben",
+          "rows": [
+            72
+          ],
+          "examples": []
+        },
+        {
+          "term": "vom Flughafen abholen",
+          "pos": "verben",
+          "rows": [
+            73
+          ],
+          "examples": []
+        },
+        {
+          "term": "an einem Kochkurs teilnehmen",
+          "pos": "verben",
+          "rows": [
+            74
+          ],
+          "examples": []
+        },
+        {
+          "term": "sich eine Wohnung ansehen",
+          "pos": "verben",
+          "rows": [
+            75
+          ],
+          "examples": []
+        },
+        {
+          "term": "Geburtstag haben · einen Blumenstrauß kaufen",
+          "pos": "wendungen",
+          "rows": [
+            76
+          ],
+          "examples": []
+        },
+        {
+          "term": "sich für einen Sprachkurs anmelden",
+          "pos": "verben",
+          "rows": [
+            77
+          ],
+          "examples": []
+        },
+        {
+          "term": "sich erkälten · erkältet sein",
+          "pos": "verben",
+          "rows": [
+            78
+          ],
+          "examples": [
+            {
+              "de": "Sie ist sehr erkältet.",
+              "en": "She has a bad cold."
+            }
+          ],
+          "meaningEn": "to catch a cold; to have a cold"
+        },
+        {
+          "term": "trainieren · Marathon laufen",
+          "pos": "verben",
+          "rows": [
+            79
+          ],
+          "examples": []
+        },
+        {
+          "term": "Hallenbad · Freibad",
+          "pos": "wendungen",
+          "rows": [
+            80
+          ],
+          "examples": []
+        },
+        {
+          "term": "einen Spanischkurs machen",
+          "pos": "verben",
+          "rows": [
+            81
+          ],
+          "examples": []
+        },
+        {
+          "term": "sonst krank werden",
+          "pos": "verben",
+          "rows": [
+            82
+          ],
+          "examples": []
+        },
+        {
+          "term": "Mitglied · Stadtbücherei",
+          "pos": "wendungen",
+          "rows": [
+            83
+          ],
+          "examples": []
+        },
+        {
+          "term": "Theaterabo",
+          "pos": "wendungen",
+          "rows": [
+            84
+          ],
+          "examples": []
+        },
+        {
+          "term": "Sportverein · zusammen Sport machen",
+          "pos": "wendungen",
+          "rows": [
+            85
+          ],
+          "examples": []
+        },
+        {
+          "term": "am liebsten allein Sport machen",
+          "pos": "verben",
+          "rows": [
+            86
+          ],
+          "examples": []
+        },
+        {
+          "term": "einen Tag Urlaub nehmen · weil",
+          "pos": "verben",
+          "rows": [
+            92
+          ],
+          "examples": []
+        }
       ]
     },
     {

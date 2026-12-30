@@ -3,7 +3,7 @@ const d=require('../assets/data/study/a2-kapitel-4.json');
 const html=fs.readFileSync(d.chapter,'utf8');
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 assert.equal(d.groups.length,16);
-assert.equal(d.groups.flatMap(g=>g.entries).length,167);
+assert.equal(d.groups.flatMap(g=>g.entries).length,169);
 for(const g of d.groups){
   assert.equal(new Set(g.entries.map(e=>e.term)).size,g.entries.length,'Unique entries in '+g.title);
   assert(html.includes(esc(g.title)));
@@ -15,7 +15,7 @@ for(const g of d.groups){
 }
 assert(html.includes('id="kapitel4-wenn"')&&html.includes('id="kapitel4-reaktionen"'));
 assert(fs.readFileSync('index.html','utf8').includes('href="themen/gefuehle.html"'));
-console.log('A2 chapter 4: all 167 entries, sixteen contextual groups, German/English examples and homepage link verified.');
+console.log('A2 chapter 4: all 169 entries, sixteen contextual groups, German/English examples and homepage link verified.');
 
 assert.equal(d.readingMessages.texts.length,6);
 assert(html.includes('data-topic-group="texte" class="grammar-tip" id="kapitel4-nachrichten-lesen"'));

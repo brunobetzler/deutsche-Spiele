@@ -2167,6 +2167,38 @@
               "en": "Which season is best for a trip to the mountains if you do not want to hike in the snow?"
             }
           ]
+        },
+        {
+          "term": "möglich",
+          "meaningEn": "possible",
+          "pos": "adjektive",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Auch starker Wind ist möglich.",
+              "en": "Strong winds are also possible."
+            },
+            {
+              "de": "Weil am Nachmittag ein Gewitter möglich ist, sollten wir den Ausflug früher beginnen.",
+              "en": "Because a thunderstorm is possible in the afternoon, we should start the outing earlier."
+            }
+          ]
+        },
+        {
+          "term": "sinken",
+          "meaningEn": "to fall; to drop",
+          "pos": "verben",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Die Temperaturen sinken auf 15 Grad.",
+              "en": "Temperatures drop to 15 degrees."
+            },
+            {
+              "de": "Wenn die Temperaturen nachts unter null Grad sinken, können die Straßen glatt werden.",
+              "en": "If temperatures drop below zero degrees at night, the roads can become slippery."
+            }
+          ]
         }
       ]
     },

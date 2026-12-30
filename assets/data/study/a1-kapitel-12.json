@@ -90,6 +90,102 @@
         36,
         37,
         97
+      ],
+      "entries": [
+        {
+          "term": "die Anmeldung",
+          "pos": "nomen",
+          "rows": [
+            27
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Ausweis",
+          "pos": "nomen",
+          "rows": [
+            28
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Papiere",
+          "pos": "nomen",
+          "rows": [
+            29
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Pass",
+          "pos": "nomen",
+          "rows": [
+            30
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Doppelzimmer",
+          "pos": "nomen",
+          "rows": [
+            31
+          ],
+          "examples": []
+        },
+        {
+          "term": "das Einzelzimmer",
+          "pos": "nomen",
+          "rows": [
+            32
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Rezeption, die Rezeptionen / der Empfang, die Empfänge",
+          "pos": "nomen",
+          "rows": [
+            33
+          ],
+          "examples": [
+            {
+              "de": "Ich warte um 14 Uhr an der Rezeption auf Sie.",
+              "en": "I will wait for you at reception at 2 p.m."
+            }
+          ],
+          "meaningEn": "reception; reception desk"
+        },
+        {
+          "term": "die Pension",
+          "pos": "nomen",
+          "rows": [
+            35
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Karte",
+          "pos": "nomen",
+          "rows": [
+            36
+          ],
+          "examples": []
+        },
+        {
+          "term": "übernachten",
+          "pos": "verben",
+          "rows": [
+            37
+          ],
+          "examples": []
+        },
+        {
+          "term": "wecken",
+          "pos": "verben",
+          "rows": [
+            97
+          ],
+          "examples": []
+        }
       ]
     },
     {
@@ -177,6 +273,116 @@
         70,
         71,
         72
+      ],
+      "entries": [
+        {
+          "term": "sonnig",
+          "pos": "wendungen",
+          "rows": [
+            61
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Hitze",
+          "pos": "nomen",
+          "rows": [
+            62
+          ],
+          "examples": []
+        },
+        {
+          "term": "die Wolke, die Wolken",
+          "pos": "nomen",
+          "rows": [
+            63
+          ],
+          "examples": [
+            {
+              "de": "Im Süden gibt es bereits viele Wolken.",
+              "en": "There are already many clouds in the south."
+            }
+          ],
+          "meaningEn": "cloud"
+        },
+        {
+          "term": "bewölkt",
+          "pos": "wendungen",
+          "rows": [
+            64
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Regen",
+          "pos": "nomen",
+          "rows": [
+            65
+          ],
+          "examples": []
+        },
+        {
+          "term": "regnen",
+          "pos": "verben",
+          "rows": [
+            66
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Schnee",
+          "pos": "nomen",
+          "rows": [
+            67
+          ],
+          "examples": []
+        },
+        {
+          "term": "schneien",
+          "pos": "verben",
+          "rows": [
+            68
+          ],
+          "examples": []
+        },
+        {
+          "term": "Grad minus",
+          "pos": "wendungen",
+          "rows": [
+            69
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Wind",
+          "pos": "nomen",
+          "rows": [
+            70
+          ],
+          "examples": []
+        },
+        {
+          "term": "windig",
+          "pos": "wendungen",
+          "rows": [
+            71
+          ],
+          "examples": []
+        },
+        {
+          "term": "der Wetterbericht, die Wetterberichte",
+          "pos": "nomen",
+          "rows": [
+            72
+          ],
+          "examples": [
+            {
+              "de": "Und nun der Wetterbericht für das Wochenende.",
+              "en": "And now the weather forecast for the weekend."
+            }
+          ],
+          "meaningEn": "weather forecast; weather report"
+        }
       ]
     },
     {

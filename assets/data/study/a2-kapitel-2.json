@@ -710,12 +710,18 @@
           "examples": []
         },
         {
-          "term": "die Messe, -n",
+          "term": "die Messe, die Messen",
           "pos": "nomen",
           "rows": [
             62
           ],
-          "examples": []
+          "examples": [
+            {
+              "de": "Am Sonntag beginnt die große Sportmesse in der Ottohalle.",
+              "en": "The large sports fair starts at the Ottohalle on Sunday."
+            }
+          ],
+          "meaningEn": "trade fair; exhibition"
         },
         {
           "term": "die Arztpraxis, Arztpraxen",
