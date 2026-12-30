@@ -19,7 +19,7 @@
     "references/kasus_adjektivendungen.html": "69038bd5a815556535d1056e6aa2d70e3cacef16c2aa7b1bdbb5ad4ad3f69218",
     "references/just_zu_infinitiv.html": "c866dea9c63bf94b0f32afebc55d1ab8a9ca508b1c4a38527a83830f5cf99771",
     "references/imperativ.html": "a8a27d96f9a5bc397c7c2bcc2f2b711735af96cf44f75ba87f433b50ddad7b2b",
-    "references/german_verb_conjugation_reference.html": "f3f263660b1904e0b00db2fbe08242d5f928f792f6189df6010686312c78a9b5",
+    "references/german_verb_conjugation_reference.html": "7d71a4266c834248660dbb3838475e07ddd0a70e22877270eea80eb7ba8ae742",
     "themen/feste.html": "865af23bf9e1592915446a555ab5677bd1dcc3b0c4521da7309f1bfb4beac665",
     "themen/essen.html": "23cda283336cae43e24fc0ebc597d8e3823f98140cb61bdc111b5a2695127bed",
     "themen/arbeit.html": "f066b71e8d18a72a483fb733b40d88624988f5edf97db2aded56581a67b57eca",
@@ -34,7 +34,7 @@
     "themen/lernen.html": "76a41f7d8f263db8db879151fe13d5ec15f5c7677c2c59426bbed360e1748052",
     "themen/kultur.html": "d9a1d3e502c8b2d0999300c7a6f9a0c5cbc0ab14670939118f6a0aa3297dce50",
     "themen/gesundheit.html": "5668a88572dade8fe23b25b50d7ea0bf4691b405a5267c4e9f441a27e3083ffc",
-    "themen/gefuehle.html": "c3ca81b6b8395efffc2d541532b8864dbb61974e88c3259b2bf2a21788e6b25f",
+    "themen/gefuehle.html": "4e4c2f371b945004bbdf242a3bc1180f8bbe710a9a40dfc6ddee73e7e91e898c",
     "grammatik/vergleiche.html": "886aee81572d40b4989be85713c263a922b5feaaf34562f41f1b806fff44482e",
     "grammatik/verben.html": "57f0f4c5eef7562b74307dca541e4741e619700d04da574b99e3cdb1a277a03f",
     "grammatik/satzbau.html": "9a40d8ca69f24a84b024ce41abe2c443c5670a1ce2d9ddc96d48d56cf14ac790",
@@ -42,7 +42,7 @@
     "grammatik/praepositionen.html": "d27c93928b9cb84752cf7e5e290440c0ed3171d1131be5674e2d2c3b964c0bf6",
     "grammatik/nomen.html": "777d3465ed67e9b7fcdc1c5459cab6d24fc634e21bd8c9abfdb31cd927a0c6fe",
     "grammatik/gebrauch.html": "8908034c793d8d37fdf75f61c7e26e845ad1deb68f4679bf2211db4920f67373",
-    "chapters/A2/A2_KAPITEL_4.html": "98f486c736d4ba643d1107f30ceac3bea60f9aec2ebcd414f00babbdd9f52ecf",
+    "chapters/A2/A2_KAPITEL_4.html": "4f385ecb02be9e1e02ee3ec77e03f653f206cfc2099de3463355a09973ee5df1",
     "chapters/A2/A2_KAPITEL_3.html": "89f0354fd4a33949b049892a738326ee055545237a7eb5774bde607504006187",
     "chapters/A2/A2_KAPITEL_2.html": "f1c1020ec227c009840b47d4ca22075ab6f6edd2ecb154ea66ad017a2f5f4aeb",
     "chapters/A2/A2_KAPITEL_1.html": "5f4c9126051cdd05aa388633bb944f83e8dfe4f7733b8369ac97be38a1c5a134",
@@ -138,7 +138,7 @@
     "chapters/A2/A2_KAPITEL_4.html": {
       "source": "a2-kapitel-4.json",
       "count": 0,
-      "hash": "78b5c67ebd4e0665170a504d14805b3ca33a18235868e97b7b9f3d7988ede97b"
+      "hash": "8419c010909481d5b59cf0a49cc466bcfb568ea764a12dfc3f7c8d8d6d973325"
     }
   },
   "annotations": {

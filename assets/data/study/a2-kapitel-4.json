@@ -1062,6 +1062,23 @@
               "en": "After we talked about the problem, everything is all right between us again."
             }
           ]
+        },
+        {
+          "term": "sich für jdn. freuen",
+          "meaningEn": "to be happy for someone",
+          "pos": "verben",
+          "noteEn": "Use für + accusative for the person whose good news makes you happy: für dich.",
+          "rows": [],
+          "examples": [
+            {
+              "de": "Ich freue mich so für dich.",
+              "en": "I am so happy for you."
+            },
+            {
+              "de": "Ich freue mich für meine Schwester, weil sie ihre Prüfung bestanden hat.",
+              "en": "I am happy for my sister because she has passed her exam."
+            }
+          ]
         }
       ]
     },
