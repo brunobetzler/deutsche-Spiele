@@ -1872,5 +1872,588 @@
         ]
       ]
     }
+  },
+  {
+    "id": "teil2-geld",
+    "title": "Wofür geben Sie Ihr Geld aus?",
+    "titleEn": "What do you spend your money on?",
+    "promptsDe": "Wohnung? · Hobbys? · Urlaub? · Essen?",
+    "promptsEn": "Housing · Hobbies · Holidays · Food",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über Geld sprechen."
+      },
+      {
+        "label": "1 · Wohnung",
+        "html": "Für mein kleines Zimmer bezahle ich jeden Monat Miete. Das ist meine wichtigste feste Ausgabe."
+      },
+      {
+        "label": "2 · Hobbys",
+        "html": "Für meine Hobbys gebe ich nicht so viel Geld aus. Ich höre gern Musik und gehe oft spazieren, weil das wenig kostet."
+      },
+      {
+        "label": "3 · Urlaub",
+        "html": "Für den Urlaub spare ich jeden Monat etwas Geld. Ich möchte neue Städte kennenlernen und meine Familie besuchen."
+      },
+      {
+        "label": "4 · Essen",
+        "html": "Für Lebensmittel gebe ich regelmäßig Geld aus. Meistens koche ich selbst, weil das günstiger ist."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Deshalb plane ich meine Ausgaben und spare für wichtige Dinge."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über Geld sprechen. Für mein kleines Zimmer bezahle ich jeden Monat Miete. Das ist meine wichtigste feste Ausgabe. Für meine Hobbys gebe ich nicht so viel Geld aus. Ich höre gern Musik und gehe oft spazieren, weil das wenig kostet. Für den Urlaub spare ich jeden Monat etwas Geld. Ich möchte neue Städte kennenlernen und meine Familie besuchen. Für Lebensmittel gebe ich regelmäßig Geld aus. Meistens koche ich selbst, weil das günstiger ist. Deshalb plane ich meine Ausgaben und spare für wichtige Dinge.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über Geld sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Wohnung</strong><span lang=\"de\">Für mein kleines Zimmer bezahle ich jeden Monat Miete. Das ist meine wichtigste feste Ausgabe.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Hobbys</strong><span lang=\"de\">Für meine Hobbys gebe ich nicht so viel Geld aus. Ich höre gern Musik und gehe oft spazieren, weil das wenig kostet.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Urlaub</strong><span lang=\"de\">Für den Urlaub spare ich jeden Monat etwas Geld. Ich möchte neue Städte kennenlernen und meine Familie besuchen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Essen</strong><span lang=\"de\">Für Lebensmittel gebe ich regelmäßig Geld aus. Meistens koche ich selbst, weil das günstiger ist.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Deshalb plane ich meine Ausgaben und spare für wichtige Dinge.</span></span>",
+    "en": "Today I would like to talk about money. I pay rent for my small room every month. That is my most important regular expense. I do not spend very much money on my hobbies. I enjoy listening to music and often go for walks because that costs little. I save some money for holidays every month. I want to get to know new cities and visit my family. I regularly spend money on groceries. I usually cook for myself because that is cheaper. That is why I plan my spending and save for important things.",
+    "openings": [
+      [
+        "Heute möchte ich über Geld sprechen.",
+        "Today I would like to talk about money."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Wohnung → Hobbys → Urlaub → Essen. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Wofür geben Sie Ihr Geld aus?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Wohnung</strong><span lang=\"en\">Housing</span></li><li><strong>Hobbys</strong><span lang=\"en\">Hobbies</span></li><li><strong>Urlaub</strong><span lang=\"en\">Holidays</span></li><li><strong>Essen</strong><span lang=\"en\">Food</span></li></ol></div></figure>"
+  },
+  {
+    "id": "teil2-verkehrsmittel",
+    "title": "Welche Verkehrsmittel benutzen Sie?",
+    "titleEn": "Which forms of transport do you use?",
+    "promptsDe": "Arbeitsweg? · Freizeit? · Urlaub? · Häufigkeit?",
+    "promptsEn": "Journey to work · Free time · Holidays · Frequency",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über Verkehrsmittel sprechen."
+      },
+      {
+        "label": "1 · Arbeitsweg",
+        "html": "Zurzeit besuche ich einen Deutschkurs und fahre meistens mit dem Bus dorthin. Auf dem Weg höre ich gern deutschen Rap."
+      },
+      {
+        "label": "2 · Freizeit",
+        "html": "In meiner Freizeit gehe ich oft zu Fuß. So bewege ich mich viel und entdecke gleichzeitig neue Orte."
+      },
+      {
+        "label": "3 · Urlaub",
+        "html": "Im Urlaub fahre ich gern mit dem Zug. Dabei kann ich mich entspannen und aus dem Fenster schauen."
+      },
+      {
+        "label": "4 · Häufigkeit",
+        "html": "Den Bus benutze ich fast jeden Tag. Ein Taxi nehme ich nur selten, weil es teurer ist."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Für mich sind öffentliche Verkehrsmittel praktisch und günstig."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über Verkehrsmittel sprechen. Zurzeit besuche ich einen Deutschkurs und fahre meistens mit dem Bus dorthin. Auf dem Weg höre ich gern deutschen Rap. In meiner Freizeit gehe ich oft zu Fuß. So bewege ich mich viel und entdecke gleichzeitig neue Orte. Im Urlaub fahre ich gern mit dem Zug. Dabei kann ich mich entspannen und aus dem Fenster schauen. Den Bus benutze ich fast jeden Tag. Ein Taxi nehme ich nur selten, weil es teurer ist. Für mich sind öffentliche Verkehrsmittel praktisch und günstig.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über Verkehrsmittel sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Arbeitsweg</strong><span lang=\"de\">Zurzeit besuche ich einen Deutschkurs und fahre meistens mit dem Bus dorthin. Auf dem Weg höre ich gern deutschen Rap.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Freizeit</strong><span lang=\"de\">In meiner Freizeit gehe ich oft zu Fuß. So bewege ich mich viel und entdecke gleichzeitig neue Orte.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Urlaub</strong><span lang=\"de\">Im Urlaub fahre ich gern mit dem Zug. Dabei kann ich mich entspannen und aus dem Fenster schauen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Häufigkeit</strong><span lang=\"de\">Den Bus benutze ich fast jeden Tag. Ein Taxi nehme ich nur selten, weil es teurer ist.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Für mich sind öffentliche Verkehrsmittel praktisch und günstig.</span></span>",
+    "en": "Today I would like to talk about transport. I currently attend a German course and usually take the bus there. I enjoy listening to German rap on the way. In my free time, I often walk. That way I get plenty of exercise and discover new places at the same time. On holiday, I enjoy travelling by train. I can relax and look out of the window while travelling. I use the bus almost every day. I only rarely take a taxi because it is more expensive. For me, public transport is practical and affordable.",
+    "openings": [
+      [
+        "Heute möchte ich über Verkehrsmittel sprechen.",
+        "Today I would like to talk about transport."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Arbeitsweg → Freizeit → Urlaub → Häufigkeit. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Welche Verkehrsmittel benutzen Sie?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Arbeitsweg</strong><span lang=\"en\">Journey to work</span></li><li><strong>Freizeit</strong><span lang=\"en\">Free time</span></li><li><strong>Urlaub</strong><span lang=\"en\">Holidays</span></li><li><strong>Häufigkeit</strong><span lang=\"en\">Frequency</span></li></ol></div></figure>"
+  },
+  {
+    "id": "teil2-traumwohnung",
+    "title": "Wie sieht Ihre Traumwohnung aus?",
+    "titleEn": "What is your dream home like?",
+    "promptsDe": "Ort? · Mit wem? · Miete? · Größe?",
+    "promptsEn": "Location · Who with · Rent · Size",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über meine Traumwohnung sprechen."
+      },
+      {
+        "label": "1 · Ort",
+        "html": "Meine Traumwohnung liegt in einer ruhigen Gegend in Deutschland. In der Nähe gibt es Geschäfte und eine Bushaltestelle."
+      },
+      {
+        "label": "2 · Mit wem",
+        "html": "Ich möchte weiterhin allein wohnen. So habe ich meine Ruhe und kann mich gut auf das Lernen konzentrieren."
+      },
+      {
+        "label": "3 · Miete",
+        "html": "Die Miete sollte nicht zu hoch sein. Ich möchte noch genug Geld für Lebensmittel und meine Freizeit haben."
+      },
+      {
+        "label": "4 · Größe",
+        "html": "Zwei Zimmer wären für mich ideal. Dann hätte ich ein Schlafzimmer und ein Wohnzimmer mit Platz zum Lernen."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Am wichtigsten ist mir, dass ich mich dort wohlfühle."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über meine Traumwohnung sprechen. Meine Traumwohnung liegt in einer ruhigen Gegend in Deutschland. In der Nähe gibt es Geschäfte und eine Bushaltestelle. Ich möchte weiterhin allein wohnen. So habe ich meine Ruhe und kann mich gut auf das Lernen konzentrieren. Die Miete sollte nicht zu hoch sein. Ich möchte noch genug Geld für Lebensmittel und meine Freizeit haben. Zwei Zimmer wären für mich ideal. Dann hätte ich ein Schlafzimmer und ein Wohnzimmer mit Platz zum Lernen. Am wichtigsten ist mir, dass ich mich dort wohlfühle.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über meine Traumwohnung sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Ort</strong><span lang=\"de\">Meine Traumwohnung liegt in einer ruhigen Gegend in Deutschland. In der Nähe gibt es Geschäfte und eine Bushaltestelle.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Mit wem</strong><span lang=\"de\">Ich möchte weiterhin allein wohnen. So habe ich meine Ruhe und kann mich gut auf das Lernen konzentrieren.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Miete</strong><span lang=\"de\">Die Miete sollte nicht zu hoch sein. Ich möchte noch genug Geld für Lebensmittel und meine Freizeit haben.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Größe</strong><span lang=\"de\">Zwei Zimmer wären für mich ideal. Dann hätte ich ein Schlafzimmer und ein Wohnzimmer mit Platz zum Lernen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Am wichtigsten ist mir, dass ich mich dort wohlfühle.</span></span>",
+    "en": "Today I would like to talk about my dream home. My dream flat is in a quiet area in Germany. There are shops and a bus stop nearby. I would like to continue living alone. That way I have peace and quiet and can concentrate well on studying. The rent should not be too high. I would like to have enough money left for groceries and my free time. Two rooms would be ideal for me. Then I would have a bedroom and a living room with space to study. What matters most to me is that I feel comfortable there.",
+    "openings": [
+      [
+        "Heute möchte ich über meine Traumwohnung sprechen.",
+        "Today I would like to talk about my dream home."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Ort → Mit wem → Miete → Größe. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Wie sieht Ihre Traumwohnung aus?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Ort</strong><span lang=\"en\">Location</span></li><li><strong>Mit wem</strong><span lang=\"en\">Who with</span></li><li><strong>Miete</strong><span lang=\"en\">Rent</span></li><li><strong>Größe</strong><span lang=\"en\">Size</span></li></ol></div></figure>"
+  },
+  {
+    "id": "teil2-kleidung",
+    "title": "Welche Kleidung tragen Sie?",
+    "titleEn": "What clothes do you wear?",
+    "promptsDe": "Bei der Arbeit? · Lieblingskleidung? · In der Freizeit? · Nicht gern?",
+    "promptsEn": "At work · Clothes I like · In my free time · Clothes I dislike",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über Kleidung sprechen."
+      },
+      {
+        "label": "1 · Bei der Arbeit",
+        "html": "Bei der Arbeit trage ich eine dunkle Hose und ein sauberes Hemd. Ich finde es wichtig, ordentlich auszusehen."
+      },
+      {
+        "label": "2 · Lieblingskleidung",
+        "html": "Am liebsten trage ich ein T-Shirt und eine bequeme Hose. Darin kann ich mich gut bewegen."
+      },
+      {
+        "label": "3 · In der Freizeit",
+        "html": "In meiner Freizeit trage ich oft Jeans und Sportschuhe. Wenn ich neue Städte zu Fuß erkunde, brauche ich bequeme Schuhe."
+      },
+      {
+        "label": "4 · Nicht gern",
+        "html": "Enge Kleidung trage ich nicht gern. Besonders bei warmem Wetter finde ich sie unangenehm."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Für mich muss Kleidung vor allem bequem und praktisch sein."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über Kleidung sprechen. Bei der Arbeit trage ich eine dunkle Hose und ein sauberes Hemd. Ich finde es wichtig, ordentlich auszusehen. Am liebsten trage ich ein T-Shirt und eine bequeme Hose. Darin kann ich mich gut bewegen. In meiner Freizeit trage ich oft Jeans und Sportschuhe. Wenn ich neue Städte zu Fuß erkunde, brauche ich bequeme Schuhe. Enge Kleidung trage ich nicht gern. Besonders bei warmem Wetter finde ich sie unangenehm. Für mich muss Kleidung vor allem bequem und praktisch sein.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über Kleidung sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Bei der Arbeit</strong><span lang=\"de\">Bei der Arbeit trage ich eine dunkle Hose und ein sauberes Hemd. Ich finde es wichtig, ordentlich auszusehen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Lieblingskleidung</strong><span lang=\"de\">Am liebsten trage ich ein T-Shirt und eine bequeme Hose. Darin kann ich mich gut bewegen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · In der Freizeit</strong><span lang=\"de\">In meiner Freizeit trage ich oft Jeans und Sportschuhe. Wenn ich neue Städte zu Fuß erkunde, brauche ich bequeme Schuhe.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Nicht gern</strong><span lang=\"de\">Enge Kleidung trage ich nicht gern. Besonders bei warmem Wetter finde ich sie unangenehm.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Für mich muss Kleidung vor allem bequem und praktisch sein.</span></span>",
+    "en": "Today I would like to talk about clothes. At work, I wear dark trousers and a clean shirt. I think it is important to look neat. I like wearing a T-shirt and comfortable trousers best. I can move around easily in them. In my free time, I often wear jeans and trainers. When I explore new cities on foot, I need comfortable shoes. I do not like wearing tight clothes. I find them uncomfortable, especially in warm weather. For me, clothes mainly need to be comfortable and practical.",
+    "openings": [
+      [
+        "Heute möchte ich über Kleidung sprechen.",
+        "Today I would like to talk about clothes."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Bei der Arbeit → Lieblingskleidung → In der Freizeit → Nicht gern. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Welche Kleidung tragen Sie?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Bei der Arbeit</strong><span lang=\"en\">At work</span></li><li><strong>Lieblingskleidung</strong><span lang=\"en\">Clothes I like</span></li><li><strong>In der Freizeit</strong><span lang=\"en\">In my free time</span></li><li><strong>Nicht gern</strong><span lang=\"en\">Clothes I dislike</span></li></ol></div></figure>"
+  },
+  {
+    "id": "teil2-internet",
+    "title": "Was bedeutet das Internet für Sie?",
+    "titleEn": "What does the internet mean to you?",
+    "promptsDe": "Bedeutung? · Zeit pro Tag? · Einkaufen? · Lernen?",
+    "promptsEn": "Importance · Time each day · Shopping · Learning",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über das Internet sprechen."
+      },
+      {
+        "label": "1 · Bedeutung",
+        "html": "Das Internet ist für mich sehr wichtig. Damit bleibe ich mit meiner Familie in Kontakt."
+      },
+      {
+        "label": "2 · Zeit pro Tag",
+        "html": "Ich bin jeden Tag ungefähr zwei Stunden online. Am Abend versuche ich, mein Handy öfter wegzulegen."
+      },
+      {
+        "label": "3 · Einkaufen",
+        "html": "Manchmal kaufe ich im Internet ein. Vor dem Kauf vergleiche ich die Preise, weil ich Geld sparen möchte."
+      },
+      {
+        "label": "4 · Lernen",
+        "html": "Ich benutze das Internet oft zum Deutschlernen. Dort wiederhole ich neue Wörter und übe das Sprechen mit einer KI."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Für mich ist das Internet besonders zum Lernen und für den Kontakt mit anderen nützlich."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über das Internet sprechen. Das Internet ist für mich sehr wichtig. Damit bleibe ich mit meiner Familie in Kontakt. Ich bin jeden Tag ungefähr zwei Stunden online. Am Abend versuche ich, mein Handy öfter wegzulegen. Manchmal kaufe ich im Internet ein. Vor dem Kauf vergleiche ich die Preise, weil ich Geld sparen möchte. Ich benutze das Internet oft zum Deutschlernen. Dort wiederhole ich neue Wörter und übe das Sprechen mit einer KI. Für mich ist das Internet besonders zum Lernen und für den Kontakt mit anderen nützlich.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über das Internet sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Bedeutung</strong><span lang=\"de\">Das Internet ist für mich sehr wichtig. Damit bleibe ich mit meiner Familie in Kontakt.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Zeit pro Tag</strong><span lang=\"de\">Ich bin jeden Tag ungefähr zwei Stunden online. Am Abend versuche ich, mein Handy öfter wegzulegen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Einkaufen</strong><span lang=\"de\">Manchmal kaufe ich im Internet ein. Vor dem Kauf vergleiche ich die Preise, weil ich Geld sparen möchte.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Lernen</strong><span lang=\"de\">Ich benutze das Internet oft zum Deutschlernen. Dort wiederhole ich neue Wörter und übe das Sprechen mit einer KI.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Für mich ist das Internet besonders zum Lernen und für den Kontakt mit anderen nützlich.</span></span>",
+    "en": "Today I would like to talk about the internet. The internet is very important to me. I use it to keep in touch with my family. I am online for about two hours every day. In the evening, I try to put my phone away more often. Sometimes I shop online. Before buying something, I compare prices because I want to save money. I often use the internet to learn German. There I revise new words and practise speaking with an AI. For me, the internet is especially useful for learning and keeping in touch with others.",
+    "openings": [
+      [
+        "Heute möchte ich über das Internet sprechen.",
+        "Today I would like to talk about the internet."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Bedeutung → Zeit pro Tag → Einkaufen → Lernen. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Was bedeutet das Internet für Sie?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Bedeutung</strong><span lang=\"en\">Importance</span></li><li><strong>Zeit pro Tag</strong><span lang=\"en\">Time each day</span></li><li><strong>Einkaufen</strong><span lang=\"en\">Shopping</span></li><li><strong>Lernen</strong><span lang=\"en\">Learning</span></li></ol></div></figure>"
+  },
+  {
+    "id": "teil2-einkaufsorte",
+    "title": "Wo kaufen Sie am liebsten ein?",
+    "titleEn": "Where do you prefer to shop?",
+    "promptsDe": "Online? · Geschäfte? · Andere Orte? · Flohmärkte?",
+    "promptsEn": "Online · Shops · Other places · Flea markets",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über Einkaufen sprechen."
+      },
+      {
+        "label": "1 · Online",
+        "html": "Im Internet bestelle ich manchmal Bücher oder Kleidung. Ich vergleiche vorher die Preise, weil ich Geld sparen möchte."
+      },
+      {
+        "label": "2 · Geschäfte",
+        "html": "Lebensmittel kaufe ich meistens im Supermarkt in meiner Nähe. Dort finde ich schnell alles, was ich brauche."
+      },
+      {
+        "label": "3 · Andere Orte",
+        "html": "Obst und Gemüse kaufe ich auch gern auf dem Markt. Die Produkte sind oft frisch, und ich kann kleine Mengen kaufen."
+      },
+      {
+        "label": "4 · Flohmärkte",
+        "html": "Auf Flohmärkte gehe ich nur selten. Wenn ich dort bin, suche ich gern nach günstigen Büchern."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Am liebsten kaufe ich in meiner Nähe ein, weil das praktisch ist."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über Einkaufen sprechen. Im Internet bestelle ich manchmal Bücher oder Kleidung. Ich vergleiche vorher die Preise, weil ich Geld sparen möchte. Lebensmittel kaufe ich meistens im Supermarkt in meiner Nähe. Dort finde ich schnell alles, was ich brauche. Obst und Gemüse kaufe ich auch gern auf dem Markt. Die Produkte sind oft frisch, und ich kann kleine Mengen kaufen. Auf Flohmärkte gehe ich nur selten. Wenn ich dort bin, suche ich gern nach günstigen Büchern. Am liebsten kaufe ich in meiner Nähe ein, weil das praktisch ist.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über Einkaufen sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Online</strong><span lang=\"de\">Im Internet bestelle ich manchmal Bücher oder Kleidung. Ich vergleiche vorher die Preise, weil ich Geld sparen möchte.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Geschäfte</strong><span lang=\"de\">Lebensmittel kaufe ich meistens im Supermarkt in meiner Nähe. Dort finde ich schnell alles, was ich brauche.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Andere Orte</strong><span lang=\"de\">Obst und Gemüse kaufe ich auch gern auf dem Markt. Die Produkte sind oft frisch, und ich kann kleine Mengen kaufen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Flohmärkte</strong><span lang=\"de\">Auf Flohmärkte gehe ich nur selten. Wenn ich dort bin, suche ich gern nach günstigen Büchern.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Am liebsten kaufe ich in meiner Nähe ein, weil das praktisch ist.</span></span>",
+    "en": "Today I would like to talk about shopping. I sometimes order books or clothes online. I compare prices beforehand because I want to save money. I usually buy groceries at the supermarket near me. I quickly find everything I need there. I also enjoy buying fruit and vegetables at the market. The produce is often fresh, and I can buy small quantities. I only rarely go to flea markets. When I am there, I enjoy looking for inexpensive books. I prefer shopping near home because it is convenient.",
+    "openings": [
+      [
+        "Heute möchte ich über Einkaufen sprechen.",
+        "Today I would like to talk about shopping."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Online → Geschäfte → Andere Orte → Flohmärkte. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Wo kaufen Sie am liebsten ein?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Online</strong><span lang=\"en\">Online</span></li><li><strong>Geschäfte</strong><span lang=\"en\">Shops</span></li><li><strong>Andere Orte</strong><span lang=\"en\">Other places</span></li><li><strong>Flohmärkte</strong><span lang=\"en\">Flea markets</span></li></ol></div></figure>"
+  },
+  {
+    "id": "teil2-zukunftsplaene",
+    "title": "Was sind Ihre Pläne für die Zukunft?",
+    "titleEn": "What are your plans for the future?",
+    "promptsDe": "Weiterlernen? · Beruf? · Familie? · Weitere Pläne?",
+    "promptsEn": "Further learning · Work · Family · Other plans",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über meine Zukunftspläne sprechen."
+      },
+      {
+        "label": "1 · Weiterlernen",
+        "html": "Zuerst möchte ich mein Deutsch verbessern. Deshalb besuche ich einen Deutschkurs und übe auch zu Hause."
+      },
+      {
+        "label": "2 · Beruf",
+        "html": "Später möchte ich in Deutschland eine Ausbildung machen. Ich möchte einen Beruf lernen, der mir Spaß macht."
+      },
+      {
+        "label": "3 · Familie",
+        "html": "Mit meiner Familie möchte ich auch in Zukunft regelmäßig Kontakt haben. Wenn ich Zeit habe, möchte ich meine Eltern besuchen und etwas Leckeres für sie kochen."
+      },
+      {
+        "label": "4 · Weitere Pläne",
+        "html": "Außerdem möchte ich neue Städte kennenlernen. Dafür spare ich jeden Monat etwas Geld."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Ich möchte meine Ziele Schritt für Schritt erreichen."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über meine Zukunftspläne sprechen. Zuerst möchte ich mein Deutsch verbessern. Deshalb besuche ich einen Deutschkurs und übe auch zu Hause. Später möchte ich in Deutschland eine Ausbildung machen. Ich möchte einen Beruf lernen, der mir Spaß macht. Mit meiner Familie möchte ich auch in Zukunft regelmäßig Kontakt haben. Wenn ich Zeit habe, möchte ich meine Eltern besuchen und etwas Leckeres für sie kochen. Außerdem möchte ich neue Städte kennenlernen. Dafür spare ich jeden Monat etwas Geld. Ich möchte meine Ziele Schritt für Schritt erreichen.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über meine Zukunftspläne sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Weiterlernen</strong><span lang=\"de\">Zuerst möchte ich mein Deutsch verbessern. Deshalb besuche ich einen Deutschkurs und übe auch zu Hause.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Beruf</strong><span lang=\"de\">Später möchte ich in Deutschland eine Ausbildung machen. Ich möchte einen Beruf lernen, der mir Spaß macht.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Familie</strong><span lang=\"de\">Mit meiner Familie möchte ich auch in Zukunft regelmäßig Kontakt haben. Wenn ich Zeit habe, möchte ich meine Eltern besuchen und etwas Leckeres für sie kochen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Weitere Pläne</strong><span lang=\"de\">Außerdem möchte ich neue Städte kennenlernen. Dafür spare ich jeden Monat etwas Geld.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Ich möchte meine Ziele Schritt für Schritt erreichen.</span></span>",
+    "en": "Today I would like to talk about my plans for the future. First, I would like to improve my German. That is why I attend a German course and also practise at home. Later, I would like to do vocational training in Germany. I would like to train for a job that I enjoy. I would like to keep in regular contact with my family in the future too. When I have time, I would like to visit my parents and cook something delicious for them. I would also like to get to know new cities. I save some money for that every month. I would like to reach my goals step by step.",
+    "openings": [
+      [
+        "Heute möchte ich über meine Zukunftspläne sprechen.",
+        "Today I would like to talk about my plans for the future."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Weiterlernen → Beruf → Familie → Weitere Pläne. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Was sind Ihre Pläne für die Zukunft?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Weiterlernen</strong><span lang=\"en\">Further learning</span></li><li><strong>Beruf</strong><span lang=\"en\">Work</span></li><li><strong>Familie</strong><span lang=\"en\">Family</span></li><li><strong>Weitere Pläne</strong><span lang=\"en\">Other plans</span></li></ol></div></figure>"
+  },
+  {
+    "id": "teil2-deutschkurs-meinung",
+    "title": "Was gefällt Ihnen im Deutschkurs und was nicht?",
+    "titleEn": "What do you like and dislike about your German course?",
+    "promptsDe": "Kursbuch? · Lehrerin? · Texte und Übungen? · Freunde?",
+    "promptsEn": "Coursebook · Teacher · Texts and exercises · Friends",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über meinen Deutschkurs sprechen."
+      },
+      {
+        "label": "1 · Kursbuch",
+        "html": "Unser Kursbuch gefällt mir, weil die Themen zum Alltag passen. Manche Texte sind aber etwas lang und schwierig."
+      },
+      {
+        "label": "2 · Lehrerin",
+        "html": "Meine Lehrerin ist freundlich und erklärt die Grammatik gut. Wenn ich etwas nicht verstehe, kann ich sie fragen."
+      },
+      {
+        "label": "3 · Texte und Übungen",
+        "html": "Besonders gern mache ich Übungen zum Sprechen. Bei langen Hörtexten brauche ich manchmal mehr Zeit."
+      },
+      {
+        "label": "4 · Freunde",
+        "html": "Ich habe nette Mitschülerinnen und Mitschüler. Manchmal treffe ich mich mit einem Freund im Café, und dort lernen wir zusammen Deutsch."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Insgesamt gefällt mir der Kurs, weil ich jeden Tag etwas Neues lerne."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über meinen Deutschkurs sprechen. Unser Kursbuch gefällt mir, weil die Themen zum Alltag passen. Manche Texte sind aber etwas lang und schwierig. Meine Lehrerin ist freundlich und erklärt die Grammatik gut. Wenn ich etwas nicht verstehe, kann ich sie fragen. Besonders gern mache ich Übungen zum Sprechen. Bei langen Hörtexten brauche ich manchmal mehr Zeit. Ich habe nette Mitschülerinnen und Mitschüler. Manchmal treffe ich mich mit einem Freund im Café, und dort lernen wir zusammen Deutsch. Insgesamt gefällt mir der Kurs, weil ich jeden Tag etwas Neues lerne.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über meinen Deutschkurs sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Kursbuch</strong><span lang=\"de\">Unser Kursbuch gefällt mir, weil die Themen zum Alltag passen. Manche Texte sind aber etwas lang und schwierig.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Lehrerin</strong><span lang=\"de\">Meine Lehrerin ist freundlich und erklärt die Grammatik gut. Wenn ich etwas nicht verstehe, kann ich sie fragen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Texte und Übungen</strong><span lang=\"de\">Besonders gern mache ich Übungen zum Sprechen. Bei langen Hörtexten brauche ich manchmal mehr Zeit.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Freunde</strong><span lang=\"de\">Ich habe nette Mitschülerinnen und Mitschüler. Manchmal treffe ich mich mit einem Freund im Café, und dort lernen wir zusammen Deutsch.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Insgesamt gefällt mir der Kurs, weil ich jeden Tag etwas Neues lerne.</span></span>",
+    "en": "Today I would like to talk about my German course. I like our coursebook because the topics are relevant to everyday life. However, some texts are a little long and difficult. My teacher is friendly and explains grammar well. If I do not understand something, I can ask her. I especially enjoy speaking exercises. I sometimes need more time for long listening texts. I have nice classmates. Sometimes I meet a friend at a café, and we study German together there. Overall, I like the course because I learn something new every day.",
+    "openings": [
+      [
+        "Heute möchte ich über meinen Deutschkurs sprechen.",
+        "Today I would like to talk about my German course."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Kursbuch → Lehrerin → Texte und Übungen → Freunde. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Was gefällt Ihnen im Deutschkurs und was nicht?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Kursbuch</strong><span lang=\"en\">Coursebook</span></li><li><strong>Lehrerin</strong><span lang=\"en\">Teacher</span></li><li><strong>Texte und Übungen</strong><span lang=\"en\">Texts and exercises</span></li><li><strong>Freunde</strong><span lang=\"en\">Friends</span></li></ol></div></figure>"
+  },
+  {
+    "id": "teil2-aussehen",
+    "title": "Was tun Sie für Ihr Aussehen?",
+    "titleEn": "What do you do for your appearance?",
+    "promptsDe": "Friseur? · Sport? · Kleidung? · Cremes?",
+    "promptsEn": "Hairdresser · Exercise · Clothes · Creams",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über mein Aussehen sprechen."
+      },
+      {
+        "label": "1 · Friseur",
+        "html": "Ich gehe ungefähr einmal im Monat zum Friseur. Kurze Haare finde ich praktisch, weil sie wenig Pflege brauchen."
+      },
+      {
+        "label": "2 · Sport",
+        "html": "Ich mache zweimal pro Woche Sport. So bleibe ich fit und fühle mich wohl."
+      },
+      {
+        "label": "3 · Kleidung",
+        "html": "Ich trage gern saubere und bequeme Kleidung. Für mich ist es wichtiger, ordentlich auszusehen, als teure Marken zu tragen."
+      },
+      {
+        "label": "4 · Cremes",
+        "html": "Für mein Gesicht benutze ich eine einfache Creme. Wenn ich länger draußen bin, benutze ich auch Sonnencreme."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Mir ist wichtig, gepflegt auszusehen und mich wohlzufühlen."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über mein Aussehen sprechen. Ich gehe ungefähr einmal im Monat zum Friseur. Kurze Haare finde ich praktisch, weil sie wenig Pflege brauchen. Ich mache zweimal pro Woche Sport. So bleibe ich fit und fühle mich wohl. Ich trage gern saubere und bequeme Kleidung. Für mich ist es wichtiger, ordentlich auszusehen, als teure Marken zu tragen. Für mein Gesicht benutze ich eine einfache Creme. Wenn ich länger draußen bin, benutze ich auch Sonnencreme. Mir ist wichtig, gepflegt auszusehen und mich wohlzufühlen.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über mein Aussehen sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Friseur</strong><span lang=\"de\">Ich gehe ungefähr einmal im Monat zum Friseur. Kurze Haare finde ich praktisch, weil sie wenig Pflege brauchen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Sport</strong><span lang=\"de\">Ich mache zweimal pro Woche Sport. So bleibe ich fit und fühle mich wohl.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Kleidung</strong><span lang=\"de\">Ich trage gern saubere und bequeme Kleidung. Für mich ist es wichtiger, ordentlich auszusehen, als teure Marken zu tragen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Cremes</strong><span lang=\"de\">Für mein Gesicht benutze ich eine einfache Creme. Wenn ich länger draußen bin, benutze ich auch Sonnencreme.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Mir ist wichtig, gepflegt auszusehen und mich wohlzufühlen.</span></span>",
+    "en": "Today I would like to talk about my appearance. I go to the hairdresser about once a month. I find short hair practical because it needs little care. I exercise twice a week. That way I stay fit and feel good. I like wearing clean, comfortable clothes. For me, looking neat is more important than wearing expensive brands. I use a simple cream for my face. If I spend a long time outside, I also use sunscreen. It is important to me to look well-groomed and feel comfortable.",
+    "openings": [
+      [
+        "Heute möchte ich über mein Aussehen sprechen.",
+        "Today I would like to talk about my appearance."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Friseur → Sport → Kleidung → Cremes. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Was tun Sie für Ihr Aussehen?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Friseur</strong><span lang=\"en\">Hairdresser</span></li><li><strong>Sport</strong><span lang=\"en\">Exercise</span></li><li><strong>Kleidung</strong><span lang=\"en\">Clothes</span></li><li><strong>Cremes</strong><span lang=\"en\">Creams</span></li></ol></div></figure>"
+  },
+  {
+    "id": "teil2-computer",
+    "title": "Was machen Sie oft am Computer?",
+    "titleEn": "What do you often do on the computer?",
+    "promptsDe": "Unterhaltung? · Dauer? · Arbeiten? · Internet?",
+    "promptsEn": "Entertainment · Duration · Work · Internet",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über Computer sprechen."
+      },
+      {
+        "label": "1 · Unterhaltung",
+        "html": "Am Computer höre ich gern deutschen Rap und sehe manchmal einen Film. Computerspiele spiele ich nur selten, weil ich meine Freizeit lieber anders verbringe."
+      },
+      {
+        "label": "2 · Dauer",
+        "html": "Ich benutze meinen Computer meistens ein bis zwei Stunden am Tag. Danach mache ich eine Pause und gehe etwas spazieren."
+      },
+      {
+        "label": "3 · Arbeiten",
+        "html": "Zum Lernen schreibe ich am Computer Texte und mache Übungen. Dabei kann ich Fehler leicht verbessern und neue Wörter wiederholen."
+      },
+      {
+        "label": "4 · Internet",
+        "html": "Im Internet suche ich Informationen für meinen Deutschkurs. Außerdem spreche ich online mit meiner Familie."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Für mich ist der Computer vor allem ein praktisches Hilfsmittel zum Lernen."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über Computer sprechen. Am Computer höre ich gern deutschen Rap und sehe manchmal einen Film. Computerspiele spiele ich nur selten, weil ich meine Freizeit lieber anders verbringe. Ich benutze meinen Computer meistens ein bis zwei Stunden am Tag. Danach mache ich eine Pause und gehe etwas spazieren. Zum Lernen schreibe ich am Computer Texte und mache Übungen. Dabei kann ich Fehler leicht verbessern und neue Wörter wiederholen. Im Internet suche ich Informationen für meinen Deutschkurs. Außerdem spreche ich online mit meiner Familie. Für mich ist der Computer vor allem ein praktisches Hilfsmittel zum Lernen.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über Computer sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Unterhaltung</strong><span lang=\"de\">Am Computer höre ich gern deutschen Rap und sehe manchmal einen Film. Computerspiele spiele ich nur selten, weil ich meine Freizeit lieber anders verbringe.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Dauer</strong><span lang=\"de\">Ich benutze meinen Computer meistens ein bis zwei Stunden am Tag. Danach mache ich eine Pause und gehe etwas spazieren.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Arbeiten</strong><span lang=\"de\">Zum Lernen schreibe ich am Computer Texte und mache Übungen. Dabei kann ich Fehler leicht verbessern und neue Wörter wiederholen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Internet</strong><span lang=\"de\">Im Internet suche ich Informationen für meinen Deutschkurs. Außerdem spreche ich online mit meiner Familie.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Für mich ist der Computer vor allem ein praktisches Hilfsmittel zum Lernen.</span></span>",
+    "en": "Today I would like to talk about computers. I enjoy listening to German rap on the computer and sometimes watch a film. I only rarely play computer games because I prefer spending my free time differently. I usually use my computer for one to two hours a day. Afterwards, I take a break and go for a short walk. For my studies, I write texts and do exercises on the computer. I can easily correct mistakes and revise new words while doing that. I search the internet for information for my German course. I also talk with my family online. For me, the computer is mainly a practical tool for learning.",
+    "openings": [
+      [
+        "Heute möchte ich über Computer sprechen.",
+        "Today I would like to talk about computers."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Unterhaltung → Dauer → Arbeiten → Internet. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Was machen Sie oft am Computer?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Unterhaltung</strong><span lang=\"en\">Entertainment</span></li><li><strong>Dauer</strong><span lang=\"en\">Duration</span></li><li><strong>Arbeiten</strong><span lang=\"en\">Work</span></li><li><strong>Internet</strong><span lang=\"en\">Internet</span></li></ol></div></figure>"
+  },
+  {
+    "id": "teil2-neujahr",
+    "title": "Wie feiern Sie Neujahr?",
+    "titleEn": "How do you celebrate New Year?",
+    "promptsDe": "Zeit? · Essen und Getränke? · Mit wem und wo? · Geschenke?",
+    "promptsEn": "When · Food and drinks · Who with and where · Presents",
+    "sourceUrl": "https://wordwall.net/vi/resource/67111997/a2-sprechen-teil-2",
+    "modelParts": [
+      {
+        "label": "Einleitung · Opening",
+        "html": "Heute möchte ich über Neujahr sprechen."
+      },
+      {
+        "label": "1 · Zeit",
+        "html": "Ich beginne die Feier meistens am Silvesterabend. Um Mitternacht wünsche ich meiner Familie ein gutes neues Jahr."
+      },
+      {
+        "label": "2 · Essen und Getränke",
+        "html": "Wir kochen zusammen etwas Leckeres, zum Beispiel Hähnchen mit Reis. Dazu trinken wir Wasser, Saft oder Tee."
+      },
+      {
+        "label": "3 · Mit wem und wo",
+        "html": "Ich feiere meistens mit meiner Familie bei meinen Eltern. Wir essen zusammen und sprechen über unsere Pläne für das neue Jahr."
+      },
+      {
+        "label": "4 · Geschenke",
+        "html": "Zu Neujahr verschenke ich meistens nur kleine Dinge. Manchmal bringe ich meiner Familie Schokolade mit."
+      },
+      {
+        "label": "Schluss · Closing",
+        "html": "Ich mag dieses Fest, weil ich dann Zeit mit meiner Familie verbringe."
+      }
+    ],
+    "originalDeHtml": "Heute möchte ich über Neujahr sprechen. Ich beginne die Feier meistens am Silvesterabend. Um Mitternacht wünsche ich meiner Familie ein gutes neues Jahr. Wir kochen zusammen etwas Leckeres, zum Beispiel Hähnchen mit Reis. Dazu trinken wir Wasser, Saft oder Tee. Ich feiere meistens mit meiner Familie bei meinen Eltern. Wir essen zusammen und sprechen über unsere Pläne für das neue Jahr. Zu Neujahr verschenke ich meistens nur kleine Dinge. Manchmal bringe ich meiner Familie Schokolade mit. Ich mag dieses Fest, weil ich dann Zeit mit meiner Familie verbringe.",
+    "deHtml": "<span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Einleitung · Opening</strong><span lang=\"de\">Heute möchte ich über Neujahr sprechen.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">1 · Zeit</strong><span lang=\"de\">Ich beginne die Feier meistens am Silvesterabend. Um Mitternacht wünsche ich meiner Familie ein gutes neues Jahr.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">2 · Essen und Getränke</strong><span lang=\"de\">Wir kochen zusammen etwas Leckeres, zum Beispiel Hähnchen mit Reis. Dazu trinken wir Wasser, Saft oder Tee.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">3 · Mit wem und wo</strong><span lang=\"de\">Ich feiere meistens mit meiner Familie bei meinen Eltern. Wir essen zusammen und sprechen über unsere Pläne für das neue Jahr.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">4 · Geschenke</strong><span lang=\"de\">Zu Neujahr verschenke ich meistens nur kleine Dinge. Manchmal bringe ich meiner Familie Schokolade mit.</span></span><span class=\"speaking-model-part\"><strong class=\"speaking-model-part-label\">Schluss · Closing</strong><span lang=\"de\">Ich mag dieses Fest, weil ich dann Zeit mit meiner Familie verbringe.</span></span>",
+    "en": "Today I would like to talk about New Year. I usually start celebrating on New Year’s Eve. At midnight, I wish my family a happy New Year. We cook something delicious together, for example chicken with rice. We drink water, juice or tea with it. I usually celebrate with my family at my parents’ home. We eat together and talk about our plans for the new year. For New Year, I usually only give small things. Sometimes I bring my family some chocolate. I like this celebration because I spend time with my family then.",
+    "openings": [
+      [
+        "Heute möchte ich über Neujahr sprechen.",
+        "Today I would like to talk about New Year."
+      ],
+      [
+        "Ich erzähle kurz etwas zu diesem Thema.",
+        "I will briefly say something about this topic."
+      ],
+      [
+        "Zu diesem Thema möchte ich von meinem Alltag und meinen Wünschen erzählen.",
+        "For this topic, I would like to talk about my everyday life and my wishes."
+      ]
+    ],
+    "speakingPlan": "Use the same 1–8–1 structure: one opening, two sentences for each of the four prompts, and one closing. Remember only these four anchors: Zeit → Essen und Getränke → Mit wem und wo → Geschenke. For each anchor, give your answer and then a reason or concrete detail. These are adaptable model details; change them to match your life.",
+    "mapHtml": "<figure class=\"speaking-map\"><figcaption><strong>Sprechplan</strong> <span lang=\"en\">— Four memory anchors</span></figcaption><div class=\"speaking-map-layout\"><svg class=\"speaking-map-lines\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"17\"/><line x1=\"50\" y1=\"50\" x2=\"17\" y2=\"83\"/><line x1=\"50\" y1=\"50\" x2=\"83\" y2=\"83\"/></svg><div class=\"speaking-map-hub\"><strong>Wie feiern Sie Neujahr?</strong><span lang=\"en\">Answer + detail</span></div><ol class=\"speaking-map-branches\"><li><strong>Zeit</strong><span lang=\"en\">When</span></li><li><strong>Essen und Getränke</strong><span lang=\"en\">Food and drinks</span></li><li><strong>Mit wem und wo</strong><span lang=\"en\">Who with and where</span></li><li><strong>Geschenke</strong><span lang=\"en\">Presents</span></li></ol></div></figure>"
   }
 ]

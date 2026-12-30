@@ -17,9 +17,9 @@ assert(homepage.includes('href="pruefung/a2.html"'), 'One A2 preparation destina
 assert(!homepage.includes('href="pruefung/arena-a2.html"'), 'No competing Arena page entry');
 assert(homepage.includes('11 Modelltests · 131 Hördateien · Kartenspiele'));
 assert(homepage.includes('103 Stichwörter · 2 Kartenspiele'));
-assert(homepage.includes('14 Themen · 14 Musterpräsentationen'));
+assert(homepage.includes('25 Themen · 25 Musterpräsentationen'));
 assert(overview.includes('103 Stichwörter · 2 Kartenspiele'));
-assert(overview.includes('14 Themen · 14 Musterpräsentationen'));
+assert(overview.includes('25 Themen · 25 Musterpräsentationen'));
 const css = fs.readFileSync('assets/css/exam-layout.css', 'utf8');
 assert(!css.includes('#sprechen'), 'General exam styles apply to every skill');
 assert(!/https?:/.test(css), 'No external styling dependencies');

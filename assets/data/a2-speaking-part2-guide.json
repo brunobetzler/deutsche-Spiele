@@ -36,6 +36,22 @@
       "Das liegt daran, dass …",
       "Explain the reason. Put the finite verb at the end of the dass-clause.",
       "Das liegt daran, dass die Karten zu teuer sind."
+    ],
+    [
+      "Ich … gern, weil …",
+      "Reuse a preference plus a reason across topics; change only the activity.",
+      "Ich koche gern selbst, weil das günstiger ist."
+    ],
+    [
+      "Wenn ich Zeit habe, …",
+      "Reuse a time condition with family, leisure or travel.",
+      "Wenn ich Zeit habe, besuche ich meine Eltern."
+    ],
+    [
+      "So …",
+      "Add a short benefit without another subordinate clause.",
+      "So bewege ich mich viel und entdecke neue Orte."
     ]
-  ]
+  ],
+  "memory": "Remember the four prompts, not a long script. Use one familiar answer and one detail for each. Reuse facts across themes: German course, family visits, walking, German rap and saving money. Only use a phrase when it fits the prompt. A strong model covers every cue clearly; your delivery and interaction also matter in the exam."
 }
