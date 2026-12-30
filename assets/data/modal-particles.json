@@ -151,6 +151,16 @@
         ]
       },
       {
+        "effect": "<strong>Statement · Reassurance</strong><p lang=\"en\">Gently counters the listener’s worry: “it really is fine; do not worry”. Tone makes the reassurance friendly. Here doch is not “but” or a standalone “yes”.</p>",
+        "examples": [
+          {
+            "de": "Das macht <strong>doch</strong> nichts!",
+            "meaning": "<p lang=\"en\">That is quite all right! / No worries!</p>",
+            "note": "<p lang=\"en\">After “Entschuldigung, ich bin zu spät.” Without doch: “That is all right.” With doch: “It really is all right; do not worry.”</p>"
+          }
+        ]
+      },
+      {
         "effect": "<strong>Statement · Reminder supporting an argument</strong><p lang=\"en\">“After all”: reminds the listener of an understandable point to support a conclusion or objection.</p><p lang=\"vi\">“Mà / cơ mà”: nhắc một điều dễ đồng tình để củng cố lập luận.</p>",
         "examples": [
           {
