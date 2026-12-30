@@ -1,0 +1,15 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('node:vm'),cp=require('node:child_process');
+const html=fs.readFileSync('index.html','utf8');
+const nav=html.match(/<nav class="workspace-navigation"[^>]*>([\s\S]*?)<\/nav>/)[1];
+assert.deepEqual([...nav.matchAll(/href="#([^"]+)"/g)].map(m=>m[1]),['topics','grammar','rollenspiele','exam']);
+assert(html.includes('id="rollenspiele" class="workspace-panel roleplay-home"'));
+const panel=html.match(/<!-- roleplay-catalog:start -->([\s\S]*?)<!-- roleplay-catalog:end -->/)[1];
+assert.equal((panel.match(/class="roleplay-home-card"/g)||[]).length,4);
+for(const match of panel.matchAll(/href="([^"#]+)#([^"]+)"/g))assert(fs.readFileSync(match[1],'utf8').includes('id="'+match[2]+'"'),'Working roleplay link: '+match[0]);
+let config;
+const panels=Object.fromEntries(['topics','references','rollenspiele','exam-preparation'].map(id=>[id,{id}]));
+const navigation={querySelector(selector){return{selector}}};
+vm.runInNewContext(fs.readFileSync('assets/js/index-workspace.js','utf8'),{document:{addEventListener(name,fn){fn()},querySelector(s){return s==='.workspace-navigation'?navigation:null},querySelectorAll(){return[]},getElementById(id){return panels[id]}},window:{StudyTabs:{create(value){config=value}}}});
+assert.equal(config.items.length,4);assert.equal(config.items[2].panel.id,'rollenspiele');
+const before=fs.readFileSync('index.html','utf8');cp.execFileSync(process.execPath,['scripts/build-topic-catalog.cjs']);assert.equal(fs.readFileSync('index.html','utf8'),before,'The fourth section survives stable rebuilds');
+console.log('Roleplay home: four main sections, four direct scenario cards, valid anchors, independent tab configuration and stable builds verified.');
