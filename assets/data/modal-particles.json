@@ -256,6 +256,11 @@
           {
             "de": "Das ist <strong>doch</strong> unglaublich!",
             "meaning": "<p lang=\"en\">That’s really unbelievable!</p><p lang=\"vi\">Thật là không thể tin nổi!</p>"
+          },
+          {
+            "de": "Das gibt’s <strong>doch</strong> nicht!",
+            "meaning": "<p lang=\"en\">That cannot be true! / I cannot believe it!</p>",
+            "note": "<p lang=\"en\">An exclamation of disbelief, surprise or frustration when something goes against expectations. Here doch strengthens the reaction; the expression does not usually mean that something literally does not exist.</p>"
           }
         ]
       },
