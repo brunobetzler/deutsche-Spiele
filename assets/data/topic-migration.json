@@ -2049,6 +2049,13 @@
       "units": 13
     },
     {
+      "source": "chapters/A2/A2_KAPITEL_3.html#hoeflich-um-hilfe-bitten",
+      "target": "themen/sprache.html#lesson-9e1900b04522",
+      "kind": "expressions",
+      "level": "A2",
+      "units": 74
+    },
+    {
       "source": "chapters/A2/A2_KAPITEL_4.html#lernwortschatz-a2-4-ereignisse-group",
       "target": "themen/feste.html#lesson-3f4e762dfbd1",
       "kind": "vocabulary",

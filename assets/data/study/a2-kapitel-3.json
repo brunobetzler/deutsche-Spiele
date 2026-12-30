@@ -2343,5 +2343,316 @@
         "Goodbye."
       ]
     ]
+  },
+  "politeRequests": {
+    "title": "Höflich um Hilfe bitten",
+    "titleEn": "Asking politely for help",
+    "noteEn": "Use du with friends, ihr with several friends, and Sie with people you do not know. These solved examples practise requests and natural responses.",
+    "exercises": [
+      {
+        "scenario": "Der Akku ist leer. Ich muss kurz telefonieren.",
+        "request": "Könnte ich bitte mit deinem Handy telefonieren?",
+        "en": "Could I please use your mobile phone to make a call?",
+        "group": "mit deinem Handy telefonieren"
+      },
+      {
+        "scenario": "Meine Freunde wollen gehen. Ich bin noch nicht fertig.",
+        "request": "Könntet ihr bitte kurz warten?",
+        "en": "Could you all please wait a moment?",
+        "group": "kurz warten",
+        "sourceStarter": "Könnt ihr …?",
+        "noteEn": "The worksheet starter Könnt ihr …? is Präsens. For Konjunktiv II with ihr, use Könntet ihr …?."
+      },
+      {
+        "scenario": "Bei der Bank verstehe ich das Formular nicht.",
+        "request": "Könnten Sie mir bitte das Formular erklären?",
+        "en": "Could you please explain the form to me?",
+        "group": "das Formular erklären"
+      },
+      {
+        "scenario": "Ich habe meine Geldbörse vergessen.",
+        "request": "Könntest du mir bitte etwas Geld ausleihen?",
+        "en": "Could you please lend me some money?",
+        "group": "mir etwas Geld ausleihen"
+      },
+      {
+        "scenario": "Mein Drucker funktioniert nicht. Ich brauche einen Ausdruck.",
+        "request": "Könntest du bitte etwas für mich ausdrucken?",
+        "en": "Could you please print something out for me?",
+        "group": "etwas für mich ausdrucken"
+      },
+      {
+        "scenario": "Ich finde mein Handy nicht. Vielleicht liegt es in deinem Zimmer.",
+        "request": "Könntest du bitte mein Handy anrufen?",
+        "en": "Could you please call my mobile phone?",
+        "group": "mein Handy anrufen"
+      }
+    ],
+    "reactions": [
+      {
+        "title": "Zusagen",
+        "titleEn": "Agree to help",
+        "pairs": [
+          [
+            "Ja, gern.",
+            "Yes, gladly."
+          ],
+          [
+            "Natürlich.",
+            "Of course."
+          ],
+          [
+            "Kein Problem.",
+            "No problem."
+          ]
+        ]
+      },
+      {
+        "title": "Um etwas Zeit bitten",
+        "titleEn": "Ask for a little time",
+        "pairs": [
+          [
+            "Einen Moment bitte.",
+            "One moment, please."
+          ],
+          [
+            "Ja, aber erst in zehn Minuten.",
+            "Yes, but not until ten minutes from now."
+          ]
+        ]
+      },
+      {
+        "title": "Freundlich ablehnen",
+        "titleEn": "Decline politely",
+        "pairs": [
+          [
+            "Tut mir leid, das geht nicht.",
+            "I am sorry, that is not possible."
+          ],
+          [
+            "Leider kann ich dir nicht helfen.",
+            "Unfortunately, I cannot help you."
+          ]
+        ]
+      }
+    ],
+    "exampleDialogue": [
+      [
+        "A",
+        "Entschuldigung, können Sie mir bitte das Formular erklären?",
+        "Excuse me, can you please explain the form to me?"
+      ],
+      [
+        "B",
+        "Ja, gern. Welche Frage verstehen Sie nicht?",
+        "Yes, gladly. Which question do you not understand?"
+      ],
+      [
+        "A",
+        "Diese Frage hier. Vielen Dank.",
+        "This question here. Thank you very much."
+      ],
+      [
+        "B",
+        "Gern geschehen.",
+        "You are welcome."
+      ]
+    ],
+    "roleplays": [
+      {
+        "id": "bank",
+        "title": "Bei der Bank",
+        "titleEn": "At the bank",
+        "roleA": "Sie möchten ein Konto eröffnen. Sie verstehen eine Frage im Formular nicht. Bitten Sie um Erklärung und um Hilfe.",
+        "roleAEn": "You want to open an account. You do not understand one question on the form. Ask for an explanation and help.",
+        "roleB": "Sie arbeiten in der Bank. Bitten Sie die Person, ihren Ausweis zu zeigen und das Formular zu unterschreiben.",
+        "roleBEn": "You work at the bank. Ask the person to show their ID and sign the form.",
+        "turns": [
+          [
+            "A",
+            "Guten Tag. Ich möchte ein Konto eröffnen.",
+            "Hello. I would like to open an account."
+          ],
+          [
+            "B",
+            "Gern. Füllen Sie bitte dieses Formular aus.",
+            "Certainly. Please fill in this form."
+          ],
+          [
+            "A",
+            "Entschuldigung, könnten Sie mir diese Frage erklären?",
+            "Excuse me, could you explain this question to me?"
+          ],
+          [
+            "B",
+            "Natürlich. Hier tragen Sie Ihre Adresse ein.",
+            "Of course. You enter your address here."
+          ],
+          [
+            "A",
+            "Könnten Sie mir bitte beim Ausfüllen helfen?",
+            "Could you please help me fill it in?"
+          ],
+          [
+            "B",
+            "Ja, gern. Könnten Sie mir bitte Ihren Ausweis zeigen?",
+            "Yes, gladly. Could you please show me your ID?"
+          ],
+          [
+            "A",
+            "Hier ist mein Ausweis.",
+            "Here is my ID."
+          ],
+          [
+            "B",
+            "Vielen Dank. Könnten Sie das Formular bitte hier unterschreiben?",
+            "Thank you very much. Could you please sign the form here?"
+          ],
+          [
+            "A",
+            "Ja, natürlich. Vielen Dank für Ihre Hilfe.",
+            "Yes, of course. Thank you very much for your help."
+          ]
+        ]
+      },
+      {
+        "id": "behoerde",
+        "title": "Bei der Behörde",
+        "titleEn": "At a public office",
+        "roleA": "Sie möchten einen Ausweis beantragen. Sie wissen nicht, welches Formular Sie brauchen. Bitten Sie um das Formular und um Hilfe beim Ausfüllen.",
+        "roleAEn": "You want to apply for an identity card. You do not know which form you need. Ask for the form and help filling it in.",
+        "roleB": "Sie arbeiten bei der Behörde. Geben Sie das Formular. Bitten Sie die Person, ihren Namen zu buchstabieren und kurz zu warten.",
+        "roleBEn": "You work at the public office. Give the person the form. Ask them to spell their name and wait a moment.",
+        "turns": [
+          [
+            "A",
+            "Guten Tag. Ich möchte einen Ausweis beantragen. Könnten Sie mir sagen, welches Formular ich brauche?",
+            "Hello. I would like to apply for an identity card. Could you tell me which form I need?"
+          ],
+          [
+            "B",
+            "Ja, gern. Hier ist das Formular für den Antrag.",
+            "Yes, gladly. Here is the application form."
+          ],
+          [
+            "A",
+            "Könnten Sie mir bitte beim Ausfüllen helfen?",
+            "Could you please help me fill it in?"
+          ],
+          [
+            "B",
+            "Natürlich. Könnten Sie Ihren Nachnamen bitte buchstabieren?",
+            "Of course. Could you please spell your surname?"
+          ],
+          [
+            "A",
+            "Ja. Ich heiße Lan Tran. Mein Nachname ist T-R-A-N.",
+            "Yes. My name is Lan Tran. My surname is T-R-A-N."
+          ],
+          [
+            "B",
+            "Vielen Dank. Könnten Sie bitte kurz warten? Ich prüfe Ihre Angaben.",
+            "Thank you. Could you please wait a moment? I will check your details."
+          ],
+          [
+            "A",
+            "Natürlich. Vielen Dank für Ihre Hilfe.",
+            "Of course. Thank you very much for your help."
+          ]
+        ]
+      },
+      {
+        "id": "polizei",
+        "title": "Bei der Polizei",
+        "titleEn": "At the police station",
+        "roleA": "Ihre Geldbörse ist weg. Bitten Sie um Hilfe.",
+        "roleAEn": "Your wallet is missing. Ask for help.",
+        "roleB": "Sie arbeiten bei der Polizei. Fragen Sie, wo die Geldbörse zuletzt war. Bitten Sie die Person, langsam zu sprechen und ihre Adresse aufzuschreiben.",
+        "roleBEn": "You work for the police. Ask where the wallet was last seen. Ask the person to speak slowly and write down their address.",
+        "turns": [
+          [
+            "A",
+            "Entschuldigung, meine Geldbörse ist weg. Könnten Sie mir bitte helfen?",
+            "Excuse me, my wallet is missing. Could you please help me?"
+          ],
+          [
+            "B",
+            "Natürlich. Wo haben Sie Ihre Geldbörse zuletzt gesehen?",
+            "Of course. Where did you last see your wallet?"
+          ],
+          [
+            "A",
+            "Ich glaube, im Bus.",
+            "I think it was on the bus."
+          ],
+          [
+            "B",
+            "Könnten Sie bitte etwas langsamer sprechen?",
+            "Could you please speak a little more slowly?"
+          ],
+          [
+            "A",
+            "Ja, natürlich. Ich habe sie zuletzt im Bus gesehen.",
+            "Yes, of course. I last saw it on the bus."
+          ],
+          [
+            "B",
+            "Könnten Sie Ihre Adresse bitte aufschreiben?",
+            "Could you please write down your address?"
+          ],
+          [
+            "A",
+            "Ja, gern. Hier ist meine Adresse. Könnten Sie mir bitte sagen, was ich jetzt tun soll?",
+            "Yes, gladly. Here is my address. Could you please tell me what I should do now?"
+          ],
+          [
+            "B",
+            "Wir nehmen Ihre Meldung auf. Bitte unterschreiben Sie anschließend das Protokoll.",
+            "We will record your report. Please sign the report afterwards."
+          ]
+        ]
+      },
+      {
+        "id": "zu-hause",
+        "title": "Zu Hause",
+        "titleEn": "At home",
+        "roleA": "Sie müssen ein Dokument ausdrucken. Ihr Drucker ist kaputt. Bitten Sie einen Freund um einen Ausdruck und darum, das Dokument zu prüfen.",
+        "roleAEn": "You need to print a document. Your printer is broken. Ask a friend to print it and check the document.",
+        "roleB": "Sie sind der Freund. Sie helfen gern. Bitten Sie darum, Ihnen die Datei zu schicken und zehn Minuten zu warten.",
+        "roleBEn": "You are the friend and are happy to help. Ask for the file to be sent to you and for ten minutes to finish.",
+        "turns": [
+          [
+            "A",
+            "Mein Drucker ist kaputt. Könntest du mir bitte ein Dokument ausdrucken?",
+            "My printer is broken. Could you please print a document for me?"
+          ],
+          [
+            "B",
+            "Ja, gern. Könntest du mir die Datei bitte schicken?",
+            "Yes, gladly. Could you please send me the file?"
+          ],
+          [
+            "A",
+            "Natürlich. Könntest du auch kurz prüfen, ob alles richtig ist?",
+            "Of course. Could you also quickly check whether everything is correct?"
+          ],
+          [
+            "B",
+            "Kein Problem. Könntest du bitte zehn Minuten warten?",
+            "No problem. Could you please wait ten minutes?"
+          ],
+          [
+            "A",
+            "Ja, danke. Ich schicke dir die Datei gleich.",
+            "Yes, thank you. I will send you the file right away."
+          ],
+          [
+            "B",
+            "Gut, ich sage dir Bescheid, wenn der Ausdruck fertig ist.",
+            "Good. I will let you know when the printout is ready."
+          ]
+        ]
+      }
+    ]
   }
 }
