@@ -35,3 +35,5 @@ const labelled=dom.findAll(n=>!!n.attribs?.['data-order-label'],root.children);
 const expected=data.sections.flatMap(s=>s.panels).flatMap(p=>p.rows).length+data.legacy.reduce((n,b)=>n+b.orderLabels.flat(2).length,0);
 assert.equal(labelled.length,expected,'Label every new and legacy example, including both halves of contrasts');
 for(const node of labelled){const text=dom.textContent(node);assert(text.includes('Order:')&&text.includes('Emphasis:'));}
+
+for(const label of labelled){const target=dom.findOne(n=>n.name==='b'&&n.attribs?.lang==='de',label.children,true);if(target){assert(dom.findAll(n=>n.name==='mark'&&n.attribs?.class==='word-order-stress',[label.parent]).some(n=>dom.textContent(n)===dom.textContent(target)),'Name and highlight the exact emphasis target');}else assert(dom.textContent(label).includes('No specific word prescribed'));}

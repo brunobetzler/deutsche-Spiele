@@ -5,14 +5,16 @@ const data=require('../assets/data/german-word-order.json');
 const {parser}=require('./lib/topic-migration.cjs'),dom=require('../admin-backend/node_modules/domutils');
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const heading=(de,en)=>esc(de)+' <span class="topic-title-en" lang="en">— '+esc(en)+'</span>';
-function label(code){
+function label(code,target){
  const value=data.orderLabels[code];if(!value)throw Error('Missing order label: '+code);
- return '<small class="word-order-label" data-order-label="'+code+'" lang="en"><span><b>Order:</b> '+esc(value.order)+'</span><span><b>Emphasis:</b> '+esc(value.stress)+'</span></small>';
+ return '<small class="word-order-label" data-order-label="'+code+'" lang="en"><span><b>Order:</b> '+esc(value.order)+'</span><span><b>Emphasis:</b> '+(target?'<b lang="de">'+esc(target)+'</b> — ': 'No specific word prescribed — ')+esc(value.stress)+'</span></small>';
 }
-function example([de,en,note,focus,code]){
+function stressWord(html,target){return target?html.replace(esc(target),'<mark class="word-order-stress">'+esc(target)+'</mark>'):html;}
+function example([de,en,note,focus,code,target]){
  let german=esc(de);
  if(focus){if(!de.includes(focus))throw Error('Missing focus: '+focus);german=german.replace(esc(focus),'<strong>'+esc(focus)+'</strong>');}
- return '<tr><td lang="de">'+label(code)+german+'</td><td lang="en">'+esc(en)+'</td><td lang="en">'+esc(note)+'</td></tr>';
+ if(target&&!de.includes(target))throw Error('Missing emphasis target: '+target);
+ return '<tr><td lang="de">'+label(code,target)+stressWord(german,target)+'</td><td lang="en">'+esc(en)+'</td><td lang="en">'+esc(note)+'</td></tr>';
 }
 function panel(p){return '<details data-study-examples><summary>'+heading(p.title,p.titleEn)+'</summary><div class="exercise-content"><p lang="en">'+esc(p.note)+'</p><div class="table-wrap"><table><thead><tr><th scope="col">Deutsch</th><th scope="col" lang="en">English translation</th><th scope="col" lang="en">Why this order / focus?</th></tr></thead><tbody>'+p.rows.map(example).join('\n')+'</tbody></table></div></div></details>';}
 function legacy(id){
@@ -28,7 +30,7 @@ function legacy(id){
    if(spans.length===1){
     const span=spans[0],parts=dom.getInnerHTML(span,{encodeEntities:'utf8'}).split(/<br\s*\/?\s*>/i);
     if(parts.length!==codes.length)throw Error('Legacy label mismatch: '+id+' '+ri);
-    span.children=parser.parseDocument(parts.map((s,i)=>label(codes[i])+s).join('<br><br>')).children;
+    span.children=parser.parseDocument(parts.map((s,i)=>{const target=block.emphasisTargets[ti][ri][i];if(target&&!dom.textContent(parser.parseDocument(s)).includes(target))throw Error('Missing legacy emphasis target');return label(codes[i],target)+stressWord(s,target);}).join('<br><br>')).children;
     span.children.forEach(n=>n.parent=span);
    }else{
     const cell=row.children.find(n=>['th','td'].includes(n.name));
