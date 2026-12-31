@@ -1,0 +1,617 @@
+{
+  "title": "Wortstellung Schritt für Schritt",
+  "titleEn": "Word order, defaults and emphasis",
+  "intro": "Build the verb frame first. Then choose a neutral middle-field order. Change the focus only when the context calls for it. A default is a useful starting point, not a rule that makes every alternative wrong.",
+  "sources": [
+    [
+      "IDS: sentence fields",
+      "https://grammis.ids-mannheim.de/progr@mm/5298"
+    ],
+    [
+      "IDS: objects and complements",
+      "https://grammis.ids-mannheim.de/progr@mm/5262"
+    ],
+    [
+      "IDS: adverbials",
+      "https://grammis.ids-mannheim.de/progr@mm/5280"
+    ],
+    [
+      "IDS: objects together with adverbials",
+      "https://grammis.ids-mannheim.de/progr@mm/5209"
+    ],
+    [
+      "IDS: word order and prosody",
+      "https://grammis.ids-mannheim.de/progr@mm/4555"
+    ],
+    [
+      "IDS: reflexive pronouns",
+      "https://grammis.ids-mannheim.de/systematische-grammatik/403"
+    ],
+    [
+      "LEO: pronouns before nouns",
+      "https://dict.leo.org/grammatik/deutsch/Satz/Wortstellung/Stellungsfeld/Mittelfeld/Pronomen.html"
+    ]
+  ],
+  "sections": [
+    {
+      "id": "satzklammer",
+      "title": "1 · Das Satzgerüst",
+      "titleEn": "Start with the verb frame",
+      "intro": "Firm starting points: a normal declarative main clause has a finite verb in position 2; yes/no questions normally start with it. A conjunction-led subordinate clause normally has a final verb group. Count constituents, not individual words.",
+      "panels": [
+        {
+          "title": "Hauptsatz, Frage und Nebensatz",
+          "titleEn": "Main clause, question and subordinate clause",
+          "note": "Keep each complete phrase together. An initial subordinate clause occupies the first position of its following main clause.",
+          "rows": [
+            [
+              "Meine Schwester hat sich gestern beworben.",
+              "My sister applied yesterday.",
+              "Subject first; hat is finite, beworben closes the bracket.",
+              "hat"
+            ],
+            [
+              "Nach dem Deutschkurs hat sich meine Schwester beworben.",
+              "My sister applied after the German course.",
+              "The whole time phrase is position 1; not three separate positions.",
+              "hat"
+            ],
+            [
+              "Hat sie sich schon beworben?",
+              "Has she applied yet?",
+              "Yes/no question: finite verb first.",
+              "Hat"
+            ],
+            [
+              "Wann hat sie sich beworben?",
+              "When did she apply?",
+              "Question phrase first, finite verb second.",
+              "hat"
+            ],
+            [
+              "Ich weiß, dass sie sich gestern beworben hat.",
+              "I know that she applied yesterday.",
+              "The subordinate clause ends with beworben hat.",
+              "beworben hat"
+            ],
+            [
+              "Wenn ich Zeit habe, besuche ich meine Eltern.",
+              "If I have time, I visit my parents.",
+              "After the initial wenn-clause: besuche ich, not ich besuche.",
+              "besuche ich"
+            ]
+          ]
+        },
+        {
+          "title": "Die rechte Satzklammer",
+          "titleEn": "The right verb bracket",
+          "note": "The remaining verb forms stay together in the ordinary frame; do not move them as if they were adverbs. The advanced section covers the modal-perfect exception.",
+          "rows": [
+            [
+              "Ich rufe meine Eltern heute an.",
+              "I am calling my parents today.",
+              "Separable verb: rufe … an.",
+              "an"
+            ],
+            [
+              "Ich möchte meine Eltern heute anrufen.",
+              "I would like to call my parents today.",
+              "Modal + infinitive: möchte … anrufen.",
+              "anrufen"
+            ],
+            [
+              "Ich habe meine Eltern heute angerufen.",
+              "I called my parents today.",
+              "Perfect: habe … angerufen.",
+              "angerufen"
+            ],
+            [
+              "…, weil ich meine Eltern heute anrufen möchte.",
+              "… because I would like to call my parents today.",
+              "Ordinary subordinate order: infinitive + finite modal.",
+              "anrufen möchte"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "normalfolge",
+      "title": "2 · Die neutrale Reihenfolge",
+      "titleEn": "Objects and adverbials: useful defaults",
+      "intro": "Use this checklist, not one giant formula: identify the verb’s complements → place unstressed pronouns early → arrange remaining noun phrases and adverbials around what is already known and what is new. TeKaMoLo orders common adverbials; it does not assign every object a slot.",
+      "panels": [
+        {
+          "title": "Dativ und Akkusativ",
+          "titleEn": "Nouns, pronouns and mixed objects",
+          "note": "With a giving-type verb, two noun objects normally favour dative before accusative. Two unstressed object pronouns normally favour accusative before dative. A single unstressed object pronoun normally comes before a noun object.",
+          "rows": [
+            [
+              "Ich gebe meiner Schwester das Buch.",
+              "I give my sister the book.",
+              "Two noun phrases: recipient (Dat.) before thing (Akk.).",
+              "meiner Schwester das Buch"
+            ],
+            [
+              "Ich gebe ihr das Buch.",
+              "I give her the book.",
+              "Dative pronoun before accusative noun.",
+              "ihr das Buch"
+            ],
+            [
+              "Ich gebe es meiner Schwester.",
+              "I give it to my sister.",
+              "Accusative pronoun before dative noun.",
+              "es meiner Schwester"
+            ],
+            [
+              "Ich gebe es ihr.",
+              "I give it to her.",
+              "Two unstressed object pronouns: Akk. → Dat.",
+              "es ihr"
+            ],
+            [
+              "Ich gebe das Buch meiner SCHWESTER, nicht meinem Bruder.",
+              "I give the book to my SISTER, not my brother.",
+              "An explicit contrast can favour a different noun order; do not use it as the neutral template.",
+              "meiner SCHWESTER"
+            ]
+          ]
+        },
+        {
+          "title": "Objekt vor oder nach dem Adverb?",
+          "titleEn": "Object before or after the adverb?",
+          "note": "Both orders can be grammatical. A known object is often earlier; a new or contrasting object is often later. Definite vs indefinite is a clue, not a compulsory rule. Keep unstressed object pronouns early.",
+          "rows": [
+            [
+              "Ich habe das Paket gestern abgeholt.",
+              "I picked up the parcel yesterday.",
+              "Known parcel; yesterday supplies the new timing.",
+              "das Paket gestern"
+            ],
+            [
+              "Ich habe gestern ein Paket abgeholt.",
+              "I picked up a parcel yesterday.",
+              "Introduce a parcel as new information.",
+              "gestern ein Paket"
+            ],
+            [
+              "Ich habe gestern das Paket abgeholt.",
+              "I picked up the parcel yesterday.",
+              "Also natural: the pickup or the parcel can be the main news even though the noun is definite.",
+              "gestern das Paket"
+            ],
+            [
+              "Ich habe es gestern abgeholt.",
+              "I picked it up yesterday.",
+              "Safe default for an unstressed pronoun: es before gestern.",
+              "es gestern"
+            ],
+            [
+              "Ich habe den Bericht sorgfältig gelesen.",
+              "I read the report carefully.",
+              "Known object before the manner expression.",
+              "den Bericht sorgfältig"
+            ],
+            [
+              "Ich habe sorgfältig einen Bericht gelesen.",
+              "I carefully read a report.",
+              "A new object can follow a manner expression; context determines whether this sounds natural.",
+              "sorgfältig einen Bericht"
+            ]
+          ]
+        },
+        {
+          "title": "Adverbien sind nicht alle gleich",
+          "titleEn": "Different kinds of adverbials",
+          "note": "Time → reason → manner → place/destination is a common neutral tendency among those types, not a requirement to include all four. Frequency, speaker comments and fixed complements need their own interpretation.",
+          "rows": [
+            [
+              "Ich fahre morgen wegen des Streiks mit dem Fahrrad zur Arbeit.",
+              "Tomorrow I am cycling to work because of the strike.",
+              "Time → reason → means → destination; a useful TeKaMoLo model.",
+              "morgen wegen des Streiks mit dem Fahrrad zur Arbeit"
+            ],
+            [
+              "Ich fahre oft mit dem Bus zur Arbeit.",
+              "I often take the bus to work.",
+              "Frequency applies to the repeated event; it is not automatically a separate fixed TeKaMoLo slot.",
+              "oft"
+            ],
+            [
+              "Morgen fahre ich mit dem Fahrrad zur Arbeit.",
+              "Tomorrow I am cycling to work.",
+              "An adverbial can occupy the first position; V2 still applies.",
+              "Morgen"
+            ],
+            [
+              "Sie hat die Aufgabe wahrscheinlich schon gelöst.",
+              "She has probably already solved the task.",
+              "Wahrscheinlich comments on the claim; schon locates its completion relative to expectations. Neither is simply manner or place.",
+              "wahrscheinlich schon"
+            ],
+            [
+              "Ich warte heute an der Haltestelle auf meine Schwester.",
+              "I am waiting for my sister at the bus stop today.",
+              "An der Haltestelle is place; auf meine Schwester is the complement of warten auf + Akk., not a destination.",
+              "auf meine Schwester"
+            ],
+            [
+              "Er hat mir gestern ganz ruhig den Weg erklärt.",
+              "He explained the route to me very calmly yesterday.",
+              "Early dative pronoun; time and manner before the object introducing what was explained.",
+              "mir gestern ganz ruhig den Weg"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sich-subjekt",
+      "title": "3 · Sich und das Subjekt",
+      "titleEn": "Reflexive pronouns and the subject",
+      "intro": "Sich is not the subject. Identify who performs the action before choosing the reflexive form. Safe default with an unstressed pronoun subject: er/sie/es/man + sich. With a noun subject, sich may precede or follow that noun phrase.",
+      "panels": [
+        {
+          "title": "Wo steht sich?",
+          "titleEn": "Position in main clauses, questions and subordinate clauses",
+          "note": "Do not memorize “sich must always follow the subject” or “sich always goes immediately after the verb”. Both shortcuts fail in common sentences.",
+          "rows": [
+            [
+              "Heute freut sie sich auf den Kurs.",
+              "Today she is looking forward to the course.",
+              "Time first → finite verb → pronoun subject → reflexive pronoun.",
+              "sie sich"
+            ],
+            [
+              "Heute freut sich meine Schwester auf den Kurs.",
+              "Today my sister is looking forward to the course.",
+              "An early unstressed sich can precede a noun subject.",
+              "sich meine Schwester"
+            ],
+            [
+              "Heute freut meine Schwester sich auf den Kurs.",
+              "Today my sister is looking forward to the course.",
+              "Noun subject before sich is also possible; the first version is often a convenient default.",
+              "meine Schwester sich"
+            ],
+            [
+              "Freut sie sich auf den Kurs?",
+              "Is she looking forward to the course?",
+              "Yes/no question with pronoun subject: finite verb → she → reflexive.",
+              "sie sich"
+            ],
+            [
+              "Freut sich deine Schwester auf den Kurs?",
+              "Is your sister looking forward to the course?",
+              "Yes/no question with noun subject: sich can precede the noun.",
+              "sich deine Schwester"
+            ],
+            [
+              "Ich glaube, dass sie sich auf den Kurs freut.",
+              "I think that she is looking forward to the course.",
+              "With a pronoun subject in a subordinate clause: sie sich.",
+              "sie sich"
+            ],
+            [
+              "Ich glaube, dass sich meine Schwester auf den Kurs freut.",
+              "I think that my sister is looking forward to the course.",
+              "Sich can also precede a noun subject after dass.",
+              "sich meine Schwester"
+            ],
+            [
+              "Ich glaube, dass meine Schwester sich auf den Kurs freut.",
+              "I think that my sister is looking forward to the course.",
+              "The alternative noun-subject order also works.",
+              "meine Schwester sich"
+            ]
+          ]
+        },
+        {
+          "title": "Form, Kasus und zwei Pronomen",
+          "titleEn": "Reflexive form, case and another pronoun",
+          "note": "The verb construction determines the case. Mich/mir and dich/dir show it clearly; sich looks the same in accusative and dative. An obligatory reflexive verb is not freely converted into a normal object construction.",
+          "rows": [
+            [
+              "Ich wasche mich.",
+              "I wash myself.",
+              "Here the reflexive object is accusative.",
+              "mich"
+            ],
+            [
+              "Ich wasche mir die Hände.",
+              "I wash my hands.",
+              "With this body-part construction, the reflexive is dative and die Hände is accusative.",
+              "mir die Hände"
+            ],
+            [
+              "Ich habe sie mir gewaschen.",
+              "I washed them.",
+              "Sie = die Hände (Akk.); mir = reflexive dative. Two unstressed object pronouns: Akk. → Dat.",
+              "sie mir"
+            ],
+            [
+              "Sie hat es sich gekauft.",
+              "She bought it for herself.",
+              "Es = Akk.; sich = Dat. Pronoun subject first, then es sich.",
+              "Sie hat es sich"
+            ],
+            [
+              "Heute habe ich mich bei meiner Lehrerin entschuldigt.",
+              "Today I apologised to my teacher.",
+              "Ich → mich; bei + Dat. identifies the person receiving the apology.",
+              "ich mich"
+            ],
+            [
+              "Er hat sich selbst fotografiert.",
+              "He photographed himself.",
+              "With a genuinely reflexive object, selbst can make “himself” explicit. This is different from er hat sich beworben.",
+              "sich selbst"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "betonung",
+      "title": "4 · Betonung und Fokus",
+      "titleEn": "How to make one piece stand out",
+      "intro": "First decide which question you are answering. In speech, put the main pitch movement on that answer, make its stressed syllable slightly longer or clearer, and leave already-known words lighter. Do not stress every word. Capitals below only indicate spoken emphasis; write normal German spelling in ordinary texts.",
+      "panels": [
+        {
+          "title": "Gleiche Wörter, anderer Akzent",
+          "titleEn": "Same order, different spoken focus",
+          "note": "Word order can stay unchanged. A question or an explicit correction makes the intended contrast clear. The translation includes the context, not a new grammatical tense.",
+          "rows": [
+            [
+              "ICH habe ihr gestern das Buch gegeben.",
+              "I gave her the book yesterday — I did, not someone else.",
+              "Who gave it to her? → ICH.",
+              "ICH"
+            ],
+            [
+              "Ich habe IHR gestern das Buch gegeben.",
+              "I gave HER the book yesterday, not him.",
+              "Who received it? → IHR.",
+              "IHR"
+            ],
+            [
+              "Ich habe ihr GESTERN das Buch gegeben.",
+              "I gave her the book YESTERDAY, not today.",
+              "When? → GESTERN.",
+              "GESTERN"
+            ],
+            [
+              "Ich habe ihr gestern das BUCH gegeben.",
+              "I gave her the BOOK yesterday, not the notebook.",
+              "What did you give her? → BUCH.",
+              "BUCH"
+            ],
+            [
+              "Ich habe ihr gestern das Buch GEGEBEN, nicht geliehen.",
+              "I GAVE her the book yesterday; I did not lend it.",
+              "What did you do with it? → GEGEBEN.",
+              "GEGEBEN"
+            ]
+          ]
+        },
+        {
+          "title": "Normaler Satzakzent ist nicht einfach das letzte Wort",
+          "titleEn": "Default sentence stress is not simply the final word",
+          "note": "In a broad-focus answer, the strongest accent often falls on a content word toward the end of the new information. A final participle or infinitive need not carry it. The verb can carry it when the action itself is new or contrasted.",
+          "rows": [
+            [
+              "Was hast du gekauft? – Ich habe ein FAHRRAD gekauft.",
+              "What did you buy? — I bought a BICYCLE.",
+              "Fahrrad is the answer; gekauft is last but need not receive the main accent.",
+              "FAHRRAD"
+            ],
+            [
+              "Was ist passiert? – Mein FAHRRAD ist kaputtgegangen.",
+              "What happened? — My bicycle broke down.",
+              "The answer can present a whole event; one accent may highlight a larger information unit. This reading depends on context.",
+              "FAHRRAD"
+            ],
+            [
+              "Ich habe das Fahrrad REPARIERT, nicht verkauft.",
+              "I REPAIRED the bicycle; I did not sell it.",
+              "Contrastive stress on the action.",
+              "REPARIERT"
+            ]
+          ]
+        },
+        {
+          "title": "Vorfeld, Umstellung und Fokuspartikeln",
+          "titleEn": "Fronting, rearrangement and focus particles",
+          "note": "Fronting sets a starting point and can create a contrast, but does not automatically mean “loudest”. You can also keep neutral word order and use stress. Nur/auch and explicit contrasts help readers understand what is included or excluded.",
+          "rows": [
+            [
+              "Das Buch habe ich ihr gestern gegeben.",
+              "As for the book, I gave it to her yesterday.",
+              "Fronted object as the topic; yesterday may still receive the main spoken accent.",
+              "Das Buch"
+            ],
+            [
+              "GESTERN habe ich ihr das Buch gegeben, nicht heute.",
+              "YESTERDAY I gave her the book, not today.",
+              "Fronting plus stress plus an explicit correction.",
+              "GESTERN"
+            ],
+            [
+              "Ich habe gestern meiner SCHWESTER das Buch gegeben, nicht meinem Bruder.",
+              "Yesterday I gave my SISTER the book, not my brother.",
+              "A dative noun can be contrasted without moving it to the end.",
+              "meiner SCHWESTER"
+            ],
+            [
+              "Ich habe gestern das Buch meiner SCHWESTER gegeben.",
+              "Yesterday I gave the book to my SISTER.",
+              "A later dative is possible in a suitable recipient contrast; neutral Dat. → Akk. is not absolute.",
+              "meiner SCHWESTER"
+            ],
+            [
+              "Nur ANNA kommt heute.",
+              "Only ANNA is coming today.",
+              "Excludes other people; nur is attached to the focused subject.",
+              "ANNA"
+            ],
+            [
+              "Anna kommt nur HEUTE, nicht morgen.",
+              "Anna is coming only TODAY, not tomorrow.",
+              "Restricts the time.",
+              "HEUTE"
+            ],
+            [
+              "Auch ANNA kommt heute.",
+              "ANNA is coming today too.",
+              "Adds Anna to other people coming.",
+              "ANNA"
+            ],
+            [
+              "Anna kommt auch HEUTE, nicht nur morgen.",
+              "Anna is coming TODAY too, not only tomorrow.",
+              "Adds today to other days; context and spoken accent resolve the reading.",
+              "HEUTE"
+            ]
+          ]
+        },
+        {
+          "title": "Betonte Pronomen und es",
+          "titleEn": "Stressed pronouns and the limits of es",
+          "note": "The early-pronoun defaults describe unstressed forms. Contrastively stressed pronouns can behave more like full noun phrases. The weak accusative es is normally neither contrastively stressed nor used alone as a fronted object; use das for a normal demonstrative contrast.",
+          "rows": [
+            [
+              "Ich habe gestern IHN getroffen, nicht seinen Bruder.",
+              "Yesterday I met HIM, not his brother.",
+              "Stressed ihn can follow a time adverb; this is not the weak-pronoun default.",
+              "IHN"
+            ],
+            [
+              "IHN habe ich gestern getroffen, nicht seinen Bruder.",
+              "HIM I met yesterday, not his brother.",
+              "Fronted contrasting object; the finite verb remains second.",
+              "IHN"
+            ],
+            [
+              "Ich habe es gestern gelesen.",
+              "I read it yesterday.",
+              "Unstressed es stays early; do not copy the stressed IHN pattern mechanically.",
+              "es gestern"
+            ],
+            [
+              "DAS habe ich gelesen, nicht den anderen Text.",
+              "THAT is what I read, not the other text.",
+              "Use a demonstrative for this ordinary fronted contrast.",
+              "DAS"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satzbau-werkstatt",
+      "title": "7 · Sätze bauen und prüfen",
+      "titleEn": "A repeatable method with solved transformations",
+      "intro": "Build a neutral sentence first: identify verb and complements → choose main/subordinate frame → place the subject and weak pronouns → add adverbials → check the intended focus. To emphasise something, write its question, then change stress, fronting or a focus particle while keeping the verb frame intact.",
+      "panels": [
+        {
+          "title": "Vom neutralen Satz zur gezielten Aussage",
+          "titleEn": "From a neutral sentence to a clear focus",
+          "note": "Each row is a completed model with a reason. There are no answer boxes or hidden solutions; other orders may be possible with a different context.",
+          "rows": [
+            [
+              "Heute hat sie sich für den Kurs angemeldet.",
+              "Today she registered for the course.",
+              "Pronoun subject before sich; hat … angemeldet.",
+              "sie sich"
+            ],
+            [
+              "Heute hat sich meine Schwester für den Kurs angemeldet.",
+              "Today my sister registered for the course.",
+              "A noun subject allows early sich; the subject still controls hat.",
+              "sich meine Schwester"
+            ],
+            [
+              "…, weil sie sich heute für den Kurs angemeldet hat.",
+              "… because she registered for the course today.",
+              "Keep sie sich; move the finite auxiliary into the final verb group.",
+              "angemeldet hat"
+            ],
+            [
+              "Ich habe es ihr gestern erklärt.",
+              "I explained it to her yesterday.",
+              "Weak Akk. es before weak Dat. ihr; both precede the time adverb.",
+              "es ihr gestern"
+            ],
+            [
+              "Ich habe ihr gestern die neue Regel erklärt.",
+              "I explained the new rule to her yesterday.",
+              "Early dative pronoun; the noun object can introduce the new information later.",
+              "ihr gestern die neue Regel"
+            ],
+            [
+              "Ich habe ihr die neue Regel GESTERN erklärt, nicht heute.",
+              "I explained the new rule to her YESTERDAY, not today.",
+              "Known rule first; stress answers the timing question.",
+              "GESTERN"
+            ],
+            [
+              "Wenn ich sie sehe, gebe ich ihr das Buch.",
+              "When I see her, I give her the book.",
+              "The whole wenn-clause fills position 1; the main clause starts gebe ich.",
+              "gebe ich"
+            ],
+            [
+              "Es kommen heute drei Gäste.",
+              "Three guests are coming today.",
+              "Here es is a first-position placeholder; drei Gäste is the plural subject, hence kommen.",
+              "kommen"
+            ],
+            [
+              "Heute kommen drei Gäste.",
+              "Three guests are coming today.",
+              "When heute fills the first position, that placeholder es disappears. Compare real subject es: Heute regnet es.",
+              "Heute kommen"
+            ],
+            [
+              "Mir wurde der Termin erklärt.",
+              "The appointment was explained to me.",
+              "Mir is still dative; der Termin is the nominative subject. First position does not determine case.",
+              "der Termin"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "legacy": [
+    {
+      "id": "ganz-allein",
+      "html": "<section class=\"sheet-card conversation-notes\" id=\"ganz-allein\" aria-labelledby=\"heading-ganz-allein\"><h2 id=\"heading-ganz-allein\">Den Hund ganz allein füttern <span class=\"topic-title-en\" lang=\"en\">— Your sentence explained</span></h2><p lang=\"en\">Both sentences below can express the ability to feed the dog without help. Their suitability depends on context and stress.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Sentence</th><th scope=\"col\">Status / meaning</th><th scope=\"col\">When to use it</th></tr></thead><tbody><tr><th scope=\"row\"><span lang=\"de\">Mein Bruder konnte <mark class=\"vocab-highlight\">den Hund ganz allein</mark> füttern.</span></th><td lang=\"en\">A natural, neutral choice: “My brother could feed the dog all by himself.”</td><td lang=\"en\">The definite object <em>den Hund</em> is already identifiable. It appears before the manner phrase <em>ganz allein</em>, which stays near <em>füttern</em>.</td></tr>\n<tr><th scope=\"row\"><span lang=\"de\">Mein Bruder konnte <mark class=\"vocab-highlight\">ganz allein den Hund</mark> füttern.</span></th><td lang=\"en\">Also possible German; not automatically a grammar error.</td><td lang=\"en\">Different ordering or stress can give more prominence to the object. For example: “Which animal could he feed by himself?” — <em>… ganz allein den HUND füttern.</em> It is not the safest default for a neutral ordering exercise.</td></tr>\n<tr><th scope=\"row\"><span lang=\"de\">Mein Bruder konnte <mark class=\"vocab-highlight\">ihn ganz allein</mark> füttern.</span></th><td lang=\"en\">The usual unstressed-pronoun order.</td><td lang=\"en\">Replacing the dog with <em>ihn</em> makes the early object position especially natural. Avoid routinely putting an unstressed <em>ihn</em> after <em>ganz allein</em>.</td></tr></tbody></table></div><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Vorfeld</th><th scope=\"col\">Finite verb</th><th scope=\"col\">Mittelfeld</th><th scope=\"col\">Right verb bracket</th></tr></thead><tbody><tr><th scope=\"row\"><span lang=\"de\">Mein Bruder</span></th><td lang=\"en\"><span lang=\"de\">konnte</span></td><td lang=\"en\"><span lang=\"de\">den Hund · ganz allein</span></td><td lang=\"en\"><span lang=\"de\">füttern</span></td></tr></tbody></table></div><p lang=\"en\"><strong>For your class:</strong> use the first order unless the task supplies another focus. Your teacher may be correcting the expected neutral order; without the full exercise and spoken emphasis, the second order cannot be ruled out in every context. There is no universal rule “every accusative object must come before every adverb”.</p></section>"
+    },
+    {
+      "id": "objekte",
+      "html": "<section class=\"sheet-card conversation-notes\" id=\"objekte\" aria-labelledby=\"heading-objekte\"><h2 id=\"heading-objekte\">Pronomen vor dem Subjekt <span class=\"topic-title-en\" lang=\"en\">— Pronouns before the subject</span></h2><p lang=\"en\"><strong>Hard</strong> · A noun subject does not always have to stand immediately after the finite verb. Compare noun subjects with unstressed pronoun subjects.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Construction / contrast</th><th scope=\"col\">German examples</th><th scope=\"col\">What actually matters</th></tr></thead><tbody><tr><th scope=\"row\" lang=\"en\">Two object pronouns before a noun subject</th><td><span lang=\"de\">Deshalb hat <strong>es mir mein Bruder</strong> erklärt.</span></td><td lang=\"en\">Possible neutral order: <em>es</em> = a previously mentioned point (das), <em>mir</em> = recipient, <em>mein Bruder</em> = subject. Short unstressed pronouns tend to precede noun phrases.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">The noun subject can also come first</th><td><span lang=\"de\">Deshalb hat <strong>mein Bruder es mir</strong> erklärt.</span></td><td lang=\"en\">Also grammatical. Pronoun-before-noun is a strong tendency, not a ban on a noun subject appearing first. Context and rhythm matter.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Split the pronouns around the noun subject</th><td><span lang=\"de\">Deshalb hat <strong>es mein Bruder mir</strong> erklärt.</span></td><td lang=\"en\">Also possible. Do not memorize only one compulsory order for all three elements.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">With an unstressed pronoun subject</th><td><span lang=\"de\">Deshalb hat <strong>er es mir</strong> erklärt.</span></td><td lang=\"en\">The unstressed subject pronoun normally precedes the object pronouns; accusative <em>es</em> precedes dative <em>mir</em>.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Reflexive pronoun and noun subject</th><td><span lang=\"de\">Gestern hat <strong>sich meine Schwester</strong> beworben.<br>Gestern hat <strong>meine Schwester sich</strong> beworben.</span></td><td lang=\"en\">Both work. With a pronoun subject, use <em>Gestern hat sie sich beworben.</em> as your default.</td></tr></tbody></table></div></section>"
+    },
+    {
+      "id": "tekamolo",
+      "html": "<section class=\"sheet-card conversation-notes\" id=\"tekamolo\" aria-labelledby=\"heading-tekamolo\"><h2 id=\"heading-tekamolo\">Bekanntes, Neues und feste Ergänzungen <span class=\"topic-title-en\" lang=\"en\">— Information structure beyond TeKaMoLo</span></h2><p lang=\"en\"><strong>Hard</strong> · Time–reason–manner–place is an adverbial guideline. It does not give every object and every prepositional phrase a fixed slot.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Construction / contrast</th><th scope=\"col\">German examples</th><th scope=\"col\">What actually matters</th></tr></thead><tbody><tr><th scope=\"row\" lang=\"en\">Known object vs new object</th><td><span lang=\"de\">Ich habe <strong>das Buch gestern</strong> gekauft.<br>Ich habe <strong>gestern ein Buch</strong> gekauft.</span></td><td lang=\"en\">The first can answer “When did you buy that book?”; the second can introduce what you bought. Definite/indefinite forms are clues, not absolute position rules.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Same words, different focus</th><td><span lang=\"de\">Ich habe das Buch <strong>GESTERN</strong> gekauft.<br>Ich habe gestern <strong>DAS BUCH</strong> gekauft.</span></td><td lang=\"en\">Both are possible. Capitals indicate spoken stress, not normal spelling. The second can contrast the book with something else.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Person complement + topic complement</th><td><span lang=\"de\">Ich habe <strong>mit meiner Schwester über das Problem</strong> gesprochen.</span></td><td lang=\"en\">Both phrases depend on the meaning of <em>sprechen</em>: with whom? about what? They are not automatically “manner + place”.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Move the topic into the foreground</th><td><span lang=\"de\"><strong>Über das Problem</strong> habe ich gestern mit meiner Schwester gesprochen.</span></td><td lang=\"en\">One complete prepositional phrase occupies the first position. The finite verb remains second; the sentence foregrounds the topic.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">A destination belongs closely to the activity</th><td><span lang=\"de\">Ich bin gestern wegen des Streiks mit dem Fahrrad <strong>zur Arbeit gefahren</strong>.</span></td><td lang=\"en\">TeKaMoLo works as a useful default here. Do not transfer it mechanically to a verb’s fixed prepositional object: <em>auf den Bus warten</em> is not a place expression.</td></tr></tbody></table></div></section>"
+    },
+    {
+      "id": "fokus",
+      "html": "<section class=\"sheet-card conversation-notes\" id=\"fokus\" aria-labelledby=\"heading-fokus\"><h2 id=\"heading-fokus\">Negation und ihr Geltungsbereich <span class=\"topic-title-en\" lang=\"en\">— What exactly is being negated?</span></h2><p lang=\"en\"><strong>Hard</strong> · Moving nicht across a clause boundary can change the claim completely. Distinguish grammatical scope from emphasis.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Construction / contrast</th><th scope=\"col\">German examples</th><th scope=\"col\">What actually matters</th></tr></thead><tbody><tr><th scope=\"row\" lang=\"en\">No promise was made</th><td><span lang=\"de\">Er hat <strong>nicht versprochen</strong>, zu kommen.</span></td><td lang=\"en\">He did not promise to come. He might still come; the sentence denies the promise.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">A promise not to come</th><td><span lang=\"de\">Er hat versprochen, <strong>nicht zu kommen</strong>.</span></td><td lang=\"en\">He promised not to come. Here the negative belongs inside the infinitive clause.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Not the person vs not the day</th><td><span lang=\"de\"><strong>Nicht mein Bruder</strong> hat gestern geholfen, sondern meine Schwester.<br>Mein Bruder hat <strong>nicht gestern</strong> geholfen, sondern heute.</span></td><td lang=\"en\">The explicit <em>sondern</em> contrast makes the intended focus clear. Position and spoken stress work together.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Only one person vs without help</th><td><span lang=\"de\"><strong>Nur mein Bruder</strong> konnte den Hund füttern.<br>Mein Bruder konnte den Hund <strong>ganz allein</strong> füttern.</span></td><td lang=\"en\">Only my brother was able to do it ≠ my brother could do it without help.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Auch can add a person or an object</th><td><span lang=\"de\"><strong>Auch mein Bruder</strong> hat den Hund gefüttert.<br>Mein Bruder hat <strong>auch den Hund</strong> gefüttert.</span></td><td lang=\"en\">The first adds the brother to other feeders; the second can add the dog to other things he fed. Context/stress can affect the focus of the second sentence.</td></tr></tbody></table></div></section>"
+    },
+    {
+      "id": "konnektoren",
+      "html": "<section class=\"sheet-card conversation-notes\" id=\"konnektoren\" aria-labelledby=\"heading-konnektoren\"><h2 id=\"heading-konnektoren\">Verschachtelte Relativsätze <span class=\"topic-title-en\" lang=\"en\">— Relative clauses inside another clause</span></h2><p lang=\"en\"><strong>Hard → advanced</strong> · Read the outer clause first, then insert the relative clause as a separate unit. Each clause has its own verb positions.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Construction / contrast</th><th scope=\"col\">German examples</th><th scope=\"col\">What actually matters</th></tr></thead><tbody><tr><th scope=\"row\" lang=\"en\">An inserted clause does not reset the outer sentence</th><td><span lang=\"de\"><strong>Das Buch</strong>, das du mir empfohlen hast, <strong>habe</strong> ich schon gelesen.</span></td><td lang=\"en\">Outer clause: <em>Das Buch habe ich schon gelesen.</em> The attached relative clause expands the first constituent; the outer finite verb is still in position 2.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Relative pronoun case comes from inside its clause</th><td><span lang=\"de\">Der Mann, <strong>dem</strong> ich geholfen habe, ist mein Nachbar.</span></td><td lang=\"en\">Outer <em>der Mann</em> is nominative; relative <em>dem</em> is dative because <em>helfen</em> takes dative. Copy gender/number from the antecedent, not its case.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Relative clause inside a weil-clause</th><td><span lang=\"de\">Ich bin froh, <strong>weil der Kollege, der mir geholfen hat, heute wieder da ist</strong>.</span></td><td lang=\"en\">Outer reason clause ends with <em>ist</em>; the inserted relative clause ends with <em>hat</em>. Locate both clause boundaries before ordering verbs.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">A whole subordinate clause in first position</th><td><span lang=\"de\"><strong>Obwohl ich das Buch schon gelesen habe,</strong> möchte ich den Film sehen.</span></td><td lang=\"en\">The fronted clause occupies the first position of the main clause. Continue with <em>möchte ich</em>, not <em>ich möchte</em>.</td></tr></tbody></table></div></section>"
+    },
+    {
+      "id": "nachfeld",
+      "html": "<section class=\"sheet-card conversation-notes\" id=\"nachfeld\" aria-labelledby=\"heading-nachfeld\"><h2 id=\"heading-nachfeld\">Nach der rechten Satzklammer <span class=\"topic-title-en\" lang=\"en\">— The sentence does not always end with the verb</span></h2><p lang=\"en\"><strong>Really hard · beyond A2</strong> · The Nachfeld follows the right verb bracket. It often holds a clause or comparison; this is not permission to move any word to the end.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Construction / contrast</th><th scope=\"col\">German examples</th><th scope=\"col\">What actually matters</th></tr></thead><tbody><tr><th scope=\"row\" lang=\"en\">Comparison after the bracket</th><td><span lang=\"de\">Ich habe länger <strong>gewartet</strong>, <strong>als ich wollte</strong>.</span></td><td lang=\"en\">Main-clause bracket: <em>habe … gewartet</em>. The comparison follows it; <em>wollte</em> closes its own clause.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">A content clause after the bracket</th><td><span lang=\"de\">Ich habe nicht <strong>gewusst</strong>, <strong>dass du heute kommst</strong>.</span></td><td lang=\"en\">The whole dass-clause follows <em>gewusst</em>. “The finite verb goes last” applies inside the subordinate clause, not to the entire multi-clause sentence.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">An infinitive clause after the bracket</th><td><span lang=\"de\">Ich habe <strong>versucht</strong>, <strong>den Fehler selbst zu beheben</strong>.</span></td><td lang=\"en\">The outer perfect bracket is complete before the infinitive clause begins. This avoids packing the long clause into the middle field.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Not free rearrangement of short objects</th><td><span lang=\"de\">Neutral: Ich habe <strong>das Buch gelesen</strong>.<br>Spoken afterthought: Ich habe es schon gelesen, <strong>das Buch</strong>.</span></td><td lang=\"en\">The second is a spoken right-dislocation: <em>es</em> already represents the object. It is a different construction, not a general written model for placing objects after the verb.</td></tr></tbody></table></div></section>"
+    },
+    {
+      "id": "verbgruppe",
+      "html": "<section class=\"sheet-card conversation-notes\" id=\"verbgruppe\" aria-labelledby=\"heading-verbgruppe\"><h2 id=\"heading-verbgruppe\">Drei Verbformen und Ersatzinfinitiv <span class=\"topic-title-en\" lang=\"en\">— When haben comes before the infinitives</span></h2><p lang=\"en\"><strong>Really hard · beyond A2</strong> · This is a specific standard pattern for perfect-tense modal verbs governing another infinitive. It is an exception to the simple “finite verb last” shortcut.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Construction / contrast</th><th scope=\"col\">German examples</th><th scope=\"col\">What actually matters</th></tr></thead><tbody><tr><th scope=\"row\" lang=\"en\">Simple past: two verbs</th><td><span lang=\"de\">Ich musste gestern arbeiten.<br>…, weil ich gestern <strong>arbeiten musste</strong>.</span></td><td lang=\"en\">Ordinary verb-final order in the weil-clause. In everyday narration this is often simpler than the perfect.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Perfect with a modal: three verbs</th><td><span lang=\"de\">Ich <strong>habe</strong> gestern <strong>arbeiten müssen</strong>.</span></td><td lang=\"en\">The modal takes an infinitive form (<em>müssen</em>) instead of <em>gemusst</em> when it governs <em>arbeiten</em>: the Ersatzinfinitiv.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">The subordinate-clause exception</th><td><span lang=\"de\">…, weil ich gestern <strong>habe arbeiten müssen</strong>.</span></td><td lang=\"en\">For this standard modal-perfect construction, finite <em>habe</em> stands before the two infinitives in the final verb group. Do not mechanically produce <em>arbeiten müssen habe</em>.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">With an object</th><td><span lang=\"de\">…, weil ich <strong>den Bericht habe schreiben müssen</strong>.</span></td><td lang=\"en\">The object stays outside the final verb group. Group the ending as <em>habe + schreiben + müssen</em>.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Modal used without another infinitive</th><td><span lang=\"de\">Das habe ich nicht <strong>gewollt</strong>.<br>…, weil ich das nicht <strong>gewollt habe</strong>.</span></td><td lang=\"en\">No dependent infinitive here: the regular participle is possible and <em>habe</em> is last. Do not apply the Ersatzinfinitiv pattern to every occurrence of a modal.</td></tr>\n<tr><th scope=\"row\" lang=\"en\">Ordinary perfect stays ordinary</th><td><span lang=\"de\">…, weil ich den Bericht <strong>geschrieben habe</strong>.</span></td><td lang=\"en\">Without the modal, use participle + finite auxiliary. Do not write <em>weil ich den Bericht habe geschrieben</em> as the neutral standard form.</td></tr></tbody></table></div></section>"
+    }
+  ]
+}
