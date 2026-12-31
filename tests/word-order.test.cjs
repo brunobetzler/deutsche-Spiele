@@ -4,12 +4,13 @@ const data=require('../assets/data/german-word-order.json'),file='references/sat
 const before=fs.readFileSync(file,'utf8');
 cp.execFileSync(process.execPath,['scripts/build-word-order.cjs']);
 assert.equal(fs.readFileSync(file,'utf8'),before,'Word-order generation is stable');
-const root=parser.parseDocument(before),plain=s=>dom.textContent(parser.parseDocument(s)).replace(/\s+/g,' ').trim();
+const root=parser.parseDocument(before),plain=s=>{const r=parser.parseDocument(s);for(const n of dom.findAll(n=>n.attribs?.['data-order-label'],r.children))dom.removeElement(n);return dom.textContent(r).replace(/\s+/g,' ').trim();};
 const ids=dom.findAll(n=>!!n.attribs?.id,root.children).map(n=>n.attribs.id);
 assert.equal(new Set(ids).size,ids.length,'Every anchor stays unique');
 for(const s of data.sections){
  assert(ids.includes(s.id));
- for(const p of s.panels)for(const [de,en,note,focus]of p.rows){
+ for(const p of s.panels)for(const [de,en,note,focus,code]of p.rows){
+  assert(data.orderLabels[code],'Explicit order and stress labels for every example');
   assert(plain(before).includes(de));assert(plain(before).includes(en));assert(plain(before).includes(note));
   if(focus)assert(de.includes(focus));
  }
@@ -29,3 +30,8 @@ const count=data.sections.flatMap(s=>s.panels).flatMap(p=>p.rows).length;
 assert.equal(count,86);
 for(const example of ['Ich lege ein Buch auf den Tisch.','Ich lese JEDEN TAG einen Artikel, nicht nur einmal pro Woche.','Jeden Tag lese ich einen ARTIKEL.'])assert(plain(before).includes(example));
 console.log('Word order: '+count+' bilingual examples, neutral/stressed distinctions, reflexive/subject cases and seven preserved legacy groups verified.');
+
+const labelled=dom.findAll(n=>!!n.attribs?.['data-order-label'],root.children);
+const expected=data.sections.flatMap(s=>s.panels).flatMap(p=>p.rows).length+data.legacy.reduce((n,b)=>n+b.orderLabels.flat(2).length,0);
+assert.equal(labelled.length,expected,'Label every new and legacy example, including both halves of contrasts');
+for(const node of labelled){const text=dom.textContent(node);assert(text.includes('Order:')&&text.includes('Emphasis:'));}

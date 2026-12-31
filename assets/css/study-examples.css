@@ -20,3 +20,8 @@ body.study-page .example-reference-table thead th{background:#def2ed;color:#173f
 body.study-page .example-reference-table tbody tr:nth-child(odd){background:#fffaf0}
 body.study-page .example-reference-table tbody tr:nth-child(even){background:#fff}
 @media(max-width:650px){body.study-page details[data-study-examples] .example-reference-table{min-width:0!important;display:block}body.study-page .example-reference-table thead{display:none}body.study-page .example-reference-table tbody,body.study-page .example-reference-table tbody tr,body.study-page .example-reference-table tbody :is(th,td){display:block;width:100%}body.study-page .example-reference-table tbody tr{padding:12px;border-bottom:1px solid #d5e4df}body.study-page .example-reference-table tbody :is(th,td){border:0;padding:6px 0!important}body.study-page .example-reference-table tbody td:last-child{color:#526963}}
+
+/* Separate word order from spoken emphasis in the Satzbau reference. */
+body.study-page .word-order-label{display:block;margin:0 0 10px;padding:7px 10px;border-left:3px solid #7eaa94;border-radius:4px;background:#edf5f0;color:#315d4d;font-size:13px;line-height:1.5;font-weight:400}
+body.study-page .word-order-label>span{display:block}
+body.study-page .word-order-label:is([data-order-label="C"],[data-order-label="S"],[data-order-label="B"]){border-left-color:#b68a36;background:#fff6df;color:#71501a}
