@@ -25,4 +25,7 @@ assert(!dom.findAll(n=>['input','textarea','form'].includes(n.name),[panel]).len
 assert.equal((before.match(/src="[^\"]*study-navigation\.js/g)||[]).length,1);
 assert.equal((before.match(/href="[^\"]*study-examples\.css/g)||[]).length,1);
 for(const id of ['topic-verbindungen','topic-infinitiv','dass-uebungen','wenn-uebungen','verbgruppe','nachfeld'])assert(ids.includes(id),'Preserve related lesson: '+id);
-console.log('Word order: 71 bilingual examples, neutral/stressed distinctions, reflexive/subject cases and seven preserved legacy groups verified.');
+const count=data.sections.flatMap(s=>s.panels).flatMap(p=>p.rows).length;
+assert.equal(count,86);
+for(const example of ['Ich lege ein Buch auf den Tisch.','Ich lese JEDEN TAG einen Artikel, nicht nur einmal pro Woche.','Jeden Tag lese ich einen ARTIKEL.'])assert(plain(before).includes(example));
+console.log('Word order: '+count+' bilingual examples, neutral/stressed distinctions, reflexive/subject cases and seven preserved legacy groups verified.');

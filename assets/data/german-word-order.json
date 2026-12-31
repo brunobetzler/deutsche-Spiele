@@ -30,6 +30,10 @@
     [
       "LEO: pronouns before nouns",
       "https://dict.leo.org/grammatik/deutsch/Satz/Wortstellung/Stellungsfeld/Mittelfeld/Pronomen.html"
+    ],
+    [
+      "IDS: the role of intonation",
+      "https://grammis.ids-mannheim.de/systematische-grammatik/1321"
     ]
   ],
   "sections": [
@@ -198,6 +202,67 @@
               "I carefully read a report.",
               "A new object can follow a manner expression; context determines whether this sounds natural.",
               "sorgfältig einen Bericht"
+            ]
+          ]
+        },
+        {
+          "title": "Ort und Objekt: eine Orientierung, keine Artikelregel",
+          "titleEn": "Place and object: a guide, not an article rule",
+          "note": "A scene-setting place phrase often precedes a newly introduced object. A known object or an unstressed pronoun often comes earlier. But ein does not require “place first”, and der/die/das does not require “object first”. Distinguish a setting (where something happens) from a destination closely linked to the verb, as with legen. Ask what is already established and what the question makes relevant.",
+          "rows": [
+            [
+              "Ich mache in Deutschland eine Ausbildung.",
+              "I am doing vocational training in Germany.",
+              "A natural order when Germany is the setting and the training is the new information.",
+              "eine Ausbildung"
+            ],
+            [
+              "Ich mache eine Ausbildung in DEUTSCHLAND, nicht in Österreich.",
+              "I am doing vocational training in GERMANY, not in Austria.",
+              "An indefinite object can precede a place phrase when the country is contrasted.",
+              "DEUTSCHLAND"
+            ],
+            [
+              "Ich mache die Ausbildung in Deutschland.",
+              "I am doing the vocational training in Germany.",
+              "The training can be known already, with the location supplying the answer. Definite wording alone does not force this order.",
+              "in Deutschland"
+            ],
+            [
+              "Ich kaufe im Supermarkt Brot.",
+              "I buy bread at the supermarket.",
+              "The supermarket is the setting; bread supplies what I buy.",
+              "Brot"
+            ],
+            [
+              "Ich kaufe das Brot im SUPERMARKT, nicht beim Bäcker.",
+              "I buy the bread at the SUPERMARKET, not at the bakery.",
+              "Known bread followed by a contrasted shopping location.",
+              "SUPERMARKT"
+            ],
+            [
+              "Ich sehe ihn in der Kantine.",
+              "I see him in the canteen.",
+              "An unstressed object pronoun normally precedes the place phrase.",
+              "ihn in der Kantine"
+            ],
+            [
+              "Ich sehe in der Kantine IHN, nicht seinen Bruder.",
+              "In the canteen I see HIM, not his brother.",
+              "A strongly contrasted pronoun can occur later; “pronouns always come first” is too absolute.",
+              "IHN"
+            ],
+            [
+              "Ich lege ein Buch auf den Tisch.",
+              "I put a book on the table.",
+              "Indefinite object before destination is natural here: legen links the thing being placed to its destination.",
+              "ein Buch auf den Tisch"
+            ],
+            [
+              "Ich lege das Buch auf den Tisch.",
+              "I put the book on the table.",
+              "The definite version also keeps object before destination. Learn this verb pattern rather than applying an article-only formula.",
+              "das Buch auf den Tisch"
             ]
           ]
         },
@@ -392,6 +457,49 @@
               "I GAVE her the book yesterday; I did not lend it.",
               "What did you do with it? → GEGEBEN.",
               "GEGEBEN"
+            ]
+          ]
+        },
+        {
+          "title": "Anfang oder Ende: Was wird stärker betont?",
+          "titleEn": "Beginning or end: which receives stronger emphasis?",
+          "note": "There is no automatic winner. The first position can establish a topic, set a scene or carry contrastive focus. The main spoken accent often occurs later in new information, but it can also occur at the beginning. “Known before new” is a tendency, not a definition: subjects and time phrases can be new too. In sentences with a final verb bracket, an earlier content word can carry the accent; in a simple clause there may be no final verb at all. Decide which question the sentence answers.",
+          "rows": [
+            [
+              "Ich lese jeden Tag einen ARTIKEL.",
+              "I read an ARTICLE every day.",
+              "What do you read every day? The object supplies the answer and receives the main accent.",
+              "ARTIKEL"
+            ],
+            [
+              "Jeden Tag lese ich einen ARTIKEL.",
+              "Every day, I read an ARTICLE.",
+              "Fronting the time phrase does not automatically give it the strongest accent; the object can still answer “what?”.",
+              "ARTIKEL"
+            ],
+            [
+              "JEDEN TAG lese ich einen Artikel, nicht nur am Wochenende.",
+              "EVERY DAY I read an article, not just at weekends.",
+              "Fronting plus contrastive spoken stress makes the initial time phrase the focus.",
+              "JEDEN TAG"
+            ],
+            [
+              "Einen ARTIKEL lese ich jeden Tag, kein ganzes Buch.",
+              "I read an ARTICLE every day, not a whole book.",
+              "The initial object can itself carry contrast. Object fronting is possible, not automatically emphatic.",
+              "ARTIKEL"
+            ],
+            [
+              "Ich lese einen Artikel JEDEN TAG, nicht nur einmal pro Woche.",
+              "I read an article EVERY DAY, not just once a week.",
+              "A marked order suitable for this frequency contrast; not the safest neutral template. The indefinite object need not name one particular article.",
+              "JEDEN TAG"
+            ],
+            [
+              "Ich lese JEDEN TAG einen Artikel, nicht nur einmal pro Woche.",
+              "I read an article EVERY DAY, not just once a week.",
+              "The same timing contrast works without moving the time phrase after the object. Spoken stress can do the work.",
+              "JEDEN TAG"
             ]
           ]
         },
