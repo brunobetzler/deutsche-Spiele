@@ -76,10 +76,11 @@ console.log('Speaking progress: both decks restore independently, preserve next/
  const node=()=>({textContent:'',value:'',hidden:false,children:[],events:{},attrs:{},addEventListener(k,f){this.events[k]=f;},append(v){this.children.push(v);},replaceChildren(){this.children=[];},setAttribute(k,v){this.attrs[k]=v;},focus(){},scrollIntoView(){}});
  const input=node(),list=node(),status=node(),result=node(),title=node(),examples=node(),clear=node();
  const fields={'input':input,'[data-lookup-keywords]':list,'[data-lookup-status]':status,'[data-lookup-result]':result,'[data-lookup-title]':title,'[data-lookup-examples]':examples,'[data-lookup-clear]':clear};
- const panel={querySelector:s=>fields[s]},sources=['Familie','Wohnen'].map(term=>({dataset:{speakingKeyword:term},content:{querySelectorAll:()=>[]}}));
+ const panel={querySelector:s=>fields[s]},sources=['Familie','Wohnen','Schulweg'].map(term=>({dataset:{speakingKeyword:term,speakingAliases:term==='Schulweg'?'Kursweg':''},content:{querySelectorAll:()=>[]}}));
  vm.runInNewContext(fs.readFileSync('assets/js/speaking-card-game.js','utf8'),{window:{addEventListener(){}},document:{addEventListener(k,f){if(k==='DOMContentLoaded')ready.push(f);},querySelector:s=>s==='[data-speaking-lookup]'?panel:null,querySelectorAll:()=>sources,createElement:node}});
  ready.forEach(f=>f());assert(result.hidden,'No answer selected at startup');
  list.children[0].events.click();assert(!result.hidden);assert.equal(title.textContent,'Familie');
  input.value='Wohnen';input.events.input();assert(result.hidden);
  clear.events.click();assert(!result.hidden,'Clearing the query reveals the selected answer again');assert.equal(title.textContent,'Familie');
+ input.value='Kursweg';input.events.input();const schoolButton=list.children.find(n=>n.textContent==='Schulweg');assert(!schoolButton.hidden,'Merged keyword remains searchable by its old name');schoolButton.events.click();input.events.input();assert(!result.hidden);assert.equal(title.textContent,'Schulweg');
 }

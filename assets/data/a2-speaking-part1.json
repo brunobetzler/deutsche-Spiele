@@ -334,7 +334,10 @@
               "difficulty": "a2-plus"
             }
           ],
-          "memorySentence": "Normalerweise dauert die Busfahrt ungefähr zwanzig Minuten."
+          "memorySentence": "Normalerweise dauert die Busfahrt ungefähr zwanzig Minuten.",
+          "aliases": [
+            "Kursweg"
+          ]
         },
         {
           "term": "Sprachkenntnisse",
@@ -463,22 +466,6 @@
             }
           ],
           "memorySentence": "Am Nachmittag habe ich dann Zeit für Hausaufgaben und andere Termine."
-        },
-        {
-          "term": "Kursweg",
-          "examples": [
-            {
-              "question": "Wie kommst du zum Kurs?",
-              "answer": "Ich fahre mit dem Bus. Die Haltestelle ist in meiner Nähe, und die Fahrt ist nicht teuer.",
-              "difficulty": "easy"
-            },
-            {
-              "question": "Warum fährst du mit dem Bus zum Kurs?",
-              "answer": "Mit dem Bus komme ich ohne großen Stress zum Kurs. Die Haltestelle ist in meiner Nähe, und die Fahrt ist nicht teuer.",
-              "difficulty": "a2-plus"
-            }
-          ],
-          "memorySentence": "Die Haltestelle ist in meiner Nähe, und die Fahrt ist nicht teuer."
         },
         {
           "term": "Arbeit",
