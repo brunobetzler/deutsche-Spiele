@@ -36,3 +36,5 @@ assert.equal((html.match(/id="sprachhinweise"/g)||[]).length,1,"Language notes r
 assert(fs.readFileSync("assets/js/exam-workspace.js","utf8").includes("navigation: speakingParts"),"Part selection reuses shared tabs");
 
 assert(data.groups.flatMap(g=>g.topics).find(t=>t.term==='Weihnachten').examples.some(e=>e.question==='Magst du Weihnachten?' && e.difficulty==='easy'),"Additional easy Christmas question");
+
+for(const note of require('../assets/data/a2-speaking-phrases.json')){const html=fs.readFileSync('pruefung/a2.html','utf8');assert(html.includes('id=\"'+note.id+'\"'));assert(html.indexOf('id=\"'+note.id+'\"')<html.indexOf('id=\"teil1-kartenspiel\"'));for(const row of note.rows)for(const value of row)assert(html.includes(value));}
