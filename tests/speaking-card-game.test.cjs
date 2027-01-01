@@ -69,3 +69,17 @@ assert(fs.readFileSync("assets/js/speaking-card-game.js","utf8").includes("discl
 const savedOpen=createDeck(8,()=>0);savedOpen.take(2);savedOpen.take(5);const openCopy=createDeck(8);openCopy.restore(savedOpen.snapshot());assert.deepEqual(openCopy.snapshot(),savedOpen.snapshot());assert.equal(openCopy.remaining,6);openCopy.restore([2,2]);assert.equal(openCopy.remaining,6,'Malformed progress cannot replace a valid deck');
 const savedDeal=createDealDeck(8,()=>0.4);savedDeal.give();savedDeal.give();savedDeal.give();const dealCopy=createDealDeck(8,()=>0);dealCopy.restore(savedDeal.snapshot());assert.equal(dealCopy.current,savedDeal.current);assert.equal(dealCopy.dealt,3);assert.equal(dealCopy.give(),savedDeal.give(),'Restoring keeps the next card and original shuffled order');dealCopy.restore({order:[0,0],position:0});assert.equal(dealCopy.dealt,4);
 console.log('Speaking progress: both decks restore independently, preserve next/previous cards and reject invalid saved state.');
+
+// Clearing lookup search must restore the still-selected answer, not leave it hidden.
+{
+ const vm=require('node:vm'),ready=[];
+ const node=()=>({textContent:'',value:'',hidden:false,children:[],events:{},attrs:{},addEventListener(k,f){this.events[k]=f;},append(v){this.children.push(v);},replaceChildren(){this.children=[];},setAttribute(k,v){this.attrs[k]=v;},focus(){},scrollIntoView(){}});
+ const input=node(),list=node(),status=node(),result=node(),title=node(),examples=node(),clear=node();
+ const fields={'input':input,'[data-lookup-keywords]':list,'[data-lookup-status]':status,'[data-lookup-result]':result,'[data-lookup-title]':title,'[data-lookup-examples]':examples,'[data-lookup-clear]':clear};
+ const panel={querySelector:s=>fields[s]},sources=['Familie','Wohnen'].map(term=>({dataset:{speakingKeyword:term},content:{querySelectorAll:()=>[]}}));
+ vm.runInNewContext(fs.readFileSync('assets/js/speaking-card-game.js','utf8'),{window:{addEventListener(){}},document:{addEventListener(k,f){if(k==='DOMContentLoaded')ready.push(f);},querySelector:s=>s==='[data-speaking-lookup]'?panel:null,querySelectorAll:()=>sources,createElement:node}});
+ ready.forEach(f=>f());assert(result.hidden,'No answer selected at startup');
+ list.children[0].events.click();assert(!result.hidden);assert.equal(title.textContent,'Familie');
+ input.value='Wohnen';input.events.input();assert(result.hidden);
+ clear.events.click();assert(!result.hidden,'Clearing the query reveals the selected answer again');assert.equal(title.textContent,'Familie');
+}

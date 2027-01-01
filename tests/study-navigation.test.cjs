@@ -32,6 +32,7 @@ e=event(1,{deltaMode:1});nav.events.wheel[0](e);assert.equal(nav.scrollLeft,70);
 e=event(100,{ctrlKey:true});nav.events.wheel[0](e);assert.equal(nav.scrollLeft,70);assert.equal(e.prevented,undefined);
 nav.scrollLeft=600;e=event(100);nav.events.wheel[0](e);assert.equal(e.prevented,undefined,'page scroll remains available at an edge');
 nav.events.click[0]({target:{closest(){return {hash:'#example'};}}});assert.equal(target.open,true);assert.equal(outer.open,true);
+assert.doesNotThrow(()=>nav.events.click[0]({target:{closest(){return {hash:'#invalid%'};}}}),'Malformed URL fragments cannot break navigation');
 mobile=false;windowEvents.resize();assert.equal(nav.style.values['--navigation-top'],'12px');
 console.log('Shared navigation: wheel directions and units, boundary scrolling, zoom, nested disclosures, responsive offsets and idempotent initialization passed.');
 

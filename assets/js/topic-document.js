@@ -21,7 +21,8 @@
       const groups = [...block.querySelectorAll('.vocabulary-word-class')].map(group => ({
         group, rows: rows.filter(({ row }) => row.closest('.vocabulary-word-class') === group)
       }));
-      return { block, title: normalize(block.querySelector('summary').textContent), text: normalize(block.textContent), rows, groups };
+      return { block, title: normalize(block.querySelector('summary').textContent), text: normalize(block.textContent), rows, groups,
+        tables: [...block.querySelectorAll('table')] };
     });
     function apply() {
       const words = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
@@ -48,6 +49,9 @@
         if (searching) block.open = match;
         else if (wasSearching) block.open = initial.get(block) || false;
         for (const { group, rows: members } of groups) group.hidden = !members.some(({ row }) => !row.hidden);
+        // A row may still be on a hidden pagination page from the previous query.
+        // Refresh only matching tables; unenhanced/closed tables remain lazy.
+        if (match) for (const table of entry.tables) window.StudyTableTools?.refresh(table,{resetSearch:true});
       }
       for (const { section, blocks: members } of sections) section.hidden = !members.some(block => !block.hidden);
       status.textContent = count + ' / ' + blocks.length + ' Lernabschnitte';

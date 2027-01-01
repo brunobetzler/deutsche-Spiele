@@ -19,6 +19,8 @@ frame.controls.children[1].click();assert.equal(visible().length,10,'Clear retur
 rows[24].closest=()=>table;window.StudyTableTools.reveal(rows[24]);assert(visible().includes(rows[24]),'Anchor reveals its containing page');
 rows[0].textContent='unique filtered';rows[0].classList.add('is-hidden');assert.equal(matching(groupRows(rows),'unique filtered').length,0,'External filters remain respected');
 const count=frame.controls.children.length;window.StudyTableTools.enhance(table,frame);assert.equal(frame.controls.children.length,count,'No duplicate controls');
+input.value='no such term';input.events.input();assert.equal(visible().length,0);
+window.StudyTableTools.refresh(table,{resetSearch:true});assert.equal(input.value,'');assert.equal(visible().length,10,'Global search clears a stale local query and pagination');
 console.log('Table tools: all-page search, paging, clear, external filters, notes, rowspans, verb groups and anchor reveal passed.');
 
 let reads=0;

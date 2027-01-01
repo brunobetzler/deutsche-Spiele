@@ -20,3 +20,7 @@ console.log('Shared tabs: hash routing, nested destinations, keyboard navigation
 let scrolled=0;const topicItems=['alpha','beta'].map(id=>({trigger:trigger('#'+id),panel:{...panel(id),scrollIntoView(options){assert.equal(options.block,'start');scrolled++;}}}));
 window.StudyTabs.create({navigation:{dataset:{},setAttribute(){}},items:topicItems,scrollOnSelect:true});
 topicItems[1].trigger.click();assert.equal(scrolled,1);assert.equal(topicItems[1].panel.hidden,false);
+
+// Back to a URL without a hash restores the configured default tab.
+location.hash='';events.popstate();assert.equal(topicItems[0].panel.hidden,false);
+const preparedBefore=prepared;topicItems[0].trigger.click();assert.equal(prepared,preparedBefore,'Reselecting the same tab does not repeat table preparation');

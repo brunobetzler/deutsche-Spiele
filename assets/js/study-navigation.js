@@ -6,6 +6,10 @@
   const initialized = new WeakSet();
   const bars = new Set();
   let resizeObserver;
+  function hashTarget(hash) {
+    try { return document.getElementById(decodeURIComponent(hash.slice(1))); }
+    catch { return null; }
+  }
   function revealTarget(target) {
     for (let node = target; node; node = node.parentElement) {
       if (node.tagName === 'DETAILS') node.open = true;
@@ -92,7 +96,7 @@
       nav.addEventListener('click', event => {
         const link = event.target.closest('a[href^="#"]');
         if (!link || !nav.contains(link)) return;
-        const target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+        const target = hashTarget(link.hash);
         if (!target) return;
         revealTarget(target);
       });
@@ -118,7 +122,7 @@
           revealLink(nav, active);
         }, { rootMargin: '-15% 0px -65% 0px' });
         links.forEach(link => {
-          const target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+          const target = hashTarget(link.hash);
           if (target) observer.observe(target);
         });
       }

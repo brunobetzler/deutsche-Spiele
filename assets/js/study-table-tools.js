@@ -96,7 +96,11 @@
       const index = matches.indexOf(unit);
       if (index >= 0) { page = Math.floor(index / size) + 1; render(); }
     });
-    refreshers.set(table, render);
+    refreshers.set(table, options => {
+      // A page-level topic search takes precedence over a previous table query.
+      if (options?.resetSearch && !existing) { search.value = ''; page = 1; }
+      render();
+    });
     render();
     revealHash();
   }
@@ -109,5 +113,5 @@
     const target = id && document.getElementById(id); if (target) reveal(target);
   }
   if (typeof module !== 'undefined') module.exports = { groupRows, matching, slicePage };
-  if (typeof window !== 'undefined') { window.StudyTableTools = { enhance, reveal, refresh(table){refreshers.get(table)?.();} }; window.addEventListener('hashchange', revealHash); }
+  if (typeof window !== 'undefined') { window.StudyTableTools = { enhance, reveal, refresh(table,options){refreshers.get(table)?.(options);} }; window.addEventListener('hashchange', revealHash); }
 })();

@@ -4,8 +4,9 @@
     if (!navigation || !items.length || navigation.dataset.tabsReady) return;
     navigation.dataset.tabsReady = 'true';
     navigation.setAttribute('role', 'tablist');
-    let current = initial;
+    let current = -1;
     const select = index => {
+      if (index === current) return;
       current = index;
       items.forEach(({ trigger, panel }, i) => {
         const active = i === index;
@@ -40,6 +41,7 @@
       });
     });
     const route = () => {
+      if (!location.hash) { select(initial); return; }
       let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
       const target = document.getElementById(id);
       const index = items.findIndex(({ trigger, panel }) => trigger.hash === location.hash || target && panel.contains(target));
@@ -55,7 +57,7 @@
     });
     window.addEventListener('hashchange', route);
     window.addEventListener('popstate', route);
-    select(current); route();
+    route(); if (current < 0) select(initial);
     return { select };
   }
   window.StudyTabs = { create };
