@@ -12,3 +12,12 @@ const {mergePatches}=require('../assets/js/study-editor.js');
 const units=[{id:'u10',hash:'aaa'},{id:'u11',hash:'bbb'}],resolve=p=>units.find(u=>u.hash===p.hash);
 const merged=mergePatches([{id:'u9',hash:'aaa',html:'Keep old note'},{id:'u10',hash:'bbb',html:'Old second note'}],[{id:'u11',hash:'bbb',html:'Updated second note'}],resolve);
 assert.deepEqual([...merged.values()],[{id:'u10',hash:'aaa',html:'Keep old note'},{id:'u11',hash:'bbb',html:'Updated second note'}],'Reordered unit IDs must not erase unrelated published notes');
+
+const {captureState,sameState}=require('../assets/js/study-editor.js');
+const many=Array.from({length:2000},(_,i)=>({html:'text '+i})),previous=many.map(u=>u.html);
+many[125].html='<mark>changed</mark>';many[800].html='typed elsewhere';let reads=0;
+const next=captureState(many,previous,new Set([125,800]),u=>{reads++;return u.html;});
+assert.equal(reads,2,'Formatting and pending typing serialize only edited units');
+assert.equal(previous[125],'text 125','Undo state remains unchanged');
+assert.equal(next[125],many[125].html);assert.equal(next[800],many[800].html);
+assert(!sameState(previous,next));assert(sameState(next,next.slice()));
